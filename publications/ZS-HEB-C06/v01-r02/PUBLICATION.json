@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.public-release.v1",
+  "article_id": "ZS-HEB-C06",
+  "version": "v01-r02",
+  "date": "2026-12-12",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "title": {
+    "tr": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
+    "en": "Essence, Tek and Yek: Identity and Wholeness",
+    "kmr": "Öz, Tek û Yek: Nasname û Tevahî"
+  },
+  "license": "CC-BY-4.0",
+  "original_language": "tr",
+  "language_versions": [
+    "tr",
+    "en",
+    "kmr"
+  ],
+  "status": "PUBLIC_WORKING_PAPER_AUTHOR_REVIEW_PENDING",
+  "peer_review_completed": false,
+  "scientific_final_author_review_recorded": false,
+  "ai_use": "Research assistance, source examination, proposed comparison/formalization, drafting, translation and internal code checks; more than language editing",
+  "doi": "10.5281/zenodo.25135781",
+  "zenodo_status": "PUBLISHED",
+  "translation_doi_created": false,
+  "kurmanci_in_zenodo": false,
+  "public_release_requested": true,
+  "scientific_body_rewritten_for_release": false,
+  "zenodo_url": "https://zenodo.org/records/25135781",
+  "zenodo_original_language_only": true,
+  "zenodo_file_count": 5
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "ZS-HEB-C06",
+  "scientific_source_version": "v01-r02",
+  "source_language": "tr",
+  "translations": {
+    "en": {
+      "file": "translation/ZS-HEB-C06-EN-v01-r02.md",
+      "source_version": "v01-r02",
+      "ai_assisted": true,
+      "independent_language_review": false
+    },
+    "kmr": {
+      "file": "translation/ZS-HEB-C06-KU-v01-r02-t01.md",
+      "translation_revision": "t01",
+      "source_version": "v01-r02",
+      "ai_assisted": true,
+      "independent_language_review": false,
+      "separate_doi": null,
+      "zenodo_upload": false
+    }
+  },
+  "main_sections": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "subsections": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "4.1",
+    "4.2",
+    "4.3",
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4"
+  ],
+  "tables": 2,
+  "alignment_kind": "ASSISTANT_INTERNAL_SECTION_AND_CONCEPT_REVIEW_NOT_INDEPENDENT_LANGUAGE_VALIDATION",
+  "preserved": [
+    "Immutable timeless Öz",
+    "Tek singularity; not every Tek is Yek",
+    "Scale and criterion of Yek; stone may qualify; human-cell question remains open",
+    "Second knower is the established truth counterpart, not a person count",
+    "A86–A87 via Fraser author preprint; no independent critical edition claim",
+    "P1 a=b; P2 b=c; P3 a=d; c≠d",
+    "4096 finite configurations, 15 partitions, 7 consistent subsets and 1 inconsistent full set",
+    "No empirical/metaphysical validation or new theorem claimed"
+  ]
+}

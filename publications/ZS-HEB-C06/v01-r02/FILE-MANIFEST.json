@@ -1,0 +1,86 @@
+{
+  "CITATION.cff": {
+    "bytes": 486,
+    "sha256": "c74072eb29de692cfb7ee8565db09c07ce5ace82a8737c12b129cfe36535b3f8"
+  },
+  "MACHINE-READABLE.json": {
+    "bytes": 1437,
+    "sha256": "88a6bb6343c459cf907e8efba6ed110c3b5c252a5f2d171f292b0c3c48d50459"
+  },
+  "PUBLIC-EXPORT-QA.json": {
+    "bytes": 510,
+    "sha256": "c1db2eb1b0635c3d8cf10c1169835436e335a758e60e8bb09b2ce1bc38e8b473"
+  },
+  "PUBLICATION.json": {
+    "bytes": 1157,
+    "sha256": "df3bdf16a95a8217a4d336a4a1a34b37eddc66d832a3d6d286c885422587bc57"
+  },
+  "README.md": {
+    "bytes": 877,
+    "sha256": "534d206dc0feab7c526c52567088a22f6ca74230cb6474e114e92e6b0b5fa617"
+  },
+  "TRANSLATION-ALIGNMENT.json": {
+    "bytes": 1540,
+    "sha256": "c62835447f4b70a38c89ce2eb7c5f4c71d19b94d1174cb5a56f002e251c65ded"
+  },
+  "en.html": {
+    "bytes": 65621,
+    "sha256": "bc5154270b9c3cb73e0e8a0e6576158b14746a173d13b5a4dc2cfbbf6dc7da36"
+  },
+  "index.html": {
+    "bytes": 6899,
+    "sha256": "8c1c8f5760106bb555bfc6bd19d6c88c8a29a035c0047902045b6c2e0934e1fd"
+  },
+  "ku.html": {
+    "bytes": 69539,
+    "sha256": "2bfa8bef71f7717f607b5a089dc8d255196ac0c2e0fefb0d88164c04f89d9618"
+  },
+  "original/ZS-HEB-C06-TR-v01-r02.docx": {
+    "bytes": 50387,
+    "sha256": "efdaaadabdc5d1af2aec81400c72c1f5cae03fed8180ed1cccd0467125c29be0"
+  },
+  "original/ZS-HEB-C06-TR-v01-r02.md": {
+    "bytes": 29656,
+    "sha256": "06d86e9495e6e368d8b2743caf8c463ec86720f48e28e9151f6f04a2c5e99a60"
+  },
+  "original/ZS-HEB-C06-TR-v01-r02.pdf": {
+    "bytes": 155199,
+    "sha256": "581ae4a49cb9913043071731af3f69b00845a058961b173913a4b7c66c37fe44"
+  },
+  "original/fulltext-tr.json": {
+    "bytes": 61671,
+    "sha256": "5fdaa919410f48290c7c1c6abf6c0f1c6d6ccfde8242acb36480d6f98578872f"
+  },
+  "scholarly-article-en.jsonld": {
+    "bytes": 30712,
+    "sha256": "40b5d23e1a5edee98c9ca7c82d84e6dd76678b95bac3032c27fabf6639a53c12"
+  },
+  "scholarly-article-kmr.jsonld": {
+    "bytes": 32622,
+    "sha256": "46cba61a4096870a7c495fe98a60f57b3fc50b90ff576dcb77cb6cfc0361bde8"
+  },
+  "scholarly-article-tr.jsonld": {
+    "bytes": 30965,
+    "sha256": "9e4af063588c402c1fe3af6fd7d2b0c87118e3267d05629aa67d586c77aae049"
+  },
+  "tr.html": {
+    "bytes": 66609,
+    "sha256": "1c4bc41d6f4e6e868a295d20233efd7a2903011ebd4d927de836c5eaabd80d95"
+  },
+  "translation/ZS-HEB-C06-EN-v01-r02.md": {
+    "bytes": 29177,
+    "sha256": "56c7f05f16e9a9b8f51884c37fddd48de24ceea8f50068b7556ffa83ebf0e6d4"
+  },
+  "translation/ZS-HEB-C06-KU-v01-r02-t01.md": {
+    "bytes": 31104,
+    "sha256": "3407526c4ba3f4b730e415475290b5f3953f5e3227e28f93dfd88739caf61282"
+  },
+  "translation/fulltext-en.json": {
+    "bytes": 60720,
+    "sha256": "e32cc512b2edd54b51a184ded79674344d0fbffac7650dddf5a3d5a0a841e5f4"
+  },
+  "translation/fulltext-ku.json": {
+    "bytes": 64545,
+    "sha256": "e549c956001189b76c55a6949ff09840867e543b7e5fbae8425bdc0c49573dd3"
+  }
+}

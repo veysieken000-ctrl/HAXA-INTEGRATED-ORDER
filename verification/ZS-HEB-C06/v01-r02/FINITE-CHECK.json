@@ -1,0 +1,140 @@
+{
+  "schema": "zanistarast.finite-identity-check.v1",
+  "article_code": "ZS-HEB-C06",
+  "revision": "v01-r02",
+  "kind": "INTERNAL_FINITE_MODEL_CHECK",
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "partitions": 15,
+  "equality_inequality_configurations": 4096,
+  "all_graph_partition_comparisons_agree": true,
+  "oracle": "Independent enumeration of all 15 set partitions of four records",
+  "local_case": [
+    {
+      "accepted_equalities": [],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "b",
+          "c"
+        ]
+      ],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "a",
+          "d"
+        ]
+      ],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "d"
+        ]
+      ],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "d"
+        ]
+      ],
+      "consistent": true
+    },
+    {
+      "accepted_equalities": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "d"
+        ]
+      ],
+      "consistent": false
+    }
+  ],
+  "consistent_case_subsets": 7,
+  "inconsistent_case_subsets": 1,
+  "minimum_equality_link_retractions_with_D_fixed": 1,
+  "repairs": [
+    {
+      "retracted": [
+        "a",
+        "b"
+      ],
+      "consistent": true
+    },
+    {
+      "retracted": [
+        "b",
+        "c"
+      ],
+      "consistent": true
+    },
+    {
+      "retracted": [
+        "a",
+        "d"
+      ],
+      "consistent": true
+    }
+  ],
+  "typed_comparison": {
+    "kind": "CONSTRUCTED_NOT_HISTORICAL_OR_EMPIRICAL",
+    "membership_retyped_consistent": true,
+    "membership_wrongly_used_as_identity_consistent": false
+  },
+  "empirical_validation": false,
+  "metaphysical_validation": false,
+  "independent_peer_review": false,
+  "limits": "Finite enumeration corroborates the written general proof; it does not establish a true identity criterion."
+}

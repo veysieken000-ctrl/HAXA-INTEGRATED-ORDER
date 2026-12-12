@@ -1,0 +1,44 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v3",
+  "article_id": "ZS-HEB-C06",
+  "scientific_version": "v01-r02",
+  "source_version_doi": "10.5281/zenodo.25135781",
+  "concept_doi": "10.5281/zenodo.25135780",
+  "original_language": "tr",
+  "full_text": {
+    "tr": "original/fulltext-tr.json",
+    "en": "translation/fulltext-en.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "tr": "original/ZS-HEB-C06-TR-v01-r02.md",
+    "en": "translation/ZS-HEB-C06-EN-v01-r02.md",
+    "kmr": "translation/ZS-HEB-C06-KU-v01-r02-t01.md"
+  },
+  "html": {
+    "tr": "tr.html",
+    "en": "en.html",
+    "kmr": "ku.html"
+  },
+  "scholarly_article": {
+    "tr": "scholarly-article-tr.jsonld",
+    "en": "scholarly-article-en.jsonld",
+    "kmr": "scholarly-article-kmr.jsonld"
+  },
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v01-r02/index.html",
+  "formats": [
+    "complete Markdown",
+    "complete structured JSON",
+    "ScholarlyArticle JSON-LD",
+    "semantic HTML",
+    "PDF (Turkish original)",
+    "DOCX (Turkish original)"
+  ],
+  "submission_destination_included": false,
+  "zenodo_url": "https://zenodo.org/records/25135781",
+  "zenodo_status": "PUBLISHED",
+  "scientific_final_author_review_recorded": false,
+  "external_peer_review_completed": false,
+  "license": "CC-BY-4.0"
+}

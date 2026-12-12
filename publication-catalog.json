@@ -643,17 +643,32 @@
       "title_en": "Essence, Tek and Yek: Identity and Wholeness",
       "question": "Parça değişimi ve bölünmede kimlik ölçütleri çatışır mı?",
       "route": "makaleler/ZS-HEB-C06.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r02",
+      "full_text": [
+        {
+          "language": "tr",
+          "path": "publications/ZS-HEB-C06/v01-r02/tr.html"
+        },
+        {
+          "language": "en",
+          "path": "publications/ZS-HEB-C06/v01-r02/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ZS-HEB-C06/v01-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/ZS-HEB-C06/v01-r02/index.html",
+      "machine_path": "publications/ZS-HEB-C06/v01-r02/MACHINE-READABLE.json",
       "related_articles": [
         "H01",
         "ANA-SENTEZ-01",
         "VAROLMA-DUZEN-SISTEM-01",
         "ZAMAN-01"
-      ]
+      ],
+      "scientific_status": "research_draft_author_review_pending",
+      "doi": "10.5281/zenodo.25135781"
     },
     {
       "key": "ZS-PHY-C01",
