@@ -10,9 +10,9 @@
   "title_kmr": "Hebûn, Hilberîna Nû û Lêkolîn li ser Afirîner",
   "author": "Veysi yê MALA SAF",
   "ORCID": "https://orcid.org/0009-0000-8560-6826",
-  "doi": null,
-  "doi_status": "NOT_CHECKED_DURING_THIS_UPDATE",
-  "zenodo_operations_performed": false,
+  "doi": "10.5281/zenodo.25136060",
+  "doi_status": "PUBLISHED_ON_ZENODO",
+  "zenodo_operations_performed": true,
   "original_language": "en",
   "languages": [
     "en",
@@ -28,5 +28,13 @@
   "human_final_translation_acceptance": "NOT_RECORDED",
   "separate_translation_doi": null,
   "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v09-r01/index.html",
-  "submission_destination_included": false
+  "submission_destination_included": false,
+  "zenodo_record": "https://zenodo.org/records/25136060",
+  "zenodo_record_id": "25136060",
+  "concept_doi": "10.5281/zenodo.25136059",
+  "doi_applies_to": "original English version",
+  "zenodo_deposited_languages": [
+    "en"
+  ],
+  "zenodo_file_count": 6
 }

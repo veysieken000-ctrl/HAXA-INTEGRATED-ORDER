@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the author manuscript given in preferred-citation."
 title: "Being, New Production, and Inquiry about the Creator"
 version: v09-r01
+doi: 10.5281/zenodo.25136060
 date-released: 2026-12-12
 license: CC-BY-4.0
 authors:
@@ -18,4 +19,5 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0000-8560-6826"
   year: 2026
   version: v09-r01
+  doi: 10.5281/zenodo.25136060
   url: "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v09-r01/en.html"

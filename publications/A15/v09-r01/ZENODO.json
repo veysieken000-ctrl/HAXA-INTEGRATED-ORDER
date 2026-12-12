@@ -1,0 +1,86 @@
+{
+  "schema": "zanistarast.zenodo-publication-receipt.v1",
+  "article_id": "A15",
+  "scientific_version": "v09-r01",
+  "title": "Being, New Production, and Inquiry about the Creator",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "status": "PUBLISHED",
+  "record_id": "25136060",
+  "doi": "10.5281/zenodo.25136060",
+  "concept_doi": "10.5281/zenodo.25136059",
+  "record_url": "https://zenodo.org/records/25136060",
+  "doi_url": "https://doi.org/10.5281/zenodo.25136060",
+  "publication_date": "2026-12-12",
+  "original_language": "en",
+  "deposited_languages": [
+    "en"
+  ],
+  "licence": "CC-BY-4.0",
+  "resource_type": "publication-preprint",
+  "file_count": 6,
+  "total_bytes": 354002,
+  "files": [
+    {
+      "name": "A15-v09-r01-en.docx",
+      "bytes": 27649,
+      "md5": "a90c70b49d197d90fb75b4a0fdd6540d",
+      "sha256": "957fc548667f437a69050cd2b7e8c25b2c5a437223dc7c55ad78467f20f80399",
+      "git_blob": "c59a9211ba7fd28ae08b337c2f46212fa81780a1",
+      "url": "https://zenodo.org/api/records/25136060/files/A15-v09-r01-en.docx/content"
+    },
+    {
+      "name": "A15-v09-r01-en.md",
+      "bytes": 36747,
+      "md5": "7d9cf3e22c4a197a7e25a8600a304a12",
+      "sha256": "b492d5f9fb8845a5be29070e5af602fac11a5ae4f4ad788a4a8964707afd91f1",
+      "git_blob": "c41323f0b33cc4e3c517f93440d4f6383e12cbe9",
+      "url": "https://zenodo.org/api/records/25136060/files/A15-v09-r01-en.md/content"
+    },
+    {
+      "name": "A15-v09-r01-en.pdf",
+      "bytes": 209607,
+      "md5": "d3948d0aa3358eba92263e2027cc8f40",
+      "sha256": "41d0acb64df98d77303c6ab28c78710f2c075d63514387844542f3cc0019dc6e",
+      "git_blob": "90bca1c3e51908d0a5531f18efe97bf843392cdc",
+      "url": "https://zenodo.org/api/records/25136060/files/A15-v09-r01-en.pdf/content"
+    },
+    {
+      "name": "CITATION.cff",
+      "bytes": 803,
+      "md5": "7fe3ee2348fc9e046b7291955326d345",
+      "sha256": "1b9702894ca4164a64f364c60b5a647cf4c1e557f27150f3d2853818b2aa2110",
+      "git_blob": "86f9b303153171510b5748b40ed5a9662b28bf9c",
+      "url": "https://zenodo.org/api/records/25136060/files/CITATION.cff/content"
+    },
+    {
+      "name": "fulltext-en.json",
+      "bytes": 76938,
+      "md5": "4ced73672103be4258b9ff4643a8ba04",
+      "sha256": "dd834fd43ba401a94d9369f37397ccbca19ae85567c3ad35e03358524d451fb5",
+      "git_blob": "37a1d30e75cd107492ed53b663c361d93d1d1dfb",
+      "url": "https://zenodo.org/api/records/25136060/files/fulltext-en.json/content"
+    },
+    {
+      "name": "scholarly-article-en.jsonld",
+      "bytes": 2258,
+      "md5": "d63815f6b680d7407cd659b2f0d4f2d2",
+      "sha256": "1acd1725940fbc54d63cc76629d3155c580c91bf5d0be2b16d9265a7847481d6",
+      "git_blob": "de26d4a78d878b4c91a6dfcf5dcd7a84f7f70643",
+      "url": "https://zenodo.org/api/records/25136060/files/scholarly-article-en.jsonld/content"
+    }
+  ],
+  "source_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "source_commit": "c8a2ddcc10b81f62f31bf994aebdd40fac318c58",
+  "source_directory": "publications/A15/v09-r01/",
+  "verification": {
+    "published_record_observed": true,
+    "all_deposit_file_checksums_match": true,
+    "original_english_only": true,
+    "ai_assistance_disclosed": true,
+    "independent_peer_review_claimed": false,
+    "journal_acceptance_claimed": false
+  },
+  "translations_separate_doi": null,
+  "verification_materials": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v09-r01/index.html"
+}

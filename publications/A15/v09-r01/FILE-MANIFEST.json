@@ -11,8 +11,8 @@
     },
     {
       "path": "en.html",
-      "bytes": 49853,
-      "git_blob": "36a17aad3c2ce98b8cd0d1418467a19aead1e018"
+      "bytes": 50056,
+      "git_blob": "6ef2aaea1932ef6356bd5e101a64e66a3c6f52b4"
     },
     {
       "path": "ku.html",
@@ -36,8 +36,8 @@
     },
     {
       "path": "original/scholarly-article-en.jsonld",
-      "bytes": 2258,
-      "git_blob": "de26d4a78d878b4c91a6dfcf5dcd7a84f7f70643"
+      "bytes": 2430,
+      "git_blob": "bf1038fda91ccb6647dcbed6a597e6704e2dbeef"
     },
     {
       "path": "source-tr/A15-v09-r01-tr.md",
@@ -91,23 +91,23 @@
     },
     {
       "path": "PUBLICATION.json",
-      "bytes": 1179,
-      "git_blob": "5d9d50220c98ebe961e3e1041c6b24f931307f51"
+      "bytes": 1446,
+      "git_blob": "a9219c1541468b8bcecd25be4ec749050e6aed28"
     },
     {
       "path": "original/metadata.json",
-      "bytes": 1179,
-      "git_blob": "5d9d50220c98ebe961e3e1041c6b24f931307f51"
+      "bytes": 1446,
+      "git_blob": "a9219c1541468b8bcecd25be4ec749050e6aed28"
     },
     {
       "path": "MACHINE-READABLE.json",
-      "bytes": 1189,
-      "git_blob": "95584ccc5a43333d21e35c61163433fab947a8aa"
+      "bytes": 1387,
+      "git_blob": "1f3b1851b2a8f98447ff9f4b28080384931e452f"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 803,
-      "git_blob": "86f9b303153171510b5748b40ed5a9662b28bf9c"
+      "bytes": 863,
+      "git_blob": "27e1c25d3f9b9dac8250b1e15100d969830016f7"
     },
     {
       "path": "TRANSLATION-ALIGNMENT.json",
@@ -116,13 +116,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 3228,
-      "git_blob": "5d65878529b72c3cd353a0384f0bf67a5357ae1b"
+      "bytes": 3490,
+      "git_blob": "f26af7f2b75489cdfaaf910bb9135556469b9275"
     },
     {
       "path": "README.md",
-      "bytes": 689,
-      "git_blob": "b1c7cee85e6bb2558b488fdaee07fcd7def550f7"
+      "bytes": 914,
+      "git_blob": "505b2f8c5953a8e486896bae71af897ea6e5299e"
+    },
+    {
+      "path": "ZENODO.json",
+      "bytes": 3496,
+      "git_blob": "eb96ce49097ae4cc3a4b97873451f9207563e464"
     }
   ]
 }

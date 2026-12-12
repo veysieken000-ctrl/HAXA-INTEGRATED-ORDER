@@ -2,8 +2,8 @@
   "schema": "zanistarast.machine-readable-publication.v3",
   "article_id": "A15",
   "scientific_version": "v09-r01",
-  "source_version_doi": null,
-  "zenodo_operations_performed": false,
+  "source_version_doi": "10.5281/zenodo.25136060",
+  "zenodo_operations_performed": true,
   "full_text": {
     "en": "original/fulltext-en.json",
     "tr": "source-tr/fulltext-tr.json",
@@ -35,5 +35,9 @@
     "PDF",
     "DOCX"
   ],
-  "submission_destination_included": false
+  "submission_destination_included": false,
+  "zenodo_record": "https://zenodo.org/records/25136060",
+  "zenodo_metadata": "ZENODO.json",
+  "doi_applies_to": "original English version",
+  "separate_translation_doi": null
 }
