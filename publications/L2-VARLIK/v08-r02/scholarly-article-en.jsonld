@@ -25,6 +25,12 @@
   "translationOfWork": {
     "@type": "ScholarlyArticle",
     "@id": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/tr.html#article",
-    "inLanguage": "tr"
+    "inLanguage": "tr",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.5281/zenodo.25136380"
+    },
+    "sameAs": "https://doi.org/10.5281/zenodo.25136380"
   }
 }

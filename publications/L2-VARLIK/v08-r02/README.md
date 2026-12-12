@@ -10,4 +10,4 @@ Open research draft; substantive final author review and independent peer review
 - [Complete machine-readable text](MACHINE-READABLE.json)
 - [Restricted verification sources](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v08-r02/index.html)
 
-Only the original Turkish work is intended for Zenodo. Translations receive no separate DOI. The old v07 and its DOI remain identifiable as a different research question.
+The original Turkish preprint is published on Zenodo: [10.5281/zenodo.25136380](https://doi.org/10.5281/zenodo.25136380). Translations receive no separate DOI. The old v07 and its DOI remain identifiable as a different research question.

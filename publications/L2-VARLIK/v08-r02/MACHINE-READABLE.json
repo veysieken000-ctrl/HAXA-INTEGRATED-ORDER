@@ -21,8 +21,8 @@
     "old_files_preserved": true
   },
   "translation_separate_doi": null,
-  "source_version_doi": null,
-  "zenodo_status": "PENDING_PUBLICATION",
+  "source_version_doi": "10.5281/zenodo.25136380",
+  "zenodo_status": "PUBLISHED",
   "full_text": {
     "tr": "original/fulltext-tr.json",
     "en": "translation/fulltext-en.json",
@@ -52,5 +52,7 @@
     "ScholarlyArticle JSON-LD",
     "semantic HTML with native MathML",
     "original and English Word/PDF"
-  ]
+  ],
+  "zenodo_record_url": "https://zenodo.org/records/25136380",
+  "zenodo_original_language": "tr"
 }
