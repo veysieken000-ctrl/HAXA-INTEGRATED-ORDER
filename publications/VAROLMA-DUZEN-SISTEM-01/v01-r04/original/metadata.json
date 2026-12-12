@@ -7,7 +7,7 @@
   "author": "Veysi yê MALA SAF",
   "orcid": "https://orcid.org/0009-0000-8560-6826",
   "language": "en",
-  "doi": null,
+  "doi": "10.5281/zenodo.25134445",
   "previous_version_doi": "10.5281/zenodo.25084837",
   "concept_doi": "10.5281/zenodo.25084836",
   "licence": "CC-BY-4.0",
@@ -29,5 +29,8 @@
   "figures": 4,
   "numbered_equations": 6,
   "blocks": 150,
-  "references": 17
+  "references": 17,
+  "zenodo_url": "https://zenodo.org/records/25134445",
+  "author_revision_accepted": true,
+  "deposit_metadata_note": "Zenodo record metadata includes the DOI assigned after deposit-file preparation."
 }

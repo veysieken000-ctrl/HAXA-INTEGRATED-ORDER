@@ -1,6 +1,6 @@
 ## Varolmanın Düzeni ve Sistem Haritası · v01-r04 · 12 Aralık 2026
 
-Güncel açık sürüm `publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html`; Türkçe, İngilizce ve tam Kurmancî metin aynı sürüm dizinindedir. Kalıcı makale girişi ve 71 çalışma sayımı korunur. Kullanıcı açık güncellemeyi onayladı; sürüme özgü son yazar okuması ve bağımsız dil incelemesi kayıtlı değildir. Eski r03 sürümü ve DOI 10.5281/zenodo.25084837 tarihçedir; bu DOI’yi r04 olarak gösterme. r04 Zenodo sürümü henüz yayımlanmadı. Doğrulama kaynakları yalnız [AI-native modelde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html) bulunur.
+Güncel açık sürüm `publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html`; Türkçe, İngilizce ve tam Kurmancî metin aynı sürüm dizinindedir. Kalıcı makale girişi ve 71 çalışma sayımı korunur. Kullanıcı açık güncellemeyi onayladı; sürüme özgü son yazar okuması ve bağımsız dil incelemesi kayıtlı değildir. Eski r03 sürümü ve DOI 10.5281/zenodo.25084837 tarihçedir; bu DOI’yi r04 olarak gösterme. r04 İngilizce özgün sürümü Zenodo’da [DOI 10.5281/zenodo.25134445](https://doi.org/10.5281/zenodo.25134445) ile, yalnız İngilizce 12 dosya ve CC BY 4.0 altında yayımlandı. Kurucu r04’ü ve yayını açıkça kabul etti. Kurmancî çeviri ayrı DOI almaz. Doğrulama kaynakları yalnız [AI-native modelde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html) bulunur.
 
 ## Kalıcı makale yerleşimi · 12 Aralık 2026
 

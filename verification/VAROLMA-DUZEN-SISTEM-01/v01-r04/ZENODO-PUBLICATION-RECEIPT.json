@@ -1,0 +1,87 @@
+{
+  "schema": "zanistarast.zenodo-publication-receipt.v1",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "published": true,
+  "status": "PUBLISHED_AUTHOR_PREPRINT",
+  "publication_date": "2026-12-12",
+  "url": "https://zenodo.org/records/25134445",
+  "doi": "10.5281/zenodo.25134445",
+  "concept_doi": "10.5281/zenodo.25084836",
+  "previous_version": {
+    "version": "v01-r03",
+    "record_id": 25084837,
+    "doi": "10.5281/zenodo.25084837",
+    "preserved": true
+  },
+  "record_id": 25134445,
+  "author": "Veysi yê MALA SAF",
+  "orcid": "0009-0000-8560-6826",
+  "licence": "CC-BY-4.0",
+  "language": "en",
+  "file_count": 12,
+  "all_original_english_only": true,
+  "translations_included": false,
+  "separate_translation_doi": null,
+  "live_verification": {
+    "published_version_label": "Published December 12, 2026 | Version v01-r04",
+    "public_url_has_no_preview": true,
+    "preview_banner_absent": true,
+    "version_family_links_present": true,
+    "orcid_present": true,
+    "licence_present": true
+  },
+  "files": [
+    {
+      "filename": "animal-map-en.svg",
+      "md5": "8f675b1a50cf6413f657720245989cd8"
+    },
+    {
+      "filename": "division-map-en.svg",
+      "md5": "877da10a62a030541ae6756c8654c14b"
+    },
+    {
+      "filename": "FILE-MANIFEST.json",
+      "md5": "86bfaf3328e8925ee4899d90c78865ce"
+    },
+    {
+      "filename": "fulltext-en.json",
+      "md5": "d4ba4e953e560b7f08b85bfba1e7ac1f"
+    },
+    {
+      "filename": "metadata.json",
+      "md5": "e3618d8f6b006fa8a145f3ac404d7eee"
+    },
+    {
+      "filename": "phase-domain-map-en.svg",
+      "md5": "3dbb3fb09a08b107f19d37f3dab7639c"
+    },
+    {
+      "filename": "scholarly-article-en.jsonld",
+      "md5": "958a7d165574b6b67a0022410a88c2b8"
+    },
+    {
+      "filename": "SUPPLEMENT-A-EN.md",
+      "md5": "57589c000d9bd516e473d60c9717a922"
+    },
+    {
+      "filename": "system-map-en.svg",
+      "md5": "899f21c7ad97b004a4ce3f68cf32485d"
+    },
+    {
+      "filename": "VAROLMA-DUZEN-SISTEM-01-v01-r04-en.docx",
+      "md5": "b3dde6659beec8fa4f1768a68edc08fe"
+    },
+    {
+      "filename": "VAROLMA-DUZEN-SISTEM-01-v01-r04-en.md",
+      "md5": "2f476321c45ed0af1ab551ae5d9e4c51"
+    },
+    {
+      "filename": "VAROLMA-DUZEN-SISTEM-01-v01-r04-en.pdf",
+      "md5": "a9e84e1ee91461710f232506d39e6aeb"
+    }
+  ],
+  "journal_submission_implied": false,
+  "independent_peer_review_claimed": false,
+  "deposit_file_metadata_note": "Deposited files were prepared before DOI allocation; the Zenodo record metadata identifies the assigned DOI and later explicit author acceptance."
+}

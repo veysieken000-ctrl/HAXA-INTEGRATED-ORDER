@@ -4,27 +4,27 @@
   "files": [
     {
       "path": "CITATION.cff",
-      "bytes": 416,
-      "sha256": "782621de2f023b86b97516717dd9df4ca02219b93727cc72eb9a475bf584b22c",
-      "git_blob": "a0ec8894b96a0f5d029579cde849e37a495dd7d2"
+      "bytes": 447,
+      "sha256": "d5634ee0a29258226c74a96ba721a3f31fca37c87fc801f0a463287d2c579175",
+      "git_blob": "6065ba2661f4863e865f7283315235fca9de9bf9"
     },
     {
       "path": "MACHINE-READABLE.json",
-      "bytes": 1465,
-      "sha256": "6d14623d8c93c437f92e5b28854bdd60d87ae26599e5449a4c8ffb5b814f4ef6",
-      "git_blob": "a7db00d378315aaaa485ae347cb91e9774a1f87d"
+      "bytes": 1577,
+      "sha256": "d3cb6578feadb70939f297dd9a9d82ef46f60b2e06233899e6aba3f631f9d554",
+      "git_blob": "f8adf64d1c0dac21944d0f0b38278736967d626b"
     },
     {
       "path": "PUBLICATION.json",
-      "bytes": 1396,
-      "sha256": "389a60587f7687259668e9759adb6f51a82cd8b5a1bc6ec89f60c44e0f2a764e",
-      "git_blob": "3a98cb35ec67a70c47d5c547aba22606dcb40b33"
+      "bytes": 1575,
+      "sha256": "e11100e7dc1b4dd70e3a418e2ffc147b04e391965b098274b55ea8234e9ff1b9",
+      "git_blob": "4643524495daf2ce82da233154b65b5ab6bdcbaf"
     },
     {
       "path": "README.md",
-      "bytes": 872,
-      "sha256": "abe25fdfad6b6a51374cfad2cec9893d23ebce1eab9b8c4ac4682a2b775b70b6",
-      "git_blob": "830d602e300651e782197927b40d2328c95c4848"
+      "bytes": 1149,
+      "sha256": "2d092d335809853fad042b351b554729330777366708adfd2cce9b7dfe27a7a3",
+      "git_blob": "c13660b6259786c12d5b92b01bb628bd88d5695c"
     },
     {
       "path": "SUPPLEMENT-A-EN.md",
@@ -40,15 +40,15 @@
     },
     {
       "path": "TRANSLATION-ALIGNMENT.json",
-      "bytes": 3170,
-      "sha256": "c556949e6636b5b883717a4b3504e03067502e9a8c4ca6e298505e084d426bd8",
-      "git_blob": "f2d1a1b29895fb8d40d79b0e875c1988044263d9"
+      "bytes": 3282,
+      "sha256": "958f1e8d04c67a7681c09973da4bde013b16530bd844c19f51a1ec0498f313a5",
+      "git_blob": "5839b666f95b2545b411ed0ddc467583faf33087"
     },
     {
       "path": "en.html",
-      "bytes": 141912,
-      "sha256": "64619ccbd13f2a7637c1571d8dc8f68d4f4439f315d439990fe62d131eac395d",
-      "git_blob": "ac86444ed951ff57522578f389b9be5cab7af4ec"
+      "bytes": 142221,
+      "sha256": "1245449880291aaa254c4e1eab431aebdb5500551f7607d434d4397ea320a4ab",
+      "git_blob": "5769c9ea189517125a01223694d78f1c54853678"
     },
     {
       "path": "figures/animal-map-en.svg",
@@ -124,15 +124,15 @@
     },
     {
       "path": "index.html",
-      "bytes": 5856,
-      "sha256": "9bb73532ad0fe01b96156a7b078e40c3e92d584fd1d1a8cd58cd2947fe731c1c",
-      "git_blob": "70781f0cb076ae343201c12bd4f7c359c9bf8a26"
+      "bytes": 5957,
+      "sha256": "922c4b29be98f52061e62914a92e749b390c7120ecacf2cd6cfa65e01bd4c99d",
+      "git_blob": "0a3154977208349ec0b7e75c4cdb9f727fbc9ff8"
     },
     {
       "path": "ku.html",
-      "bytes": 145806,
-      "sha256": "261ffa0ba87166c861e44706e13c626fd481f0b0c47bdc67544ec25a97bed190",
-      "git_blob": "586879d2134eccccefc24291e22eb10455c6fbb9"
+      "bytes": 146055,
+      "sha256": "4d62d469db64af39c5ec57bfba1bfb56edebd39300f1d6a90ac90b054eea8ba2",
+      "git_blob": "0b39eda91093827d8b65a1d1f3dbb5f629f2f7f2"
     },
     {
       "path": "original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.docx",
@@ -154,33 +154,33 @@
     },
     {
       "path": "original/fulltext-en.json",
-      "bytes": 218307,
-      "sha256": "57c7355c7a15044f223a73df56520ac6a2c5daad2369863fefcd75671d14870a",
-      "git_blob": "b7e0b00b37a2b4c8cf14c3042c214a1b4901b78c"
+      "bytes": 218419,
+      "sha256": "681c0d62a2495985ce4e0905e211a94d3bcc06ffd0579a7220a35ef33bc74829",
+      "git_blob": "b760f8d9213d6cf7cffb311ae93bea1ecdfc4002"
     },
     {
       "path": "original/metadata.json",
-      "bytes": 2848,
-      "sha256": "e98033f189c2d4972cdab385fe6bdd9d175dc1bb95faa8fc091f68bb617fc995",
-      "git_blob": "96388dba20ae7d566b1d76e11355051ed7434279"
+      "bytes": 3071,
+      "sha256": "3cc113b0372b00f622f96c1a28f3a70333c45c596ce9a29cef920be8e8500780",
+      "git_blob": "a1e2c6adf551f6d515ef53bda38f699536362fe2"
     },
     {
       "path": "original/scholarly-article-en.jsonld",
-      "bytes": 64945,
-      "sha256": "134a4d1bdd268aa55c653bba7e99199f08dd9444abcfcaf99056bb05093724f9",
-      "git_blob": "b16558fa18ec603b0e5a2f65a8a108ee03c8a793"
+      "bytes": 65113,
+      "sha256": "d9c6e54a923f99ecdfeb027f089f264ae173d9cc3d323d6b5544fe1f7b9e47fa",
+      "git_blob": "a79f0d83f3f4404586454c97bfaf2ff39678bfdc"
     },
     {
       "path": "scholarly-article-ku.jsonld",
-      "bytes": 67039,
-      "sha256": "a693c9179e0d57297da3aaeb0eb518f569706748f3fee78ed75080bef7c3e51e",
-      "git_blob": "7740a4d114eed1aaf85881edca681ce9d2c2804a"
+      "bytes": 67219,
+      "sha256": "efdb462b6e6fc1c4d5009e7be8cee7225744d0ec5e984736a7bcd91b847dee78",
+      "git_blob": "489ceafd51921151826c29fea6e0854587322956"
     },
     {
       "path": "scholarly-article-tr.jsonld",
-      "bytes": 63010,
-      "sha256": "e22f8c07fd325b39b1a3ca732d73c9be8363615252bfbd015f81c79a021dd9fa",
-      "git_blob": "c1f58ca3042084c0162ba24e8b65cad02aa4f373"
+      "bytes": 63190,
+      "sha256": "de7eabfcb71b75233d3029ef05c5e865afef9a0ceb368709de5b9df9fd84189d",
+      "git_blob": "742ac05e5d101001b86d169b9879392fc376ce62"
     },
     {
       "path": "source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.md",
@@ -196,15 +196,15 @@
     },
     {
       "path": "source-tr/fulltext-tr.json",
-      "bytes": 211905,
-      "sha256": "6c5deffd0627c682185f549dc88375f19dcf2d16c34b6c856738af05583e4df7",
-      "git_blob": "787ffc62d3bec77bf21a9af13720a582a77417d4"
+      "bytes": 212017,
+      "sha256": "f28a632df4c4b83992675000709c04e4eac77640a567ed717746a0f88dcf6229",
+      "git_blob": "a2bf0de7ba27f0fcf9bd91f5826499f461e499bf"
     },
     {
       "path": "tr.html",
-      "bytes": 137842,
-      "sha256": "c085d568c83e9eb9b42eb503be551270319ef2921b4cac6288de8ffc63317ae6",
-      "git_blob": "31b525095579bb8c4547f9cd0d767231af8c98a3"
+      "bytes": 138091,
+      "sha256": "9e7ac61cb397b1e5c4f56416b592d766af1f649bcf6336f76536b34e36f21587",
+      "git_blob": "0bf7b46f76db25bc1d2269e5ac5891fad7efb1e7"
     },
     {
       "path": "translation/VAROLMA-DUZEN-SISTEM-01-v01-r04-ku-t01.md",
@@ -214,10 +214,11 @@
     },
     {
       "path": "translation/fulltext-ku.json",
-      "bytes": 224406,
-      "sha256": "d1aa47657403c1dac658f4f9a281bcce52ca666cb08b18a56b28e5521ee8c955",
-      "git_blob": "d2a9b5c3704cd7a4fa5ec100de47d80952946c63"
+      "bytes": 224518,
+      "sha256": "9fe1539c82b689f670d54b6939774e18d429183b69f8847985b01a0c2c46979b",
+      "git_blob": "f82a7125f521854320a279b2aefdccd3dda7959f"
     }
   ],
-  "self_excluded": true
+  "self_excluded": true,
+  "metadata_updated_after_zenodo_publication": true
 }

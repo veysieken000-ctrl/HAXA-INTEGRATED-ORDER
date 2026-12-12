@@ -3,7 +3,7 @@
   "article_id": "VAROLMA-DUZEN-SISTEM-01",
   "source_version": "v01-r04",
   "translation_version": "v01-r04-ku-t01",
-  "source_version_doi": null,
+  "source_version_doi": "10.5281/zenodo.25134445",
   "previous_version_doi": "10.5281/zenodo.25084837",
   "separate_translation_doi": null,
   "blocks_per_language": 150,
@@ -172,5 +172,7 @@
     "bibliographic_entry_preserved": 2
   },
   "human_final_translation_acceptance": "NOT_RECORDED",
-  "independent_review_claimed": false
+  "independent_review_claimed": false,
+  "zenodo_url": "https://zenodo.org/records/25134445",
+  "author_revision_accepted": true
 }

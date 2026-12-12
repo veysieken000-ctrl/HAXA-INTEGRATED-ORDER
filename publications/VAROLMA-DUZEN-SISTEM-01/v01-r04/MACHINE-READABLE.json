@@ -2,7 +2,7 @@
   "schema": "zanistarast.machine-readable-publication.v3",
   "article_id": "VAROLMA-DUZEN-SISTEM-01",
   "scientific_version": "v01-r04",
-  "source_version_doi": null,
+  "source_version_doi": "10.5281/zenodo.25134445",
   "previous_version_doi": "10.5281/zenodo.25084837",
   "concept_doi": "10.5281/zenodo.25084836",
   "full_text": {
@@ -42,5 +42,7 @@
     "PDF",
     "DOCX"
   ],
-  "submission_destination_included": false
+  "submission_destination_included": false,
+  "zenodo_url": "https://zenodo.org/records/25134445",
+  "author_revision_accepted": true
 }

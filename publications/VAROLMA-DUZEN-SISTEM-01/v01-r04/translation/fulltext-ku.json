@@ -6,7 +6,7 @@
   "title": "Rêza Hebûnê û Nexşeya Sîstemê",
   "author": "Veysi yê MALA SAF",
   "orcid": "https://orcid.org/0009-0000-8560-6826",
-  "source_version_doi": null,
+  "source_version_doi": "10.5281/zenodo.25134445",
   "previous_version_doi": "10.5281/zenodo.25084837",
   "concept_doi": "10.5281/zenodo.25084836",
   "licence": "CC-BY-4.0",
@@ -1090,5 +1090,7 @@
   "translation_version": "v01-r04-ku-t01",
   "translation_assistance": "ChatGPT/OpenAI; inherited translation plus aligned revision",
   "separate_translation_doi": null,
-  "human_final_translation_acceptance": "NOT_RECORDED"
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "zenodo_url": "https://zenodo.org/records/25134445",
+  "author_revision_accepted": true
 }

@@ -1,9 +1,7 @@
 # The Order of Existence and the System Map
 
-Author preprint v01-r04, 2026-12-12.
+Author preprint v01-r04, 12 December 2026. English original DOI: [10.5281/zenodo.25134445](https://doi.org/10.5281/zenodo.25134445). [Zenodo record](https://zenodo.org/records/25134445), original English only, twelve files, CC BY 4.0. The author explicitly accepted r04 for public release; complete human rereading and independent peer review are not asserted.
 
-English original, Turkish text and complete Kurmancî translation; five tables, four figures and six equations. The revised scientific passages have not been recorded as finally read by the author; independent peer review is not claimed. Public release was requested by the author.
+Read [English](en.html), [Türkçe](tr.html), [Kurmancî](ku.html), or the [complete machine-readable text](MACHINE-READABLE.json). The complete Kurmancî translation has no separate DOI and no recorded independent linguistic review. Analytical sources are held only in the [AI-native model verification directory](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html).
 
-Read [English](en.html), [Türkçe](tr.html), [Kurmancî](ku.html), or the [complete machine-readable text](MACHINE-READABLE.json). [Analytical checks and sources](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html) are held only in the AI-native model repository.
-
-The DOI 10.5281/zenodo.25084837 identifies the predecessor r03, not this revision. The predecessor remains available. The translation receives no separate DOI. CC BY 4.0.
+Five tables, four figures and six equations in each language. The predecessor r03 remains available with its own DOI 10.5281/zenodo.25084837. The concept DOI 10.5281/zenodo.25084836 identifies the version family. The DOI above identifies the original English r04, not a separately deposited translation.

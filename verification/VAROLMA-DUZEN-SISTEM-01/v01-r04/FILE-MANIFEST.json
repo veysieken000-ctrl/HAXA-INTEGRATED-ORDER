@@ -10,15 +10,15 @@
     },
     {
       "path": "README.md",
-      "bytes": 972,
-      "sha256": "16be53fc27c2136320955fa9a4dc4016cadfc736f63613d947cec2660895ce51",
-      "git_blob": "8e9cb18edda4045e3dd607ed60473979d98717a1"
+      "bytes": 1150,
+      "sha256": "92b36600ee231aef7aa5c109e3c3365082ca649dd40cfdda5fd45b4778feb6bf",
+      "git_blob": "e6bbd39a1ebe6a879e91f8a1d2f10ee1abae2dc0"
     },
     {
       "path": "REVISION-CHECK.json",
-      "bytes": 760,
-      "sha256": "b39d549242c644526cc7c28e8e5ffd285e53131dca26d2a0727b3e4e7349584e",
-      "git_blob": "09224f224d5d4e7e29aed298ef85e6bb46189b36"
+      "bytes": 910,
+      "sha256": "b82a58b9bb62bbcc2d779cf6080769eb61e645704e596d96da7ffdad4eabf270",
+      "git_blob": "a5606917099b9346c4f227484af84dab97907ef0"
     },
     {
       "path": "SOURCE-MAP.json",
@@ -34,9 +34,9 @@
     },
     {
       "path": "TRANSLATION-ALIGNMENT.json",
-      "bytes": 3170,
-      "sha256": "c556949e6636b5b883717a4b3504e03067502e9a8c4ca6e298505e084d426bd8",
-      "git_blob": "f2d1a1b29895fb8d40d79b0e875c1988044263d9"
+      "bytes": 3282,
+      "sha256": "6c9a53be62b99be7c42a9413e7d3bb387f528a9e07571d5c778ccefbe1dba3ff",
+      "git_blob": "3d7deaa15acb5b79cfc9893122dd74b0d7fdea74"
     },
     {
       "path": "analysis/__pycache__/check_case.cpython-312.pyc",
@@ -52,10 +52,17 @@
     },
     {
       "path": "index.html",
-      "bytes": 1600,
-      "sha256": "472f7866526adb77d321db111c63d9d9c394042237295104cb1888f0f5082c9a",
-      "git_blob": "cd2d3f7aa2b6505999b775a9ab5b55f7dd4b6ee3"
+      "bytes": 1788,
+      "sha256": "cdfa3ff4222cd379abf332fc76e6621c9062528121b5b48831c3300d8d008be7",
+      "git_blob": "b7a18b878f1748940d66cb0ca815a53d7fc82ab0"
+    },
+    {
+      "path": "ZENODO-PUBLICATION-RECEIPT.json",
+      "bytes": 2601,
+      "sha256": "25834a7141fbf9d66941c022d4d2e5961868e5e65741aa2ee96f69ddb9c5cb91",
+      "git_blob": "b3eb3c35a3960f72f53592c4b25d18d19574edfb"
     }
   ],
-  "self_excluded": true
+  "self_excluded": true,
+  "metadata_updated_after_zenodo_publication": true
 }
