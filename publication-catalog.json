@@ -637,7 +637,10 @@
         "doi": "10.5281/zenodo.24814351",
         "title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
         "same_doi_family_assumed": false,
-        "old_files_preserved": true
+        "old_files_preserved": true,
+        "archived": true,
+        "active_catalogue_entry": false,
+        "archive_status_file": "publications/L2-VARLIK/v07/ARCHIVE-STATUS.json"
       },
       "doi": "10.5281/zenodo.25136380",
       "doi_language": "tr",

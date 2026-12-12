@@ -87,13 +87,13 @@
     },
     {
       "name": "README.md",
-      "bytes": 1520,
-      "sha256": "861bd1a94e2e8f53aa0cba244a9f40148f7f016b569ee788506161cddc49e593"
+      "bytes": 1763,
+      "sha256": "ce0279f7034ec4aed23509b5cf47f5cb4ce8ccd509c5217f11154c1692b431ff"
     },
     {
       "name": "en.html",
-      "bytes": 72012,
-      "sha256": "d86c13648246e672e75bcfc0f55a18ddf61be3baacd0e251ab015ab120dcf00c"
+      "bytes": 72278,
+      "sha256": "25c5e910cdd2013bed4b2746d481bb8bbc75ef29c2a8fc100c5a248698ff8551"
     },
     {
       "name": "fulltext-ku.json",
@@ -102,13 +102,13 @@
     },
     {
       "name": "index.html",
-      "bytes": 4135,
-      "sha256": "c21c1c83bcd4232e6635c8cd60ec3e45e46a20b7d295627f1da3aadf52554530"
+      "bytes": 4527,
+      "sha256": "03e1825cd40e3f573bf427c578b247210dda8977c72c55a3e449fea9d31b24e5"
     },
     {
       "name": "ku.html",
-      "bytes": 76355,
-      "sha256": "5547e9a50b65212f3c66dd47e64323def34ee0b0f43ab7ba776c075e283f07ae"
+      "bytes": 76597,
+      "sha256": "15b484e95bce0dfa52fb5ce11b31958a4f8ad0e27bfce34e27fa05f2c8dc3842"
     },
     {
       "name": "ku.jsonld",
@@ -129,8 +129,35 @@
       "name": "medium-ku.html",
       "bytes": 36198,
       "sha256": "d56be4c9839f61084f1f5296b803b4e050cd536d20308ca36875cadbc956ff69"
+    },
+    {
+      "name": "ARCHIVE-STATUS.json",
+      "bytes": 814,
+      "sha256": "93ad0423ea9a864a49f3b0ec07ce7727844d7b10dd171d5e095aec732a9beeb8"
     }
   ],
   "public_submission_destination_disclosed": false,
-  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release."
+  "public_copy_note": "Public reading copies omit submission details. File identifiers in the original release record describe the archived release. An archive label and current-catalogue link were added on 2026-12-13; original deposited files remain unchanged.",
+  "archive_status": {
+    "article_id": "L2-VARLIK",
+    "version": "v07",
+    "catalogue_role": "HISTORICAL_ARCHIVE",
+    "archived_on": "2026-12-13",
+    "active_catalogue_entry": false,
+    "original_doi": "10.5281/zenodo.24814351",
+    "original_files_retained": true,
+    "doi_retained": true,
+    "public_files_deleted": false,
+    "current_catalogue_work": {
+      "article_id": "L2-VARLIK",
+      "version": "v08-r02",
+      "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+      "doi": "10.5281/zenodo.25136380",
+      "execution_order": 10,
+      "route": "../../../makaleler/L2-VARLIK.html",
+      "different_research_question": true
+    },
+    "additional_article_count": 0,
+    "note": "An earlier research topic retained as a public archive. The current catalogue slot belongs to the separate development-and-repair work."
+  }
 }

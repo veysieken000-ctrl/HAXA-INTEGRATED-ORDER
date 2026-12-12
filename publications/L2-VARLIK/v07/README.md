@@ -1,3 +1,5 @@
+> **Historical archive / Tarihsel arşiv.** This earlier topic is retained separately. Catalogue position **10** belongs to [Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım](../../../makaleler/L2-VARLIK.html), v08-r02. Original files and DOI remain available.
+
 # From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace
 
 L2-VARLIK v07, original English author preprint. Veysi yê MALA SAF, ORCID https://orcid.org/0009-0000-8560-6826.

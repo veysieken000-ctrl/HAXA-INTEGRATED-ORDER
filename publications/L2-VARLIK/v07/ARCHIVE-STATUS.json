@@ -1,0 +1,22 @@
+{
+  "article_id": "L2-VARLIK",
+  "version": "v07",
+  "catalogue_role": "HISTORICAL_ARCHIVE",
+  "archived_on": "2026-12-13",
+  "active_catalogue_entry": false,
+  "original_doi": "10.5281/zenodo.24814351",
+  "original_files_retained": true,
+  "doi_retained": true,
+  "public_files_deleted": false,
+  "current_catalogue_work": {
+    "article_id": "L2-VARLIK",
+    "version": "v08-r02",
+    "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+    "doi": "10.5281/zenodo.25136380",
+    "execution_order": 10,
+    "route": "../../../makaleler/L2-VARLIK.html",
+    "different_research_question": true
+  },
+  "additional_article_count": 0,
+  "note": "An earlier research topic retained as a public archive. The current catalogue slot belongs to the separate development-and-repair work."
+}
