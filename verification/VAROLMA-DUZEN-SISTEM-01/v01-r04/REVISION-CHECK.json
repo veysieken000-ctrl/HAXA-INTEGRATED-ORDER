@@ -1,0 +1,19 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "date": "2026-12-12",
+  "source_integrity": "TR and EN scientific paragraphs unchanged from the archived r04 core; only figure paths adapted for public formats",
+  "blocks_per_language": 150,
+  "tables_per_language": 5,
+  "figures_per_language": 4,
+  "equations_per_language": 6,
+  "references_per_language": 17,
+  "finite_case_checks_passed": 14,
+  "english_pdf_pages_visually_inspected": 22,
+  "turkish_pdf": "Unchanged reviewed core PDF, 20 pages",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "revised_passage_final_author_reading": "NOT_RECORDED",
+  "public_release_authorized": true,
+  "independent_peer_review": "NOT_CLAIMED",
+  "empirical_validation": "NOT_CLAIMED"
+}

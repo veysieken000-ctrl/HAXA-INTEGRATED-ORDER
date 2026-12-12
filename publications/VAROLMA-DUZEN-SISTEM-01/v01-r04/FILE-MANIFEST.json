@@ -1,0 +1,223 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 416,
+      "sha256": "782621de2f023b86b97516717dd9df4ca02219b93727cc72eb9a475bf584b22c",
+      "git_blob": "a0ec8894b96a0f5d029579cde849e37a495dd7d2"
+    },
+    {
+      "path": "MACHINE-READABLE.json",
+      "bytes": 1465,
+      "sha256": "6d14623d8c93c437f92e5b28854bdd60d87ae26599e5449a4c8ffb5b814f4ef6",
+      "git_blob": "a7db00d378315aaaa485ae347cb91e9774a1f87d"
+    },
+    {
+      "path": "PUBLICATION.json",
+      "bytes": 1396,
+      "sha256": "389a60587f7687259668e9759adb6f51a82cd8b5a1bc6ec89f60c44e0f2a764e",
+      "git_blob": "3a98cb35ec67a70c47d5c547aba22606dcb40b33"
+    },
+    {
+      "path": "README.md",
+      "bytes": 872,
+      "sha256": "abe25fdfad6b6a51374cfad2cec9893d23ebce1eab9b8c4ac4682a2b775b70b6",
+      "git_blob": "830d602e300651e782197927b40d2328c95c4848"
+    },
+    {
+      "path": "SUPPLEMENT-A-EN.md",
+      "bytes": 2651,
+      "sha256": "31fa7a972e78b8c35470b8d7c45ca6d095dc89b7c774181f056795d4e602108d",
+      "git_blob": "cb376a6263fce2a0ad4fb94bf58a5ffad7efed8c"
+    },
+    {
+      "path": "SUPPLEMENT-A-TR.md",
+      "bytes": 3933,
+      "sha256": "606c8ebdeaa56f84224dd15d0b96d82d14d60ba7d78566760c0f9e65b54549a8",
+      "git_blob": "3e161d4f7fd6d3012989aa18104765e3f5ff13f6"
+    },
+    {
+      "path": "TRANSLATION-ALIGNMENT.json",
+      "bytes": 3170,
+      "sha256": "c556949e6636b5b883717a4b3504e03067502e9a8c4ca6e298505e084d426bd8",
+      "git_blob": "f2d1a1b29895fb8d40d79b0e875c1988044263d9"
+    },
+    {
+      "path": "en.html",
+      "bytes": 141912,
+      "sha256": "64619ccbd13f2a7637c1571d8dc8f68d4f4439f315d439990fe62d131eac395d",
+      "git_blob": "ac86444ed951ff57522578f389b9be5cab7af4ec"
+    },
+    {
+      "path": "figures/animal-map-en.svg",
+      "bytes": 44001,
+      "sha256": "65063bfc433fad650cb29006d076893aabf7a13d4ebb2adf20b4fa32f7ac2253",
+      "git_blob": "41f3c76e9427b9eb67575a4af8cb660745c3d058"
+    },
+    {
+      "path": "figures/animal-map-ku.svg",
+      "bytes": 1464,
+      "sha256": "9989167f3e31acc69d0cd53cd1cf09967b2c93badfebdcb7488134e4f88cc876",
+      "git_blob": "b4d40d230eb5b0f4820ad77dff53500b83202b65"
+    },
+    {
+      "path": "figures/animal-map-tr.svg",
+      "bytes": 46429,
+      "sha256": "759971a13fe96067bce821320f799af0cff7cb6b56f10204e2511d778bcf70a9",
+      "git_blob": "f7c71b9c997cb7df299d6978908f293791c4adb3"
+    },
+    {
+      "path": "figures/division-map-en.svg",
+      "bytes": 12680,
+      "sha256": "47d806c26799efe3fee65c0c9539f6657958563da8ba7e95f377d5f73df3217a",
+      "git_blob": "e96eb91ebd619052aa358f5882ff8b903d26c10b"
+    },
+    {
+      "path": "figures/division-map-ku.svg",
+      "bytes": 12676,
+      "sha256": "53ac887b5ccf3d1475e282f2719ac609013d9f944c910d722c4ecb97c2310ffc",
+      "git_blob": "064cf486c975b9780cd0c5c8687a04cff4f1e747"
+    },
+    {
+      "path": "figures/division-map-tr.svg",
+      "bytes": 12693,
+      "sha256": "80611ceebbd386a5aacd1b43d3f94e99c234b352fb02f085d4f9559bb56c9437",
+      "git_blob": "0a93c619edc245432b7d77216b40f0225d9cc7a0"
+    },
+    {
+      "path": "figures/phase-domain-map-en.svg",
+      "bytes": 33078,
+      "sha256": "49504fb49ddc369b044b7476ac0013e1be30a817a2f8937298277580b600bdbc",
+      "git_blob": "a530efd0e5ceebce311c07a24e1d7658102cdf08"
+    },
+    {
+      "path": "figures/phase-domain-map-ku.svg",
+      "bytes": 1954,
+      "sha256": "32b504041c3a578a8075a2f8c507e6ed15720b2174c1531df40a78e8538ae3f7",
+      "git_blob": "b77adc90bade10aebef63f3f15ad07168abd0be1"
+    },
+    {
+      "path": "figures/phase-domain-map-tr.svg",
+      "bytes": 35481,
+      "sha256": "0afff68eb76b5502e951846c3f10862e57c898ed797fe4e897560b02946801d7",
+      "git_blob": "18c88de0c68b930337975979bf94ef2fbbd9bfbd"
+    },
+    {
+      "path": "figures/system-map-en.svg",
+      "bytes": 27756,
+      "sha256": "3b4f80f1d98d8c9f5263ed90d1ba5a1a2d7e672ac78aae15d7b662f8e80b3b0d",
+      "git_blob": "8f6fb550dc5ed080bf59e50dc46753a44eeaba23"
+    },
+    {
+      "path": "figures/system-map-ku.svg",
+      "bytes": 2581,
+      "sha256": "8e866fafddb6854cd0a57c4b22371b7d6ab0792933f5427b809208827c9ca785",
+      "git_blob": "d7050663d6fd7783c525ff158b5c9ffd3e480381"
+    },
+    {
+      "path": "figures/system-map-tr.svg",
+      "bytes": 26630,
+      "sha256": "228a5360dbb6d67cabca6829ab0a7254db9b1352a4a399f2d2058ddab462d13c",
+      "git_blob": "0e5afa8cd4ad1ae2d7249ce720880d246600fb66"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5856,
+      "sha256": "9bb73532ad0fe01b96156a7b078e40c3e92d584fd1d1a8cd58cd2947fe731c1c",
+      "git_blob": "70781f0cb076ae343201c12bd4f7c359c9bf8a26"
+    },
+    {
+      "path": "ku.html",
+      "bytes": 145806,
+      "sha256": "261ffa0ba87166c861e44706e13c626fd481f0b0c47bdc67544ec25a97bed190",
+      "git_blob": "586879d2134eccccefc24291e22eb10455c6fbb9"
+    },
+    {
+      "path": "original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.docx",
+      "bytes": 351741,
+      "sha256": "5c81131cb6c92720d7408aa3d9fb7545030a8b432c0de6e41c9741657dee4fce",
+      "git_blob": "699eae45e5f53a582782b12e2765b6ec4f644793"
+    },
+    {
+      "path": "original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.md",
+      "bytes": 63599,
+      "sha256": "3be3b8e5ee8c1dc8891db0003d4ce15b7862c2b049b5e79cafb3fb61451cb1d4",
+      "git_blob": "3678e0f38f5d7a983676a79920e069c20aa2507b"
+    },
+    {
+      "path": "original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.pdf",
+      "bytes": 652524,
+      "sha256": "1e0244233d7f84491b9d844dbf110dcaaa186852be74a7eb637491770c45d881",
+      "git_blob": "04c9cc89d2fe0c80730209a24ee52223ce500d8a"
+    },
+    {
+      "path": "original/fulltext-en.json",
+      "bytes": 218307,
+      "sha256": "57c7355c7a15044f223a73df56520ac6a2c5daad2369863fefcd75671d14870a",
+      "git_blob": "b7e0b00b37a2b4c8cf14c3042c214a1b4901b78c"
+    },
+    {
+      "path": "original/metadata.json",
+      "bytes": 2848,
+      "sha256": "e98033f189c2d4972cdab385fe6bdd9d175dc1bb95faa8fc091f68bb617fc995",
+      "git_blob": "96388dba20ae7d566b1d76e11355051ed7434279"
+    },
+    {
+      "path": "original/scholarly-article-en.jsonld",
+      "bytes": 64945,
+      "sha256": "134a4d1bdd268aa55c653bba7e99199f08dd9444abcfcaf99056bb05093724f9",
+      "git_blob": "b16558fa18ec603b0e5a2f65a8a108ee03c8a793"
+    },
+    {
+      "path": "scholarly-article-ku.jsonld",
+      "bytes": 67039,
+      "sha256": "a693c9179e0d57297da3aaeb0eb518f569706748f3fee78ed75080bef7c3e51e",
+      "git_blob": "7740a4d114eed1aaf85881edca681ce9d2c2804a"
+    },
+    {
+      "path": "scholarly-article-tr.jsonld",
+      "bytes": 63010,
+      "sha256": "e22f8c07fd325b39b1a3ca732d73c9be8363615252bfbd015f81c79a021dd9fa",
+      "git_blob": "c1f58ca3042084c0162ba24e8b65cad02aa4f373"
+    },
+    {
+      "path": "source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.md",
+      "bytes": 61476,
+      "sha256": "eef49491a22605129a2c8b75b44cec02917bbe668be25b21fe82eb0ff0a68e8d",
+      "git_blob": "5612cdc1796a41fa204a766e7515aef2de8376f1"
+    },
+    {
+      "path": "source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.pdf",
+      "bytes": 615064,
+      "sha256": "0f8d67ab11af3ebe4a3e6198ecad932cc2ccb520516b7856411f0196bf7e533f",
+      "git_blob": "2f81a9e1ac01571af2c631517ad63ff41e78ab2f"
+    },
+    {
+      "path": "source-tr/fulltext-tr.json",
+      "bytes": 211905,
+      "sha256": "6c5deffd0627c682185f549dc88375f19dcf2d16c34b6c856738af05583e4df7",
+      "git_blob": "787ffc62d3bec77bf21a9af13720a582a77417d4"
+    },
+    {
+      "path": "tr.html",
+      "bytes": 137842,
+      "sha256": "c085d568c83e9eb9b42eb503be551270319ef2921b4cac6288de8ffc63317ae6",
+      "git_blob": "31b525095579bb8c4547f9cd0d767231af8c98a3"
+    },
+    {
+      "path": "translation/VAROLMA-DUZEN-SISTEM-01-v01-r04-ku-t01.md",
+      "bytes": 65510,
+      "sha256": "f37453d7df92640a7c2e807f70cfe71d7cd16697ddac2da625cc4b5a9126a405",
+      "git_blob": "48259fcd2c08b7c0dfaa9b65dd11dce89590fb88"
+    },
+    {
+      "path": "translation/fulltext-ku.json",
+      "bytes": 224406,
+      "sha256": "d1aa47657403c1dac658f4f9a281bcce52ca666cb08b18a56b28e5521ee8c955",
+      "git_blob": "d2a9b5c3704cd7a4fa5ec100de47d80952946c63"
+    }
+  ],
+  "self_excluded": true
+}

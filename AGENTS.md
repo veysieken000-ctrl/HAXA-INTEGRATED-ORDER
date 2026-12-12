@@ -1,3 +1,7 @@
+## Varolmanın Düzeni ve Sistem Haritası · v01-r04 · 12 Aralık 2026
+
+Güncel açık sürüm `publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html`; Türkçe, İngilizce ve tam Kurmancî metin aynı sürüm dizinindedir. Kalıcı makale girişi ve 71 çalışma sayımı korunur. Kullanıcı açık güncellemeyi onayladı; sürüme özgü son yazar okuması ve bağımsız dil incelemesi kayıtlı değildir. Eski r03 sürümü ve DOI 10.5281/zenodo.25084837 tarihçedir; bu DOI’yi r04 olarak gösterme. r04 Zenodo sürümü henüz yayımlanmadı. Doğrulama kaynakları yalnız [AI-native modelde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html) bulunur.
+
 ## Kalıcı makale yerleşimi · 12 Aralık 2026
 
 Önce [yerleşim kuralını](docs/YAYIN-YERLESIM-KURALI.md), `PUBLICATION-NAVIGATION-LOCK.json` ve `publication-catalog.json` dosyalarını oku. 35 Zanistarast ve 36 Newroza Kawa kaydı ilgili konu ve alt konu bağlantıları içinde gösterilir. Hebûn makaleleri Hebûn içinde, ilgili diğer başlıklardan da erişilebilir. Kalıcı `makaleler/KIMLIK.html` girişlerini koru; yeni açık HTML sürümlerini bu girişlere bağla. H03 bir kez sayılır. Yayımlanmamış metni yayımlanmış gösterme. Doğrulama dosyalarını yalnız AI-native model deposunda tut, vitrinden kaynakça bağlantısı ver. `python3 scripts/build-publication-navigation.py --check` ile denetle. Bu yerleşim bilimsel geliştirme veya dergi sırasını değiştirmez.

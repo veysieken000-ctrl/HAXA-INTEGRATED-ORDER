@@ -1,0 +1,46 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v3",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "scientific_version": "v01-r04",
+  "source_version_doi": null,
+  "previous_version_doi": "10.5281/zenodo.25084837",
+  "concept_doi": "10.5281/zenodo.25084836",
+  "full_text": {
+    "en": "original/fulltext-en.json",
+    "tr": "source-tr/fulltext-tr.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "en": "original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.md",
+    "tr": "source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.md",
+    "kmr": "translation/VAROLMA-DUZEN-SISTEM-01-v01-r04-ku-t01.md"
+  },
+  "html": {
+    "en": "en.html",
+    "tr": "tr.html",
+    "kmr": "ku.html"
+  },
+  "scholarly_article": {
+    "en": "original/scholarly-article-en.jsonld",
+    "tr": "scholarly-article-tr.jsonld",
+    "kmr": "scholarly-article-ku.jsonld"
+  },
+  "equations": "Semantic MathML and preserved LaTeX in full-text JSON",
+  "figures": "figures/",
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "conceptual_material": [
+    "SUPPLEMENT-A-EN.md",
+    "SUPPLEMENT-A-TR.md"
+  ],
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+  "formats": [
+    "complete Markdown",
+    "complete structured JSON",
+    "ScholarlyArticle JSON-LD",
+    "semantic HTML and MathML",
+    "SVG",
+    "PDF",
+    "DOCX"
+  ],
+  "submission_destination_included": false
+}

@@ -1,0 +1,59 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "conceptual_sources": [
+    {
+      "name": "Zanistarast central synthesis",
+      "version": "v06-r07",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/en.html",
+      "doi": "10.5281/zenodo.25076369",
+      "role": "Conceptual inheritance; not independent confirmation"
+    },
+    {
+      "name": "Current Hebûn conceptual context",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+      "data": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/HEBUN-CONTEXT.json"
+    },
+    {
+      "name": "Zanabûn and Rasterast conceptual context",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
+      "data": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ZANABUN-CONTEXT.json"
+    },
+    {
+      "name": "Rasterast in science and society",
+      "version": "v13-r01",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/en.html"
+    }
+  ],
+  "primary_reinspection": [
+    {
+      "authors": "Montévil and Mossio",
+      "year": 2015,
+      "url": "https://montevil.org/publications/articles/2015-mm-organisation-closure-constraints/",
+      "locator": "§4 dependence, §5 definition 4, opening of §6 boundaries",
+      "inspection": "Primary author full-text page opened and relevant passages read.",
+      "claim": "The prior account already distinguishes closure that can be separated into closed sets. The present graph is a restricted construction; biological application needs additional grounds.",
+      "limit": "No independent biological novelty or empirical superiority claimed."
+    },
+    {
+      "author": "Simon",
+      "year": 1962,
+      "url": "https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/ArchitectureOfComplexity.HSimon1962.pdf",
+      "locator": "473–475, nearly decomposable systems",
+      "inspection": "Primary paper opened and relevant passages read.",
+      "claim": "Comparison of within- and between-system interactions; it does not by itself supply a numerical identity or accountability criterion."
+    },
+    {
+      "author": "Saunders",
+      "year": 2006,
+      "url": "https://academic.oup.com/analysis/article-abstract/66/1/52/222862",
+      "locator": "Publisher bibliographic record",
+      "inspection": "Bibliographic metadata checked only.",
+      "doi": "10.1093/analys/66.1.52",
+      "limit": "Predecessor's source discussion retained; no fresh full-text review of this paper claimed."
+    }
+  ],
+  "retained_source_scope": "Other predecessor source discussions are retained. A new inspection of every source is not claimed; the article's complete references identify them.",
+  "founder_material_is_empirical_evidence": false,
+  "proof_scope": "The finite model and symmetry argument are conditional analytical developments."
+}

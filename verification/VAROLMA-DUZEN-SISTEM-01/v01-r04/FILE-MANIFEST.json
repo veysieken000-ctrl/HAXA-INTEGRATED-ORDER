@@ -1,0 +1,61 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "files": [
+    {
+      "path": "CASE-CHECK.json",
+      "bytes": 2380,
+      "sha256": "ff61636446e24003484412ccc09cf89bcd95bf0ead64f01e91e0b0769ca913d3",
+      "git_blob": "0a3fbb56be534029859f3b40b77d14cba608e2c4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 972,
+      "sha256": "16be53fc27c2136320955fa9a4dc4016cadfc736f63613d947cec2660895ce51",
+      "git_blob": "8e9cb18edda4045e3dd607ed60473979d98717a1"
+    },
+    {
+      "path": "REVISION-CHECK.json",
+      "bytes": 760,
+      "sha256": "b39d549242c644526cc7c28e8e5ffd285e53131dca26d2a0727b3e4e7349584e",
+      "git_blob": "09224f224d5d4e7e29aed298ef85e6bb46189b36"
+    },
+    {
+      "path": "SOURCE-MAP.json",
+      "bytes": 3063,
+      "sha256": "fd3f850fa76a86ce957c15784d30a90131f11cf90f0484f54ae6758bda62390c",
+      "git_blob": "fb271895828362dbfc1ede865a58ddfc4d5a36ba"
+    },
+    {
+      "path": "SYNTHESIS-CROSSWALK.json",
+      "bytes": 2069,
+      "sha256": "e0b5b1ce3b61625fb17bd4f956fe8610a5ef58c8d557db337aaa49e5980476f5",
+      "git_blob": "cadec38bab15c202d85e2be4a158ea7518864197"
+    },
+    {
+      "path": "TRANSLATION-ALIGNMENT.json",
+      "bytes": 3170,
+      "sha256": "c556949e6636b5b883717a4b3504e03067502e9a8c4ca6e298505e084d426bd8",
+      "git_blob": "f2d1a1b29895fb8d40d79b0e875c1988044263d9"
+    },
+    {
+      "path": "analysis/__pycache__/check_case.cpython-312.pyc",
+      "bytes": 9670,
+      "sha256": "e4fa3cd17168138a313aa4954519143e513500c633f214c3c2bd1d630182224b",
+      "git_blob": "e1bb6e3c16b0635bd029aa15378807540d679e90"
+    },
+    {
+      "path": "analysis/check_case.py",
+      "bytes": 4477,
+      "sha256": "786b0d8aa9ad5912d9344f75269ba143bec0c06f37b59e38da26538e0fcf4461",
+      "git_blob": "aa776ae86a4c4f1451d0694592a302c5b3b86413"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1600,
+      "sha256": "472f7866526adb77d321db111c63d9d9c394042237295104cb1888f0f5082c9a",
+      "git_blob": "cd2d3f7aa2b6505999b775a9ab5b55f7dd4b6ee3"
+    }
+  ],
+  "self_excluded": true
+}

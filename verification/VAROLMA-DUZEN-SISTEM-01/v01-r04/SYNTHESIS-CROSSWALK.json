@@ -1,0 +1,47 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "central_synthesis": {
+    "version": "v06-r07",
+    "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/en.html"
+  },
+  "relationships": [
+    {
+      "synthesis": "§2.1–2.3",
+      "revision": "§2 and §4.1",
+      "inherited": "Öz/Tek/Yek, boyut/katman/evre ve araştırma yönleri",
+      "development": "12 Aralık açıklamasıyla zamansız Öz ve değişen görünüş ayrıldı; her Tek’in Yek sayılmasının ölçek koşulu açıklandı."
+    },
+    {
+      "synthesis": "§3.2 and §4.2",
+      "revision": "§5.1–5.3",
+      "inherited": "D1–D6 ile H1–H6 ayrımı ve birikimli kapsam",
+      "development": "Korunan önceki yerel örnekler; yeni bir kozmik boyut veya zorunlu fiziksel kronoloji eklenmedi."
+    },
+    {
+      "synthesis": "§4.1–4.4",
+      "revision": "§4.1 and §5.5",
+      "inherited": "Ortak tür içinde ayrı birey; genel/tekil karşılığı",
+      "development": "Bölünmede ortak tür, örgütlenme, ardıllık ve sayısal kimlik aynı örnekte karşılaştırıldı."
+    },
+    {
+      "synthesis": "§4.3",
+      "revision": "§9",
+      "inherited": "İkinci bilen insan onayı değildir",
+      "development": "Sonlu model sonucu ile gerçek biyolojik uygulama dayanağı ayrıldı; yeni eşik eklenmedi."
+    },
+    {
+      "synthesis": "§5.3 and §5.5",
+      "revision": "§9",
+      "inherited": "İtirazın ilgili öncüle ve ona dayanan kullanıma dönmesi",
+      "development": "Bilim filtresi/toplum yaklaşımı güncel bağlamla açıklandı; örneğin toplumsal hükmü kanıtlamadığı korundu."
+    },
+    {
+      "synthesis": "§6.1–6.4",
+      "revision": "§5.5, §9 and §10",
+      "inherited": "Rakip açıklama, koşullu sonuç ve araştırma yükü",
+      "development": "Kapanış yaklaşımının aynı örgütsel sonucu verdiği kabul edildi; katkı kapsamlar arası uygulamaya sınırlandı."
+    }
+  ],
+  "independent_confirmation_claimed": false
+}

@@ -1,0 +1,125 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "scope": "Exhaustive finite checks for the explicitly defined graph and symmetry construction; not a biological or ontological validation.",
+  "definitions": "Every node of a closed nonempty subset has an incoming and outgoing maintenance edge within it.",
+  "before_edges": [
+    [
+      "a1",
+      "a2"
+    ],
+    [
+      "a2",
+      "b1"
+    ],
+    [
+      "b1",
+      "b2"
+    ],
+    [
+      "b2",
+      "a1"
+    ]
+  ],
+  "after_edges": [
+    [
+      "a1",
+      "a2"
+    ],
+    [
+      "a2",
+      "a1"
+    ],
+    [
+      "b1",
+      "b2"
+    ],
+    [
+      "b2",
+      "b1"
+    ]
+  ],
+  "before_closed_sets": [
+    [
+      "a1",
+      "a2",
+      "b1",
+      "b2"
+    ]
+  ],
+  "after_closed_sets": [
+    [
+      "a1",
+      "a2"
+    ],
+    [
+      "b1",
+      "b2"
+    ],
+    [
+      "a1",
+      "a2",
+      "b1",
+      "b2"
+    ]
+  ],
+  "checks": [
+    {
+      "name": "Both graphs have four roles and four links",
+      "result": "PASS"
+    },
+    {
+      "name": "Degree profiles coincide",
+      "result": "PASS"
+    },
+    {
+      "name": "Before has exactly one nonempty closed subset",
+      "result": "PASS"
+    },
+    {
+      "name": "After has exactly three nonempty closed subsets",
+      "result": "PASS"
+    },
+    {
+      "name": "After has two minimal closed subsets",
+      "result": "PASS"
+    },
+    {
+      "name": "After whole splits into two disjoint closed subsets",
+      "result": "PASS"
+    },
+    {
+      "name": "Before whole does not split into closed subsets",
+      "result": "PASS"
+    },
+    {
+      "name": "All fifteen nonempty subsets examined per graph",
+      "result": "PASS"
+    },
+    {
+      "name": "One-versus-two result holds for all twenty-four relabellings",
+      "result": "PASS"
+    },
+    {
+      "name": "External supply is excluded from the typed maintenance relation",
+      "result": "PASS"
+    },
+    {
+      "name": "A broken before-cycle has no closed subset",
+      "result": "PASS"
+    },
+    {
+      "name": "Breaking one after-cycle preserves only the other closed pair",
+      "result": "PASS"
+    },
+    {
+      "name": "Structural exchange preserves both specified intervals",
+      "result": "PASS"
+    },
+    {
+      "name": "No single successor is fixed by the complete swap",
+      "result": "PASS"
+    }
+  ],
+  "checks_passed": 14
+}

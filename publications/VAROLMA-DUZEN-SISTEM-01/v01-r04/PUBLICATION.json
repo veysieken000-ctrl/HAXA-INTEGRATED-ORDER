@@ -1,0 +1,37 @@
+{
+  "schema": "zanistarast.publication.v3",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "version": "v01-r04",
+  "scientific_version": "v01-r04",
+  "status": "AUTHOR_PREPRINT",
+  "date": "2026-12-12",
+  "title": "The Order of Existence and the System Map",
+  "title_tr": "Varolmanın Düzeni ve Sistem Haritası",
+  "title_kmr": "Rêza Hebûnê û Nexşeya Sîstemê",
+  "author": "Veysi yê MALA SAF",
+  "ORCID": "https://orcid.org/0009-0000-8560-6826",
+  "doi": null,
+  "zenodo_state": "UPDATE_NOT_PUBLISHED",
+  "concept_doi": "10.5281/zenodo.25084836",
+  "previous_version": {
+    "version": "v01-r03",
+    "doi": "10.5281/zenodo.25084837",
+    "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html"
+  },
+  "original_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "licence": "CC-BY-4.0",
+  "author_release_approval_recorded": true,
+  "revised_passage_final_reading": "NOT_RECORDED",
+  "independent_peer_review": "NOT_CLAIMED",
+  "journal_acceptance_implied": false,
+  "translation_version": "v01-r04-ku-t01",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "separate_translation_doi": null,
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+  "submission_destination_included": false
+}

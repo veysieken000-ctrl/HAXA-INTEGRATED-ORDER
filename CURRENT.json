@@ -29,7 +29,8 @@
       "A12",
       "A08",
       "A24",
-      "H03"
+      "H03",
+      "VAROLMA-DUZEN-SISTEM-01"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -207,7 +208,10 @@
     "publications/H03/v13-r01/PUBLICATION.json",
     "makaleler.html",
     "publication-catalog.json",
-    "PUBLICATION-NAVIGATION-LOCK.json"
+    "PUBLICATION-NAVIGATION-LOCK.json",
+    "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+    "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/PUBLICATION.json",
+    "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -585,6 +589,50 @@
           "Zanabûn epistemology"
         ]
       }
+    },
+    {
+      "schema": "zanistarast.publication.v3",
+      "article_id": "VAROLMA-DUZEN-SISTEM-01",
+      "version": "v01-r04",
+      "scientific_version": "v01-r04",
+      "status": "AUTHOR_PREPRINT",
+      "date": "2026-12-12",
+      "title": "The Order of Existence and the System Map",
+      "title_tr": "Varolmanın Düzeni ve Sistem Haritası",
+      "title_kmr": "Rêza Hebûnê û Nexşeya Sîstemê",
+      "author": "Veysi yê MALA SAF",
+      "ORCID": "https://orcid.org/0009-0000-8560-6826",
+      "doi": null,
+      "zenodo_state": "UPDATE_NOT_PUBLISHED",
+      "concept_doi": "10.5281/zenodo.25084836",
+      "previous_version": {
+        "version": "v01-r03",
+        "doi": "10.5281/zenodo.25084837",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html"
+      },
+      "original_language": "en",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "licence": "CC-BY-4.0",
+      "author_release_approval_recorded": true,
+      "revised_passage_final_reading": "NOT_RECORDED",
+      "independent_peer_review": "NOT_CLAIMED",
+      "journal_acceptance_implied": false,
+      "translation_version": "v01-r04-ku-t01",
+      "human_final_translation_acceptance": "NOT_RECORDED",
+      "separate_translation_doi": null,
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+      "submission_destination_included": false,
+      "reading_page": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+      "original": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
+      "turkish": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
+      "kurmanci": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
+      "machine_readable": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+      "record": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/PUBLICATION.json",
+      "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model"
     }
   ],
   "central_synthesis": {
