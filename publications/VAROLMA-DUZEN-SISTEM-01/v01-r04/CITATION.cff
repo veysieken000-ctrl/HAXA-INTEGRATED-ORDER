@@ -1,12 +1,26 @@
 cff-version: 1.2.0
-message: "Cite this specific author preprint version."
-type: article
-title: "The Order of Existence and the System Map"
-version: v01-r04
-date-released: 2026-12-12
-license: CC-BY-4.0
+message: Cite the original English article in preferred-citation.
+title: The Order of Existence and the System Map — machine-readable article files
+type: dataset
+abstract: Complete article text and publication metadata. No new empirical dataset
+  is reported. The preferred citation identifies the author preprint.
 authors:
-  - name: "Veysi yê MALA SAF"
-    orcid: "https://orcid.org/0009-0000-8560-6826"
-url: "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html"
-doi: "10.5281/zenodo.25134445"
+- &id001
+  family-names: yê MALA SAF
+  given-names: Veysi
+  orcid: https://orcid.org/0009-0000-8560-6826
+version: v01-r04
+date-released: '2026-12-12'
+license: CC-BY-4.0
+url: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html
+preferred-citation:
+  type: article
+  title: The Order of Existence and the System Map
+  authors:
+  - *id001
+  year: 2026
+  date-published: '2026-12-12'
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25134445
+  url: https://zenodo.org/records/25134445
