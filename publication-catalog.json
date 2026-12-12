@@ -559,22 +559,39 @@
       "component": "ZS-SYS",
       "primary_topic": "varlik-duzen",
       "related_topics": [
-        "hebun"
+        "hebun",
+        "zanabun",
+        "rasterast-bilim"
       ],
       "science_order": 9,
       "science_section": 2,
       "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
       "title_en": "Being, New Production, and Inquiry about the Creator",
-      "question": "Yeni üretim yaratıcı hakkındaki savı ne ölçüde destekler?",
+      "question": "Varlık hakkında doğru bilme, yeni insan üretimine ve bu üretimin sorumlu kullanımına hangi gerekçelerle taşınır?",
       "route": "makaleler/A15.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "tr",
+          "path": "publications/A15/v09-r01/tr.html"
+        },
+        {
+          "language": "en",
+          "path": "publications/A15/v09-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A15/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A15/v09-r01/index.html",
+      "machine_path": "publications/A15/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
-        "H01"
+        "H01",
+        "H02",
+        "H03"
       ]
     },
     {

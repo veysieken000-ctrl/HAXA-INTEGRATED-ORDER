@@ -1,0 +1,32 @@
+{
+  "schema": "zanistarast.publication.v3",
+  "article_id": "A15",
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "status": "AUTHOR_PREPRINT",
+  "date": "2026-12-12",
+  "title": "Being, New Production, and Inquiry about the Creator",
+  "title_tr": "Varlık, Yeni Üretim ve Yaratıcı Hakkında Araştırma",
+  "title_kmr": "Hebûn, Hilberîna Nû û Lêkolîn li ser Afirîner",
+  "author": "Veysi yê MALA SAF",
+  "ORCID": "https://orcid.org/0009-0000-8560-6826",
+  "doi": null,
+  "doi_status": "NOT_CHECKED_DURING_THIS_UPDATE",
+  "zenodo_operations_performed": false,
+  "original_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "licence": "CC-BY-4.0",
+  "author_release_approval_recorded": true,
+  "revised_passage_final_reading": "NOT_RECORDED",
+  "independent_peer_review": "NOT_CLAIMED",
+  "journal_acceptance_implied": false,
+  "translation_version": "v09-r01-ku-t01",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "separate_translation_doi": null,
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v09-r01/index.html",
+  "submission_destination_included": false
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "A15",
+  "scientific_version": "v09-r01",
+  "translation_version": "v09-r01-ku-t01",
+  "source_languages": [
+    "en",
+    "tr"
+  ],
+  "target_language": "kmr",
+  "assistant_generated": true,
+  "independent_language_review_recorded": false,
+  "sections": [
+    {
+      "index": 1,
+      "en": "Abstract",
+      "tr": "Öz",
+      "kmr": "Kurte"
+    },
+    {
+      "index": 2,
+      "en": "1. The question from being to production",
+      "tr": "1. Varlıktan üretime uzanan soru",
+      "kmr": "1. Pirsa ji hebûnê ber bi hilberînê"
+    },
+    {
+      "index": 3,
+      "en": "2. The constitutive basis of inquiry",
+      "tr": "2. Araştırmanın kurucu temeli",
+      "kmr": "2. Bingeha damezrîner a lêkolînê"
+    },
+    {
+      "index": 4,
+      "en": "2.1 Hebûn: source, individuality, and wholeness",
+      "tr": "2.1 Hebûn: kaynak, bireysellik ve bütünlük",
+      "kmr": "2.1 Hebûn: çavkanî, takebûn û tevahî"
+    },
+    {
+      "index": 5,
+      "en": "2.2 Zanabûn: orientation, result, and truth counterpart",
+      "tr": "2.2 Zanabûn: yönelim, sonuç ve doğruluk karşılığı",
+      "kmr": "2.2 Zanabûn: beralîbûn, encam û hevberê rastiyê"
+    },
+    {
+      "index": 6,
+      "en": "2.3 Rasterast: scientific root and social trunk",
+      "tr": "2.3 Rasterast: bilimde kök, toplumda gövde",
+      "kmr": "2.3 Rasterast: kok di zanistê de, qurm di civakê de"
+    },
+    {
+      "index": 7,
+      "en": "2.4 A15 within the three maps of Zanistarast",
+      "tr": "2.4 Zanistarast’ın üç haritasında A15’in yeri",
+      "kmr": "2.4 Cihê A15 di sê nexşeyên Zanistarast de"
+    },
+    {
+      "index": 8,
+      "en": "3. How bidirectional inquiry operates",
+      "tr": "3. İki yönlü araştırma nasıl işler?",
+      "kmr": "3. Lêkolîna du-alî çawa dixebite?"
+    },
+    {
+      "index": 9,
+      "en": "4. Discovery, new production, and responsible judgment",
+      "tr": "4. Keşif, yeni üretim ve sorumlu hüküm",
+      "kmr": "4. Vedîtin, hilberîna nû û hukmê berpirsiyar"
+    },
+    {
+      "index": 10,
+      "en": "5. Which contrast is preserved when knowledge enters an artifact?",
+      "tr": "5. Bilgi ürüne taşınırken hangi fark korunur?",
+      "kmr": "5. Dema zanîn dikeve berhemê, kîjan cudahî tê parastin?"
+    },
+    {
+      "index": 11,
+      "en": "5.1 The same performance, different explanations",
+      "tr": "5.1 Aynı başarım, farklı açıklamalar",
+      "kmr": "5.1 Heman performans, ravekirinên cuda"
+    },
+    {
+      "index": 12,
+      "en": "5.2 An artifact can erase the contrast",
+      "tr": "5.2 Ürün farkı silebilir",
+      "kmr": "5.2 Berhem dikare cudahiyê ji holê rake"
+    },
+    {
+      "index": 13,
+      "en": "5.3 When the transformation itself is unknown",
+      "tr": "5.3 Dönüşümün kendisi bilinmiyorsa",
+      "kmr": "5.3 Dema veguherîn bi xwe ne diyar be"
+    },
+    {
+      "index": 14,
+      "en": "6. Continuity of which whole does production serve?",
+      "tr": "6. Üretim hangi bütünün devamlılığına hizmet eder?",
+      "kmr": "6. Hilberîn berdewamîya kîjan tevahiyê diparêze?"
+    },
+    {
+      "index": 15,
+      "en": "6.1 Local increase and the encompassing whole",
+      "tr": "6.1 Yerel artış ve kapsayıcı bütün",
+      "kmr": "6.1 Zêdebûna herêmî û tevahiya firehtir"
+    },
+    {
+      "index": 16,
+      "en": "6.2 Responsibility cannot be read from the outcome",
+      "tr": "6.2 Sorumluluk sonuçtan okunamaz",
+      "kmr": "6.2 Berpirsiyarî ji encamê nayê xwendin"
+    },
+    {
+      "index": 17,
+      "en": "6.3 Where feedback returns",
+      "tr": "6.3 Geri bildirim nereye döner?",
+      "kmr": "6.3 Bersiva pêkanînê vedigere ku derê?"
+    },
+    {
+      "index": 18,
+      "en": "7. The inferential burden of inquiry about the Creator",
+      "tr": "7. Yaratıcı hakkında araştırmanın çıkarım yükü",
+      "kmr": "7. Barê derxistinê di lêkolîna li ser Afirîner de"
+    },
+    {
+      "index": 19,
+      "en": "8. Related approaches, objections, and the specific contribution",
+      "tr": "8. Yakın yaklaşımlar, itirazlar ve ayrılan katkı",
+      "kmr": "8. Nêzîkatiyên nêzîk, dijberî û beşdariya taybet"
+    },
+    {
+      "index": 20,
+      "en": "9. Conclusion and scope",
+      "tr": "9. Sonuç ve kapsam",
+      "kmr": "9. Encam û qad"
+    },
+    {
+      "index": 21,
+      "en": "Assistance and responsibility statement",
+      "tr": "Yardım ve sorumluluk açıklaması",
+      "kmr": "Daxuyaniya alîkarî û berpirsiyariyê"
+    },
+    {
+      "index": 22,
+      "en": "References",
+      "tr": "Kaynakça",
+      "kmr": "Çavkanî"
+    }
+  ],
+  "invariants": {
+    "section_count": 22,
+    "numbered_main_sections": 9,
+    "subsections": 10,
+    "tables_per_language": 3,
+    "references_per_language": 9,
+    "display_equations_per_language": 2,
+    "equations_identical": true,
+    "budget": 10,
+    "continuity_requirements": [
+      4,
+      5
+    ],
+    "changed_requirement": [
+      6,
+      5
+    ],
+    "threshold": "6+d<T<=9-d",
+    "d_bound": "d<1.5",
+    "second_knower_is_person": false
+  },
+  "scope": "Full manuscript translation including argument, calculations, objections, limitations, AI assistance and references; no independent translation review claimed."
+}

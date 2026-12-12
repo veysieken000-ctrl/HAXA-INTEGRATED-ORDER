@@ -1,0 +1,34 @@
+{
+  "article_id": "A15",
+  "scientific_version": "v09-r01",
+  "foundations": [
+    {
+      "name": "Hebûn",
+      "version": "H01 v14-r19 context",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/HEBUN-CONTEXT.json"
+    },
+    {
+      "name": "Zanabûn",
+      "version": "2026-12-12",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ZANABUN-CONTEXT.json"
+    },
+    {
+      "name": "Rasterast",
+      "version": "H03 v13-r01",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/tr.html"
+    },
+    {
+      "name": "Zanistarast Synthesis",
+      "version": "v06-r07",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v06-r07/en.html"
+    }
+  ],
+  "primary_comparisons": [
+    "https://doi.org/10.1086/392855",
+    "https://doi.org/10.1086/684083",
+    "https://doi.org/10.1787/9789264239012-en",
+    "https://www.asa3.org/ASA/PSCF/1997/PSCF9-97Plantinga.html",
+    "https://www.asa3.org/ASA/PSCF/1997/PSCF12-97Krause.html"
+  ],
+  "access_scope": "Relevant source passages examined during v09-r01 drafting. Conceptual fidelity and conditional examples do not establish empirical effectiveness."
+}

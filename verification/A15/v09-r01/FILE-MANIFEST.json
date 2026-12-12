@@ -1,0 +1,53 @@
+{
+  "schema": "zanistarast.git-file-manifest.v1",
+  "article_id": "A15",
+  "version": "v09-r01",
+  "hash_algorithm": "Git SHA-1 blob object",
+  "files": [
+    {
+      "path": "CASE-CHECK.json",
+      "bytes": 3490,
+      "git_blob": "b4348962a137489e0b5e564d9ce90832e9eaef08"
+    },
+    {
+      "path": "ARGUMENT-MAP.json",
+      "bytes": 4679,
+      "git_blob": "91a1337f74a4d1ac44cc710ac5996b796571388b"
+    },
+    {
+      "path": "SYNTHESIS-CROSSWALK.json",
+      "bytes": 1748,
+      "git_blob": "1dd3da801fb2d4347ac9393ea158e60bde6d1a28"
+    },
+    {
+      "path": "analysis/check_cases.py",
+      "bytes": 3191,
+      "git_blob": "5f85ebba5fbab805cfb7bd8a0934298ba9f16ad6"
+    },
+    {
+      "path": "TRANSLATION-ALIGNMENT.json",
+      "bytes": 5387,
+      "git_blob": "87235e8cdd103acac39dec378d10162cfcb030e2"
+    },
+    {
+      "path": "SOURCE-MAP.json",
+      "bytes": 1265,
+      "git_blob": "f11c8aac1f7ba9938df14bcdd4ff91edbc760869"
+    },
+    {
+      "path": "README.md",
+      "bytes": 712,
+      "git_blob": "e25a0c41ed6803b3877ac720dd5977b200d5f4de"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1126,
+      "git_blob": "44e7da8e17df5c85c108cd2bdac51ab0630fae4b"
+    },
+    {
+      "path": "REVISION-CHECK.json",
+      "bytes": 1198,
+      "git_blob": "b5b5befc887e7ee44b3d5a9349a4be3c08982349"
+    }
+  ]
+}

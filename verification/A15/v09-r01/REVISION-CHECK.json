@@ -1,0 +1,28 @@
+{
+  "schema": "zanistarast.public-revision-check.v1",
+  "article_id": "A15",
+  "scientific_version": "v09-r01",
+  "date": "2026-12-12",
+  "checks": {
+    "catalogue_records": 71,
+    "ZS": 35,
+    "NK": 36,
+    "other_catalogue_rows_unchanged": 70,
+    "scientific_order_unchanged": true,
+    "base_navigation_generator_parity": {
+      "matched_files": 108,
+      "mismatches": 0,
+      "method": "Equivalent JavaScript renderer compared byte hashes against all current generated navigation files."
+    },
+    "translation_sections_per_language": 22,
+    "tables_per_language": 3,
+    "table_numeric_content_identical": true,
+    "display_equations_per_language": 2,
+    "equations_latex_identical": true,
+    "public_text_private_workflow_scan": "NO_MATCHES",
+    "zenodo_operations_performed": false
+  },
+  "execution_limit": "The selected shell environment was unavailable. The original Python navigation --check command was not executed; equivalent data, output parity and local-link checks were performed through JavaScript.",
+  "scientific_scope": "Publication and structure checks, not independent peer review or empirical validation.",
+  "independent_translation_review_recorded": false
+}

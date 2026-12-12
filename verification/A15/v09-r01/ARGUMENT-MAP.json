@@ -1,0 +1,118 @@
+{
+  "article": "A15",
+  "version": "v09-r01",
+  "claims": [
+    {
+      "id": "A01",
+      "section": "§2.1",
+      "type": "FOUNDER_ONTOLOGICAL_PREMISE",
+      "claim": "Ehad is uncreated; each created essence is neither a part of nor independent of Ehad.",
+      "grounds": "H01 v14-r19; HEBUN-CONTEXT",
+      "limit": "Not derived from the water calculations."
+    },
+    {
+      "id": "A02",
+      "section": "§2.1",
+      "type": "FOUNDER_CONCEPTUAL_DISTINCTION",
+      "claim": "Essence, singularity and wholeness answer distinct questions.",
+      "grounds": "H01 §§2–3.7",
+      "limit": "A scale-specific judgment does not automatically transfer to another whole."
+    },
+    {
+      "id": "A03",
+      "section": "§2.2",
+      "type": "CURRENT_EPISTEMOLOGICAL_DEFINITION",
+      "claim": "The second knower is the established truth counterpart.",
+      "grounds": "ZANABUN-CONTEXT; H03 §3.2",
+      "limit": "No number of reviewers is part of the definition."
+    },
+    {
+      "id": "A04",
+      "section": "§3",
+      "type": "FOUNDER_METHOD_APPLIED",
+      "claim": "Deduction and induction connect constitutive premises to observable constitution.",
+      "grounds": "H01 §6; ANA-SENTEZ §§2.3,4.4",
+      "limit": "Not two independent proofs of the same starting premise."
+    },
+    {
+      "id": "A05",
+      "section": "§4",
+      "type": "CONCEPTUAL_ARGUMENT",
+      "claim": "Discovery and production can coexist; explanation, novelty, function and use require their own warrants.",
+      "grounds": "A15 argument; OECD contextual comparison",
+      "limit": "No exhaustive taxonomy or historical priority claimed."
+    },
+    {
+      "id": "A06",
+      "section": "§5.1",
+      "type": "FORMAL_CONSTRUCTION",
+      "claim": "Finite agreement does not identify an unrestricted real-valued rule.",
+      "grounds": "Displayed product construction",
+      "limit": "Actual candidate classes require physical justification."
+    },
+    {
+      "id": "A07",
+      "section": "§5.2",
+      "type": "CONDITIONAL_FORMAL_RESULT",
+      "claim": "Complete discrimination requires disjoint recorded compatibility images.",
+      "grounds": "Set-membership argument",
+      "limit": "Specified candidates, possible readings and deterministic recording rule."
+    },
+    {
+      "id": "A08",
+      "section": "§5.2",
+      "type": "CONDITIONAL_FORMAL_RESULT",
+      "claim": "6+d<T<=9-d; a threshold exists iff d<3/2; T=7 works iff 0<=d<1.",
+      "grounds": "Closed interval derivation and CASE-CHECK",
+      "limit": "No measured error bound supplied."
+    },
+    {
+      "id": "A09",
+      "section": "§5.3",
+      "type": "CONDITIONAL_FORMAL_RESULT",
+      "claim": "Unknown transformations require unions of possible output sets; knowing the version cannot restore an erased contrast.",
+      "grounds": "G={g5,g7} construction",
+      "limit": "The result concerns only a report and the stated rule family."
+    },
+    {
+      "id": "A10",
+      "section": "§6.1",
+      "type": "NORMATIVE_APPLICATION_WITH_EXPLICIT_FACTS",
+      "claim": "A local-yield option may fail connected continuity; B and C satisfy the example’s two requirements.",
+      "grounds": "Budget10, requirements4/5; Hebûn continuity premise",
+      "limit": "Arithmetic alone does not establish the normative premise or full preference."
+    },
+    {
+      "id": "A11",
+      "section": "§6.2",
+      "type": "FOUNDER_NORMATIVE_PREMISE_APPLIED",
+      "claim": "Responsibility considers knowledge, duty, opportunity and control, not outcome alone.",
+      "grounds": "H01 §§6.6–6.7",
+      "limit": "The example does not infer actual intentions from flow."
+    },
+    {
+      "id": "A12",
+      "section": "§6.3",
+      "type": "METHODOLOGICAL_PROPOSAL",
+      "claim": "Feedback reopens the empirical premise, normative transition or execution actually challenged.",
+      "grounds": "H03 §11.5 applied to A15",
+      "limit": "Multiple defects may coexist; adverse evidence cannot be dismissed automatically."
+    },
+    {
+      "id": "A13",
+      "section": "§7",
+      "type": "CONDITIONAL_PHILOSOPHICAL_ARGUMENT",
+      "claim": "O plus O→D, D→G, G→E entails E; observing O alone does not.",
+      "grounds": "Explicit bridge premises; truth-table check",
+      "limit": "Validity does not defend the philosophical bridges."
+    },
+    {
+      "id": "A14",
+      "section": "§8",
+      "type": "OPEN_RESEARCH_QUESTION",
+      "claim": "Comparative effectiveness requires actual comparison of research tasks.",
+      "grounds": "Proposed future study",
+      "limit": "No completed intervention, independent review or empirical superiority."
+    }
+  ]
+}

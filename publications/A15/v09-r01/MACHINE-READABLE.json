@@ -1,0 +1,39 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v3",
+  "article_id": "A15",
+  "scientific_version": "v09-r01",
+  "source_version_doi": null,
+  "zenodo_operations_performed": false,
+  "full_text": {
+    "en": "original/fulltext-en.json",
+    "tr": "source-tr/fulltext-tr.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "en": "original/A15-v09-r01-en.md",
+    "tr": "source-tr/A15-v09-r01-tr.md",
+    "kmr": "translation/A15-v09-r01-ku-t01.md"
+  },
+  "html": {
+    "en": "en.html",
+    "tr": "tr.html",
+    "kmr": "ku.html"
+  },
+  "scholarly_article": {
+    "en": "original/scholarly-article-en.jsonld",
+    "tr": "scholarly-article-tr.jsonld",
+    "kmr": "scholarly-article-ku.jsonld"
+  },
+  "equations": "Semantic MathML and preserved LaTeX in full-text JSON",
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v09-r01/index.html",
+  "formats": [
+    "complete Markdown",
+    "complete structured JSON",
+    "ScholarlyArticle JSON-LD",
+    "semantic HTML and MathML",
+    "PDF",
+    "DOCX"
+  ],
+  "submission_destination_included": false
+}

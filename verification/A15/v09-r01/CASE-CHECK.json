@@ -1,0 +1,230 @@
+{
+  "status": "CONDITIONAL_EXAMPLES_RECOMPUTED",
+  "empirical_data": false,
+  "finite_agreement_example": {
+    "inputs": [
+      -1,
+      0,
+      2
+    ],
+    "outputs": [
+      -2,
+      0,
+      4
+    ],
+    "q_at_3": 6,
+    "other_at_3": 66
+  },
+  "threshold_condition": "6+d < T <= 9-d, d >= 0",
+  "threshold_exists_iff": "d < 3/2",
+  "T7_discrimination_iff": "0 <= d < 1",
+  "boundary_checks": [
+    {
+      "d": "0",
+      "T": "5",
+      "disjoint": false
+    },
+    {
+      "d": "0",
+      "T": "6",
+      "disjoint": false
+    },
+    {
+      "d": "0",
+      "T": "13/2",
+      "disjoint": true
+    },
+    {
+      "d": "0",
+      "T": "7",
+      "disjoint": true
+    },
+    {
+      "d": "0",
+      "T": "15/2",
+      "disjoint": true
+    },
+    {
+      "d": "0",
+      "T": "8",
+      "disjoint": true
+    },
+    {
+      "d": "0",
+      "T": "9",
+      "disjoint": true
+    },
+    {
+      "d": "1/2",
+      "T": "5",
+      "disjoint": false
+    },
+    {
+      "d": "1/2",
+      "T": "6",
+      "disjoint": false
+    },
+    {
+      "d": "1/2",
+      "T": "13/2",
+      "disjoint": false
+    },
+    {
+      "d": "1/2",
+      "T": "7",
+      "disjoint": true
+    },
+    {
+      "d": "1/2",
+      "T": "15/2",
+      "disjoint": true
+    },
+    {
+      "d": "1/2",
+      "T": "8",
+      "disjoint": true
+    },
+    {
+      "d": "1/2",
+      "T": "9",
+      "disjoint": false
+    },
+    {
+      "d": "1",
+      "T": "5",
+      "disjoint": false
+    },
+    {
+      "d": "1",
+      "T": "6",
+      "disjoint": false
+    },
+    {
+      "d": "1",
+      "T": "13/2",
+      "disjoint": false
+    },
+    {
+      "d": "1",
+      "T": "7",
+      "disjoint": false
+    },
+    {
+      "d": "1",
+      "T": "15/2",
+      "disjoint": true
+    },
+    {
+      "d": "1",
+      "T": "8",
+      "disjoint": true
+    },
+    {
+      "d": "1",
+      "T": "9",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "5",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "6",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "13/2",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "7",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "15/2",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "8",
+      "disjoint": false
+    },
+    {
+      "d": "3/2",
+      "T": "9",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "5",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "6",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "13/2",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "7",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "15/2",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "8",
+      "disjoint": false
+    },
+    {
+      "d": "2",
+      "T": "9",
+      "disjoint": false
+    }
+  ],
+  "unknown_threshold_outputs": {
+    "q": [
+      "inspect",
+      "routine"
+    ],
+    "r": [
+      "inspect"
+    ]
+  },
+  "allocations": {
+    "A": [
+      6,
+      4
+    ],
+    "B": [
+      4,
+      6
+    ],
+    "C": [
+      5,
+      5
+    ]
+  },
+  "satisfies_both_4_5": {
+    "A": false,
+    "B": true,
+    "C": true
+  },
+  "integer_options_for_6_5_with_budget10": 0,
+  "real_feasibility_argument": "a>=6 and b>=5 imply a+b>=11>10",
+  "creator_bridge_truth_table_rows": 16,
+  "limitations": "Symbolic/numerical internal check, not external peer review, field validation, or a proof of the constitutive ontology."
+}
