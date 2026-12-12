@@ -1,0 +1,1847 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "L2-VARLIK",
+  "scientific_version": "v08-r02",
+  "translation_revision": "t01",
+  "original_language": "tr",
+  "languages": [
+    "tr",
+    "en",
+    "kmr"
+  ],
+  "complete_text": true,
+  "summary_only": false,
+  "source_blocks": 101,
+  "paragraphs_each": 74,
+  "headings_each": 26,
+  "tables_each": 1,
+  "math_expressions_each": 18,
+  "reference_entries_each": 6,
+  "structural_alignment_verified": true,
+  "formula_sequence_and_references_identical": true,
+  "ai_assisted": true,
+  "independent_language_review_completed": false,
+  "translations_uploaded_to_zenodo": false,
+  "separate_translation_doi": null,
+  "meaning_review_scope": "Assistant compared founder terminology, negations, intervention order, qualifications, evidence limits, AI disclosure and every source block. This is not independent translation review.",
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+          "source_block_index": 0
+        },
+        "en": {
+          "text": "Development and Maturation in Being: Zelal–Delal, Obstruction and Repair",
+          "source_block_index": 0
+        },
+        "kmr": {
+          "text": "Pêşketin û Gihîştin di Hebûnê de: Zelal–Delal, Astengkirin û Sererastkirin",
+          "source_block_index": 0
+        }
+      }
+    },
+    {
+      "id": "b002",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Veysi yê MALA SAF",
+          "source_block_index": 1
+        },
+        "en": {
+          "text": "Veysi yê MALA SAF",
+          "source_block_index": 1
+        },
+        "kmr": {
+          "text": "Veysi yê MALA SAF",
+          "source_block_index": 1
+        }
+      }
+    },
+    {
+      "id": "b003",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "Öz",
+          "source_block_index": 2
+        },
+        "en": {
+          "text": "Abstract",
+          "source_block_index": 2
+        },
+        "kmr": {
+          "text": "Kurte",
+          "source_block_index": 2
+        }
+      }
+    },
+    {
+      "id": "b004",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Gerçekleşmeyen bir işleyiş, gerekli koşulun bulunmamasından, kuruluşun bozulmasından veya bu ikisinin etkileşiminden doğabilir. Başarılı destek de bir engeli kaldırabilir, bozulmayı başka bir yoldan telafi edebilir, kaybedilmiş bir yetiyi geri kazandırabilir veya yeni bir yeti oluşturabilir. Bu makale Hebûn ontolojisi, Zanabûn epistemolojisi ve Zanistarast Sentezi içinde bu değişimleri ayıran kavramsal bir yöntem geliştirir. Zelal varlığın doğal ilk hâlini, Delal kendi fıtratına uygun olgunlaşmasını adlandırır; gelişen, zamansız Öz değil, katmanlarla varlık gösterme biçimidir. Yöntem aynı taşıyıcıyı, işlevi ve ilgili geçmişi izlerken müdahalenin neyi değiştirdiğini araştırır. Dört düşünce deneyi, gerçekleşmiş işleyişi önceki yetinin kanıtından ve telafiyi onarımdan ayırır. Küçük bir geçiş karşı örneği, ara işlem toparlanma koşulunu ortadan kaldırıyorsa koşulu sağlama ile onarımın farklı sıralarda farklı sonuç verebileceğini gösterir. Yatkınlık, örgütsel işlev ve düzenleme açıklamalarıyla karşılaştırma, devralınan görüşlerle bu çalışmanın sınırlı katkısını belirler. Sonuç, müdahalenin yorumunu gerekçelendirilmiş gelişim ölçütüne bağlar. Çalışma koşullu kavramsal sonuçlar sunar; yeni biyolojik gözlem, evrensel olgunluk ölçüsü veya insan değerinin sayısal değerlendirmesi ileri sürmez.",
+          "source_block_index": 3
+        },
+        "en": {
+          "text": "A failed performance can arise from an unavailable enabling condition, an impaired organization, or their interaction. Successful assistance can likewise remove an obstacle, compensate for impairment, restore a lost capacity, or establish a new one. This article develops a conceptual method for distinguishing these changes within Hebûn ontology, Zanabûn epistemology and the Zanistarast synthesis. Zelal names a being’s natural initial condition and Delal its maturation according to its constitution; maturation concerns manifestation through layers rather than change in timeless essence. The method follows the same bearer, function and relevant history while examining what an intervention changes. Four constructed comparisons distinguish realized performance from evidence of prior capacity and distinguish compensation from repair. A minimal transition counterexample shows why enabling and repair can have different results in different orders when an intermediate operation destroys a condition needed for recovery. Comparisons with dispositional, organizational and regulatory accounts identify inherited insights and the limited contribution claimed here. The resulting account connects intervention interpretation with a justified criterion of development. It establishes conditional conceptual conclusions, reports no new biological observations, and provides no universal measure of maturity or human worth.",
+          "source_block_index": 3
+        },
+        "kmr": {
+          "text": "Karkirineke ku pêk nayê dikare ji nebûna mercê pêwîst, ji têkçûna avabûnê an ji bandora hevdu ya van her duyan derkeve. Piştgiriyeke biserkeftî jî dikare astengekê rake, têkçûnê bi rêyeke din telafî bike, şiyaneke windabûyî vegerîne an şiyaneke nû ava bike. Ev gotar di ontolojiya Hebûnê, epistemolojiya Zanabûnê û Senteza Zanistarastê de rêbazeke têgehî pêş dixe ku van guherînan ji hev cuda dike. Zelal rewşa xwezayî ya destpêkê ya heyînê, Delal jî gihîştina li gorî fitreta wê bi nav dike; ya ku pêş dikeve Öz ya bêdem nîne, awayê xuya bûnê bi tebeqeyan e. Rêbaz heman hilgir, fonksiyon û dîroka têkildar dişopîne û dipirse destwerdan çi diguherîne. Çar ceribandinên ramanî, karkirina pêkhatî ji delîla şiyana berê, telafiyê jî ji sererastkirinê cuda dikin. Mînakeke dijber a derbasbûnê nîşan dide ku eger kiryara navîn mercê ji nû ve vegerînê ji holê rake, peydakirina mercê û sererastkirin di rêzên cuda de dikarin encamên cuda bidin. Berawirdkirin bi ravekirinên meyl, fonksiyona rêxistinî û rêkûpêkkirinê, nêrînên wergirtî ji beşdariya sînordar a vê xebatê cuda dike. Encam şîroveya destwerdanê bi pîvaneke pêşketinê ya bi sedem tê piştgirîkirin ve girê dide. Xebat encamên têgehî yên bi merc pêşkêş dike; çavdêriyeke biyolojîk a nû, pîvaneke gerdûnî ya gihîştinê an nirxandina hejmarî ya nirxê mirovan pêş nake.",
+          "source_block_index": 3
+        }
+      }
+    },
+    {
+      "id": "b005",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Anahtar sözcükler: gelişim; olgunlaşma; engellenme; onarım; Hebûn ontolojisi; Zanabûn epistemolojisi.",
+          "source_block_index": 4
+        },
+        "en": {
+          "text": "Keywords: development; maturation; obstruction; repair; Hebûn ontology; Zanabûn epistemology.",
+          "source_block_index": 4
+        },
+        "kmr": {
+          "text": "Peyvên sereke: pêşketin; gihîştin; astengkirin; sererastkirin; ontolojiya Hebûnê; epistemolojiya Zanabûnê.",
+          "source_block_index": 4
+        }
+      }
+    },
+    {
+      "id": "b006",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "1. Gerçekleşmeyen gelişim sorunu",
+          "source_block_index": 5
+        },
+        "en": {
+          "text": "1. The problem of an unsuccessful development",
+          "source_block_index": 5
+        },
+        "kmr": {
+          "text": "1. Pirsgirêka pêşketina ku pêk nayê",
+          "source_block_index": 5
+        }
+      }
+    },
+    {
+      "id": "b007",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Beklenen yeni gelişimi göstermeyen iki bitki düşünelim. İlk düşünce deneyinde su kanalı tıkalıdır; ilgili su alma kuruluşu işleyebilir durumdadır. İkincisinde hem kanal tıkalıdır hem bu kuruluş bozulmuştur. Görünür başarısızlık aynı kabul edilir. Kanalı açmak iki geçmişte farklı anlam taşır. Gözlenen sonuç, neyin değiştirilmesi gerektiğini ve destekten önceki varlık hakkında ne çıkarılabileceğini açık bırakır.",
+          "source_block_index": 6
+        },
+        "en": {
+          "text": "Consider two plants that do not produce the expected new growth. In the first constructed history, a water channel is blocked while the relevant uptake organization remains available. In the second, the channel is blocked and that organization is impaired. The visible failure is stipulated to be alike. Opening the channel has different implications in the two histories. The observed outcome therefore leaves open both what needs changing and what can be inferred about the being before assistance.",
+          "source_block_index": 6
+        },
+        "kmr": {
+          "text": "Em du nebatan bifikirin ku pêşketina nû ya tê hêvîkirin nîşan nadin. Di ceribandina ramanî ya yekem de kanala avê girtî ye; avabûna têkildar a wergirtina avê dikare bixebite. Di ya duyem de hem kanal girtî ye hem jî ev avabûn têk çûye. Tê pejirandin ku têkçûna xuya heman e. Vekirina kanalê di van her du dîrokan de wateyên cuda digire. Encama çavdêrîkirî vekirî dihêle ka çi divê bê guherandin û derbarê heyîna berî piştgiriyê de çi dikare bê derxistin.",
+          "source_block_index": 6
+        }
+      }
+    },
+    {
+      "id": "b008",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Destek işe yaradığında başka bir güçlük doğar. Su vermek eksik bir koşulu karşılayabilir; yeterince uzun bir uygulama, araştırılan kuruluşu da değiştirebilir. Başarılı işleyiş, sınanan yetiyi müdahalenin oluşturmasından kaynaklanabilir. Başka bir düzenlemede ise bozulan bileşen başka bir yolla aşılır ve aynı çıktı elde edilir. Sonuç tek başına mevcut imkânın gerçekleştiğini, kaybın onarıldığını veya yeni bir imkânın kurulduğunu belirlemez.",
+          "source_block_index": 7
+        },
+        "en": {
+          "text": "A further difficulty arises after assistance works. Watering may provide a missing condition, but a sufficiently extended treatment may also alter the organization under investigation. Successful performance can then result from an intervention that creates the capacity being tested. Conversely, another arrangement may achieve the same output by bypassing an impaired component. The outcome alone does not determine whether an existing possibility was realized, a loss repaired, or a new possibility established.",
+          "source_block_index": 7
+        },
+        "kmr": {
+          "text": "Dema piştgirî bi kêr tê, zehmetiyeke din derdikeve. Avdan dikare mercê kêmas peyda bike; sepandineke têra xwe dirêj dikare avabûna ku tê lêkolînkirin jî biguherîne. Karkirina biserkeftî dikare ji wê derkeve ku destwerdan bixwe şiyana ku tê ceribandin ava kiriye. Di rêkûpêkkirineke din de pêkhateya têkçûyî bi rêyeke din tê derbaskirin û heman derketin tê bidestxistin. Encam bi serê xwe diyar nake ka îmkâna heyî pêk hatiye, windabûn hatiye sererastkirin an îmkâneke nû hatiye avakirin.",
+          "source_block_index": 7
+        }
+      }
+    },
+    {
+      "id": "b009",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Araştırma sorusu, her iyileşmeyi olgunlaşma saymadan bu değişimlerin nasıl ayrılabileceğidir. Önerilen yanıt üç ilişkiyi birlikte izler: gelişimi araştırılan varlık, işlevi gerçekleştiren kuruluş ve koşullar, değişimi koşulu sağlama, telafi, onarım veya ileri gelişim olarak yorumlamanın gerekçeleri. Hebûn’da bu ilişkiler, aynı varlığın katmanlarıyla varlık göstermesini konu eder. İşleyiş iyileştiğinde Öz’ün arttığı sonucu çıkarılmaz.",
+          "source_block_index": 8
+        },
+        "en": {
+          "text": "The research question is how these changes can be distinguished without treating every improvement as maturation. The proposed answer follows three connected relations: the being whose development is at issue, the organization and conditions through which a function is realized, and the grounds for interpreting a change as enabling, compensation, repair or further development. In the Hebûn framework these relations concern the manifestation of one being through its layers. They do not imply that its essence increases when its performance improves.",
+          "source_block_index": 8
+        },
+        "kmr": {
+          "text": "Pirsa lêkolînê ew e ku bêyî em her başbûnekê gihîştin bihesibînin, van guherînan çawa ji hev cuda bikin. Bersiva pêşniyarkirî sê têkiliyan bi hev re dişopîne: heyîna ku pêşketina wê tê lêkolînkirin, avabûn û mercên ku fonksiyonê pêk tînin, û sedemên şîrovekirina guherînê wek peydakirina mercê, telafî, sererastkirin an pêşketina zêdetir. Di Hebûnê de ev têkilî awayê ku heman heyîn bi tebeqeyên xwe xuya dibe mijar dikin. Ji başbûna karkirinê nayê derxistin ku Öz zêde bûye.",
+          "source_block_index": 8
+        }
+      }
+    },
+    {
+      "id": "b010",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Katkı, bu çerçeve içinde müdahaleleri yorumlamaya yönelik sınırlı bir yöntemdir. İmkân–gerçekleşme ayrımını, onarımın geçmişle ilişkisini ve müdahalenin kendisinin oluşturduğu değişimlerin araştırılmasını bir araya getirir. Ana karşı örnek, koşulu sağlama ile onarımın sırasına ilişkindir. Yatkınlık ve işlev konusundaki bilinen ayrımlar yeni keşif diye sunulmaz. Yöntemin yararı, tartışmalı bir yorumu açıklığa kavuşturduğu veya gerekçeli sonraki araştırmayı değiştirdiği durumlarla değerlendirilmelidir.",
+          "source_block_index": 9
+        },
+        "en": {
+          "text": "The contribution is a bounded method for interpreting interventions within that framework. It combines the distinction between potential and realization with a historical criterion for restoration and an explicit inquiry into changes caused by the intervention itself. Its central counterexample concerns the order of enabling and repair. Familiar distinctions about dispositions and functions are acknowledged rather than claimed as discoveries. The method’s usefulness must ultimately be assessed through cases where it clarifies a disputed interpretation or changes a warranted next inquiry.",
+          "source_block_index": 9
+        },
+        "kmr": {
+          "text": "Beşdarî di vê çarçoveyê de rêbazeke sînordar a şîrovekirina destwerdanan e. Ew cudahiya îmkân–pêkhatinê, têkiliya sererastkirinê bi dîrokê re û lêkolîna guherînên ku destwerdan bixwe çêdike bi hev re tîne. Mînaka dijber a sereke bi rêza peydakirina mercê û sererastkirinê ve girêdayî ye. Cudahiyên naskirî yên meyl û fonksiyonê wek keşfên nû nayên pêşkêşkirin. Kêrhatina rêbazê divê bi rewşên ku şîroveyeke nîqaşkirî zelal dike an lêkolîna paşê ya bi sedem diguherîne bê nirxandin.",
+          "source_block_index": 9
+        }
+      }
+    },
+    {
+      "id": "b011",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "2. Ontolojik ve epistemolojik dayanaklar",
+          "source_block_index": 10
+        },
+        "en": {
+          "text": "2. Ontological and epistemological grounds",
+          "source_block_index": 10
+        },
+        "kmr": {
+          "text": "2. Bingehên ontolojîk û epistemolojîk",
+          "source_block_index": 10
+        }
+      }
+    },
+    {
+      "id": "b012",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "2.1. Bir varlık gelişirken ne değişir?",
+          "source_block_index": 11
+        },
+        "en": {
+          "text": "2.1. What changes when a being develops?",
+          "source_block_index": 11
+        },
+        "kmr": {
+          "text": "2.1. Dema heyînek pêş dikeve çi diguhere?",
+          "source_block_index": 11
+        }
+      }
+    },
+    {
+      "id": "b013",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Hebûn, Ehad’ı yaratılmamış kurucu kaynak kabul eder. Her yaratılmış varlığın kendine özgü, zamansız ve değişmez Öz’ü vardır. Tek tekilliği, Yek belirtilen ölçekte katman ve ilişkilerle gerçekleşen bütünlüğü anlatır. Bu terimler farklı açıklama görevleri taşır. Her Tek’in önerilen her bütünleşme ölçütünde Yek olması gerekmez.",
+          "source_block_index": 12
+        },
+        "en": {
+          "text": "Hebûn takes Ehad as the uncreated constitutive source. Each created being has its own essence, understood as unique, timeless and immutable. Tek expresses singularity, while Yek expresses wholeness through layers and relations at a stated scale. These terms name different explanatory roles. Not every Tek must qualify as a Yek under every proposed criterion of integration.",
+          "source_block_index": 12
+        },
+        "kmr": {
+          "text": "Hebûn Ehad wek çavkaniya damezrîner a nehatî afirandin dipejirîne. Her heyîna afirandî xwediyê Öz ya taybet bi xwe, bêdem û neguhêrbar e. Tek yekane-bûnê, Yek jî temamiyeke ku di pîvaneke diyarkirî de bi tebeqe û têkiliyan pêk tê vedibêje. Ev têgeh erkên ravekirinê yên cuda hildigirin. Ne pêwîst e ku her Tek di her pîvana pêşniyarkirî ya yekbûnê de Yek be.",
+          "source_block_index": 12
+        }
+      }
+    },
+    {
+      "id": "b014",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Gelişim sorusu, varlığın katmanları ve ilişkileriyle gerçekleşme biçimlerini konu eder. Kuruluş, yeti veya koşul değişimi, Öz değişimini kendiliğinden göstermez. İşleyişin iyileşmesi de Öz’ü ölçmez. Ontoloji bu ayrımı öncül olarak verir; aşağıdaki örnekler metafizik öncülün deneysel ispatı değildir.",
+          "source_block_index": 13
+        },
+        "en": {
+          "text": "The question of development concerns the ways a being manifests through its layers and relationships. A change in organization, capacity or circumstance does not itself establish a change of essence. Nor does an improvement in performance measure essence. The ontology supplies this distinction as a premise; the cases below do not experimentally demonstrate the metaphysical premise.",
+          "source_block_index": 13
+        },
+        "kmr": {
+          "text": "Pirsa pêşketinê awayên pêkhatina heyînê bi tebeqe û têkiliyên wê mijar dike. Guherîna avabûn, şiyan an mercê bi xwe guherîna Öz nîşan nade. Başbûna karkirinê jî Öz napîve. Ontolojî vê cudahiyê wek pêşmerc dide; mînakên li jêr îspata ceribandinî ya wê pêşmerca metafizîk nînin.",
+          "source_block_index": 13
+        }
+      }
+    },
+    {
+      "id": "b015",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Zelal doğal, saf ve ilk hâli; Delal varlığın fıtratına, yani verilmiş kuruluş, imkân ve sınırlarına uygun olgunlaşmayı adlandırır. Delal’e yöneliş, ona ulaşmayı garanti etmez. İç ve dış koşullar gelişimi engelleyebilir. İnsanda iradî tercihler de etkilidir. Çerçeve bu ayrımı insanın dışındaki varlıklara da uygular; hepsine ortak tek bir gelişim hedefi vermez.",
+          "source_block_index": 14
+        },
+        "en": {
+          "text": "Zelal names the natural, pure initial condition; Delal names maturation appropriate to the being’s fıtrat, its given constitution, possibilities and limits. The orientation to Delal does not guarantee attainment. Internal and external conditions can impede development. In humans voluntary choices also matter. The framework applies the distinction beyond humans without assigning all beings one common developmental endpoint.",
+          "source_block_index": 14
+        },
+        "kmr": {
+          "text": "Zelal rewşa xwezayî, paqij û destpêkê; Delal jî gihîştina li gorî fitreta heyînê, yanî avabûn, îmkân û sînorên dayî bi nav dike. Berê xwe dayîna Delal garantî nake ku ew were bidestxistin. Mercên hundirîn û derve dikarin pêşketinê asteng bikin. Di mirovan de hilbijartinên bi îradeyê jî bandor dikin. Çarçove vê cudahiyê li heyînên derveyî mirovan jî disepîne; ji bo hemûyan armanceke pêşketinê ya hevpar û yekane nade.",
+          "source_block_index": 14
+        }
+      }
+    },
+    {
+      "id": "b016",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bir hâle ilk demek Öz’ün yaratılmasını tarihlemek değildir. Bir hâle olgun demek de bütün önceki hâllerin bozuk olduğunu göstermez. Örneğin sağlıklı işleyen genç bir canlı, sonraki gelişim evresine ait bir yetiyi henüz taşımayabilir; bu nedenle onarım gerektirmesi çıkmaz. Kayıp, gerçekleşmemiş gelişim veya mevcut evreye uygun işleyiş sayılan durum, taşıyıcı ve evre bakımından gerekçelendirilmelidir.",
+          "source_block_index": 15
+        },
+        "en": {
+          "text": "Calling a state initial does not date the creation of essence. Calling a state mature does not establish that every earlier state was defective. A functioning juvenile organism, for example, may lack a capacity associated with a later developmental phase without requiring repair. What counts as loss, unrealized development or appropriate present functioning must therefore be justified for the bearer and phase.",
+          "source_block_index": 15
+        },
+        "kmr": {
+          "text": "Gotina destpêkê ji bo rewşekê ne diyarkirina dîroka afirandina Öz e. Gotina gihîştî ji bo rewşekê jî nîşan nade ku hemû rewşên berê têkçûyî bûn. Mînak, zindiyeke ciwan ku bi tenduristî dixebite dikare hêj şiyaneke qonaxa paşê ya pêşketinê hilnegire; ji vê nayê derxistin ku ew hewcedarê sererastkirinê ye. Rewşa ku wek windabûn, pêşketina nepêkhatî an karkirina li gorî qonaxa heyî tê hesibandin, divê ji aliyê hilgir û qonaxê ve bi sedem bê piştgirîkirin.",
+          "source_block_index": 15
+        }
+      }
+    },
+    {
+      "id": "b017",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "2.2. Bir imkânı bilmek ve gerçekleşmesini yorumlamak",
+          "source_block_index": 16
+        },
+        "en": {
+          "text": "2.2. Knowing a possibility and interpreting its realization",
+          "source_block_index": 16
+        },
+        "kmr": {
+          "text": "2.2. Zanîna îmkânekê û şîrovekirina pêkhatina wê",
+          "source_block_index": 16
+        }
+      }
+    },
+    {
+      "id": "b018",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Zanabûn, araştırmada ulaşılan sonucun doğruluk karşılığını sorar. İkinci bilen, kurucunun kullanımında kesinleşmiş doğruluk karşılığını ve buna bağlı kabulü adlandırır; başka bir kişi veya iki hakem koşulu değildir. İnsanların kaynak incelemesi, argümana itirazı ve bağımsız araştırması kendi faaliyet adlarıyla yazılır.",
+          "source_block_index": 17
+        },
+        "en": {
+          "text": "Zanabûn asks about the truth counterpart of a result reached in inquiry. The second knower names that established truth counterpart and its acceptance in the founder’s terminology; it does not name another person or a requirement for two reviewers. People inspect sources, challenge arguments and conduct independent studies under those respective descriptions.",
+          "source_block_index": 17
+        },
+        "kmr": {
+          "text": "Zanabûn hevtaya rastiyê ya encama ku di lêkolînê de tê bidestxistin dipirse. Zanayê duyem di bikaranîna damezrîner de hevtaya rastiyê ya qetîbûyî û pejirandina girêdayî wê bi nav dike; ew keseke din an mercê du nirxîneran nîne. Lêkolîna çavkaniyan, îtiraza li argûmanan û lêkolîna serbixwe ya mirovan bi navên çalakiyên xwe tên nivîsandin.",
+          "source_block_index": 17
+        }
+      }
+    },
+    {
+      "id": "b019",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Buradaki epistemik görev belirlidir: bir yetinin bulunduğunu, bozulduğunu veya müdahaleyle geri kazanıldığını hangi gerekçe destekler? Bir sonuç bunlardan birini desteklerken diğerini açık bırakabilir. Gözlenen toparlanmanın doğru kaydı, önceki durumun yorumunu tek başına sonuçlandırmaz.",
+          "source_block_index": 18
+        },
+        "en": {
+          "text": "Here the epistemic task is specific: what warrants saying that a capacity was present, that it was impaired, or that an intervention restored it? An outcome may support one of these claims while leaving another open. A correct record of an observed recovery does not by itself settle the interpretation of the preceding state.",
+          "source_block_index": 18
+        },
+        "kmr": {
+          "text": "Erka epistemîk a li vir diyarkirî ye: kîjan sedem piştgirî dide ku şiyanek heye, têk çûye an bi destwerdanê hatiye vegerandin? Encamek dikare yek ji van piştgirî bike û ya din vekirî bihêle. Tomara rast a vegerîna çavdêrîkirî bi serê xwe şîroveya rewşa berê bi dawî nake.",
+          "source_block_index": 18
+        }
+      }
+    },
+    {
+      "id": "b020",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Rasterast okuma, izleme, eleştiri, değerlendirme ve düzeltmeyi ilişkilendirir. Bilimde Hebûn ve Zanabûn temelindeki doğrulama filtresidir. Toplumda bilginin uygulanması ve düzeltilmesiyle ilgilidir. Başarısız müdahale, kuruluş, koşullar veya seçilen amaç hakkındaki bir varsayımı yeniden açabilir. Düzeltilen sonuç, başarısızlığın gerçekten etkilediği sonuç olmalıdır.",
+          "source_block_index": 19
+        },
+        "en": {
+          "text": "Rasterast supplies the connected operations of reading, tracing, criticism, evaluation and correction. In science it functions as a verification filter grounded in Hebûn and Zanabûn. In society it concerns the use and correction of knowledge in practice. A failed intervention can reopen an assumption about organization, conditions or the chosen objective. The conclusion revised must be the one affected by the failure.",
+          "source_block_index": 19
+        },
+        "kmr": {
+          "text": "Rasterast xwendin, şopandin, rexne, nirxandin û sererastkirinê bi hev ve girê dide. Di zanistê de ew parzûna piştrastkirinê ya li ser bingehê Hebûn û Zanabûnê ye. Di civakê de bi sepandin û sererastkirina zanînê ve têkildar e. Destwerdana neserkeftî dikare texmînekê derbarê avabûn, merc an armanca hilbijartî de ji nû ve veke. Encama ku tê sererastkirin divê ew encam be ku têkçûn rastî bandorê li wê kiriye.",
+          "source_block_index": 19
+        }
+      }
+    },
+    {
+      "id": "b021",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "2.3. Araştırma yöntemi ve sonuç türleri",
+          "source_block_index": 20
+        },
+        "en": {
+          "text": "2.3. Research method and kinds of result",
+          "source_block_index": 20
+        },
+        "kmr": {
+          "text": "2.3. Rêbaza lêkolînê û cureyên encaman",
+          "source_block_index": 20
+        }
+      }
+    },
+    {
+      "id": "b022",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Yöntem kavramsal çözümleme, seçilmiş birincil karşılaştırmalar ve kurulmuş geçmişlerden yararlanır. Kurucunun anlamlarından hareketle öncüllerden örneğe ilerler; örnekten de yorumun yeterliliğine geri döner. Bu araştırma yönleri yaratılışın fiziksel zaman sırası değildir.",
+          "source_block_index": 21
+        },
+        "en": {
+          "text": "The method uses conceptual analysis, selected primary comparisons and constructed histories. It begins from the founder’s meanings, reasons from those premises toward a case, and also reasons from a case back to the adequacy of an interpretation. These research directions do not describe a physical chronology of creation.",
+          "source_block_index": 21
+        },
+        "kmr": {
+          "text": "Rêbaz ji analîza têgehî, berawirdên sereke yên hilbijartî û dîrokên hatî avakirin sûd digire. Ji wateyên damezrîner dest pê dike, ji pêşmercan ber bi mînakê ve diçe; ji mînakê jî vedigere têrbûna şîroveyê. Ev arasteyên lêkolînê rêza dema fizîkî ya afirandinê nînin.",
+          "source_block_index": 21
+        }
+      }
+    },
+    {
+      "id": "b023",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Düşünce deneyi, belirtilen savların bağdaşmasını veya bağdaşmamasını gösterir. Biyolojik bir toplulukta durumun ne sıklıkla görüldüğünü belirlemez. Beşinci bölümdeki küçük geçiş modeli koşullu bir çıkarımı denetler. Değişkenleri Öz, ruh veya Delal ölçümleri değildir. Yeni insan, hayvan veya bitki gözlemi toplanmamıştır.",
+          "source_block_index": 22
+        },
+        "en": {
+          "text": "A constructed case establishes the compatibility or incompatibility of declared claims. It does not establish the prevalence of a condition in a biological population. The small transition model in Section 5 checks a conditional implication. Its variables are not measurements of essence, spirit or Delal. No new human, animal or plant observations were collected.",
+          "source_block_index": 22
+        },
+        "kmr": {
+          "text": "Ceribandina ramanî nîşan dide ka îdiayên diyarkirî bi hev re li hev tên an na. Diyar nake ku rewşek di nifûseke biyolojîk de çend caran tê dîtin. Modela biçûk a derbasbûnê ya beşa pêncemîn derxistineke bi merc kontrol dike. Guherbarên wê pîvanên Öz, ruh an Delal nînin. Çavdêriyeke nû ya mirovan, heywanan an nebatan nehatiye berhevkirin.",
+          "source_block_index": 22
+        }
+      }
+    },
+    {
+      "id": "b024",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "3. Müdahalenin değiştirdiği ilişkiyi izlemek",
+          "source_block_index": 23
+        },
+        "en": {
+          "text": "3. Following what an intervention changes",
+          "source_block_index": 23
+        },
+        "kmr": {
+          "text": "3. Şopandina têkiliya ku destwerdan diguherîne",
+          "source_block_index": 23
+        }
+      }
+    },
+    {
+      "id": "b025",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "3.1. Taşıyıcı, işlev ve geçmiş",
+          "source_block_index": 24
+        },
+        "en": {
+          "text": "3.1. Bearer, function and history",
+          "source_block_index": 24
+        },
+        "kmr": {
+          "text": "3.1. Hilgir, fonksiyon û dîrok",
+          "source_block_index": 24
+        }
+      }
+    },
+    {
+      "id": "b026",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Araştırma önce kimin gelişimini ve hangi işlevi incelediğini belirler. Bir bileşenin yetisi, daha geniş varlığın bütünleşmiş işleyişi ve dış bir düzenlemeyle sağlanan sonuç farklı olabilir. Daha geniş sisteme yeniden çıktı ulaştıran bir yan yol, devre dışı bıraktığı bileşeni onarmış olmayabilir.",
+          "source_block_index": 25
+        },
+        "en": {
+          "text": "An inquiry first identifies whose development is being considered and which function is at issue. The capacity of a component, the integrated functioning of a larger being and an outcome delivered through an external arrangement can differ. A bypass that restores delivery to a larger system need not restore the component it bypasses.",
+          "source_block_index": 25
+        },
+        "kmr": {
+          "text": "Lêkolîn pêşî diyar dike ku pêşketina kê û kîjan fonksiyonê dinirxîne. Şiyana pêkhateyekê, karkirina yekbûyî ya heyîneke mezintir û encama ku bi rêkûpêkkirineke derve tê peydakirin dikarin cuda bin. Rêyeke alî ku derketinê ji nû ve digihîne pergaleke mezintir dikare pêkhateya ku ji derve derbas kiriye sererast nekiribe.",
+          "source_block_index": 25
+        }
+      }
+    },
+    {
+      "id": "b027",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Geçmiş de gereklidir. Onarım, taşıyıcının önceki veya başka biçimde gerekçelendirilmiş işlevsel durumuna göre bir kayıp ya da bozulmayı konu eder. Müdahaleden sonra yetinin gözlenmesi, o sırada gerçekleştiğini gösterir. Buna geri kazandırma demek, önceki durum, ilgili kayıp ve sonuçtaki kuruluş arasında gerekçeli bağ ister. Bu bağ yoksa oluşturma veya edinme daha savunulabilir bir ad olabilir.",
+          "source_block_index": 26
+        },
+        "en": {
+          "text": "A history is also needed. Repair concerns a justified loss or impairment relative to a prior or otherwise warranted functional condition of the bearer. Observing a capacity after an intervention establishes its realization then. Calling this a restoration requires grounds connecting the earlier condition, the relevant loss and the resulting organization. Where that connection is missing, establishment or acquisition may be the more defensible description.",
+          "source_block_index": 26
+        },
+        "kmr": {
+          "text": "Dîrok jî pêwîst e. Sererastkirin li gorî rewşa fonksiyonî ya berê an ya bi awayeke din bi sedem hatî piştgirîkirin a hilgir, windabûn an têkçûnekê mijar dike. Dîtina şiyanê piştî destwerdanê nîşan dide ku di wê demê de pêk hatiye. Gotina vegerandin ji bo vê, têkiliyeke bi sedem di navbera rewşa berê, windabûna têkildar û avabûna encamê de dixwaze. Eger ev têkilî tune be, avakirin an bidestxistin dikare navekî parastbartir be.",
+          "source_block_index": 26
+        }
+      }
+    },
+    {
+      "id": "b028",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Doğuştan gelen bir bozulmanın giderilmesi de daha önce başarılı işleyiş görülmemiş olsa bile gerekçelendirilmiş bir kuruluş ölçütüne göre onarım sayılabilir. Dayanak alınan ölçüt açık yazılmalıdır. Fiilen kullanılmış önceki yetinin geri kazanılması daha güçlü bir tarihsel savdır.",
+          "source_block_index": 27
+        },
+        "en": {
+          "text": "A congenital impairment can also be called repair relative to a warranted organizational reference even where no earlier successful performance occurred. The reference must be stated. Restoring an actually exercised prior capacity is a stronger historical claim.",
+          "source_block_index": 27
+        },
+        "kmr": {
+          "text": "Rakirin an sererastkirina têkçûneke ji zayînê ve heyî jî, herçiqas berê karkirineke biserkeftî nehatibe dîtin, li gorî pîvaneke avabûnê ya bi sedem hatî piştgirîkirin dikare sererastkirin bê hesibandin. Pîvana ku bingeha nirxandinê ye divê eşkere bê nivîsandin. Vegerandina şiyaneke berê ku bi rastî hatiye bikaranîn îdiayeke dîrokî ya bihêztir e.",
+          "source_block_index": 27
+        }
+      }
+    },
+    {
+      "id": "b029",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Önceki ve sonraki kuruluşun tıpatıp aynı olması gerekmez. Onarım farklı malzemeler veya yeniden düzenlenmiş bir yol kullanabilir. Hedefi aynı taşıyıcının gerekçelendirilmiş işlevsel ilişkisinin yeniden kurulmasıdır. Bu ilişkinin yeterliliği ile taşıyıcının devamlılığı ayrıca savunulmalıdır; başarılı çıktı ikisini de kendiliğinden sağlamaz.",
+          "source_block_index": 28
+        },
+        "en": {
+          "text": "The earlier and later organizations need not be exact duplicates. A repair may employ different materials or reorganize a route. Its target is the restoration of a justified functional relation of the same bearer. The adequacy of that relation and the continuity of the bearer must be argued independently; successful output supplies neither automatically.",
+          "source_block_index": 28
+        },
+        "kmr": {
+          "text": "Ne pêwîst e ku avabûnên berê û paşê tam wek hev bin. Sererastkirin dikare materyalên cuda an rêyeke ji nû ve rêkûpêkkirî bi kar bîne. Armanca wê ji nû ve avakirina têkiliya fonksiyonî ya heman hilgir e ku bi sedem tê piştgirîkirin. Têrbûna vê têkiliyê û berdewamîya hilgir divê cuda bên parastin; derketina biserkeftî her duyan bi xwe peyda nake.",
+          "source_block_index": 28
+        }
+      }
+    },
+    {
+      "id": "b030",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "3.2. Koşulu sağlama, telafi ve onarım",
+          "source_block_index": 29
+        },
+        "en": {
+          "text": "3.2. Enabling, compensation and repair",
+          "source_block_index": 29
+        },
+        "kmr": {
+          "text": "3.2. Peydakirina mercê, telafî û sererastkirin",
+          "source_block_index": 29
+        }
+      }
+    },
+    {
+      "id": "b031",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Tablo 1, tek müdahalede birlikte bulunabilen değişimleri ayırır. Sınıflandırma seçilen işlev ve ölçeğe göredir.",
+          "source_block_index": 30
+        },
+        "en": {
+          "text": "Table 1 separates changes that may coexist in one intervention. The classifications are relative to a chosen function and scale.",
+          "source_block_index": 30
+        },
+        "kmr": {
+          "text": "Tabloya 1 guherînên ku di destwerdaneke yekane de dikarin bi hev re hebin ji hev cuda dike. Dabeşkirin li gorî fonksiyon û pîvana hilbijartî ye.",
+          "source_block_index": 30
+        }
+      }
+    },
+    {
+      "id": "b032",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Tablo 1. Müdahalelerin görevlerini ayıran sorular",
+          "source_block_index": 31
+        },
+        "en": {
+          "text": "Table 1. Questions that distinguish intervention roles",
+          "source_block_index": 31
+        },
+        "kmr": {
+          "text": "Tabloya 1. Pirsên ku erkên destwerdanan ji hev cuda dikin",
+          "source_block_index": 31
+        }
+      }
+    },
+    {
+      "id": "b033",
+      "type": "Table",
+      "languages": {
+        "tr": {
+          "text": "\n<colgroup>\n<col style=\"width: 33%\" />\n<col style=\"width: 33%\" />\n<col style=\"width: 33%\" />\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>Görev</th>\n<th>Araştırılacak ilişki</th>\n<th>Gereken ek dayanak</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Koşulu sağlama</td>\n<td>Kullanılamayan koşul kullanılabilir olur.</td>\n<td>İlgili koşul bu taşıyıcıya gerçekten sağlanmıştır.</td>\n</tr>\n<tr class=\"even\">\n<td>Telafi</td>\n<td>Seçilen bozulma sürebilirken sonuç başka yoldan elde edilir.</td>\n<td>Sonucu yerel kuruluşun onarımı yerine alternatif yol taşır.</td>\n</tr>\n<tr class=\"odd\">\n<td>Onarım</td>\n<td>Kaybedilmiş veya bozulmuş işlevsel ilişki yeniden kurulur.</td>\n<td>Bozulma, geçmişle bağ ve yeniden kuruluş gerekçelendirilir.</td>\n</tr>\n<tr class=\"even\">\n<td>İleri gelişim</td>\n<td>Gerekçelendirilmiş gelişim imkânı yeni biçimde gerçekleşir veya\ngenişler.</td>\n<td>Ölçütü, herhangi bir çıktıdaki artışı gözlemekten daha fazla dayanak\nister.</td>\n</tr>\n</tbody>\n",
+          "source_block_index": 32
+        },
+        "en": {
+          "text": "\n<colgroup>\n<col style=\"width: 33%\" />\n<col style=\"width: 33%\" />\n<col style=\"width: 33%\" />\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>Role</th>\n<th>Relation to investigate</th>\n<th>Additional ground required</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Enabling</td>\n<td>An unavailable condition becomes usable.</td>\n<td>The relevant condition is actually supplied to this bearer.</td>\n</tr>\n<tr class=\"even\">\n<td>Compensation</td>\n<td>Another route achieves an outcome while the selected impairment can\nremain.</td>\n<td>The alternative route, rather than restored local organization,\ncarries the outcome.</td>\n</tr>\n<tr class=\"odd\">\n<td>Repair</td>\n<td>A lost or impaired functional relation is restored.</td>\n<td>The impairment, historical relation and restoration are\nwarranted.</td>\n</tr>\n<tr class=\"even\">\n<td>Further development</td>\n<td>A justified developmental possibility is newly realized or\nextended.</td>\n<td>Its criterion goes beyond observing improvement in an arbitrary\noutput.</td>\n</tr>\n</tbody>\n",
+          "source_block_index": 32
+        },
+        "kmr": {
+          "text": "\n<colgroup>\n<col style=\"width: 33%\" />\n<col style=\"width: 33%\" />\n<col style=\"width: 33%\" />\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>Erk</th>\n<th>Têkiliya ku bê lêkolînkirin</th>\n<th>Bingeha zêde ya pêwîst</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>Peydakirina mercê</td>\n<td>Mercê ku nikaribû bê bikaranîn tê bikaranîn.</td>\n<td>Mercê têkildar bi rastî ji bo vî hilgir hatiye peydakirin.</td>\n</tr>\n<tr class=\"even\">\n<td>Telafî</td>\n<td>Encam bi rêyeke din tê bidestxistin dema têkçûna hilbijartî dikare\nbidome.</td>\n<td>Derketinê rêya alternatîf hildigire, ne sererastkirina avabûna\nherêmî.</td>\n</tr>\n<tr class=\"odd\">\n<td>Sererastkirin</td>\n<td>Têkiliya fonksiyonî ya windabûyî an têkçûyî ji nû ve tê\navakirin.</td>\n<td>Têkçûn, têkiliya bi dîrokê re û ji nû ve avabûn bi sedem tên\npiştgirîkirin.</td>\n</tr>\n<tr class=\"even\">\n<td>Pêşketina zêdetir</td>\n<td>Îmkâna pêşketinê ya bi sedem hatî piştgirîkirin bi awayekî nû pêk tê\nan fireh dibe.</td>\n<td>Pîvana wê bingehên ji çavdêriya zêdebûna derketineke keyfî zêdetir\ndixwaze.</td>\n</tr>\n</tbody>\n",
+          "source_block_index": 32
+        }
+      }
+    },
+    {
+      "id": "b034",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Engeli kaldırmak kalan kuruluşun işleyebileceğini garanti etmez. Bileşeni onarmak da kullanımı için gereken koşullara erişimi garanti etmez. Telafi, seçilen bileşeni onarmadığında da değerli olabilir. Bu farklar sonraki araştırmayı etkiler; varlıkların veya insanların değeri bakımından bir sıralama kurmaz.",
+          "source_block_index": 33
+        },
+        "en": {
+          "text": "Removing an obstruction does not guarantee that the remaining organization can perform. Repairing a component does not guarantee access to the conditions needed for its use. Compensation can be valuable even when it does not repair the selected component. These differences matter to the next inquiry and should not establish a hierarchy of the worth of beings or people.",
+          "source_block_index": 33
+        },
+        "kmr": {
+          "text": "Rakirdina astengê garantî nake ku avabûna mayî dikare bixebite. Sererastkirina pêkhateyê jî gihîştina mercên ji bo bikaranîna wê pêwîst garantî nake. Telafî dema pêkhateya hilbijartî sererast nake jî dikare hêja be. Ev cudahî bandorê li lêkolîna paşê dikin; ji aliyê nirxê heyîn an mirovan ve rêzekê ava nakin.",
+          "source_block_index": 33
+        }
+      }
+    },
+    {
+      "id": "b035",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İç–dış ayrımı seçilen taşıyıcıya bağlıdır. Tıkalı su kanalı bitkinin dışında, sulama düzenlemesinin içinde olabilir. Sınırı yeniden belirlemek soruyu değiştirir. Etiket değişikliği nedensel geçmişi değiştirmez.",
+          "source_block_index": 34
+        },
+        "en": {
+          "text": "An internal–external distinction must follow the selected bearer. A blocked supply channel can be external to a plant but internal to an irrigation arrangement. Reclassifying the boundary changes the question. It does not alter the causal history simply by changing a label.",
+          "source_block_index": 34
+        },
+        "kmr": {
+          "text": "Cudahiya hundir–derve bi hilgirê hilbijartî ve girêdayî ye. Kanala avê ya girtî dikare li derveyî nebatê, lê di hundirê sazkirina avdanê de be. Ji nû ve diyarkirina sînorê pirsê diguherîne. Guherandina etîketê dîroka sedemî naguhere.",
+          "source_block_index": 34
+        }
+      }
+    },
+    {
+      "id": "b036",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "3.3. Müdahale de açıklamanın içinde yer almalıdır",
+          "source_block_index": 35
+        },
+        "en": {
+          "text": "3.3. The intervention must be part of the explanation",
+          "source_block_index": 35
+        },
+        "kmr": {
+          "text": "3.3. Destwerdan jî divê di hundirê ravekirinê de be",
+          "source_block_index": 35
+        }
+      }
+    },
+    {
+      "id": "b037",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İşleyişin ilgili yeti c ile gerekli koşul e’ye bağlı olduğunu düşünelim. Bilerek sınırlandırılmış ikili gösterimde y = c e olsun. Müdahaleden önce e = 0 olduğunda y = 0 hem c = 0 hem c = 1 ile bağdaşır. Bu gösterimde e’yi 1 yapan işlem, iki durumu ancak c’yi değiştirmiyorsa ve ifade ilgili koşulları yeterince kapsıyorsa ayırır.",
+          "source_block_index": 36
+        },
+        "en": {
+          "text": "Suppose performance depends on a relevant capacity c and an enabling condition e. In an intentionally restricted binary representation, y = c e. Before intervention e = 0, so y = 0 is compatible with either c = 0 or c = 1. In this representation the two alternatives become distinguishable after setting e to 1 only if the operation leaves c unchanged and the expression captures the relevant conditions.",
+          "source_block_index": 36
+        },
+        "kmr": {
+          "text": "Em bifikirin ku karkirin bi şiyana têkildar c û mercê pêwîst e ve girêdayî ye. Di nîşandana du-nirxî ya bi zanebûn hatî sînordarkirin de bila y = c e be. Berî destwerdanê dema e = 0 be, y = 0 hem bi c = 0 hem bi c = 1 re li hev tê. Di vê nîşandanê de kiryara ku e dike 1, tenê dema c neguherîne û îfade mercên têkildar bi têra xwe bigire dikare van her du rewşan ji hev cuda bike.",
+          "source_block_index": 36
+        }
+      }
+    },
+    {
+      "id": "b038",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Son koşul belirleyicidir. e’yi sağlamak aynı zamanda c’yi onarıyorsa, sonraki başarılı işleyiş c’nin müdahaleden önce sağlam olduğunu göstermez. Çıktıyı b yan yolu taşıyorsa başka bir gösterim, y = e max(c,b), c = 0 iken de çıktı verir. Araştırmacı hangi ilişkinin uygun olduğunu göstermelidir; ifadeyi ulaşmak istediği sonuca göre seçemez.",
+          "source_block_index": 37
+        },
+        "en": {
+          "text": "That last qualification does substantial work. If supplying e also restores c, successful performance after supply cannot establish that c was intact before the intervention. If a bypass b carries the output, a different representation, y = e max(c,b), allows output with c = 0. An investigator must establish which relation is appropriate rather than choosing the expression from the desired conclusion.",
+          "source_block_index": 37
+        },
+        "kmr": {
+          "text": "Mercê dawî diyarker e. Eger peydakirina e di heman demê de c jî sererast bike, karkirina biserkeftî ya paşê nîşan nade ku c berî destwerdanê sax bû. Eger rêya alî b derketinê hilgire, nîşandaneke din, y = e max(c,b), dema c = 0 be jî derketin dide. Lêkolîner divê nîşan bide ka kîjan têkilî guncaw e; nikare îfadeyê li gorî encama ku dixwaze bigihêje wê hilbijêre.",
+          "source_block_index": 37
+        }
+      }
+    },
+    {
+      "id": "b039",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bu, yararlı desteği esirgeme önerisi değildir. Önceki durumun tanısı açıkken de yardım gerekçelendirilebilir. Önceki koşul hakkındaki belirsizliğin korunması, kişinin veya sistemin şimdiki imkânlarında gerçek iyileşmeyi tanımakla bağdaşır.",
+          "source_block_index": 38
+        },
+        "en": {
+          "text": "This is an interpretive condition, not a recommendation to withhold beneficial support. Assistance can be justified while a retrospective diagnosis remains unresolved. Preserving the uncertainty about the earlier condition is compatible with recognizing a real improvement in the person’s or system’s current possibilities.",
+          "source_block_index": 38
+        },
+        "kmr": {
+          "text": "Ev ne pêşniyara nedana piştgiriya bikêr e. Dema teşxîsa rewşa berê vekirî be jî alîkarî dikare bi sedem bê piştgirîkirin. Parastina nezelaliya derbarê mercê berê de bi pejirandina başbûneke rast di îmkânên niha yên kes an pergalê de li hev tê.",
+          "source_block_index": 38
+        }
+      }
+    },
+    {
+      "id": "b040",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "4. Dört karşılaştırma ve sonuçları",
+          "source_block_index": 39
+        },
+        "en": {
+          "text": "4. Four comparisons and their implications",
+          "source_block_index": 39
+        },
+        "kmr": {
+          "text": "4. Çar berawird û encamên wan",
+          "source_block_index": 39
+        }
+      }
+    },
+    {
+      "id": "b041",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "4.1. Mevcut yeti ve kullanılamayan koşul",
+          "source_block_index": 40
+        },
+        "en": {
+          "text": "4.1. An available capacity and an unavailable condition",
+          "source_block_index": 40
+        },
+        "kmr": {
+          "text": "4.1. Şiyana heyî û mercê ku nayê bikaranîn",
+          "source_block_index": 40
+        }
+      }
+    },
+    {
+      "id": "b042",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İlk kurulmuş örnekte taşıyıcı seçilen tepkiyi gerçekleştirecek kuruluşa sahiptir, fakat gerekli girdiden yoksundur. Girdi bu kuruluşu koruduğu kabul edilen bir işlemle sağlanır ve işleyiş gerçekleşir. Belirtilen yeterlilik ve müdahale etmeme varsayımları altında destek, mevcut yetiyi kullanılabilir kılmıştır.",
+          "source_block_index": 41
+        },
+        "en": {
+          "text": "In the first constructed case, the bearer has the organization required for a selected response but lacks an enabling input. The input is supplied through an operation stipulated to preserve that organization. Performance follows. Under the stated completeness and non-interference assumptions, this supports the interpretation that assistance enabled an existing capacity.",
+          "source_block_index": 41
+        },
+        "kmr": {
+          "text": "Di mînaka hatî avakirin a yekem de hilgir xwediyê avabûna pêwîst a pêkanîna bersiva hilbijartî ye, lê ji têketina pêwîst bêpar e. Têketin bi kiryarekê tê peydakirin ku tê pejirandin vê avabûnê diparêze û karkirin pêk tê. Di bin texmînên diyarkirî yên têrbûnê û destwerdan-nekirinê de piştgiriyê şiyana heyî amade kiriye ku bê bikaranîn.",
+          "source_block_index": 41
+        }
+      }
+    },
+    {
+      "id": "b043",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bu dayanak yalnız yardım teslim edildiğini söyleyen kayıttan güçlüdür. Kullanılabilir koşulu, aynı tepki ölçütünü ve müdahalenin yetiyle ilişkisini konu eder. İncelenmemiş başka bir bileşen de gerekliyse ikili açıklama eksiktir; sonuç sınırlandırılmalıdır.",
+          "source_block_index": 42
+        },
+        "en": {
+          "text": "The warrant is stronger than a record saying merely that assistance was delivered. It concerns a usable condition, the same response criterion and the intervention’s relation to the capacity. If an unexamined component is also necessary, the binary account is incomplete and the conclusion must be qualified.",
+          "source_block_index": 42
+        },
+        "kmr": {
+          "text": "Ev bingeh ji tomara ku tenê dibêje alîkarî hatiye radestkirin bihêztir e. Mercê bikaranînê, heman pîvana bersivê û têkiliya destwerdanê bi şiyanê re mijar dike. Eger pêkhateyeke din a nehatiye lêkolînkirin jî pêwîst be, ravekirina du-nirxî kêm e; encam divê bê sînordarkirin.",
+          "source_block_index": 42
+        }
+      }
+    },
+    {
+      "id": "b044",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "4.2. Engellenme ile bozulmanın birlikte bulunması",
+          "source_block_index": 43
+        },
+        "en": {
+          "text": "4.2. Joint obstruction and impairment",
+          "source_block_index": 43
+        },
+        "kmr": {
+          "text": "4.2. Hebûna bi hev re ya astengkirin û têkçûnê",
+          "source_block_index": 43
+        }
+      }
+    },
+    {
+      "id": "b045",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İkinci örnekte hem gerekli koşul yoktur hem işlevsel bileşen bozulmuştur. Yalnız koşulun sağlanması tepki üretmez. Daha sonraki onarım ve koşulun birlikte bulunması tepkiye izin verir. Modelde bu geçmiş, birlikte bulunan sınırları yalnız engellenmeden ayırır.",
+          "source_block_index": 44
+        },
+        "en": {
+          "text": "In the second case, both the enabling condition and a functional component are missing or impaired. Providing the condition alone produces no response. A later repair followed by the condition permits response. The history distinguishes joint limitations from a pure obstruction under the model.",
+          "source_block_index": 44
+        },
+        "kmr": {
+          "text": "Di mînaka duyem de hem mercê pêwîst tune ye hem jî pêkhateya fonksiyonî têk çûye. Tenê peydakirina mercê bersivê çênake. Sererastkirina paşê û merc bi hev re destûra bersivê didin. Di modelê de ev dîrok sînorên ku bi hev re hene ji tenê astengkirinê cuda dike.",
+          "source_block_index": 44
+        }
+      }
+    },
+    {
+      "id": "b046",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İlk işlemin başarısızlığı onarımın imkânsız olduğunu kanıtlamaz. Farklı bir ilişkinin hedeflendiğini veya birden fazla koşulun değiştirilmesi gerektiğini gösterebilir. Sonraki başarı da ilk işlemin yararsız olduğunu göstermez: ilk işlem, onarımdan sonra kullanılabilir hâle gelen bir koşulu sağlamış olabilir.",
+          "source_block_index": 45
+        },
+        "en": {
+          "text": "A failed first operation does not prove that repair was impossible. It may instead show that a different relation was targeted or that more than one condition required change. Similarly, a later success does not show that the first operation had no benefit: it may have supplied a condition that became usable only after repair.",
+          "source_block_index": 45
+        },
+        "kmr": {
+          "text": "Neserkeftina kiryara yekem îspat nake ku sererastkirin ne mimkun bû. Dikare nîşan bide ku têkiliyeke din hatiye armancgirtin an ku divê ji yekê zêdetir merc bêne guherandin. Serkeftina paşê jî nîşan nade ku kiryara yekem bêkêr bû: kiryara yekem dikare mercek peyda kiribe ku piştî sererastkirinê amade bûye ji bo bikaranînê.",
+          "source_block_index": 45
+        }
+      }
+    },
+    {
+      "id": "b047",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "4.3. Sınanan yetiyi değiştiren destek",
+          "source_block_index": 46
+        },
+        "en": {
+          "text": "4.3. Assistance that changes the tested capacity",
+          "source_block_index": 46
+        },
+        "kmr": {
+          "text": "4.3. Piştgiriya ku şiyana ceribandî diguherîne",
+          "source_block_index": 46
+        }
+      }
+    },
+    {
+      "id": "b048",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Üçüncü örnekte müdahale hem girdiyi sağlar hem tepkiyi mümkün kılan kuruluşu değiştirir. Aynı önce–sonra çıktısı, başlangıçta sağlam ve başlangıçta bozulmuş yetilerle bağdaşır. Müdahale uygulamada başarılıdır; önceki yetiyi belirleme bakımından yetersizdir.",
+          "source_block_index": 47
+        },
+        "en": {
+          "text": "In the third case, an intervention supplies the input and also changes the organization that makes the response possible. The same before-and-after output is compatible with initially intact and initially impaired capacities. The intervention succeeds practically while failing to identify the earlier capacity.",
+          "source_block_index": 47
+        },
+        "kmr": {
+          "text": "Di mînaka sêyem de destwerdan hem têketinê peyda dike hem jî avabûna ku bersivê mimkun dike diguherîne. Heman derketina berî–paşê hem bi şiyanên ji destpêkê sax hem bi yên ji destpêkê têkçûyî re li hev tê. Destwerdan di sepandinê de biserkeftî ye; ji aliyê diyarkirina şiyana berê ve ne têr e.",
+          "source_block_index": 47
+        }
+      }
+    },
+    {
+      "id": "b049",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Lewis’in değişebilir yatkınlık tartışması, yatkınlığın veya yokluğunun sınayıcı uyaranın kendisiyle değişmesini de içerir (1997, ss. 143–145). Bu, sınama tepkisini doğrudan sınama öncesi özelliğin kanıtı olarak okumaya yönelik önceki bir itirazdır. Buradaki soru, bu güçlüğün gelişim geçmişinde koşulu sağlama ile geri kazandırmayı ayırmaya nasıl yansıdığıdır.",
+          "source_block_index": 48
+        },
+        "en": {
+          "text": "Lewis’s discussion of finkish dispositions includes changes in a disposition, or its absence, produced by the stimulus itself (1997, pp. 143–145). That is a prior warning against reading a test response directly as evidence of a pre-test property. The present question is how that problem bears on distinguishing enabling and restoration within a developmental history.",
+          "source_block_index": 48
+        },
+        "kmr": {
+          "text": "Nîqaşa Lewis a meylên guherbar, guherandina meylê an nebûna wê bi hişyarkera ceribandinê bixwe jî di nav xwe de digire (1997, r. 143–145). Ev îtirazeke berê ye li xwendina bersiva ceribandinê rasterast wek delîla taybetiya berî ceribandinê. Pirsa li vir ew e ka ev zehmetî di dîroka pêşketinê de çawa di cudakirina peydakirina mercê û vegerandinê de xuya dibe.",
+          "source_block_index": 48
+        }
+      }
+    },
+    {
+      "id": "b050",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "4.4. Sonucun başka yoldan geri kazanılması",
+          "source_block_index": 49
+        },
+        "en": {
+          "text": "4.4. Output recovered through another route",
+          "source_block_index": 49
+        },
+        "kmr": {
+          "text": "4.4. Vegerandina encamê bi rêyeke din",
+          "source_block_index": 49
+        }
+      }
+    },
+    {
+      "id": "b051",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Dördüncü örnekte telafi edici düzenleme tepkiyi taşırken ilk bileşenin bozulması sürer. Düzenleme kaldırıldığında tepki kaybolur. Destek bu nedenle gerçek dışı olmaz. Gerçekleşen imkânın onarılmış bileşen yerine desteklenen düzenlemede bulunduğu açıklanır.",
+          "source_block_index": 50
+        },
+        "en": {
+          "text": "In the fourth case, a compensating arrangement carries the response while the original component remains impaired. Removing the compensating arrangement removes the response. This does not make the assistance unreal. It locates the realized possibility in the supported arrangement rather than in a repaired component.",
+          "source_block_index": 50
+        },
+        "kmr": {
+          "text": "Di mînaka çarem de rêkûpêkkirina telafîker bersivê hildigire, lê têkçûna pêkhateya destpêkê didome. Dema rêkûpêkkirin tê rakirin, bersiv winda dibe. Ev nayê wê wateyê ku piştgirî ne rastîn e. Tê ravekirin ku îmkâna pêkhatî di rêkûpêkkirina piştgirîkirî de ye, ne di pêkhateyeke sererastkirî de.",
+          "source_block_index": 50
+        }
+      }
+    },
+    {
+      "id": "b052",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Ayrım ölçeğe bağlıdır. Yardımcı düzenlemeyi kullanan kişi onunla eyleme geçebileceği gerçek bir imkâna sahip olabilir; bu durum bedensel bileşenin onarılmasını anlatmak zorunda değildir. İki açıklama da kişisel değer sıralaması sağlamaz. Araştırma hangi yetiyi, kişinin hangi koşullarda kullanabileceğini belirterek atfetmelidir.",
+          "source_block_index": 51
+        },
+        "en": {
+          "text": "The distinction depends on scale. A person using an assistive arrangement may have a usable capacity to act with it; that fact need not describe restoration of a bodily component. Neither description supplies a ranking of personal worth. An investigation should state the capacity being attributed and the conditions under which the person can exercise it.",
+          "source_block_index": 51
+        },
+        "kmr": {
+          "text": "Cudahî bi pîvanê ve girêdayî ye. Kesê ku rêkûpêkkirina alîkar bi kar tîne dikare xwediyê îmkâneke rast be ku bi wê bikeve çalakiyê; ne pêwîst e ev rewş sererastkirina pêkhateya laşî vedibêje. Her du ravekirin jî rêzkirina nirxê kesane peyda nakin. Lêkolîn divê şiyana ku atif dike û mercên ku kes di wan de wê bi kar bîne diyar bike.",
+          "source_block_index": 51
+        }
+      }
+    },
+    {
+      "id": "b053",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bird’ün engelleyici etken çözümlemesi, yatkınlık ve dayanağı sürerken gerçekleşmenin engellenmesini konu eder (1998). Böylece gerçekleşmemeyi yatkınlığın yokluğuna eşitlemeye zaten itiraz eder. Buradaki ek soru, çevre koşullarını değiştiren veya alternatif yol kuran işlemin geçmiş ve uygulama bakımından yorumudur.",
+          "source_block_index": 52
+        },
+        "en": {
+          "text": "Bird’s antidote argument concerns interference with manifestation while a disposition and its basis remain (1998). It already prevents equating non-manifestation with absence of a disposition. The additional question here is the historical and practical interpretation of an operation that changes the surrounding conditions or establishes another route.",
+          "source_block_index": 52
+        },
+        "kmr": {
+          "text": "Analîza Bird a faktora astengker, astengkirina pêkhatinê dema meyl û bingeha wê didomin mijar dike (1998). Bi vî awayî ew jixwe îtiraz dike li wekhevkirina nepêkhatinê û nebûna meylê. Pirsa zêde ya li vir şîroveya ji aliyê dîrok û sepandinê ve ya kiryara ku mercên derdorê diguherîne an rêyeke alternatîf ava dike ye.",
+          "source_block_index": 52
+        }
+      }
+    },
+    {
+      "id": "b054",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "5. Koşulu sağlama ile onarımın sırası neden önemli olabilir?",
+          "source_block_index": 53
+        },
+        "en": {
+          "text": "5. Why the order of enabling and repair can matter",
+          "source_block_index": 53
+        },
+        "kmr": {
+          "text": "5. Çima rêza peydakirina mercê û sererastkirinê dikare girîng be?",
+          "source_block_index": 53
+        }
+      }
+    },
+    {
+      "id": "b055",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Önceki karşılaştırmalardan, koşulu sağlama ve onarımın her zaman istenen sırayla denenebileceği çıkarılabilir. Küçük bir karşı örnek, bunun ara durumlarla ilgili ek varsayım gerektirdiğini gösterir.",
+          "source_block_index": 54
+        },
+        "en": {
+          "text": "The comparisons so far can be misread as implying that an investigator may always try enabling and repair in either order. A minimal counterexample shows why this requires an additional assumption about intermediate states.",
+          "source_block_index": 54
+        },
+        "kmr": {
+          "text": "Ji berawirdên berê dikare bê derxistin ku peydakirina mercê û sererastkirin her dem di rêza ku tê xwestin de dikarin bêne ceribandin. Mînakeke dijber a biçûk nîşan dide ku ev texmîneke zêde derbarê rewşên navîn de dixwaze.",
+          "source_block_index": 54
+        }
+      }
+    },
+    {
+      "id": "b056",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Durum x = (c,e,v) olsun. İkili değerler sırasıyla işlevsel yetinin, gerekli koşulun ve yeniden toparlanabilirliği sürdüren koşulun varlığını göstersin. Son değişken canlının Öz’ü veya insan değerinin ölçüsü değildir. Yalnız modellenen onarım işleminin gerektirdiği açıkça belirtilmiş bir koşuldur. İki işlem tanımlayalım:",
+          "source_block_index": 55
+        },
+        "en": {
+          "text": "Let a state be x = (c,e,v), with binary entries indicating the availability of a functional capacity, an enabling condition and a condition of continued recoverability. This last variable is not an organism’s essence or a measure of human value. It represents only an explicitly stipulated condition needed by the modeled repair operation. Define two operations:",
+          "source_block_index": 55
+        },
+        "kmr": {
+          "text": "Bila rewş x = (c,e,v) be. Bila nirxên du-nirxî bi rêzê hebûna şiyana fonksiyonî, mercê pêwîst û mercê ku şiyana ji nû ve vegerînê didomîne nîşan bidin. Guherbara dawî ne Öz ya zindiyê ye ne jî pîvana nirxê mirovan e. Ew tenê mercekî eşkere diyarkirî ye ku kiryara sererastkirinê ya modelkirî hewce dike. Em du kiryaran diyar bikin:",
+          "source_block_index": 55
+        }
+      }
+    },
+    {
+      "id": "b057",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "S(c,e,v) = (c,1,v c)",
+          "source_block_index": 56
+        },
+        "en": {
+          "text": "S(c,e,v) = (c,1,v c)",
+          "source_block_index": 56
+        },
+        "kmr": {
+          "text": "S(c,e,v) = (c,1,v c)",
+          "source_block_index": 56
+        }
+      }
+    },
+    {
+      "id": "b058",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "R(c,e,v) = (v,e,v).",
+          "source_block_index": 57
+        },
+        "en": {
+          "text": "R(c,e,v) = (v,e,v).",
+          "source_block_index": 57
+        },
+        "kmr": {
+          "text": "R(c,e,v) = (v,e,v).",
+          "source_block_index": 57
+        }
+      }
+    },
+    {
+      "id": "b059",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "S gerekli koşulu sağlar. Kabul edilen geçiş kuralında c = 0 iken koşulu uygulamaya girişmek, toparlanabilirlik koşulunu ortadan kaldırır. R bu koşul mevcutsa yetiyi geri kazandırır. Kurallar, ara etkisi zararlı olabilen bir müdahaleyi bilerek temsil eder; sulama, tıp veya biyolojik onarım yasaları değildir.",
+          "source_block_index": 58
+        },
+        "en": {
+          "text": "S supplies the enabling condition. Under its stipulated transition rule, attempting supply with c = 0 destroys the recoverability condition. R restores capacity when that condition remains available. These rules deliberately represent an intervention that can have an adverse intermediate effect; they are not laws about watering, medicine or biological repair.",
+          "source_block_index": 58
+        },
+        "kmr": {
+          "text": "S mercê pêwîst peyda dike. Di rêgeza derbasbûnê ya pejirandî de, dema c = 0 be, hewldana sepandina mercê mercê ji nû ve vegerînê ji holê radike. Eger ev merc hebe, R şiyanê vedigerîne. Rêgez bi zanebûn destwerdaneke ku bandora wê ya navîn dikare zirardar be temsîl dikin; ew yasayên avdan, tib an sererastkirina biyolojîk nînin.",
+          "source_block_index": 58
+        }
+      }
+    },
+    {
+      "id": "b060",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "x = (0,0,1) başlangıcında önce onarım, sonra koşulun sağlanması:",
+          "source_block_index": 59
+        },
+        "en": {
+          "text": "Starting with x = (0,0,1), repairing and then enabling gives:",
+          "source_block_index": 59
+        },
+        "kmr": {
+          "text": "Di destpêka x = (0,0,1) de pêşî sererastkirin, piştre peydakirina mercê:",
+          "source_block_index": 59
+        }
+      }
+    },
+    {
+      "id": "b061",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "R(x) = (1,0,1), ardından S(R(x)) = (1,1,1)",
+          "source_block_index": 60
+        },
+        "en": {
+          "text": "R(x) = (1,0,1), and S(R(x)) = (1,1,1).",
+          "source_block_index": 60
+        },
+        "kmr": {
+          "text": "R(x) = (1,0,1), paşê S(R(x)) = (1,1,1)",
+          "source_block_index": 60
+        }
+      }
+    },
+    {
+      "id": "b062",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "sonucunu verir. Önce koşulu sağlama, sonra onarım ise:",
+          "source_block_index": 61
+        },
+        "en": {
+          "text": "Enabling and then repairing gives:",
+          "source_block_index": 61
+        },
+        "kmr": {
+          "text": "encamê dide. Pêşî peydakirina mercê, piştre sererastkirin jî:",
+          "source_block_index": 61
+        }
+      }
+    },
+    {
+      "id": "b063",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "S(x) = (0,1,0), ardından R(S(x)) = (0,1,0)",
+          "source_block_index": 62
+        },
+        "en": {
+          "text": "S(x) = (0,1,0), and R(S(x)) = (0,1,0).",
+          "source_block_index": 62
+        },
+        "kmr": {
+          "text": "S(x) = (0,1,0), paşê R(S(x)) = (0,1,0)",
+          "source_block_index": 62
+        }
+      }
+    },
+    {
+      "id": "b064",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "sonucunu verir. y = c e v tepkisinde ilk sıra 1, ikinci sıra 0 üretir. Koşullu sonuç şudur: ara etkiler farklıysa adı belirtilmiş iki işlemin sonunda erişilebilir olması aynı sonucu garanti etmez. Gerekçe, koşulu sağlama veya onarım adlarında değil, geçiş kurallarındadır.",
+          "source_block_index": 63
+        },
+        "en": {
+          "text": "For the response y = c e v, the first sequence yields 1 and the second 0. The conditional result is that eventual availability of two named operations is insufficient to guarantee equal outcomes when their intermediate effects differ. The reason is contained in the transition rules, not in the names enabling and repair.",
+          "source_block_index": 63
+        },
+        "kmr": {
+          "text": "encamê dide. Di bersiva y = c e v de rêza yekem 1, rêza duyem 0 çêdike. Encama bi merc ev e: eger bandorên navîn cuda bin, ku du kiryarên bi nav diyarkirî di dawiyê de amade bin, heman encamê garantî nake. Sedem ne di navên peydakirina mercê an sererastkirinê de ye, di rêgezên derbasbûnê de ye.",
+          "source_block_index": 63
+        }
+      }
+    },
+    {
+      "id": "b065",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "S yerine S0(c,e,v) = (c,1,v) tanımlanırsa, bu R altında bütün ikili başlangıç durumlarında iki sıra aynı son durumu verir. Karşılaştırmalı kurgu, farkı oluşturan varsayımı belirler. Bu sınırlı model çiftinde belirleyici olan, onarıma gereken koşulun ilk işlem tarafından değiştirilip değiştirilmemesidir; sözel bir önce onarım tercihi değildir.",
+          "source_block_index": 64
+        },
+        "en": {
+          "text": "If S is instead defined as S0(c,e,v) = (c,1,v), the two sequences have the same terminal state for every binary initial state under this R. This contrasting construction identifies the assumption responsible for the difference. Non-interference with the repair-relevant condition, rather than a verbal preference for repair first, is decisive in this restricted pair of models.",
+          "source_block_index": 64
+        },
+        "kmr": {
+          "text": "Eger li şûna S, S0(c,e,v) = (c,1,v) bê diyarkirin, di bin vê R de ji bo hemû rewşên destpêkê yên du-nirxî her du rêz heman rewşa dawî didin. Avakirina berawirdî texmîna ku cudahiyê çêdike diyar dike. Di vê cotmodela sînordar de ya diyarker ew e ka kiryara yekem mercê pêwîst ê sererastkirinê diguherîne an na; ne tercîheke devkî ya pêşî sererastkirin e.",
+          "source_block_index": 64
+        }
+      }
+    },
+    {
+      "id": "b066",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Karşı örnek, koşulu sağlayan işlemin daha sonraki işlem için gereken bir şeyi değiştirip değiştirmediğini araştırmayı destekler. Evrensel tedavi sırası vermez. Başka bir uygulamada destek koşuluna erişim onarımın kendisi için gerekli olabilir. O zaman modelin işlem kuralları değişmelidir. Gerçek müdahaleye ilişkin öneri, bu ilişkiler ve zamana yayılan etkileri hakkında kanıt ister.",
+          "source_block_index": 65
+        },
+        "en": {
+          "text": "The counterexample supports an inquiry into whether an enabling operation changes something needed by a later operation. It supplies no universal order of treatment. In another application, access to a supporting condition may itself be necessary for repair. The model’s operational rules would then need changing. A recommendation about an actual intervention requires evidence of these relations and its effects over time.",
+          "source_block_index": 65
+        },
+        "kmr": {
+          "text": "Mînaka dijber piştgirî dide lêkolîna ku kiryara peydaker a mercê tiştekî ji bo kiryara paşê pêwîst diguherîne an na. Rêzeke tedawiyê ya gerdûnî nade. Di sepandineke din de gihîştina mercê piştgiriyê dikare ji bo sererastkirinê bixwe pêwîst be. Wê demê divê rêgezên kiryarê yên modelê biguherin. Pêşniyara derbarê destwerdana rastîn de delîlên derbarê van têkiliyan û bandorên wan ên di demê de belavbûyî dixwaze.",
+          "source_block_index": 65
+        }
+      }
+    },
+    {
+      "id": "b067",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "6. Onarım, ileri gelişim ve Delal",
+          "source_block_index": 66
+        },
+        "en": {
+          "text": "6. Restoration, further development and Delal",
+          "source_block_index": 66
+        },
+        "kmr": {
+          "text": "6. Sererastkirin, pêşketina zêdetir û Delal",
+          "source_block_index": 66
+        }
+      }
+    },
+    {
+      "id": "b068",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "6.1. İşleyişe dönüş ve gelişim başarısı",
+          "source_block_index": 67
+        },
+        "en": {
+          "text": "6.1. A return to functioning and a developmental achievement",
+          "source_block_index": 67
+        },
+        "kmr": {
+          "text": "6.1. Vegerîna karkirinê û serkeftina pêşketinê",
+          "source_block_index": 67
+        }
+      }
+    },
+    {
+      "id": "b069",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Onarım ile olgunlaşma ilişkili soruları yanıtlar. Onarım, bozulma sonrasında gerekçelendirilmiş ilişkinin geri kazanılmasını konu eder. Olgunlaşma, varlığa uygun gelişim imkânının gerçekleşmesini konu eder. Bitkinin su alma işlevinin onarılması tek başına olgun evreye ulaştığını göstermez. Evreye özgü yetinin kazanılması da önceki sağlıklı evrenin bozuk olduğunu göstermez.",
+          "source_block_index": 68
+        },
+        "en": {
+          "text": "Restoration and maturation answer related questions. A restored function concerns the recovery of a justified relation following impairment. Maturation concerns the realization of a developmental possibility appropriate to the being. Restoring a plant’s uptake function does not alone establish that it has reached a mature phase. Acquiring a phase-specific function does not alone establish that an earlier healthy phase was impaired.",
+          "source_block_index": 68
+        },
+        "kmr": {
+          "text": "Sererastkirin û gihîştin bersivên pirsên bi hev ve girêdayî didin. Sererastkirin vegerandina têkiliyeke bi sedem hatî piştgirîkirin piştî têkçûnê mijar dike. Gihîştin pêkhatina îmkâna pêşketinê ya li gorî heyînê mijar dike. Sererastkirina fonksiyona wergirtina avê ya nebatê bi serê xwe nîşan nade ku ew gihîştiye qonaxa gihîştî. Bidestxistina şiyana taybet a qonaxekê jî nîşan nade ku qonaxa tendurist a berê têkçûyî bû.",
+          "source_block_index": 68
+        }
+      }
+    },
+    {
+      "id": "b070",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Önerilen yöntem, onarım savını hangi önceki koşulun, olgunlaşma savını hangi gelişim ölçütünün taşıdığını sorar. Olumlu çıktı tamamlanma olarak yorumlanmadan ölçüt gerekçelendirilmelidir. Aksi durumda gözlemciyi memnun eden her değişim Delal diye yeniden adlandırılabilir.",
+          "source_block_index": 69
+        },
+        "en": {
+          "text": "The proposed method asks which prior condition grounds a repair claim and which developmental criterion grounds a maturation claim. A criterion should be justified before a favorable output is interpreted as completion. Otherwise any change that happens to please an observer can be redescribed as Delal.",
+          "source_block_index": 69
+        },
+        "kmr": {
+          "text": "Rêbaza pêşniyarkirî dipirse ka kîjan mercê berê îdiaya sererastkirinê, kîjan pîvana pêşketinê jî îdiaya gihîştinê hildigire. Berî derketina erênî wek temambûn bê şîrovekirin, divê pîvan bi sedem bê piştgirîkirin. Wekî din her guherîna ku çavdêr razî dike dikare bi navê Delal ji nû ve bê binavkirin.",
+          "source_block_index": 69
+        }
+      }
+    },
+    {
+      "id": "b071",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Hebûn’da fıtrat bu yorumu sınırlar. Gözlemcinin keyfî talebi yerine varlığın kuruluşunu ve ilişkisel imkânlarını içerir. Ancak fıtratın belirtilmesi tartışmalı her deneysel ölçütü sonuçlandırmaz. Taşıyıcı ve kuruluşun araştırılması gerekir; rakip yorumlar açık kalabilir.",
+          "source_block_index": 70
+        },
+        "en": {
+          "text": "Within Hebûn, fıtrat constrains that interpretation. It includes the being’s constitution and relational possibilities rather than an observer’s arbitrary demand. Yet a declaration of fıtrat does not settle every disputed empirical criterion. Research into the bearer and its organization remains necessary, and rival interpretations may have to remain open.",
+          "source_block_index": 70
+        },
+        "kmr": {
+          "text": "Di Hebûnê de fitret vê şîroveyê sînordar dike. Li şûna daxwaza keyfî ya çavdêr, avabûna heyînê û îmkânên wê yên têkildar di nav xwe de digire. Lê diyarkirina fitretê her pîvana ceribandinî ya nîqaşkirî bi encam nake. Lêkolîna hilgir û avabûnê pêwîst e; şîroveyên hevrik dikarin vekirî bimînin.",
+          "source_block_index": 70
+        }
+      }
+    },
+    {
+      "id": "b072",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "6.2. İşlevler ve ilişkiler arasındaki değişimler",
+          "source_block_index": 71
+        },
+        "en": {
+          "text": "6.2. Changes across functions and relations",
+          "source_block_index": 71
+        },
+        "kmr": {
+          "text": "6.2. Guherînên di navbera fonksiyon û têkiliyan de",
+          "source_block_index": 71
+        }
+      }
+    },
+    {
+      "id": "b073",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bir çıktıdaki iyileşme, başka işlevde veya başka varlığın koşullarında kayıpla birlikte bulunabilir. Kurulmuş bir düzenleme, gelecekteki etkinliği sürdürmek için gereken kaynağı tüketerek anlık üretimi artırabilir. Çıktı artışı ile devamlılığın zayıflaması ayrı değerlendirme dayanaklarıdır. Bütünleşmiş olgunlaşma savı bu ilişkiyi ele almalıdır.",
+          "source_block_index": 72
+        },
+        "en": {
+          "text": "Improvement in one output can coexist with loss in another function or another being’s conditions. A constructed arrangement may increase immediate production while consuming a resource needed to sustain future activity. The increased output and the weakened continuation are separate grounds for evaluation. A claim of integrated maturation must address that relation.",
+          "source_block_index": 72
+        },
+        "kmr": {
+          "text": "Başbûna derketinekê dikare bi windabûnê di fonksiyoneke din an di mercên heyîneke din de bi hev re hebe. Rêkûpêkkirineke hatî avakirin dikare çavkaniya ku ji bo domandina çalakiya pêşerojê pêwîst e bixwe û hilberîna wê demê zêde bike. Zêdebûna derketinê û lawazbûna berdewamiyê bingehên cuda yên nirxandinê ne. Îdiaya gihîştina yekbûyî divê vê têkiliyê mijar bike.",
+          "source_block_index": 72
+        }
+      }
+    },
+    {
+      "id": "b074",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Kurucunun yönelimi, devamlılığı zorunlu olmayan ek verimin önüne koyar ve insandan diğer varlıkların gelişimini gözetmesini ister. Bu, çerçevenin normatif öncülüdür. Yalnız gözlenen niceliğin artışından veya azalışından çıkmaz. Etkiler ve korunacak ilişkiler arasındaki çatışma, belirtilen ölçekte araştırılmalıdır.",
+          "source_block_index": 73
+        },
+        "en": {
+          "text": "The founder’s orientation gives continuity priority over nonessential additional yield and asks humans to consider other beings’ development. This is a normative premise of the framework. It does not follow just from the observed increase or decrease in a quantity. The effects and any conflict among protected relations require examination at the declared scale.",
+          "source_block_index": 73
+        },
+        "kmr": {
+          "text": "Arasteya damezrîner berdewamiyê ji berhema zêde ya ne pêwîst pêştir datîne û ji mirovan dixwaze ku pêşketina heyînên din biparêzin. Ev pêşmerceke normatîf a çarçoveyê ye. Ew tenê ji zêdebûn an kêm-bûna hejmareke çavdêrîkirî nayê derxistin. Bandor û nakokiya di navbera têkiliyên ku divê bêne parastin de divê di pîvana diyarkirî de bê lêkolînkirin.",
+          "source_block_index": 73
+        }
+      }
+    },
+    {
+      "id": "b075",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İnsanda bilgi, niyet, tercih, fiil ve sonuç da ayrı yorum ister. Etkili onarım iyi niyeti kesinleştirmez; başarısız girişim ahlaki kusuru göstermez. İnsanın Delal’i, fıtrî ve iradî ahlakın Ehad’ın kurucu hükmüne uygun bütünleşmesiyle ilgilidir. Başarılı tek müdahale bu bütün hükmü kurmaya yetmez.",
+          "source_block_index": 74
+        },
+        "en": {
+          "text": "In humans, knowledge, intention, choice, action and outcome also require separate interpretation. An effective repair does not certify good intention; an unsuccessful attempt does not establish moral fault. Delal in the human context concerns the integration of natural and voluntary morality in accordance with Ehad’s constitutive judgment. A single successful intervention is insufficient to establish that whole judgment.",
+          "source_block_index": 74
+        },
+        "kmr": {
+          "text": "Di mirovan de zanîn, niyet, hilbijartin, kirin û encam jî şîroveyên cuda dixwazin. Sererastkirina bandorker niyeta baş qetî nake; hewldana neserkeftî kêmasiya exlaqî nîşan nade. Delal ya mirovan bi yekbûna exlaqê fitrî û yê îradî li gorî hukmê damezrîner ê Ehad ve têkildar e. Destwerdaneke biserkeftî ya yekane ji bo avakirina vê hukma tevahî têr nake.",
+          "source_block_index": 74
+        }
+      }
+    },
+    {
+      "id": "b076",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "6.3. Yakın açıklamalar neyi zaten karşılıyor?",
+          "source_block_index": 75
+        },
+        "en": {
+          "text": "6.3. What neighboring accounts already explain",
+          "source_block_index": 75
+        },
+        "kmr": {
+          "text": "6.3. Ravekirinên nêzîk jixwe çi rave dikin?",
+          "source_block_index": 75
+        }
+      }
+    },
+    {
+      "id": "b077",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Mossio, Saborido ve Moreno biyolojik işlevleri farklılaşmış kendini sürdürmeyle ilişkilendirir; işlev bozukluğunu belirli örgütsel düzene göre tartışır (2009, §§5–6). İşlevsel katkıyla yalnız yararlı olmayı da ayırırlar. Bu makale işlevi gerekçelendirme yükünü devralır; örgütsel biyolojinin yerine geçme iddiası taşımaz.",
+          "source_block_index": 76
+        },
+        "en": {
+          "text": "Mossio, Saborido and Moreno connect biological functions to differentiated self-maintenance and discuss dysfunction relative to a specified organizational regime (2009, Sections 5–6). Their account already distinguishes functional contribution from mere usefulness. This article adopts that challenge to justify a function; it does not claim to replace organizational biology.",
+          "source_block_index": 76
+        },
+        "kmr": {
+          "text": "Mossio, Saborido û Moreno fonksiyonên biyolojîk bi xwe-domandina cudabûyî ve girê didin; têkçûna fonksiyonê li gorî rêxistineke diyarkirî nîqaş dikin (2009, §§5–6). Ew beşdariya fonksiyonî ji tenê bikêrbûnê jî cuda dikin. Ev gotar barê piştgirîkirina fonksiyonê bi sedem werdigire; îdiaya ku şûna biyolojiya rêxistinî bigire nake.",
+          "source_block_index": 76
+        }
+      }
+    },
+    {
+      "id": "b078",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bich ve çalışma arkadaşları düzenlemeyi, mevcut kurucu işleyişler üzerindeki kontrol açıklamasıyla temel dinamik kararlılıktan ayırır (2016, §§4–5). Başarılı telafi ve kuruluşu değiştiren düzenlemenin kendi açıklamalarını gerektirmesi bu ayrımda da belirgindir. Buradaki yöntem, müdahale kanıtının geçmişe ilişkin onarım savını ve ileri gelişim savını nasıl desteklediğini araştırır.",
+          "source_block_index": 77
+        },
+        "en": {
+          "text": "Bich and colleagues distinguish regulation from basic dynamic stability through an account of control over available constitutive regimes (2016, Sections 4–5). Their distinction also makes clear that successful compensation and organization-changing regulation need their own explanations. The present method asks how evidence about an intervention supports a retrospective repair claim and a further developmental claim.",
+          "source_block_index": 77
+        },
+        "kmr": {
+          "text": "Bich û hevkarên wî rêkûpêkkirinê, bi ravekirina kontrola li ser karkirinên damezrîner ên heyî, ji aramiya dînamîk a bingehîn cuda dikin (2016, §§4–5). Di vê cudahiyê de jî eşkere ye ku telafiya biserkeftî û rêkûpêkkirina ku avabûnê diguherîne ravekirinên xwe dixwazin. Rêbaza li vir dipirse delîla destwerdanê çawa piştgirî dide îdiaya sererastkirina derbarê dîrokê de û îdiaya pêşketina zêdetir.",
+          "source_block_index": 77
+        }
+      }
+    },
+    {
+      "id": "b079",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Conradie ve Ohlhorst kırılganlığı, farklı sistemlerde değer taşıyan işlevlerin kesintiye uğraması üzerinden çözümler (2026, §3). Bu soru hangi varlığın işlevinin etkilendiğini belirtmeyi destekler. Buradaki katkı daha dardır: toparlanmanın yorumu ve bu yorumun müdahalenin etkileriyle geçmişine bağlılığı.",
+          "source_block_index": 78
+        },
+        "en": {
+          "text": "Conradie and Ohlhorst analyze vulnerability through disruption of valuable functions across different systems (2026, Section 3). Their concern motivates specifying whose function is affected. The present contribution is narrower: the interpretation of recovery and the dependence of that interpretation on the intervention’s effects and history.",
+          "source_block_index": 78
+        },
+        "kmr": {
+          "text": "Conradie û Ohlhorst şikestbarîyê bi qutbûna fonksiyonên ku di pergalên cuda de nirx hildigirin analîz dikin (2026, §3). Ev pirs piştgirî dide diyarkirina ku fonksiyona kîjan heyînê bandor lê hatiye kirin. Beşdariya li vir tengtir e: şîroveya vegerînê û girêdana vê şîroveyê bi bandor û dîroka destwerdanê ve.",
+          "source_block_index": 78
+        }
+      }
+    },
+    {
+      "id": "b080",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Ishida, Kataoka ve Sawai insan dışı varlıklar bağlamında gelişip serpilme, sağlık ve diğer olası esenlik dayanaklarının farklı rollerini inceler (2026). Bu ayrım, olumlu bir betimlemenin doğrudan ahlaki sonuç verdiğini varsaymayı sınırlar. Buradaki insanî ve genel normatif hükümler kendi açık öncüllerini taşır.",
+          "source_block_index": 79
+        },
+        "en": {
+          "text": "Ishida, Kataoka and Sawai examine the different roles of flourishing, health and other candidate grounds of well-being in an argument about non-human entities (2026). Their separation cautions against assuming that one favorable description directly supplies a moral conclusion. The human and broader normative judgments here retain their stated premises.",
+          "source_block_index": 79
+        },
+        "kmr": {
+          "text": "Ishida, Kataoka û Sawai di çarçoveya heyînên ne-mirov de rolên cuda yên pêşketin û geşbûnê, tenduristiyê û bingehên din ên mimkun ên başbijiyê dinirxînin (2026). Ev cudahî texmîna ku danasîneke erênî rasterast encameke exlaqî dide sînordar dike. Hukmên mirovî û yên giştî yên normatîf ên li vir pêşmercên xwe yên eşkere hildigirin.",
+          "source_block_index": 79
+        }
+      }
+    },
+    {
+      "id": "b081",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "7. İtirazlar, sınırlar ve ileri araştırma koşulları",
+          "source_block_index": 80
+        },
+        "en": {
+          "text": "7. Objections, limits and conditions for further inquiry",
+          "source_block_index": 80
+        },
+        "kmr": {
+          "text": "7. Îtiraz, sînor û mercên lêkolîna zêdetir",
+          "source_block_index": 80
+        }
+      }
+    },
+    {
+      "id": "b082",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İlk itiraz, yöntemin bilinen olaylara ad vermekle sınırlı olduğudur. Bir betimleme gerekçesi değişmeden sonradan yeniden adlandırılıyorsa bu itiraz haklıdır. Yöntem ancak müdahalenin neyi değiştirdiğini belirlemek dayanaksız bir çıkarımı engellediğinde, rakip geçmişleri ayırdığında veya aralarında karar vermek için ek gözlemi gösterdiğinde daha güçlü bir görev yapar. Dört karşılaştırma ile sıra örneği bu sınırlı görevleri sergiler.",
+          "source_block_index": 81
+        },
+        "en": {
+          "text": "One objection is that the method merely supplies names for familiar events. That objection succeeds if a description is retrospectively renamed without changing its grounds. The method has a more demanding use only when identifying what an intervention changes blocks an unsupported inference, distinguishes rival histories or identifies an additional observation needed to choose between them. The four comparisons and the order example exhibit those limited uses.",
+          "source_block_index": 81
+        },
+        "kmr": {
+          "text": "Îtiraza yekem ew e ku rêbaz bi navkirina bûyerên naskirî sînordar e. Eger danasînek bê guherandina sedema xwe piştî bûyerê ji nû ve bê binavkirin, ev îtiraz rewa ye. Rêbaz tenê dema erkeke bihêztir pêk tîne ku diyarkirina tiştê ku destwerdan diguherîne, derxistineke bêbingeh asteng bike, dîrokên hevrik ji hev cuda bike an çavdêriya zêde ya pêwîst a biryardanê di navbera wan de nîşan bide. Çar berawird û mînaka rêzê van erkên sînordar nîşan didin.",
+          "source_block_index": 81
+        }
+      }
+    },
+    {
+      "id": "b083",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "İkinci itiraz, çerçevenin her imkânı belirsiz bir engel ileri sürerek yanlışlanmaktan korumasıdır. Bu, imkân savını boşaltır. Önerilen yanıt, taşıyıcıyı, işlevi, ilgili koşulları ve alternatiflerin alanını belirtmek; yeti savı için bağımsız gerekçe vermektir. Başarısız sınama birden fazla açıklamayı açık bırakabilir; fakat keyfî gizli koşulların sonsuz eklenmesini haklı çıkarmaz.",
+          "source_block_index": 82
+        },
+        "en": {
+          "text": "A second objection is that the framework protects every possibility from refutation by invoking an unspecified obstacle. This would make a possibility claim empty. The proposed answer is to state the bearer, function, relevant conditions and domain of alternatives, and to give independent grounds for a claimed capacity. An unsuccessful test may leave more than one explanation available, but it does not justify adding arbitrary hidden conditions indefinitely.",
+          "source_block_index": 82
+        },
+        "kmr": {
+          "text": "Îtiraza duyem ew e ku çarçove bi pêşxistina astengeke nezelal her îmkânê ji redkirinê diparêze. Ev îdiaya îmkânê vala dike. Bersiva pêşniyarkirî diyarkirina hilgir, fonksiyon, mercên têkildar û qada alternatîfan e; ji bo îdiaya şiyanê dayîna sedemeke serbixwe ye. Ceribandina neserkeftî dikare ji yekê zêdetir ravekirinê vekirî bihêle; lê zêdekirina bêdawî ya mercên veşartî yên keyfî rewa nake.",
+          "source_block_index": 82
+        }
+      }
+    },
+    {
+      "id": "b084",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Uygulama hangi gözlemin yeti veya onarım atfına karşı sayılacağını göstermelidir. İlgili kuruluşun hiç bulunmadığını gösteren kanıt, edinme imkânını açık bırakırken geri kazandırmayı zayıflatabilir. Destek işleminin sınanan kuruluşu değiştirdiğine ilişkin kanıt, müdahale etmeyen sınama yorumunu zayıflatır. Tepkiyi yalnız yan yolun taşıdığına ilişkin kanıt, destekli işleyişi korurken yerel onarımı zayıflatır.",
+          "source_block_index": 83
+        },
+        "en": {
+          "text": "An adequate application should specify which observation would count against the capacity or repair attribution. Evidence that the relevant organization was never present may undermine restoration while leaving acquisition open. Evidence that an assistance operation changes the tested organization undermines a non-interfering test interpretation. Evidence that a bypass alone carries the response undermines local repair while preserving supported functioning.",
+          "source_block_index": 83
+        },
+        "kmr": {
+          "text": "Sepandin divê nîşan bide ka kîjan çavdêrî dê li dijî atifkirina şiyan an sererastkirinê bê hesibandin. Delîla ku nîşan dide avabûna têkildar qet nehebûye, dikare îmkâna bidestxistinê vekirî bihêle lê vegerandinê lawaz bike. Delîla ku kiryara piştgiriyê avabûna ceribandî diguherîne, şîroveya ceribandina bêdestwerdan lawaz dike. Delîla ku tenê rêya alî bersivê hildigire, karkirina piştgirîkirî diparêze lê sererastkirina herêmî lawaz dike.",
+          "source_block_index": 83
+        }
+      }
+    },
+    {
+      "id": "b085",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Üçüncü itiraz yapay geçiş modeline ilişkindir. Modelin katkısı, sıra etkisinin mantıksal imkânını ve belirtilen karşılaştırmada bu etkiyi kaldırmaya yeterli bir varsayımı göstermesiyle sınırlıdır. Topluluk sıklığı, önerilecek müdahale veya klinik ya da mühendislik yöntemine üstünlük belirlemez.",
+          "source_block_index": 84
+        },
+        "en": {
+          "text": "A third objection concerns the use of an artificial transition model. Its merit is limited to demonstrating the logical possibility of an order effect and isolating one sufficient assumption for that effect to disappear in the stated comparison. No result establishes a population frequency, a recommended intervention, or superiority to a clinical or engineering method.",
+          "source_block_index": 84
+        },
+        "kmr": {
+          "text": "Îtiraza sêyem bi modela çêkirî ya derbasbûnê ve têkildar e. Beşdariya modelê bi nîşandana îmkâna mantiqî ya bandora rêzê û texmîneke têr a rakirina vê bandorê di berawirda diyarkirî de sînordar e. Ew rêjeya bûyerê di nifûsê de, destwerdana ku bê pêşniyarkirin an serweriya li ser rêbazeke klînîk an endezyariyê diyar nake.",
+          "source_block_index": 84
+        }
+      }
+    },
+    {
+      "id": "b086",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Çerçevenin metafizik öncülleri de felsefi eleştiriye açıktır. Ehad’ı veya zamansız Öz’ü kabul etmeyen kişi işlem karşılaştırmalarını tartışabilir. Bu yüzden karşılaştırmaların geçerliliği bu öncülleri kanıtlamaz. Geniş sentez aynı varlığı gelişim, bilme ve sorumlu eylem boyunca açıklamayı amaçlar; özgül açıklama katkısı bu geniş argümanda savunulmalıdır.",
+          "source_block_index": 85
+        },
+        "en": {
+          "text": "The framework’s metaphysical premises also remain open to philosophical challenge. The operational comparisons can be discussed by someone who does not accept Ehad or timeless essence. Their validity does not therefore prove those premises. The wider synthesis contributes an account of the same being across development, knowledge and responsible action; its distinctive explanatory value must be defended in that wider argument.",
+          "source_block_index": 85
+        },
+        "kmr": {
+          "text": "Pêşmercên metafizîk ên çarçoveyê jî ji rexneya felsefî re vekirî ne. Kesê ku Ehad an Öz ya bêdem napejirîne dikare berawirdên kiryaran nîqaş bike. Ji ber vê derbasdariya berawirdan van pêşmercan îspat nake. Senteza fireh armanc dike heman heyînê di pêşketin, zanîn û kiryara berpirs de rave bike; beşdariya wê ya taybet a ravekirinê divê di vê argûmana fireh de bê parastin.",
+          "source_block_index": 85
+        }
+      }
+    },
+    {
+      "id": "b087",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Gerçek sistemlerde birden fazla etkileşen bozulma, değişen çevre, geri döndürülemez evre geçişi ve belirsiz geçmiş bulunabilir. Desteklenmeyen bir karşılığı olmasa da destekli yeti gerçektir. Özerklik veya kişisel değer, bütün desteklerden bağımsız olmaktan çıkarılmaz. Bu koşullar modeli sınırlar; aynı zamanda ileri sürülen ilişkinin gerekçelendirilmesi ihtiyacını güçlendirir.",
+          "source_block_index": 86
+        },
+        "en": {
+          "text": "Finally, actual systems can have multiple interacting impairments, changing environments, irreversible phase transitions and uncertain histories. A supported capacity can be real even when no unsupported analogue exists. Neither autonomy nor personal worth should be inferred from independence from all assistance. These considerations restrict the model while strengthening the need to justify the relation being claimed.",
+          "source_block_index": 86
+        },
+        "kmr": {
+          "text": "Di pergalên rastîn de dikarin gelek têkçûnên ku bandorê li hev dikin, derdoreke guherbar, derbasbûnên qonaxê yên nayên vegerandin û dîrokên nezelal hebin. Herçiqas hevtayeke bêpiştgirî tune be jî şiyana piştgirîkirî rast e. Xweserî an nirxê kesane ji serbixwebûna ji hemû piştgiriyan nayê derxistin. Ev merc modelê sînordar dikin; di heman demê de pêwîstiya piştgirîkirina têkiliya îdiakirî bi sedem bihêztir dikin.",
+          "source_block_index": 86
+        }
+      }
+    },
+    {
+      "id": "b088",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "8. Sonuç",
+          "source_block_index": 87
+        },
+        "en": {
+          "text": "8. Conclusion",
+          "source_block_index": 87
+        },
+        "kmr": {
+          "text": "8. Encam",
+          "source_block_index": 87
+        }
+      }
+    },
+    {
+      "id": "b089",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Gelişim başarısızlığı hangi ilişkinin aksadığını açık bırakır. İyileşme de desteğin bir yetiyi kullanılabilir kıldığını mı, bozulmayı telafi ettiğini mi, işlevsel ilişkiyi onardığını mı, yeni imkân kurduğunu mu açık bırakır. Aynı taşıyıcı, işlev ve geçmiş izlenirken müdahalenin neyi değiştirdiğinin araştırılması bu savları ayırır.",
+          "source_block_index": 88
+        },
+        "en": {
+          "text": "A developmental failure leaves open which relation has failed. An improvement leaves open whether assistance enabled a capacity, compensated for impairment, restored a functional relation or established a new possibility. Following the same bearer, function and history while investigating what an intervention changes distinguishes these claims.",
+          "source_block_index": 88
+        },
+        "kmr": {
+          "text": "Neserkeftina pêşketinê vekirî dihêle ka kîjan têkilî li ber astengê maye. Başbûn jî vekirî dihêle ka piştgirî şiyanek amade kiriye ji bo bikaranînê, têkçûn telafî kiriye, têkiliya fonksiyonî sererast kiriye an îmkâneke nû ava kiriye. Dema heman hilgir, fonksiyon û dîrok tê şopandin, lêkolîna tiştê ku destwerdan diguherîne van îdiayan ji hev cuda dike.",
+          "source_block_index": 88
+        }
+      }
+    },
+    {
+      "id": "b090",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Hebûn–Zanabûn temelinde Zelal ve Delal, yaratılmış varlıkların katman ve ilişkilerle gerçekleşmesini ve olgunlaşmasını konu eder. Önerilen yöntem bu yönelimi belirli kanıt sorularına ve Rasterast düzeltmesine bağlar. Koşullu karşılaştırmalar, müdahale başarısının önceki durum hakkındaki belirsizlikle bağdaşabildiğini ve ara değişimlerin koşulu sağlama ile onarımı sıraya duyarlı kılabildiğini gösterir. Gerekçeli olgunlaşma açıklaması, öznesine uygun ek gelişim ve değer dayanaklarını ister.",
+          "source_block_index": 89
+        },
+        "en": {
+          "text": "Within the Hebûn–Zanabûn foundation, Zelal and Delal concern the manifestation and maturation of created beings through their layers and relations. The proposed method connects this orientation to specific evidential questions and to Rasterast correction. Its conditional comparisons show why intervention success can coexist with uncertainty about a prior state and why intermediate changes can make enabling and repair sensitive to order. A warranted account of maturation needs the further developmental and normative grounds appropriate to its subject.",
+          "source_block_index": 89
+        },
+        "kmr": {
+          "text": "Li ser bingehê Hebûn–Zanabûnê, Zelal û Delal pêkhatin û gihîştina heyînên afirandî bi tebeqe û têkiliyan mijar dikin. Rêbaza pêşniyarkirî vê arasteyê bi pirsên diyarkirî yên delîlan û sererastkirina Rasterastê ve girê dide. Berawirdên bi merc nîşan didin ku serkeftina destwerdanê dikare bi nezelaliya derbarê rewşa berê de li hev bê û guherînên navîn dikarin encama peydakirina mercê û sererastkirinê bi rêza wan ve girê bidin. Ravekirina gihîştinê ya bi sedem bingehên zêde yên pêşketin û nirxê yên li gorî mijara xwe dixwaze.",
+          "source_block_index": 89
+        }
+      }
+    },
+    {
+      "id": "b091",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "Yöntemde yapay zekâ desteği",
+          "source_block_index": 90
+        },
+        "en": {
+          "text": "Methods statement on AI assistance",
+          "source_block_index": 90
+        },
+        "kmr": {
+          "text": "Piştgiriya hişmendiya çêkirî di rêbazê de",
+          "source_block_index": 90
+        }
+      }
+    },
+    {
+      "id": "b092",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "ChatGPT/Codex (OpenAI), kaynak bulma ve inceleme, kavramsal yeniden kurma, argüman geliştirme, taslak yazımı, çeviri, revizyon ve sınırlı mantıksal denetimlerin kurulması ve yürütülmesinde esaslı biçimde kullanıldı. Bu katkı dil düzeltmesini aşar. Kurucu çerçeve ve araştırma yönü tek insan yazara aittir. Yeni argümanlar, yorumlar ve üretilmiş metin gönderimden önce yazarın esaslı incelemesini ve sorumluluğunu gerektirir. Yapay zekâ yazar, bağımsız hakem veya bilimsel sorumluluğun taşıyıcısı değildir.",
+          "source_block_index": 91
+        },
+        "en": {
+          "text": "ChatGPT/Codex (OpenAI) was used substantially for source discovery and inspection, conceptual reconstruction, argument development, drafting, translation, revision, and construction and execution of the restricted logical checks. This work extends beyond language editing. The founder’s framework and research direction originate with the sole human author. New arguments, interpretations and generated text require that author’s substantive review and accountability before submission. AI is not an author, an independent reviewer or the bearer of scholarly responsibility.",
+          "source_block_index": 91
+        },
+        "kmr": {
+          "text": "ChatGPT/Codex (OpenAI) di dîtin û lêkolîna çavkaniyan, ji nû ve avakirina têgehan, pêşxistina argûmanan, nivîsandina reşnivîsê, werger, revîzyon û avakirin û xebitandina kontrolên mantiqî yên sînordar de bi awayekî esasî hatiye bikaranîn. Ev beşdarî ji sererastkirina zimanî zêdetir e. Çarçoveya damezrîner û arasteya lêkolînê aîdî yekane nivîskarê mirovî ne. Argûman, şîrove û metna hilberandî yên nû berî şandinê lêkolîna esasî û berpirsiyariya nivîskar dixwazin. Hişmendiya çêkirî ne nivîskar, ne nirxînerê serbixwe û ne jî hilgirê berpirsiyariya zanistî ye.",
+          "source_block_index": 91
+        }
+      }
+    },
+    {
+      "id": "b093",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "Beyanlar",
+          "source_block_index": 92
+        },
+        "en": {
+          "text": "Statements and declarations",
+          "source_block_index": 92
+        },
+        "kmr": {
+          "text": "Daxuyanî",
+          "source_block_index": 92
+        }
+      }
+    },
+    {
+      "id": "b094",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bu kavramsal çalışma yeni katılımcı, hayvan, klinik veya saha verisi toplamadı. Örnekler ve model girdileri kurulmuştur. Önerilen yöntemin bağımsız hakemlikten geçtiği veya deneysel olarak doğrulandığı ileri sürülmez. Geçerli yazar beyanlarına göre dış finansman veya dış destek yoktur; çıkar çatışması bulunmamaktadır. Model tanımları ve hesapları inceleme dosyalarına eklenmiştir.",
+          "source_block_index": 93
+        },
+        "en": {
+          "text": "This conceptual study collected no new participant, animal, clinical or field data. Examples and model inputs are stipulated. The text does not claim independent peer review or empirical validation of the proposed method. The author declares no external funding or external support and no competing interests, consistent with the standing author declarations. The model definitions and calculations are supplied with the review materials.",
+          "source_block_index": 93
+        },
+        "kmr": {
+          "text": "Ev xebata têgehî daneyên nû yên beşdar, heywan, klînîk an qadê berhev nekir. Mînak û têketinên modelê hatine avakirin. Nayê îdiakirin ku rêbaza pêşniyarkirî ji nirxandina serbixwe derbas bûye an bi awayekî ceribandinî hatiye piştrastkirin. Li gorî daxuyaniyên derbasdar ên nivîskar fînansmana derve an piştgiriya derve tune ye; nakokiya berjewendiyan tune ye. Diyarkirin û hesabên modelê bi dosyeyên lêkolînê re hatine dayîn.",
+          "source_block_index": 93
+        }
+      }
+    },
+    {
+      "id": "b095",
+      "type": "Header",
+      "languages": {
+        "tr": {
+          "text": "Kaynakça",
+          "source_block_index": 94
+        },
+        "en": {
+          "text": "References",
+          "source_block_index": 94
+        },
+        "kmr": {
+          "text": "Çavkanî",
+          "source_block_index": 94
+        }
+      }
+    },
+    {
+      "id": "b096",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bich, L., Mossio, M., Ruiz-Mirazo, K., & Moreno, A. (2016). Biological regulation: Controlling the system from within. Biology & Philosophy, 31, 237–265. https://doi.org/10.1007/s10539-015-9497-8",
+          "source_block_index": 95
+        },
+        "en": {
+          "text": "Bich, L., Mossio, M., Ruiz-Mirazo, K., & Moreno, A. (2016). Biological regulation: Controlling the system from within. Biology & Philosophy, 31, 237–265. https://doi.org/10.1007/s10539-015-9497-8",
+          "source_block_index": 95
+        },
+        "kmr": {
+          "text": "Bich, L., Mossio, M., Ruiz-Mirazo, K., & Moreno, A. (2016). Biological regulation: Controlling the system from within. Biology & Philosophy, 31, 237–265. https://doi.org/10.1007/s10539-015-9497-8",
+          "source_block_index": 95
+        }
+      }
+    },
+    {
+      "id": "b097",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Bird, A. (1998). Dispositions and antidotes. The Philosophical Quarterly, 48, 227–234. https://kclpure.kcl.ac.uk/portal/en/publications/dispositions-and-antidotes/",
+          "source_block_index": 96
+        },
+        "en": {
+          "text": "Bird, A. (1998). Dispositions and antidotes. The Philosophical Quarterly, 48, 227–234. https://kclpure.kcl.ac.uk/portal/en/publications/dispositions-and-antidotes/",
+          "source_block_index": 96
+        },
+        "kmr": {
+          "text": "Bird, A. (1998). Dispositions and antidotes. The Philosophical Quarterly, 48, 227–234. https://kclpure.kcl.ac.uk/portal/en/publications/dispositions-and-antidotes/",
+          "source_block_index": 96
+        }
+      }
+    },
+    {
+      "id": "b098",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Conradie, N., & Ohlhorst, J. (2026). A model for AI-relevant vulnerability. Asian Journal of Philosophy, 5, Article 92. https://doi.org/10.1007/s44204-026-00456-2",
+          "source_block_index": 97
+        },
+        "en": {
+          "text": "Conradie, N., & Ohlhorst, J. (2026). A model for AI-relevant vulnerability. Asian Journal of Philosophy, 5, Article 92. https://doi.org/10.1007/s44204-026-00456-2",
+          "source_block_index": 97
+        },
+        "kmr": {
+          "text": "Conradie, N., & Ohlhorst, J. (2026). A model for AI-relevant vulnerability. Asian Journal of Philosophy, 5, Article 92. https://doi.org/10.1007/s44204-026-00456-2",
+          "source_block_index": 97
+        }
+      }
+    },
+    {
+      "id": "b099",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Ishida, S., Kataoka, M., & Sawai, T. (2026). The moral relevance of the well-being of non-human entities. Asian Journal of Philosophy, 5, Article 108. https://doi.org/10.1007/s44204-026-00471-3",
+          "source_block_index": 98
+        },
+        "en": {
+          "text": "Ishida, S., Kataoka, M., & Sawai, T. (2026). The moral relevance of the well-being of non-human entities. Asian Journal of Philosophy, 5, Article 108. https://doi.org/10.1007/s44204-026-00471-3",
+          "source_block_index": 98
+        },
+        "kmr": {
+          "text": "Ishida, S., Kataoka, M., & Sawai, T. (2026). The moral relevance of the well-being of non-human entities. Asian Journal of Philosophy, 5, Article 108. https://doi.org/10.1007/s44204-026-00471-3",
+          "source_block_index": 98
+        }
+      }
+    },
+    {
+      "id": "b100",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Lewis, D. (1997). Finkish dispositions. The Philosophical Quarterly, 47(187), 143–158. https://doi.org/10.1111/1467-9213.00052",
+          "source_block_index": 99
+        },
+        "en": {
+          "text": "Lewis, D. (1997). Finkish dispositions. The Philosophical Quarterly, 47(187), 143–158. https://doi.org/10.1111/1467-9213.00052",
+          "source_block_index": 99
+        },
+        "kmr": {
+          "text": "Lewis, D. (1997). Finkish dispositions. The Philosophical Quarterly, 47(187), 143–158. https://doi.org/10.1111/1467-9213.00052",
+          "source_block_index": 99
+        }
+      }
+    },
+    {
+      "id": "b101",
+      "type": "Para",
+      "languages": {
+        "tr": {
+          "text": "Mossio, M., Saborido, C., & Moreno, A. (2009). An organizational account of biological functions. The British Journal for the Philosophy of Science, 60(4), 813–841. https://doi.org/10.1093/bjps/axp036",
+          "source_block_index": 100
+        },
+        "en": {
+          "text": "Mossio, M., Saborido, C., & Moreno, A. (2009). An organizational account of biological functions. The British Journal for the Philosophy of Science, 60(4), 813–841. https://doi.org/10.1093/bjps/axp036",
+          "source_block_index": 100
+        },
+        "kmr": {
+          "text": "Mossio, M., Saborido, C., & Moreno, A. (2009). An organizational account of biological functions. The British Journal for the Philosophy of Science, 60(4), 813–841. https://doi.org/10.1093/bjps/axp036",
+          "source_block_index": 100
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "initial": [
+    0,
+    0,
+    1
+  ],
+  "repairThenEnable": [
+    1,
+    1,
+    1
+  ],
+  "enableThenRepair": [
+    0,
+    1,
+    0
+  ],
+  "checks": {
+    "counterexampleRepairFirst": true,
+    "counterexampleEnableFirst": true,
+    "neutralEnableCommutesOnAllBinaryStates": true,
+    "fourComparisonsMatchDeclaredEquation": true,
+    "identicalRecoveryDoesNotIdentifyInitialCapacity": true,
+    "compensationLeavesLocalCapacityAbsent": true
+  },
+  "all_passed": true,
+  "article_id": "L2-VARLIK",
+  "version": "v08-r02",
+  "execution": "Node.js; deterministic finite calculation",
+  "interpretation": "Conditional logical checks only. No empirical validation, clinical recommendation, universal treatment order or independent peer review."
+}

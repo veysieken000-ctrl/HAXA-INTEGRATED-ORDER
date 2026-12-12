@@ -606,28 +606,39 @@
       ],
       "science_order": 10,
       "science_section": 2,
-      "title": "Kapsanmadan başlangıca: zamansal destek ve en erken kayıtlı iz",
-      "title_en": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
-      "question": "En eski iz başlangıca ne ölçüde sınır koyar?",
+      "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+      "title_en": "Development and Maturation in Being: Zelal–Delal, Obstruction and Repair",
+      "question": "Bir varlığın gelişme imkânı, bu imkânın gerçekleşmesi ve gelişimin bozulması nasıl ayırt edilir?",
       "route": "makaleler/L2-VARLIK.html",
       "reading_status": "public_full_text",
-      "public_version": "v07",
+      "public_version": "v08-r02",
       "full_text": [
         {
+          "language": "tr",
+          "path": "publications/L2-VARLIK/v08-r02/tr.html"
+        },
+        {
           "language": "en",
-          "path": "publications/L2-VARLIK/v07/en.html"
+          "path": "publications/L2-VARLIK/v08-r02/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-VARLIK/v07/ku.html"
+          "path": "publications/L2-VARLIK/v08-r02/ku.html"
         }
       ],
-      "files_path": "publications/L2-VARLIK/v07/index.html",
-      "machine_path": "publications/L2-VARLIK/v07/MACHINE-READABLE.json",
+      "files_path": "publications/L2-VARLIK/v08-r02/index.html",
+      "machine_path": "publications/L2-VARLIK/v08-r02/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H01"
-      ]
+      ],
+      "historical_work": {
+        "version": "v07",
+        "doi": "10.5281/zenodo.24814351",
+        "title": "From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace",
+        "same_doi_family_assumed": false,
+        "old_files_preserved": true
+      }
     },
     {
       "key": "ZS-HEB-C06",

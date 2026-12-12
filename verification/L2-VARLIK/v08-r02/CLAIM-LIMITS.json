@@ -1,0 +1,13 @@
+{
+  "article_id": "L2-VARLIK",
+  "version": "v08-r02",
+  "scope": "Six restricted logical checks for four constructed histories and a binary order-effect counterexample.",
+  "checks_passed": 6,
+  "binary_initial_states": 8,
+  "empirical_validation": false,
+  "independent_peer_review": false,
+  "universal_treatment_order": false,
+  "essence_measured": false,
+  "personal_value_measured": false,
+  "translation_review": "Assistant structural and meaning comparison only; no independent language review."
+}
