@@ -1,0 +1,136 @@
+{
+  "article": "ZS-COS-C02",
+  "version": "v01-r01",
+  "questions": [
+    {
+      "id": "Q01",
+      "topic_tr": "Geometrinin kuruluşu",
+      "question_tr": "Karanlık zemin önerisinden ölçülebilir uzaklık ve nedensel yapı nasıl elde edilir?",
+      "current_state_tr": "Güçlü kurucu sav korunur; FLRW bunu baştan varsayar.",
+      "source_section": "§§6,11,15",
+      "resolved": false
+    },
+    {
+      "id": "Q02",
+      "topic_tr": "Karanlık madde ve mekân",
+      "question_tr": "Mekânın kurucu zemini olmak ile var olan geometride kümelenmek arasındaki tam bağ nedir?",
+      "current_state_tr": "Dinamik kol geliştirildi; özdeşlik veya oluş mekanizması kurulmadı.",
+      "source_section": "§6",
+      "resolved": false
+    },
+    {
+      "id": "Q03",
+      "topic_tr": "Karanlık enerji ve zaman",
+      "question_tr": "Zamanın kuruluşu ile kozmik genişleme tarihine etki hangi ilişkiyle bağlanır?",
+      "current_state_tr": "Sıra/süre ayrımı ve dinamik kol açıklandı.",
+      "source_section": "§7",
+      "resolved": false
+    },
+    {
+      "id": "Q04",
+      "topic_tr": "Ortak zeminin taşıyıcısı",
+      "question_tr": "Ruh, esir, Kalem ve fiziksel alan rollerinin aralarındaki bağ nasıl gerekçelendirilecek?",
+      "current_state_tr": "Fiziksel alan doğrudan bu adlarla özdeşlenmedi.",
+      "source_section": "§§3,8",
+      "resolved": false
+    },
+    {
+      "id": "Q05",
+      "topic_tr": "Kümelenme kapanışı",
+      "question_tr": "Önerilen karanlık durumların ses hızı, basınç pertürbasyonu ve erken dönem davranışı nedir?",
+      "current_state_tr": "Düzgün-X yalnız belirli karşılaştırma varsayımı.",
+      "source_section": "§§8,13",
+      "resolved": false
+    },
+    {
+      "id": "Q06",
+      "topic_tr": "Gözlemsel karşılaştırma",
+      "question_tr": "Tam model hangi ortak uzaklık, büyüme, mercekleme ve erken dönem verisiyle sınanacak?",
+      "current_state_tr": "Yeni veri uyumu yapılmadı.",
+      "source_section": "§14",
+      "resolved": false
+    },
+    {
+      "id": "Q07",
+      "topic_tr": "Ufuk içi dönüşüm",
+      "question_tr": "Ufku geçen kuruluşun son kuantum hâli için hangi model ve erişim bağı var?",
+      "current_state_tr": "Yığılma çevresi bunu tek başına belirlemez.",
+      "source_section": "§9.3",
+      "resolved": false
+    },
+    {
+      "id": "Q08",
+      "topic_tr": "Kaynak tarihi",
+      "question_tr": "Kara delik üretim savı kozmik başlangıç, bolluk, dağılım ve yayılımı nasıl karşılar?",
+      "current_state_tr": "Yalnız geç astrofiziksel kaynak ile ilksel kaynak farklı hipotezler.",
+      "source_section": "§14",
+      "resolved": false
+    },
+    {
+      "id": "Q09",
+      "topic_tr": "Çevresel yeniden kuruluş",
+      "question_tr": "Hangi dış akış hangi koşulda yıldız oluşumunu destekler veya bastırır?",
+      "current_state_tr": "Bir çevresel gözlem bütün kara deliklere genellenmedi.",
+      "source_section": "§9.3",
+      "resolved": false
+    },
+    {
+      "id": "Q10",
+      "topic_tr": "Evre ve saat",
+      "question_tr": "Kurucu evre sınıflamasının belirli süreç zamanlarıyla bağı nasıl kurulabilir?",
+      "current_state_tr": "Evreye evrensel hızlı/yavaş saat oranı atanmadı.",
+      "source_section": "§9.4",
+      "resolved": false
+    },
+    {
+      "id": "Q11",
+      "topic_tr": "Kozmik Yek ölçütü",
+      "question_tr": "Fiziksel kozmosun bütünü için sınır, bütünleşme ve devamlılık hangi kapsamda yeterli?",
+      "current_state_tr": "Kavramsal bütünlük önerisi var; tek biyolojik organizma sonucu yok.",
+      "source_section": "§4",
+      "resolved": false
+    },
+    {
+      "id": "Q12",
+      "topic_tr": "Saat karşılaştırmaları",
+      "question_tr": "Yerel öz-zamanlar hangi gözlemci ve dünya çizgileri arasında karşılaştırılacak?",
+      "current_state_tr": "Schwarzschild dış bölge örneği sınırlı olarak hesaplandı.",
+      "source_section": "§§7,9.4",
+      "resolved": false
+    },
+    {
+      "id": "Q13",
+      "topic_tr": "Kozmik çevrim",
+      "question_tr": "Yerel dönüşümlerin ötesinde global döngü önerilecekse hangi dinamik ve entropi hesabı gerekir?",
+      "current_state_tr": "Şu an periyodik evren modeli kurulmadı.",
+      "source_section": "§10",
+      "resolved": false
+    },
+    {
+      "id": "Q14",
+      "topic_tr": "Bağımsız katkı",
+      "question_tr": "Geliştirilen kavramsal düzen mevcut kozmoloji felsefesi ve yöntemleriyle aynı görevde neyi farklı yapar?",
+      "current_state_tr": "Kunz/Scherrer/standart pertürbasyon sonuçları yeni keşif sayılmadı.",
+      "source_section": "§16",
+      "resolved": false
+    },
+    {
+      "id": "Q15",
+      "topic_tr": "Yeni tanımların yazar incelemesi",
+      "question_tr": "Sekiz editoryal tanım kurucunun anlatmak istediği ilişkileri yeterince taşıyor mu?",
+      "current_state_tr": "Bu revizyona özgü son bilimsel kabul henüz alınmadı.",
+      "source_section": "CONCEPTS.json",
+      "resolved": false
+    },
+    {
+      "id": "Q16",
+      "topic_tr": "Tam İngilizce metin",
+      "question_tr": "Türkçe bilimsel yapı son incelemeyle ilerledikten sonra tam İngilizce karşılık nasıl kurulacak?",
+      "current_state_tr": "Şu an yalnız açıkça etiketli İngilizce çalışma özeti var.",
+      "source_section": "English synopsis",
+      "resolved": false
+    }
+  ],
+  "inherited_physics_question_register": "06-disiplinlerarasi/ZS-PHY-C01-v01/r03/OPEN-QUESTIONS.json",
+  "inherited_22_questions_modified": false
+}

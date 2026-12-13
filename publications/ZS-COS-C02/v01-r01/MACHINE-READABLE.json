@@ -1,0 +1,42 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v4",
+  "article_id": "ZS-COS-C02",
+  "version": "v01-r01",
+  "title": "Cosmology: The Origin and Physical Evolution of the Universe",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "publication_language": "en",
+  "original_publication_language": "en",
+  "working_draft_language": "tr",
+  "license": "CC-BY-4.0",
+  "status": "RESEARCH_DRAFT_PREPRINT",
+  "scientific_final_author_review_complete": false,
+  "independent_peer_review_complete": false,
+  "independent_language_review_complete": false,
+  "empirical_validation_claimed": false,
+  "source_version_doi": "10.5281/zenodo.25150446",
+  "zenodo_status": "PUBLISHED",
+  "zenodo_record_url": "https://zenodo.org/records/25150446",
+  "zenodo_language": "en",
+  "zenodo_files": 5,
+  "non_english_files_in_zenodo": false,
+  "translations_separate_doi": null,
+  "complete_full_text": {
+    "en": "original/fulltext-en.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "en": "original/ZS-COS-C02-EN-v01-r01.md",
+    "kmr": "translation/ZS-COS-C02-KU-v01-r01-t01.md"
+  },
+  "html": {
+    "en": "en.html",
+    "kmr": "ku.html"
+  },
+  "earlier_english_synopsis_is_current_manuscript": false,
+  "kurmanji_translation_version": "t01",
+  "open_questions": 16,
+  "conditional_calculation_checks": 11,
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v01-r01/index.html",
+  "ai_assistance": "Substantial source/corpus comparison, calculations, conceptual development, drafting and language preparation; not merely language correction."
+}

@@ -1,0 +1,633 @@
+{
+  "source": {
+    "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+    "commit": "b51ea30b52366130b6ba6a07ac89a55b83b060a6",
+    "path": "graph/evrenin-sistemi.json",
+    "blob": "345aceff9aa036e2ea43792f60ae86fd536f1b7c"
+  },
+  "counts": {
+    "nodes": 143,
+    "edges": 245,
+    "binary_pairs": 33,
+    "formulas": 31,
+    "upper_applications": 33,
+    "cosmic_dimensions": 6,
+    "cosmic_stages": 12
+  },
+  "nodes": [
+    {
+      "id": "E",
+      "label": "Ehad - Tek ve Yek; her şeyin yaratıcısı",
+      "description": "Ehad yaratılmamıştır; Tek ve Yek, ilk bilen ve nihai hüküm merciidir. Bütün yaratılmış atomların, insanların, boyutların ve birleşik evrenlerin yaratıcısı olarak hepsinin üstünde tutulur. Yaratılmış parçaların toplamından oluşmaz.",
+      "symbol": "E",
+      "group": "ana",
+      "type": "UncreatedSource",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "H0",
+      "label": "Kurucu ilahî hüküm",
+      "description": "Varlığın kuruluşunu ve imkânlarını belirleyen hüküm. Doğa işleyişi, insan kararı, bilgi onayı ve nihai değerlendirmeyle ilişkili; her bağlam ayrı tanımlanır.",
+      "symbol": "H₀",
+      "group": "ana",
+      "type": "Judgment",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "O",
+      "label": "Tek / öz",
+      "description": "Tek, varlığın katmanlarındaki öz/kimlik odağıdır; Ehadın tecelli bağıyla açıklanır. Aynı varlık daha geniş ilişkide tekil görev, kendi bütünlüğünde Yek olarak izlenir. İnsan, atom ve boyut kapsamları ayrı kimliklerle korunur. Ehadın Tek ve Yek oluşu yaratılmamış kaynak bağlamındadır.",
+      "symbol": "oᵢ = Tekᵢ",
+      "group": "oz",
+      "type": "Essence",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "At",
+      "label": "Özün zamansızlığı",
+      "description": "Özün zamansızlığı kurucu ontolojik kabuldür. Çocukluk ve yaşlılıkta aynı ben olma bu kabulün açıklayıcı örneğidir. Kimlik sürekliliği tek başına zamansızlığın bağımsız ispatı sayılmaz.",
+      "symbol": "At(oᵢ)",
+      "group": "oz",
+      "type": "Predicate",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "K",
+      "label": "Katmanlar",
+      "description": "İlgili Yek’in yapıları, yetileri ve taşıyıcı koşulları. İnsan katmanları H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak, H6 iradî ahlaktır. D1–D6 boyut ve L1–L6 üretim sayımları ayrı birimlerdir.",
+      "symbol": "Kᵢ(eₖ)",
+      "group": "oz",
+      "type": "LayerConfig",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Tec",
+      "label": "Katmanlarda tecelli",
+      "description": "Özün katmanlara yansıması. Parmak izi gibi ifadesi ayırt edici görünüm analojisidir; bütün katmanlar için ölçülmüş aynı fiziksel mekanizma öne sürülmez.",
+      "symbol": "Πd(oᵢ,Kᵢ(t))",
+      "group": "oz",
+      "type": "ManifestationRole",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Y",
+      "label": "Yek - kapsamlı evren",
+      "description": "Sistemde evrenin en küçük kapsam tanımı Yek: insan, her bir atom, her boyutun alan bütünlüğü ve birleşik bütünler kendi kapsamlarında evrendir. Ehadın Yek oluşu yaratılmamış kaynak bağlamıyla ayrı korunur; bütün evrenler onun yaratıcılığına bağlıdır.",
+      "symbol": "Yᵢ(eₖ)",
+      "group": "ana",
+      "type": "Whole",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "D1",
+      "label": "D1 · Fizik",
+      "description": "Fiziksel âlem. Güncel kurucu adlandırması: birinci evre atom evresi; kara delikler bu evrede kurucu iddia olarak yer alır. İkinci evre yıldız ve gezegen evresidir. Evreler bu modelde kuruluş/görev kapsamıdır; zorunlu boyut büyüklüğü veya bütün nesneler için zaman sırası değildir. Merkez ve örgütlü katman bütünlüğü seçilen nesne ölçeğinde ayrıca değerlendirilir.",
+      "symbol": "D₁",
+      "group": "boyut",
+      "type": "CosmicDomain",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "D2",
+      "label": "D2 · Biyoloji",
+      "description": "Tek hücreli ve çok hücreli evreler; ilgili canlı bütünlüğün kuruluş ve sürekliliği.",
+      "symbol": "D₂",
+      "group": "boyut",
+      "type": "CosmicDomain",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "D3",
+      "label": "D3 · Zihin",
+      "description": "Zihin, insan ve hayvanın sinir sistemi–duyu–hafıza/bellek ve zekâ bağlarını kapsayan genel D3 adıdır. Önceki zekâ/akıl evreleri korunur; D3 üyeliği tek başına insanın D5 iradî sorumluluğu değildir.",
+      "symbol": "D₃",
+      "group": "boyut",
+      "type": "CosmicDomain",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "D4",
+      "label": "D4 · Tümevarım hükmü / ruh",
+      "description": "Bütün zihinlilerin ortak alanı. Birinci evre ruh tekil katmanlı Yek’in zihin/beden işleyişine; ikinci evre ruh sahibi melekler zihin boyutunun bütünü/doğal sistemlerine yönelir. İki evrenin hedef kapsamı ayrıdır; fıtrî işleyiş yönü tümevarım hükmüdür. D4 bir boyut kaydı; H4 ilgili insanın ruh katmanıdır.",
+      "symbol": "D₄",
+      "group": "boyut",
+      "type": "CosmicDomain",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "D5",
+      "label": "D5 · Ahlak",
+      "description": "Ahlakın boyut bağlamı: ilk evre fıtrî, ikinci evre iradî ahlak. İnsan katmanında H5 fıtrî ahlak, H6 iradî ahlak/kendi hükmüdür. Fıtrî düzen tüm varlıklarda; insan tipi bilgi, niyet, tercih ve sorumluluk ayrı kapsamdır.",
+      "symbol": "D₅",
+      "group": "boyut",
+      "type": "CosmicDomain",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "D6",
+      "label": "D6 - İlahî hüküm",
+      "description": "İlahî tümdengelim hükmü, kurucu belirleme ve nihai hesap kapsamıdır. Birinci evre yargılama/Haşir meydanı; ikinci evre hükme bağlama/Cennet veya Cehennem ve ebedî hayattır. H6 insan hükmü ayrı özne ve kapsam taşır.",
+      "symbol": "D₆",
+      "group": "boyut",
+      "type": "CosmicDomain",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Atom",
+      "label": "Atom",
+      "description": "D1 fizik boyutunun birinci evresindeki atomik Yek örneği. Proton-nötron-elektron üçlüsü kurucu ilişki analojisidir; tek tek atomların fiziksel kuruluş koşulları kendi alanında incelenir. Atom evresi ile kara delik aynı kuruluş evresinde sınıflanır; nesnelerin fiziksel özdeşliği çıkarılmaz.",
+      "symbol": "Yₐ",
+      "group": "uc",
+      "type": "EntityExample",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Yildiz",
+      "label": "Yıldız · gezegen",
+      "description": "D1 ikinci evre: yıldız ve gezegen evresi. Merkez/çekirdek ve çevre/katman örgütlenmesi alanına özgü fiziksel yapısıyla değerlendirilir. Kuantum işleyişine hareket verme eşlemesi önceki araştırma savıdır; bütün kuantum süreçlerinin tek kaynağı kanıtlanmış sayılmaz.",
+      "symbol": "S₂,₁",
+      "group": "boyut",
+      "type": "EntityExample",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Af",
+      "label": "Fıtrî ahlak - varlığın hükmü",
+      "description": "Ortak ahlakın fıtrî türü: ilgili varlığın verilmiş kuruluşu, imkânı, sınırı, işleyişi ve bütünlüğü; o varlığın hükmü. D4 tümevarım yönü ve D5 birinci evreyle; insanda H5 ile ilişkilidir.",
+      "symbol": "A_f",
+      "group": "ahlak",
+      "type": "NaturalOrder",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Ai",
+      "label": "İradî ahlak - insanın hükmü",
+      "description": "Ortak ahlakın iradî türü; insan bağlamında kendi hükmü. Öz, duygu ve akıl; bilgi, niyet, tercih ve fiil birlikte ele alınır. D5 ikinci evre ve H6 insan katmanıyla ilişkilidir.",
+      "symbol": "Aᵢ",
+      "group": "ahlak",
+      "type": "VoluntaryEthics",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "Time",
+      "label": "Zaman · Yek’in hayatı",
+      "description": "Zamanın Yek, varlık ve geniş ahlakla kurucu bağı; Yek’in gerçekleşmeleri, sürekliliği ve izleriyle temsil edilir. Zamansız özün değişen katman görünümü olay kimlikleriyle izlenir; Yek zamanı ve boyut zamanı ayrı kapsamlardır.",
+      "symbol": "τY",
+      "group": "zaman",
+      "type": "TemporalRole",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "DomainTime",
+      "label": "Boyutun zamanı",
+      "description": "Bir Yek’in kuruluş/çözülme süresi ile bütün boyutun sürmesi/kapanması farklı kapsamlardır.",
+      "symbol": "τD",
+      "group": "zaman",
+      "type": "TemporalRole",
+      "status": "Kurucu tanım",
+      "claim_label": "Kurucu tanım"
+    },
+    {
+      "id": "BH",
+      "label": "Kara delik - birinci evre kurucu iddiası",
+      "description": "Kurucunun son açık yerleştirmesine göre D1 atom evresinde yer alır. Alt kuruluşun fizikteki görünümü olma yorumu, insanın fiziksel bedenle görünür olup kurucu çerçevede bedenden ibaret olmaması benzetmesiyle gerekçelendirilir. Bu ontolojik iddiadır; kara deliğin atom veya atomaltı parçacıkla fiziksel özdeşliği ya da iç maddi katmanlarının gözlendiği sonucu değildir.",
+      "symbol": "BH?",
+      "group": "arastirma",
+      "type": "ResearchTarget",
+      "status": "Kurucu yerleştirmesi; açıklama mekanizması araştırma savı",
+      "claim_label": "Kurucu araştırma iddiası"
+    },
+    {
+      "id": "DM",
+      "label": "Karanlık madde",
+      "description": "Görünmeyen düzeni araştırma başlıklarından biri; ruh, kuantum alanı veya karanlık enerjiyle aynı varlık olduğu sonucu kurulmuş değildir.",
+      "symbol": "DM",
+      "group": "arastirma",
+      "type": "ResearchTarget",
+      "status": "Araştırma alanı",
+      "claim_label": "Araştırma alanı"
+    },
+    {
+      "id": "DE",
+      "label": "Karanlık enerji",
+      "description": "Karanlık maddeyle aynı mekanizma diye birleştirilmeden korunan fizik araştırma konusu.",
+      "symbol": "DE",
+      "group": "arastirma",
+      "type": "ResearchTarget",
+      "status": "Araştırma alanı",
+      "claim_label": "Araştırma alanı"
+    }
+  ],
+  "edges": [
+    {
+      "id": "R001",
+      "source": "E",
+      "target": "H0",
+      "label": "hükmün gerçek varlık karşılığı",
+      "kind": "ontolojik",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R004",
+      "source": "E",
+      "target": "O",
+      "label": "Tümdengelim/hüküm ile özü yaratma",
+      "kind": "ontolojik",
+      "scope": "Ehad’ın özün yaratılışındaki tümdengelim yönü",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R016",
+      "source": "O",
+      "target": "At",
+      "label": "zamansızlık kabulü",
+      "kind": "tanım",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R017",
+      "source": "O",
+      "target": "Tec",
+      "label": "katmanlara yansıma",
+      "kind": "tecelli",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R018",
+      "source": "K",
+      "target": "Tec",
+      "label": "görünüm koşulu",
+      "kind": "kosul",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R033",
+      "source": "D1",
+      "target": "Atom",
+      "label": "Birinci evre: atom - K24",
+      "kind": "evre",
+      "scope": "K24 güncel D1 evre yerleştirmesi; fiziksel doğrulama ve mekanizma yükü ayrıca tutulur.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R034",
+      "source": "D1",
+      "target": "Yildiz",
+      "label": "İkinci evre: yıldız ve gezegen - K24",
+      "kind": "temsil",
+      "scope": "K24 güncel D1 evre yerleştirmesi; fiziksel doğrulama ve mekanizma yükü ayrıca tutulur.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R041",
+      "source": "D5",
+      "target": "Af",
+      "label": "birinci evre",
+      "kind": "evre",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R042",
+      "source": "D5",
+      "target": "Ai",
+      "label": "ikinci evre",
+      "kind": "evre",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R045",
+      "source": "D4",
+      "target": "D3",
+      "label": "kapsama / düzenleme",
+      "kind": "kapsama",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R046",
+      "source": "D3",
+      "target": "D2",
+      "label": "kapsama / düzenleme",
+      "kind": "kapsama",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R047",
+      "source": "D2",
+      "target": "D1",
+      "label": "kapsama / düzenleme",
+      "kind": "kapsama",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R056",
+      "source": "O",
+      "target": "Atom",
+      "label": "özün alan tecellisi +Tek",
+      "kind": "islev_eslemesi",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Editoryal işlev/tecelli eşlemesi"
+    },
+    {
+      "id": "R070",
+      "source": "O",
+      "target": "D3",
+      "label": "özün katman tecellisi",
+      "kind": "islev_eslemesi",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Editoryal işlev/tecelli eşlemesi"
+    },
+    {
+      "id": "R108",
+      "source": "Ai",
+      "target": "D6",
+      "label": "sorumlu muhataplık",
+      "kind": "teolojik",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R133",
+      "source": "Y",
+      "target": "Time",
+      "label": "varlık / süreklilik bağı",
+      "kind": "kurucu-esleme",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Görev/kapsam karşılığı"
+    },
+    {
+      "id": "R136",
+      "source": "Time",
+      "target": "DomainTime",
+      "label": "birey / boyut kapsamı",
+      "kind": "kapsam",
+      "scope": "Kurucu işlevsel sistem; ilgili kavramın tanım ve alan kapsamı.",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R192",
+      "source": "D1",
+      "target": "BH",
+      "label": "Birinci evre: kara delik - kurucu iddia",
+      "kind": "hipotez",
+      "scope": "K24 güncel D1 evre yerleştirmesi; fiziksel doğrulama ve mekanizma yükü ayrıca tutulur.",
+      "epistemic_status": "Model içi evre yerleştirmesi açık kurucu kabulüdür; fizik açıklaması ontolojik araştırma iddiasıdır."
+    },
+    {
+      "id": "R225",
+      "source": "E",
+      "target": "K",
+      "label": "Tümevarım ile öze katmanlarını yaratma",
+      "kind": "yon",
+      "scope": "Elbise: katmanlarla gerçekleşme benzetmesi",
+      "epistemic_status": "Kurucu ilişki veya kaynaklı editoryal açıklama"
+    },
+    {
+      "id": "R234",
+      "source": "Af",
+      "target": "D1",
+      "label": "Fıtrî kol: fizik",
+      "kind": "temsil",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    },
+    {
+      "id": "R235",
+      "source": "Af",
+      "target": "D2",
+      "label": "Fıtrî kol: biyoloji",
+      "kind": "temsil",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    },
+    {
+      "id": "R236",
+      "source": "Af",
+      "target": "D3",
+      "label": "Fıtrî kol: zihin",
+      "kind": "temsil",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    },
+    {
+      "id": "R237",
+      "source": "Af",
+      "target": "D4",
+      "label": "Fıtrî kol: ruh ve bütünlük",
+      "kind": "temsil",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    },
+    {
+      "id": "R239",
+      "source": "Af",
+      "target": "Y",
+      "label": "Fıtrî kol: Yekler",
+      "kind": "temsil",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    },
+    {
+      "id": "R240",
+      "source": "Ai",
+      "target": "E",
+      "label": "İradî ahlakın aynı Ehad’ın hükmüne varışı",
+      "kind": "teolojik",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    },
+    {
+      "id": "R241",
+      "source": "Af",
+      "target": "E",
+      "label": "Fıtrî ahlakın aynı Ehad’ın hükmüne varışı",
+      "kind": "teolojik",
+      "scope": "Son kurucu üst şema; tek E ve tek ortak Ag",
+      "epistemic_status": "Son kurucu açıklamaya göre görev/yön kaydı"
+    }
+  ],
+  "axes": [
+    {
+      "id": "COSMIC_DIMENSIONS",
+      "name": "Boyutlar",
+      "count_unit": "boyut",
+      "slots": [
+        {
+          "id": "D1",
+          "name": "Fizik",
+          "role": "Fiziksel varlık ve işleyiş",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Atom evresi",
+              "record_id": "EV.COSMIC.D1.1",
+              "definition_status": "TANIMLI"
+            },
+            {
+              "stage": 2,
+              "name": "Yıldız ve gezegen evresi",
+              "record_id": "EV.COSMIC.D1.2",
+              "definition_status": "TANIMLI"
+            }
+          ],
+          "description": "Fiziksel âlem. Güncel kurucu adlandırması: birinci evre atom evresi; kara delikler bu evrede kurucu iddia olarak yer alır. İkinci evre yıldız ve gezegen evresidir. Evreler bu modelde kuruluş/görev kapsamıdır; zorunlu boyut büyüklüğü veya bütün nesneler için zaman sırası değildir. Merkez ve örgütlü katman bütünlüğü seçilen nesne ölçeğinde ayrıca değerlendirilir."
+        },
+        {
+          "id": "D2",
+          "name": "Biyoloji",
+          "role": "Canlılık; bilgi ile fiziksel işleyişi idare etme bağı",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Tek hücreli kuruluş",
+              "record_id": "EV.COSMIC.D2.1",
+              "definition_status": "TANIMLI"
+            },
+            {
+              "stage": 2,
+              "name": "Çok hücreli kuruluş",
+              "record_id": "EV.COSMIC.D2.2",
+              "definition_status": "TANIMLI"
+            }
+          ],
+          "description": "Tek hücreli ve çok hücreli evreler; ilgili canlı bütünlüğün kuruluş ve sürekliliği."
+        },
+        {
+          "id": "D3",
+          "name": "Zihin",
+          "role": "Hayvan ve insanın zihin varlığı; sinir sistemiyle biyolojiye bağ",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Zekâ",
+              "record_id": "EV.COSMIC.D3.1",
+              "definition_status": "TANIMLI"
+            },
+            {
+              "stage": 2,
+              "name": "Akıl",
+              "record_id": "EV.COSMIC.D3.2",
+              "definition_status": "TANIMLI"
+            }
+          ],
+          "description": "Zihin, insan ve hayvanın sinir sistemi–duyu–hafıza/bellek ve zekâ bağlarını kapsayan genel D3 adıdır. Önceki zekâ/akıl evreleri korunur; D3 üyeliği tek başına insanın D5 iradî sorumluluğu değildir."
+        },
+        {
+          "id": "D4",
+          "name": "Tümevarım hükmü / ruh alanı",
+          "role": "İlahî fıtrî hükmün düzenleme ve gerçekleşme yönü",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Ruh",
+              "record_id": "EV.COSMIC.D4.1",
+              "definition_status": "TANIMLI"
+            },
+            {
+              "stage": 2,
+              "name": "Melekler",
+              "record_id": "EV.COSMIC.D4.2",
+              "definition_status": "TANIMLI"
+            }
+          ],
+          "description": "Bütün zihinlilerin ortak alanı. Birinci evre ruh tekil katmanlı Yek’in zihin/beden işleyişine; ikinci evre ruh sahibi melekler zihin boyutunun bütünü/doğal sistemlerine yönelir. İki evrenin hedef kapsamı ayrıdır; fıtrî işleyiş yönü tümevarım hükmüdür. D4 bir boyut kaydı; H4 ilgili insanın ruh katmanıdır."
+        },
+        {
+          "id": "D5",
+          "name": "Ahlak",
+          "role": "Fıtrî ve iradî ahlak",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Fıtrî ahlak",
+              "record_id": "EV.COSMIC.D5.1",
+              "definition_status": "TANIMLI"
+            },
+            {
+              "stage": 2,
+              "name": "İradî ahlak",
+              "record_id": "EV.COSMIC.D5.2",
+              "definition_status": "TANIMLI"
+            }
+          ],
+          "description": "Ahlakın boyut bağlamı: ilk evre fıtrî, ikinci evre iradî ahlak. İnsan katmanında H5 fıtrî ahlak, H6 iradî ahlak/kendi hükmüdür. Fıtrî düzen tüm varlıklarda; insan tipi bilgi, niyet, tercih ve sorumluluk ayrı kapsamdır."
+        },
+        {
+          "id": "D6",
+          "name": "Tümdengelim hükmü",
+          "role": "İlahî hüküm; insanın iradî hükmünün hesap verme mercii",
+          "stages": [
+            {
+              "stage": 1,
+              "name": "Yargılama / Haşir meydanı",
+              "record_id": "EV.COSMIC.D6.1",
+              "definition_status": "TANIMLI"
+            },
+            {
+              "stage": 2,
+              "name": "Hükme bağlama / Cennet veya Cehennem'de ebedî hayat",
+              "record_id": "EV.COSMIC.D6.2",
+              "definition_status": "TANIMLI"
+            }
+          ],
+          "description": "İlahî tümdengelim hükmü, kurucu belirleme ve nihai hesap kapsamıdır. Birinci evre yargılama/Haşir meydanı; ikinci evre hükme bağlama/Cennet veya Cehennem ve ebedî hayattır. H6 insan hükmü ayrı özne ve kapsam taşır."
+        }
+      ]
+    }
+  ],
+  "upper_rule": {
+    "id": "U01",
+    "title": "Hüküm–Ahlak Kurucu Üst Şeması",
+    "formula": "Hüküm → Ahlak → Hüküm ; Hüküm ← Ahlak ← Hüküm",
+    "shortest_statement": "Hükümden ahlak çıkar.",
+    "essence_direction": "Ehad tümdengelimle özü yaratır.",
+    "layer_direction": "Ehad tümevarımla öze katmanlarını yaratır; elbise benzetmesi katmanlarla gerçekleşmeyi anlatır.",
+    "common_morality": "Ahlak ortak noktadır; fıtrî ve iradî iki türüdür.",
+    "fitri_branch": "Hükümden fıtrî ahlak: dört boyutlu evren, melekler ve Yekler.",
+    "voluntary_branch": "Hükümden iradî ahlak; iradî ahlak aynı Ehad’ın hükmüne varır.",
+    "same_source_and_return": "E",
+    "common_morality_id": "Ag",
+    "equality_claim": false,
+    "arithmetic_composition_claim": false,
+    "metamodel_not_created_dimension": true,
+    "direction_semantics": {
+      "judgment_to_morality": "Hükümden ahlakın çıkması; kurucu belirleme.",
+      "morality_to_judgment": "Ahlakın hükme varması; gerçekleşme, karşılık ve nihai değerlendirme.",
+      "mirroring": "Sağdan sola ve soldan sağa okuma aynı kaynak/varış ilişkisini gösterir.",
+      "same_source": "H, Ehad’ın hüküm rolünü gösterir; iki uçta yazılması iki Ehad oluşturmaz.",
+      "time": "Kurucu öncelik ve varış yönleri fiziksel saat sırası veya zamanı geri çeviren bir işlem değildir."
+    }
+  },
+  "current_interpretation_precedence": [
+    "HEBUN-CONTEXT.json 2026-12-12",
+    "ZANABUN-CONTEXT.json 2026-12-12",
+    "RESEARCH-FRAMEWORK-CONTEXT.json 2026-12-13"
+  ],
+  "note": "Selected source model records, not new measurements. Historical conflation of Öz/Tek and second-person knowledge wording is read under the newer contexts."
+}

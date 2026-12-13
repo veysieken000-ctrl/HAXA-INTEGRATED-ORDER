@@ -1,0 +1,25 @@
+{
+  "schema": "zanistarast.publication-language-alignment.v2",
+  "article_id": "ZS-COS-C02",
+  "version": "v01-r01",
+  "publication_language": "en",
+  "english_variant": "e01",
+  "complete_english_manuscript": true,
+  "earlier_english_synopsis_superseded_for_publication": true,
+  "working_draft_language": "tr",
+  "kurmanji_variant": "t01",
+  "kurmanji_preparation_basis": "Turkish scientific working draft, aligned with the complete English e01 publication manuscript",
+  "complete_kurmanji_translation": true,
+  "independent_language_review_complete": false,
+  "source_version_doi": "10.5281/zenodo.25150446",
+  "translation_separate_doi": null,
+  "checks": {
+    "16_sections_equal": true,
+    "5_subsections_equal": true,
+    "22_reference_ids_equal": true,
+    "11_tex_equations_byte_equal": true,
+    "6_tables_retained": true
+  },
+  "english_markdown_sha256": "c330391b317b81aa6b0f6d79221409cce4941aff246220656adac8aed59963f8",
+  "kurmanji_markdown_sha256": "7ac5d39ecc600f9bc4c7e75a2c4f4d3541c0f6900e3cee4f25c151094fffac38"
+}

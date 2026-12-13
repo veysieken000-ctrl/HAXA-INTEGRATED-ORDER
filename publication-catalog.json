@@ -745,21 +745,38 @@
       "related_topics": [],
       "science_order": 13,
       "science_section": 3,
-      "title": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
+      "title": "Cosmology: The Origin and Physical Evolution of the Universe",
       "title_en": "Cosmology: The Origin and Physical Evolution of the Universe",
-      "question": "Farklı genişleme senaryolarını hangi gözlem ayırır?",
+      "question": "How are cosmic constitutive ground, local wholes and shared space–time relations explained, and when can identical expansion admit different accounts of constitution?",
       "route": "makaleler/ZS-COS-C02.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/ZS-COS-C02/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ZS-COS-C02/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/ZS-COS-C02/v01-r01/index.html",
+      "machine_path": "publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ZAMAN-01",
         "VARLIK-TARIHI-01",
         "L2-RUH-ZAMAN-01",
         "L2-VARLIK"
-      ]
+      ],
+      "title_tr": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
+      "doi": "10.5281/zenodo.25150446",
+      "doi_language": "en",
+      "publication_language": "en",
+      "zenodo_url": "https://zenodo.org/records/25150446",
+      "zenodo_status": "published",
+      "scientific_status": "research_draft_preprint",
+      "scientific_final_author_review_complete": false
     },
     {
       "key": "ZS-CHEM-C03",

@@ -1,0 +1,2597 @@
+{
+  "schema": "zanistarast.cosmology.source-review.v1",
+  "date": "2026-12-13",
+  "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+  "commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+  "counts": {
+    "registry_records": 71,
+    "existing_scientific_texts_indexed": 61,
+    "candidate_outlines_reviewed": 10,
+    "characters_indexed": 2557708
+  },
+  "scope_statement": "All catalogue records surveyed. Existing texts were indexed in full; abstracts and selected relevant passages were compared. This is not a claim to have semantically reread every line or every external citation.",
+  "founder_sources": [
+    {
+      "path": "01-kanonik-denetim/RUH-ZEMIN-GORUNMEZLIK-KARANLIK-SEKTOR-KURUCU-2026-10-28.md",
+      "scope": "Dated founder wording and relevant interpretation passages; source layers preserved."
+    },
+    {
+      "path": "01-kanonik-denetim/ZAMAN-YEK-BOYUT-KURUCU-ACIKLAMA-2026-10-28.md",
+      "scope": "Dated founder wording and relevant interpretation passages; source layers preserved."
+    },
+    {
+      "path": "01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt",
+      "scope": "Dated founder wording and relevant interpretation passages; source layers preserved."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUNDER-STATEMENT-2026-12-13.txt",
+      "scope": "Dated founder wording and relevant interpretation passages; source layers preserved."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/FOUNDER-CONTINUATION-REQUEST-2026-12-13.txt",
+      "scope": "Dated founder wording and relevant interpretation passages; source layers preserved."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r03/FOUNDER-ANALOGY-MEANING-CLARIFICATION-2026-12-13.txt",
+      "scope": "Dated founder wording and relevant interpretation passages; source layers preserved."
+    }
+  ],
+  "current_contexts": [
+    "HEBUN-CONTEXT.json",
+    "ZANABUN-CONTEXT.json",
+    "RESEARCH-FRAMEWORK-CONTEXT.json"
+  ],
+  "known_historical_conflicts": [
+    {
+      "source": "L2-RUH-ZAMAN-01 v02, section 5",
+      "issue": "Older D1 first/second-stage wording differs from current canonical model.",
+      "resolution": "Use current D1 atom/black-hole first-stage role and star/planet second-stage role, retaining original text."
+    },
+    {
+      "source": "H02 v12, A06, older system map knowledge-gate wording",
+      "issue": "Older person-count language differs from current second-knower definition.",
+      "resolution": "Use current 12 December truth-counterpart definition; no historical manuscript rewrite."
+    },
+    {
+      "source": "22 November system model Öz/Tek wording",
+      "issue": "Some older labels conflate roles.",
+      "resolution": "Use H01 v14-r19 and current Hebûn context for distinction."
+    }
+  ],
+  "corpus": [
+    {
+      "id": "H01",
+      "code": "ZS-HEB-01",
+      "number": 1,
+      "execution_order": 2,
+      "phase": "ZS",
+      "title": "Hebûn Ontolojisi: Ehad’ın kurucu hükmü, yaratılmış varlık ve hükme dönüş",
+      "source_path": "02-cekirdek-makaleler/H01-v14/H01-TR-v14.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "a8ea7d58839b3f16739fd34bfab514642bd695b9",
+      "indexed_characters": 50152,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Öz’ün değişmezliği ile kozmik kuruluşun değişimini ayır; Tek ve Yek’i aynı terim yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 109,
+          "end": 109
+        },
+        {
+          "start": 89,
+          "end": 89
+        },
+        {
+          "start": 91,
+          "end": 91
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "H02",
+      "code": "ZS-ZAN-02",
+      "number": 2,
+      "execution_order": 3,
+      "phase": "ZS",
+      "title": "Zanabûn Epistemolojisi: varlık, bilme, gerekçeli kabul ve sorumlu bilgi",
+      "source_path": "02-cekirdek-makaleler/H02-GOREV-01-TR-v12.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "a4b1f97327cc811278f9db57ecaefa7bd43274d0",
+      "indexed_characters": 69851,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Sonucun doğruluğunu kabul ve onaydan ayır. İkinci bilen için 12 Aralık güncel bağlamı kullan.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 55,
+          "end": 55
+        },
+        {
+          "start": 53,
+          "end": 53
+        },
+        {
+          "start": 147,
+          "end": 154
+        },
+        {
+          "start": 5,
+          "end": 5
+        },
+        {
+          "start": 107,
+          "end": 107
+        },
+        {
+          "start": 119,
+          "end": 119
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "H03",
+      "code": "ZS-RAS-03",
+      "number": 3,
+      "execution_order": 4,
+      "phase": "ZS",
+      "title": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
+      "source_path": "02-cekirdek-makaleler/H03-v13/H03-TR-v13-r01.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "9e19280fd10f5e6735ba9d233a017e7d9f372fec",
+      "indexed_characters": 70503,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Dolaylı izden nedene geçişte alternatifleri karşılaştır; gerekçedeki değişimi ilgili savda işle.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 191,
+          "end": 191
+        },
+        {
+          "start": 47,
+          "end": 47
+        },
+        {
+          "start": 57,
+          "end": 57
+        },
+        {
+          "start": 490,
+          "end": 490
+        },
+        {
+          "start": 284,
+          "end": 284
+        },
+        {
+          "start": 286,
+          "end": 286
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "ANA-SENTEZ-01",
+      "code": "ZS-04",
+      "number": 4,
+      "execution_order": 1,
+      "phase": "ZS",
+      "title": "Zanistarast Sentezi: Öz Merkezli Varlık, Bilgi ve İnsan Dünyası",
+      "source_path": "02-cekirdek-makaleler/ANA-SENTEZ-01-TR-v06-r07.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "5a8ae980a6d0de2634520c8288e46019888aa797",
+      "indexed_characters": 58127,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Üç haritayı kuruluş, bilme ve sorumlu kullanım görevlerinde bağla; kapsamları koru.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 57,
+          "end": 57
+        },
+        {
+          "start": 111,
+          "end": 111
+        },
+        {
+          "start": 87,
+          "end": 87
+        },
+        {
+          "start": 140,
+          "end": 140
+        },
+        {
+          "start": 233,
+          "end": 233
+        },
+        {
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A11",
+      "code": "NK-RAB-05",
+      "number": 5,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
+      "source_path": "03-dis-cekirdek-makaleler/A11-GOREV-06-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "6c587440b54d3e24f41584b716ce2d8c93033db4",
+      "indexed_characters": 37672,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Bir ilişkinin bulunmasıyla fiilen kullanılabilir olmasını ayır; kurumsal zaman hesabını kozmik yasaya dönüştürme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 24,
+          "end": 24
+        },
+        {
+          "start": 178,
+          "end": 178
+        },
+        {
+          "start": 38,
+          "end": 38
+        },
+        {
+          "start": 72,
+          "end": 82
+        },
+        {
+          "start": 202,
+          "end": 202
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "ZAMAN-SAPMASI-NUH-01",
+      "code": "ZS-TIME-06",
+      "number": 6,
+      "execution_order": 19,
+      "phase": "ZS",
+      "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
+      "source_path": "06-disiplinlerarasi/ZAMAN-SAPMASI-NUH-01-TR-v03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "78ca7cd18291cb9dd5b8d80bd1d4108c294af7d9",
+      "indexed_characters": 37094,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Saat farkının hangi iki saat ve koşul arasında hesaplandığını belirt; tarih referansını fiziksel hızdan ayır.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 39,
+          "end": 39
+        },
+        {
+          "start": 45,
+          "end": 51
+        },
+        {
+          "start": 272,
+          "end": 272
+        },
+        {
+          "start": 15,
+          "end": 15
+        },
+        {
+          "start": 188,
+          "end": 188
+        },
+        {
+          "start": 218,
+          "end": 218
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-KOTULUK-01",
+      "code": "NK-AXIO-07",
+      "number": 7,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Kötülük, faillik ve varlığın daralması",
+      "source_path": "04-birinci-katman-makaleler/Y03-KOTULUK-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "e6e4fe3c9a08b4b821b29e67481f0f5107cad92f",
+      "indexed_characters": 30156,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Fiziksel dağılmaya ahlaki kusur yükleme; doğal sonuç ve fail yargısı farklı gerekçe ister.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 47,
+          "end": 47
+        },
+        {
+          "start": 228,
+          "end": 228
+        },
+        {
+          "start": 19,
+          "end": 19
+        },
+        {
+          "start": 59,
+          "end": 59
+        },
+        {
+          "start": 69,
+          "end": 74
+        },
+        {
+          "start": 76,
+          "end": 76
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-MABUN-FIN-01",
+      "code": "NK-MAB-08",
+      "number": 8,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
+      "source_path": "05-ikinci-katman-makaleler/Y03-MABUN-FIN-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "0da3395b83c745473da94bd9ffb503d0b7e16518",
+      "indexed_characters": 26249,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Envanter, akış ve zaman sırası ayrımını düşünme aracı olarak kullan; nakit modelini kozmolojiye fiziksel kanıt yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 23,
+          "end": 23
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "H04",
+      "code": "ZS-SYS-09",
+      "number": 9,
+      "execution_order": 6,
+      "phase": "ZS",
+      "title": "6+Tek: imkândan sorumluluğa",
+      "source_path": "02-cekirdek-makaleler/H04-GOREV-01-TR-v14.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "fc2b5d06776145b74a864bc89fe1e162c8c4eb6f",
+      "indexed_characters": 49273,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Bir imkânın bulunması ile gerçekleşme ve sorumluluğa geçişi ayır; D/H/L ad alanlarını koru.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 52,
+          "end": 52
+        },
+        {
+          "start": 194,
+          "end": 194
+        },
+        {
+          "start": 232,
+          "end": 232
+        },
+        {
+          "start": 5,
+          "end": 5
+        },
+        {
+          "start": 31,
+          "end": 34
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-K03",
+      "code": "ZS-HIST-10",
+      "number": 10,
+      "execution_order": 31,
+      "phase": "ZS",
+      "title": "Arkeolojik dönem göstergeleri ve ahlaki faillik",
+      "source_path": "05-ikinci-katman-makaleler/L2-K03-GOREV-19-TR-v09.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "7591cfd43fdeab9a7636aa8702cb849ac69e8fb5",
+      "indexed_characters": 45570,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "En eski bulunan izi gerçek başlangıçla eşitleme; tarihleme, sıklık ve gerçekleşmeyi ayır.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 29,
+          "end": 29
+        },
+        {
+          "start": 151,
+          "end": 151
+        },
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 37,
+          "end": 37
+        },
+        {
+          "start": 50,
+          "end": 50
+        },
+        {
+          "start": 74,
+          "end": 74
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-KULTUR-DEGER-01",
+      "code": "NK-AXIO-11",
+      "number": 11,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Kültürler arası değer değerlendirmesi",
+      "source_path": "03-dis-cekirdek-makaleler/Y03-KULTUR-DEGER-01-TR-v03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "52e06fcf4a0aea6241790968de8ae18fbd870a14",
+      "indexed_characters": 38024,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Ortak kavramdan alan uygulamasına geçişin tercüme öncülünü açıkla; kültürel bulgu fiziksel kanıt değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 33,
+          "end": 33
+        },
+        {
+          "start": 25,
+          "end": 25
+        },
+        {
+          "start": 55,
+          "end": 55
+        },
+        {
+          "start": 72,
+          "end": 72
+        },
+        {
+          "start": 108,
+          "end": 108
+        },
+        {
+          "start": 223,
+          "end": 223
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-GECIS-01",
+      "code": "ZS-SYS-12",
+      "number": 12,
+      "execution_order": 8,
+      "phase": "ZS",
+      "title": "Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları",
+      "source_path": "03-dis-cekirdek-makaleler/Y03-GECIS-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "4c5f247aac2a1c528c2033e551176e2939116eb0",
+      "indexed_characters": 33726,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Kuruluşun kapanışı, hedefin mümkünlüğü ve zorunlu geçişi ayır; madde/soy/kimlik sürekliliklerini karıştırma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 52,
+          "end": 52
+        },
+        {
+          "start": 285,
+          "end": 291
+        },
+        {
+          "start": 9,
+          "end": 9
+        },
+        {
+          "start": 192,
+          "end": 192
+        },
+        {
+          "start": 323,
+          "end": 323
+        },
+        {
+          "start": 325,
+          "end": 325
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-VARLIK",
+      "code": "ZS-SYS-13",
+      "number": 13,
+      "execution_order": 10,
+      "phase": "ZS",
+      "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+      "source_path": "05-ikinci-katman-makaleler/L2-VARLIK-v08/r02/L2-VARLIK-TR-v08-r02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "7f71d38d48f2236e52f168a86cdbbd511702a57a",
+      "indexed_characters": 23896,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "İmkân, engellenme, telafi, onarım ve gelişimi ayır; gelişen Öz değil gerçekleşen kuruluştur.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 35,
+          "end": 35
+        },
+        {
+          "start": 7,
+          "end": 7
+        },
+        {
+          "start": 74,
+          "end": 74
+        },
+        {
+          "start": 136,
+          "end": 136
+        },
+        {
+          "start": 142,
+          "end": 142
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "VARLIK-TARIHI-01",
+      "code": "ZS-HIST-14",
+      "number": 14,
+      "execution_order": 27,
+      "phase": "ZS",
+      "title": "Varlık tarihinde bağımlılık, kronoloji ve sorumluluk",
+      "source_path": "02-cekirdek-makaleler/VARLIK-TARIHI-01-GOREV-01-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "7b482a2720bf1083111af512b441f84c34266fde",
+      "indexed_characters": 48736,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Kurucu bağımlılık, eşzamanlı destek, hazırlık, gerçekleşme ve korunmuş kanıtı ayrı izle.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 214,
+          "end": 214
+        },
+        {
+          "start": 198,
+          "end": 198
+        },
+        {
+          "start": 268,
+          "end": 268
+        },
+        {
+          "start": 44,
+          "end": 44
+        },
+        {
+          "start": 63,
+          "end": 63
+        },
+        {
+          "start": 196,
+          "end": 196
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A22",
+      "code": "NK-RAB-15",
+      "number": 15,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
+      "source_path": "04-birinci-katman-makaleler/A22-GOREV-10-TR-v09.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "2a2f3b22f5bf689bfac6af9944593e8ce735358e",
+      "indexed_characters": 46934,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Ayrı ayrı mümkün ilişkilerin aynı geçmişte birlikte gerçekleşebilirliğini sor; toplumsal yetkiyi doğaya atama.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 67,
+          "end": 67
+        },
+        {
+          "start": 65,
+          "end": 65
+        },
+        {
+          "start": 73,
+          "end": 73
+        },
+        {
+          "start": 188,
+          "end": 188
+        },
+        {
+          "start": 206,
+          "end": 206
+        },
+        {
+          "start": 216,
+          "end": 216
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "H05",
+      "code": "ZS-MIND-16",
+      "number": 16,
+      "execution_order": 22,
+      "phase": "ZS",
+      "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
+      "source_path": "02-cekirdek-makaleler/H05-GOREV-01-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "f787adce1f18f7a00ffeab8e475a772fc889acad",
+      "indexed_characters": 39011,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Bilgiden gerekçeli yeni çıkarım üret; yeni adın tek başına yeni bilgi olmadığını göster.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 203,
+          "end": 203
+        },
+        {
+          "start": 160,
+          "end": 160
+        },
+        {
+          "start": 57,
+          "end": 57
+        },
+        {
+          "start": 199,
+          "end": 199
+        },
+        {
+          "start": 7,
+          "end": 7
+        },
+        {
+          "start": 81,
+          "end": 81
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A13",
+      "code": "ZS-MIND-17",
+      "number": 17,
+      "execution_order": 20,
+      "phase": "ZS",
+      "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
+      "source_path": "03-dis-cekirdek-makaleler/A13-GOREV-07-TR-v04.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "09dc36b164a92b77d1e167a0903ac7e60a19bd9b",
+      "indexed_characters": 32056,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Öz–duygu–akıl bütünlüğünü insanın hüküm görevi içinde tut; bu üçlüyü kozmik bileşenlere zorla eşleme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 55,
+          "end": 55
+        },
+        {
+          "start": 10,
+          "end": 10
+        },
+        {
+          "start": 132,
+          "end": 132
+        },
+        {
+          "start": 260,
+          "end": 260
+        },
+        {
+          "start": 26,
+          "end": 26
+        },
+        {
+          "start": 57,
+          "end": 57
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A25",
+      "code": "NK-MAB-18",
+      "number": 18,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
+      "source_path": "08-yayin-hazirligi/A25-EKOLOJIK-GELISTIRME-2026-12-09/A25-v04-working-EN.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "62cac7c0a8e7c811570a82876c97e78de3950041",
+      "indexed_characters": 40045,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Zaman, mekân, dolaşım ve devamlılığın farklı görevlerini ayır; ekonomik ekosistemi kozmik mekanizma yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 231,
+          "end": 232
+        },
+        {
+          "start": 241,
+          "end": 242
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-SEVGI-01",
+      "code": "ZS-MIND-19",
+      "number": 19,
+      "execution_order": 25,
+      "phase": "ZS",
+      "title": "Sevgi, bilmeye yöneliş ve epistemik gerekçe",
+      "source_path": "02-cekirdek-makaleler/Y03-SEVGI-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "17e00370a4607393250c2d9bac17a40bdb6cc19b",
+      "indexed_characters": 52363,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Araştırmayı yönelten anlam ve güdüyü önermenin doğruluk gerekçesinden ayır.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 43,
+          "end": 43
+        },
+        {
+          "start": 117,
+          "end": 117
+        },
+        {
+          "start": 310,
+          "end": 310
+        },
+        {
+          "start": 35,
+          "end": 35
+        },
+        {
+          "start": 95,
+          "end": 95
+        },
+        {
+          "start": 207,
+          "end": 207
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A03",
+      "code": "ZS-SYS-20",
+      "number": 20,
+      "execution_order": 7,
+      "phase": "ZS",
+      "title": "Merkez–çevre ilişkileri ve alanlar arası çıkarım",
+      "source_path": "03-dis-cekirdek-makaleler/A03-GOREV-03-TR-v13.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "50ef82cd7df6ef4f7e88171e986dc9d11a3b212b",
+      "indexed_characters": 45945,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Geometrik merkez, işlev odağı, referans ve kurucu kaynak ayrımını kara delik/galaksi ilişkisine uygula.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 53,
+          "end": 53
+        },
+        {
+          "start": 25,
+          "end": 25
+        },
+        {
+          "start": 242,
+          "end": 242
+        },
+        {
+          "start": 61,
+          "end": 61
+        },
+        {
+          "start": 63,
+          "end": 70
+        },
+        {
+          "start": 258,
+          "end": 264
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A07",
+      "code": "NK-AXIO-21",
+      "number": 21,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Fıtrî düzen ve iradî etik",
+      "source_path": "03-dis-cekirdek-makaleler/A07-GOREV-05-TR-v09.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "85c300cbe3787d428d9b95845003940a5d526623",
+      "indexed_characters": 35069,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Doğal işleyişten insanın yükümlülüğüne geçişi açık normatif öncüle bağla; kozmostaki süreci ahlaki fail yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 57,
+          "end": 57
+        },
+        {
+          "start": 76,
+          "end": 76
+        },
+        {
+          "start": 153,
+          "end": 157
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "VAROLMA-DUZEN-SISTEM-01",
+      "code": "ZS-SYS-22",
+      "number": 22,
+      "execution_order": 5,
+      "phase": "ZS",
+      "title": "Varolmanın Düzeni ve Sistem Haritası",
+      "source_path": "03-dis-cekirdek-makaleler/VAROLMA-DUZEN-SISTEM-01-v01-r04/VAROLMA-TR-v01-r04.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "6259c6f8f5abfe1de9ce4b4d440d653f1d58a831",
+      "indexed_characters": 55311,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Ortak düzen, yerel bütün, tür ve kimliği ayır; kozmik bütüne geçişte ek bütünleşme gerekçesini açıkla.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 60,
+          "end": 60
+        },
+        {
+          "start": 119,
+          "end": 119
+        },
+        {
+          "start": 218,
+          "end": 218
+        },
+        {
+          "start": 220,
+          "end": 220
+        },
+        {
+          "start": 224,
+          "end": 224
+        },
+        {
+          "start": 282,
+          "end": 282
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-K01",
+      "code": "NK-RAS-23",
+      "number": 23,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Kayıtlı uyarıdan uygulanmış düzeltmeye",
+      "source_path": "05-ikinci-katman-makaleler/L2-K01-GOREV-15-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "35386fd6bc36657939091384eef4a4f08933388e",
+      "indexed_characters": 24920,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Bir düzeltmenin kayda geçmesi ile gerçekleşmesini ayır; fiziksel yanıt için ilgili etkiyi araştır.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 81,
+          "end": 81
+        },
+        {
+          "start": 152,
+          "end": 152
+        },
+        {
+          "start": 164,
+          "end": 164
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A12",
+      "code": "ZS-MIND-24",
+      "number": 24,
+      "execution_order": 21,
+      "phase": "ZS",
+      "title": "Duygunun oluşumu ve ölçümü",
+      "source_path": "03-dis-cekirdek-makaleler/A12-GOREV-07-TR-v04.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "03c7b9617e0098d6a8db621a8bd7a4df15f47cd6",
+      "indexed_characters": 57610,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Yaşanan durum ile onun dış dünyaya ilişkin yorumunu ayır; insanın ruhsal korunma gerekçesini karanlık sektör kanıtı yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 85,
+          "end": 85
+        },
+        {
+          "start": 13,
+          "end": 13
+        },
+        {
+          "start": 176,
+          "end": 176
+        },
+        {
+          "start": 235,
+          "end": 235
+        },
+        {
+          "start": 249,
+          "end": 249
+        },
+        {
+          "start": 283,
+          "end": 283
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A08",
+      "code": "NK-AXIO-25",
+      "number": 25,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Niyet, eylem, sonuç ve sorumluluk",
+      "source_path": "03-dis-cekirdek-makaleler/A08-GOREV-05-TR-v09.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "eb18413b849ededd6c5f2c6db69f83f442dea305",
+      "indexed_characters": 38491,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Aynı sonucun farklı oluşum geçmişleriyle bağdaşmasını incele; fiziksel nedene niyet yükleme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 29,
+          "end": 29
+        },
+        {
+          "start": 35,
+          "end": 35
+        },
+        {
+          "start": 175,
+          "end": 175
+        },
+        {
+          "start": 5,
+          "end": 5
+        },
+        {
+          "start": 17,
+          "end": 17
+        },
+        {
+          "start": 49,
+          "end": 54
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A24",
+      "code": "NK-EDU-26",
+      "number": 26,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
+      "source_path": "08-yayin-hazirligi/A24-GELISTIRME-2026-12-10/A24-v08-r01-EN.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "443bf8b5dc575e44152da797f2fef54460da6dad",
+      "indexed_characters": 60436,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Aynı çıktıyı veren kuralları ayıracak ek yoklamayı ara; eğitim analojisi ölçüm kuramının yerine geçmez.",
+      "selected_topic_line_ranges": [],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-KANIT-KABUL-01",
+      "code": "ZS-METHOD-27",
+      "number": 27,
+      "execution_order": 35,
+      "phase": "ZS",
+      "title": "Bilimsel kanıttan sorumlu kabule",
+      "source_path": "08-yayin-hazirligi/Y03-KANIT-KABUL-01-GELISTIRME-2026-12-10/Y03-KANIT-KABUL-01-v03-r01-EN.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "178f78a6a3627415422ff2bd2bda9d97979c4ae4",
+      "indexed_characters": 47825,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Aynı kaynağı çoğaltmayı bağımsız kanıt sayma; doğru önerme ile benimseme ayrımını koru. Mevcut bekletmeye dokunma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 372,
+          "end": 373
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A26",
+      "code": "NK-MAB-28",
+      "number": 28,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Tahsisattan zamanında kullanılabilir desteğe",
+      "source_path": "02-cekirdek-makaleler/A26-GOREV-12-TR-v03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "3b2899888f5ff74e62f7218fb2bbc1156ac83749",
+      "indexed_characters": 29827,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Toplam miktarla zamanında erişilebilir koşulu ayır; kaynak ve etki hesabında aynı geçmişi izle.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 25,
+          "end": 25
+        },
+        {
+          "start": 265,
+          "end": 265
+        },
+        {
+          "start": 52,
+          "end": 52
+        },
+        {
+          "start": 245,
+          "end": 245
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "INSAN-TARIHI-01",
+      "code": "ZS-HIST-29",
+      "number": 29,
+      "execution_order": 29,
+      "phase": "ZS",
+      "title": "İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk",
+      "source_path": "02-cekirdek-makaleler/INSAN-TARIHI-01-GOREV-01-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "5921786bd0f13277f4fe6c0da9e0685209cace8c",
+      "indexed_characters": 53953,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "İz, çıkarılan olay, aktarım ve sorumluluk farklıdır; kozmik kronolojide de her ileri çıkarımın dayanağını belirt.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 43,
+          "end": 43
+        },
+        {
+          "start": 47,
+          "end": 47
+        },
+        {
+          "start": 206,
+          "end": 206
+        },
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 190,
+          "end": 190
+        },
+        {
+          "start": 204,
+          "end": 204
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "JEOLOJI-01",
+      "code": "ZS-HIST-30",
+      "number": 30,
+      "execution_order": 28,
+      "phase": "ZS",
+      "title": "Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları",
+      "source_path": "02-cekirdek-makaleler/JEOLOJI-01-GOREV-01-TR-v09.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "093007dbffd56b1b13bacf96cc8e076d2d27d10a",
+      "indexed_characters": 42602,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan yöntem bağı",
+      "contribution_to_cosmology_tr": "Ayrı başarılı basamakların aynı taşıyıcı ve koşullarda bağlanması gereğini kozmik yeniden kuruluş sorusuna taşı.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 206,
+          "end": 206
+        },
+        {
+          "start": 11,
+          "end": 11
+        },
+        {
+          "start": 21,
+          "end": 21
+        },
+        {
+          "start": 31,
+          "end": 31
+        },
+        {
+          "start": 93,
+          "end": 93
+        },
+        {
+          "start": 111,
+          "end": 111
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A09",
+      "code": "NK-AXIO-31",
+      "number": 31,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
+      "source_path": "03-dis-cekirdek-makaleler/A09-GOREV-05-TR-v09.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "4cdf75665c5795fc6bf538a1124e9ece1d284612",
+      "indexed_characters": 38806,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Ehad’ın nihai hükmünü yanılabilir insan yorumundan ayır; astronomik model sonucu nihai ilahî hüküm değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 33,
+          "end": 33
+        },
+        {
+          "start": 54,
+          "end": 54
+        },
+        {
+          "start": 58,
+          "end": 58
+        },
+        {
+          "start": 78,
+          "end": 78
+        },
+        {
+          "start": 172,
+          "end": 172
+        },
+        {
+          "start": 198,
+          "end": 198
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-ENF",
+      "code": "ZS-METHOD-32",
+      "number": 32,
+      "execution_order": 34,
+      "phase": "ZS",
+      "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
+      "source_path": "05-ikinci-katman-makaleler/L2-ENF-GOREV-16-TR-v07.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "2ff591e4c375e2ca610768b947cb87e8ff934ade",
+      "indexed_characters": 31079,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Kaydın aktarım sadakati ile kaynak olayın doğruluğunu ayır; ışınım, dedektör ve yorum zincirini açık tut.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 19,
+          "end": 19
+        },
+        {
+          "start": 165,
+          "end": 165
+        },
+        {
+          "start": 194,
+          "end": 194
+        },
+        {
+          "start": 230,
+          "end": 230
+        },
+        {
+          "start": 238,
+          "end": 238
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-AHLAKI-DIKKAT-01",
+      "code": "NK-AXIO-33",
+      "number": 33,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Ahlaki körlük ve normalleştirme",
+      "source_path": "04-birinci-katman-makaleler/Y03-AHLAKI-DIKKAT-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "da40dac2793a056a42372c6997dcc6c683f73c59",
+      "indexed_characters": 29192,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Bilme ve dikkatin farklılığını araştırma öznesinde tut; doğal düzeni insanın ahlaki dikkatiyle açıklama.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 37,
+          "end": 37
+        },
+        {
+          "start": 198,
+          "end": 198
+        },
+        {
+          "start": 9,
+          "end": 9
+        },
+        {
+          "start": 75,
+          "end": 75
+        },
+        {
+          "start": 99,
+          "end": 99
+        },
+        {
+          "start": 105,
+          "end": 105
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A15",
+      "code": "ZS-SYS-34",
+      "number": 34,
+      "execution_order": 9,
+      "phase": "ZS",
+      "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
+      "source_path": "03-dis-cekirdek-makaleler/A15-v09/A15-TR-v09-r01.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "a7bfb048073d2952e5f8da0211c935ae9a682677",
+      "indexed_characters": 33671,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Varlık kaynağı, insanın dönüşüm/üretimi ve yeni bilgi gerekçesini iki yönlü araştırmada ilişkilendir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 65,
+          "end": 65
+        },
+        {
+          "start": 12,
+          "end": 12
+        },
+        {
+          "start": 54,
+          "end": 54
+        },
+        {
+          "start": 101,
+          "end": 101
+        },
+        {
+          "start": 14,
+          "end": 14
+        },
+        {
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-K02",
+      "code": "ZS-HIST-35",
+      "number": 35,
+      "execution_order": 30,
+      "phase": "ZS",
+      "title": "Jeolojik daralma, rakip öngörüler ve örnekleme",
+      "source_path": "05-ikinci-katman-makaleler/L2-K02-GOREV-18-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "ba2ee71af495bdd660ee52ceafd063ecf1bbd2ca",
+      "indexed_characters": 42783,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Rakiplerin aynı marjinal izleri verebilmesini ve ortak geçmişin ayırıcı rolünü araştır; jeolojik küçülmeyi kozmik yasa yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 39,
+          "end": 39
+        },
+        {
+          "start": 223,
+          "end": 223
+        },
+        {
+          "start": 213,
+          "end": 213
+        },
+        {
+          "start": 19,
+          "end": 19
+        },
+        {
+          "start": 29,
+          "end": 33
+        },
+        {
+          "start": 35,
+          "end": 35
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A06",
+      "code": "ZS-MIND-36",
+      "number": 36,
+      "execution_order": 24,
+      "phase": "ZS",
+      "title": "İkinci bilen ve belirli bir hata",
+      "source_path": "03-dis-cekirdek-makaleler/A06-GOREV-04-TR-v10.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "46e6ab2e369a1c8d0c48cf794e7b3d256f0f8726",
+      "indexed_characters": 37430,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Ek kontrolün hangi belirli hatayı sınadığını sor; güncel ikinci bilen tanımını eski kişi dili önüne koy.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 29,
+          "end": 29
+        },
+        {
+          "start": 33,
+          "end": 33
+        },
+        {
+          "start": 112,
+          "end": 112
+        },
+        {
+          "start": 116,
+          "end": 116
+        },
+        {
+          "start": 199,
+          "end": 199
+        },
+        {
+          "start": 201,
+          "end": 201
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A17",
+      "code": "NK-ART-37",
+      "number": 37,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "İkinci estetik değerlendirme ne ekler?",
+      "source_path": "03-dis-cekirdek-makaleler/A17-GOREV-08-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "764fd49ec1ba8f8017183c6270831051ba5eed98",
+      "indexed_characters": 35861,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Farklı sav türlerinin farklı düzeltmeler istediğini koru; estetik yakınsama fiziksel doğrulama değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 26,
+          "end": 26
+        },
+        {
+          "start": 101,
+          "end": 101
+        },
+        {
+          "start": 216,
+          "end": 216
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-TASIYICI-OZERKLIK-01",
+      "code": "NK-AXIO-38",
+      "number": 38,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Destekleyici düzenlemeler, bağımlılık ve özerklik",
+      "source_path": "06-ucuncu-katman-makaleler/Y03-TASIYICI-OZERKLIK-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "54dbdd579e629002b2a2273ab547b1fb4ac99090",
+      "indexed_characters": 29501,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Destek zemini, sonuç ve sürdürülebilirlik ilişkisini düşün; insan özerkliği fiziksel akış özelliği değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 45,
+          "end": 45
+        },
+        {
+          "start": 169,
+          "end": 169
+        },
+        {
+          "start": 190,
+          "end": 190
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "ANADOLU-MILLET-01",
+      "code": "NK-SOC-39",
+      "number": 39,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet",
+      "source_path": "06-disiplinlerarasi/ANADOLU-MILLET-01-TR-v03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "b843c3f6c515d9f4564ec30b5e398fc1d258ca62",
+      "indexed_characters": 58667,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Ortak coğrafya veya örüntüden tek bireysel kimlik çıkarma; toplumsal kimlik kozmik kimliğin kanıtı değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 35,
+          "end": 35
+        },
+        {
+          "start": 129,
+          "end": 129
+        },
+        {
+          "start": 155,
+          "end": 155
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L3-01",
+      "code": "NK-RAS-40",
+      "number": 40,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Düzeltilmiş kanıttan kurumsal telafiye",
+      "source_path": "06-ucuncu-katman-makaleler/L3-01-TR-v08-INSTITUTIONAL-DECISION-CORRECTION.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "05ff006ba6fc2a11def8643b0738e03f546de3e7",
+      "indexed_characters": 42512,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Değişen öncülün etkilediği sonuçları gerçek bağları üzerinden izleyerek yeniden aç.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 29,
+          "end": 29
+        },
+        {
+          "start": 119,
+          "end": 119
+        },
+        {
+          "start": 200,
+          "end": 200
+        },
+        {
+          "start": 206,
+          "end": 206
+        },
+        {
+          "start": 228,
+          "end": 228
+        },
+        {
+          "start": 240,
+          "end": 240
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A16",
+      "code": "NK-ART-41",
+      "number": 41,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Estetik deneyim, sanatsal üretim ve güzellik",
+      "source_path": "03-dis-cekirdek-makaleler/A16-GOREV-08-TR-v07.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "a468b4d993bc573847bc025ff384c938240f55ec",
+      "indexed_characters": 35551,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Gelişimin artış veya karmaşıklıkla tekilleşmediğini karşılaştır; sanat ölçütlerini kozmosun olgunluğu diye atama.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 54,
+          "end": 54
+        },
+        {
+          "start": 36,
+          "end": 36
+        },
+        {
+          "start": 26,
+          "end": 26
+        },
+        {
+          "start": 278,
+          "end": 278
+        },
+        {
+          "start": 44,
+          "end": 44
+        },
+        {
+          "start": 113,
+          "end": 113
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-RABUN-HOLDING-01",
+      "code": "NK-RAB-42",
+      "number": 42,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
+      "source_path": "06-ucuncu-katman-makaleler/Y03-RABUN-HOLDING-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "5ec9b50e0389267bab426c75542dc7482ab9244d",
+      "indexed_characters": 32759,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Ayrı adların bağımsız yollar göstermediğini hatırla; kurumsal çıkarı fiziksel maddeye yükleme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 55,
+          "end": 55
+        },
+        {
+          "start": 158,
+          "end": 158
+        },
+        {
+          "start": 214,
+          "end": 214
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A05",
+      "code": "ZS-MIND-43",
+      "number": 43,
+      "execution_order": 23,
+      "phase": "ZS",
+      "title": "Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri",
+      "source_path": "03-dis-cekirdek-makaleler/A05-GOREV-04-TR-v04.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "94ad6e2d00fa706555b9fda665aa0eb29c87d096",
+      "indexed_characters": 31000,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Aynı gözlenen çıktının oluşum mekanizmasını belirlemeyebileceğini karanlık model karşılaştırmasında uygula.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 37,
+          "end": 37
+        },
+        {
+          "start": 9,
+          "end": 9
+        },
+        {
+          "start": 66,
+          "end": 66
+        },
+        {
+          "start": 91,
+          "end": 91
+        },
+        {
+          "start": 121,
+          "end": 130
+        },
+        {
+          "start": 184,
+          "end": 191
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "ZAMAN-01",
+      "code": "ZS-TIME-44",
+      "number": 44,
+      "execution_order": 16,
+      "phase": "ZS",
+      "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
+      "source_path": "02-cekirdek-makaleler/ZAMAN-01-GOREV-01-TR-v16.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "de8ab1b4ffcb93aca746f6f8ce5be821b3513d9b",
+      "indexed_characters": 70434,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Yek tarihi, âlemler tarihi ve hüküm kapsamını koru; olay sırasını ölçülen süreye kendiliğinden dönüştürme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 10,
+          "end": 10
+        },
+        {
+          "start": 241,
+          "end": 241
+        },
+        {
+          "start": 433,
+          "end": 433
+        },
+        {
+          "start": 380,
+          "end": 380
+        },
+        {
+          "start": 429,
+          "end": 429
+        },
+        {
+          "start": 235,
+          "end": 239
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A21",
+      "code": "NK-MAB-45",
+      "number": 45,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
+      "source_path": "03-dis-cekirdek-makaleler/A21-GOREV-10-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "4f9f019e63f9aeea23127f8991eefaeb7c8ac06a",
+      "indexed_characters": 38601,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Yerel imkân ve ortak koşulları birlikte düşün; ihtiyaç ve tercih, kozmik cisme aktarılacak ölçülmüş özellikler değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 32,
+          "end": 32
+        },
+        {
+          "start": 20,
+          "end": 20
+        },
+        {
+          "start": 61,
+          "end": 61
+        },
+        {
+          "start": 65,
+          "end": 65
+        },
+        {
+          "start": 195,
+          "end": 195
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-ORNEKLIK-01",
+      "code": "NK-AXIO-46",
+      "number": 46,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Kurucu örneklikten kurumsal ölçütlere",
+      "source_path": "04-birinci-katman-makaleler/Y03-ORNEKLIK-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "ca6291028a91c55aa3bb63bfd8241801ee9da87a",
+      "indexed_characters": 33511,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Metin, kaynak atfı, ilke ve uygulama köprüsünü ayır; dinî gönderimi modern fizik terimiyle doğrudan özdeşleme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 40,
+          "end": 40
+        },
+        {
+          "start": 26,
+          "end": 26
+        },
+        {
+          "start": 232,
+          "end": 232
+        },
+        {
+          "start": 257,
+          "end": 257
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-BILIM-DIN-01",
+      "code": "ZS-METHOD-47",
+      "number": 47,
+      "execution_order": 33,
+      "phase": "ZS",
+      "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
+      "source_path": "03-dis-cekirdek-makaleler/Y03-BILIM-DIN-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "d1c0ef2511aaabd6423793b23b07e5596e9569d5",
+      "indexed_characters": 30842,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan yöntem bağı",
+      "contribution_to_cosmology_tr": "Ortak gönderim, yorum köprüsü, tutarlılık ve karşılaştırmalı teyidi ayır; sayı benzerliğinden dönem eşitliği çıkarma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 42,
+          "end": 42
+        },
+        {
+          "start": 132,
+          "end": 132
+        },
+        {
+          "start": 201,
+          "end": 201
+        },
+        {
+          "start": 32,
+          "end": 32
+        },
+        {
+          "start": 158,
+          "end": 158
+        },
+        {
+          "start": 162,
+          "end": 162
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-OPTIMALLIK-01",
+      "code": "NK-MAB-48",
+      "number": 48,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
+      "source_path": "05-ikinci-katman-makaleler/Y03-OPTIMALLIK-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "3725b0a79824b9b913da7769e6fa876565048109",
+      "indexed_characters": 24009,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Yapılabilirlik ile tek seçim ayrımını koru; en iyi uyumun bütün ontolojiyi tekilleştirdiğini varsayma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 23,
+          "end": 23
+        },
+        {
+          "start": 175,
+          "end": 175
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A10",
+      "code": "NK-RAB-49",
+      "number": 49,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Rabûn Yönetim Modeli",
+      "source_path": "03-dis-cekirdek-makaleler/A10-GOREV-06-TR-v10.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "310b3e18e6928c9005988f8ca1dd7f5dea338f3e",
+      "indexed_characters": 67729,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Doğrusal açılım ile dairesel bakım/geri dönüş ayrımını düşün; proton–meclis eşlemesi fiziksel kanıt değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 11,
+          "end": 11
+        },
+        {
+          "start": 118,
+          "end": 118
+        },
+        {
+          "start": 286,
+          "end": 286
+        },
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 73,
+          "end": 73
+        },
+        {
+          "start": 99,
+          "end": 99
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A20",
+      "code": "NK-LAW-50",
+      "number": 50,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
+      "source_path": "03-dis-cekirdek-makaleler/A20-GOREV-09-TR-v07.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "b72f35358935c4218f9e53dab2eff332afa645cf",
+      "indexed_characters": 36527,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Ayrı taleplerin koşullarını aynı olayda açıkla; hukuki izinleri doğal süreçlere atama.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 187,
+          "end": 187
+        },
+        {
+          "start": 62,
+          "end": 62
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A18",
+      "code": "NK-LAW-51",
+      "number": 51,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
+      "source_path": "03-dis-cekirdek-makaleler/A18-GOREV-09-TR-v07.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "041cfae97641d29331fccb316964ac158f084bad",
+      "indexed_characters": 34117,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Tanınma, geçerlilik, yetki ve haklılığı ayrı tut; insan hükmünün meşruiyetinden kozmik yasa türetme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 134,
+          "end": 134
+        },
+        {
+          "start": 183,
+          "end": 183
+        },
+        {
+          "start": 255,
+          "end": 255
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-FORMAL-01",
+      "code": "ZS-METHOD-52",
+      "number": 52,
+      "execution_order": 32,
+      "phase": "ZS",
+      "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
+      "source_path": "03-dis-cekirdek-makaleler/Y03-FORMAL-01-TR-v03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "a963930dbd83c8b164076da5d0334ade8c4f7c19",
+      "indexed_characters": 30999,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Bağımsız dayanak olmadan döngünün kabul üretmemesi ve çıktının sonraki işleme uygunluğu koşulunu kullan.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 278,
+          "end": 278
+        },
+        {
+          "start": 37,
+          "end": 37
+        },
+        {
+          "start": 13,
+          "end": 13
+        },
+        {
+          "start": 101,
+          "end": 101
+        },
+        {
+          "start": 161,
+          "end": 161
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A27",
+      "code": "NK-MAB-53",
+      "number": 53,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
+      "source_path": "02-cekirdek-makaleler/A27-GOREV-12-TR-v03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "315c575b3cbf0f874905ac515e248f903d49a7e0",
+      "indexed_characters": 26433,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntemsel karşılaştırma",
+      "contribution_to_cosmology_tr": "Ayrı listeler yerine gerçek ilişki yolunu araştır; kurum uzmanlığı kozmik etkileşim mekanizması değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 45,
+          "end": 45
+        },
+        {
+          "start": 181,
+          "end": 181
+        },
+        {
+          "start": 33,
+          "end": 33
+        },
+        {
+          "start": 37,
+          "end": 43
+        },
+        {
+          "start": 115,
+          "end": 115
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-K04",
+      "code": "ZS-TIME-54",
+      "number": 54,
+      "execution_order": 17,
+      "phase": "ZS",
+      "title": "Zaman, entropi ve olgunlaşma: açık akışlı karşı model",
+      "source_path": "05-ikinci-katman-makaleler/L2-K04-GOREV-20-TR-v14.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "a2699d37e515d4c233e39f388fb397ab26124947",
+      "indexed_characters": 49181,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Entropi depolanması, taşınması, üretimi ve kapanış koşulunu ayır; yerel çevrimi evrensel döngü yapma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 35,
+          "end": 35
+        },
+        {
+          "start": 79,
+          "end": 79
+        },
+        {
+          "start": 138,
+          "end": 138
+        },
+        {
+          "start": 227,
+          "end": 227
+        },
+        {
+          "start": 257,
+          "end": 257
+        },
+        {
+          "start": 261,
+          "end": 261
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A23",
+      "code": "NK-EDU-55",
+      "number": 55,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
+      "source_path": "04-birinci-katman-makaleler/A23-GOREV-11-TR-v07.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "b52a153dadd12d81dba2383219d1000e86cacc2b",
+      "indexed_characters": 47043,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Yöntem",
+      "contribution_to_cosmology_tr": "Yardımlı başarı ile taşıyıcının kendi yetisi ve ortak koşulları ayır; eğitim ölçeğini doğaya kopyalama.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 24,
+          "end": 24
+        },
+        {
+          "start": 28,
+          "end": 28
+        },
+        {
+          "start": 8,
+          "end": 8
+        },
+        {
+          "start": 70,
+          "end": 70
+        },
+        {
+          "start": 114,
+          "end": 114
+        },
+        {
+          "start": 135,
+          "end": 135
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "A19",
+      "code": "NK-LAW-56",
+      "number": 56,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
+      "source_path": "03-dis-cekirdek-makaleler/A19-GOREV-09-TR-v08.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "0c5c68c53ca600f4b6da60c4a3b21bc19c332a74",
+      "indexed_characters": 39215,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Çeşitli birim ve geçmişleri tek büyüklükte toplamak ek gerekçe ister; normatif orantılılık kozmik kuvvet değildir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 80,
+          "end": 80
+        },
+        {
+          "start": 180,
+          "end": 180
+        },
+        {
+          "start": 192,
+          "end": 192
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "L2-RUH-ZAMAN-01",
+      "code": "ZS-TIME-57",
+      "number": 57,
+      "execution_order": 18,
+      "phase": "ZS",
+      "title": "Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman",
+      "source_path": "05-ikinci-katman-makaleler/L2-RUH-ZAMAN-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "93ef27c12b14e0091eb919146092214459f3307b",
+      "indexed_characters": 33668,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Doğrudan ilişkili",
+      "contribution_to_cosmology_tr": "Dolaylı erişim ve özdeşlik sınırı ile kinetik alanın rejim hesabını devral; eski D1 ve kişi sayısı özetlerini güncellemeden çoğaltma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 123,
+          "end": 123
+        },
+        {
+          "start": 105,
+          "end": 105
+        },
+        {
+          "start": 79,
+          "end": 83
+        },
+        {
+          "start": 117,
+          "end": 117
+        },
+        {
+          "start": 119,
+          "end": 119
+        },
+        {
+          "start": 125,
+          "end": 125
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "Y03-EMEK-EMANET-01",
+      "code": "NK-MAB-58",
+      "number": 58,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
+      "source_path": "04-birinci-katman-makaleler/Y03-EMEK-EMANET-01-TR-v02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "2105b87a38f4b968fe212204e9b5447af089b2b2",
+      "indexed_characters": 29533,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Aynı aktarımın farklı görevler görebilmesi yöntemsel örnektir; hak ve borcu fiziksel korunumla özdeşleme.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 38,
+          "end": 38
+        },
+        {
+          "start": 10,
+          "end": 10
+        },
+        {
+          "start": 74,
+          "end": 80
+        },
+        {
+          "start": 146,
+          "end": 146
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "ZS-PHY-C01",
+      "code": "ZS-PHY-C01",
+      "number": null,
+      "execution_order": 12,
+      "phase": "ZS",
+      "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
+      "source_path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r03/ZS-PHY-C01-TR-v01-r03.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "9808b2e05f0cc87a17b89d9c355db9607d14b47b",
+      "indexed_characters": 82165,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Ana önceki çalışma",
+      "contribution_to_cosmology_tr": "Kuruluş–dönüşüm–çoklu sonuç–iz ilişkisini kozmik kapsamda geliştir; 22 açık soruyu ve bilimsel gövdeyi koru.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 563,
+          "end": 591
+        },
+        {
+          "start": 609,
+          "end": 625
+        },
+        {
+          "start": 12,
+          "end": 12
+        },
+        {
+          "start": 183,
+          "end": 189
+        },
+        {
+          "start": 270,
+          "end": 270
+        },
+        {
+          "start": 470,
+          "end": 470
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": null,
+      "code": "ZS-COS-C02",
+      "execution_order": 13,
+      "phase": "ZS",
+      "title": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Yerel kuruluş ile kozmik bütünlük nasıl ayrılır; karanlık madde–mekân ve karanlık enerji–zaman savı hangi anlam ve gözlem koşullarıyla geliştirilebilir?",
+      "contribution_to_cosmology_tr": "Bu çalışma: kozmik zemin ve yerel bütünlük. Önceki ortak çerçeve kaynak olarak korundu."
+    },
+    {
+      "id": null,
+      "code": "ZS-CHEM-C03",
+      "execution_order": 14,
+      "phase": "ZS",
+      "title": "Kimya ve Moleküler Varlık Sistemleri",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Bileşen, bağ ve yapı ayrımı moleküler bütünlüğü ve kimyasal kimliğe ilişkin bilgiyi nasıl açıklar?",
+      "contribution_to_cosmology_tr": "Sonraki bağımsız soru: bileşim, bağ ve kimyasal kimlik. Bu turda bilimsel gövdesi başlatılmadı."
+    },
+    {
+      "id": null,
+      "code": "ZS-BIO-C04",
+      "execution_order": 15,
+      "phase": "ZS",
+      "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Fiziksel ve kimyasal elverişlilik hangi örgütlenme ve devamlılık koşullarıyla canlı bütünlüğe katılır?",
+      "contribution_to_cosmology_tr": "Sonraki bağımsız soru: canlı kuruluşu ve devamlılık. Kozmik elverişlilik canlı oluşla eşitlenmez."
+    },
+    {
+      "id": null,
+      "code": "ZS-MIND-C05",
+      "execution_order": 26,
+      "phase": "ZS",
+      "title": "Zihin, Zekâ ve Akıl",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Aynı görev başarısı farklı gerekçelendirme yetilerini gizleyebilir mi?",
+      "contribution_to_cosmology_tr": "Zihin–zekâ–akıl ayrımı araştırma öznesinin görevini açıklar; kozmik mekanizma sağlamaz."
+    },
+    {
+      "id": "ZS-HEB-C06",
+      "code": "ZS-HEB-C06",
+      "number": null,
+      "execution_order": 11,
+      "phase": "ZS",
+      "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
+      "source_path": "02-cekirdek-makaleler/ZS-HEB-C06-v01/ZS-HEB-C06-TR-v01-r02.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "30ec451a2f25496b3905e2c42bc27a4f6ea6e85f",
+      "indexed_characters": 26225,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Temel",
+      "contribution_to_cosmology_tr": "Ortak tür ve parça aidiyetinden sayısal kimlik çıkarma; yerel kimlik yargılarının ortak tutarlılığını değerlendir.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 11,
+          "end": 11
+        },
+        {
+          "start": 23,
+          "end": 23
+        },
+        {
+          "start": 54,
+          "end": 54
+        },
+        {
+          "start": 102,
+          "end": 102
+        },
+        {
+          "start": 159,
+          "end": 159
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": "NEWROZA-KAWA-01",
+      "code": "NK-C07",
+      "number": null,
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Newroza Kawa Uygarlığı",
+      "source_path": "02-cekirdek-makaleler/NEWROZA-KAWA-01-EN-v01-PHILOSOPHY-SCIENCE-AND-COMMON-LIFE.md",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "source_git_blob": "5082b4826d12f546a6ad212e848455acfe7249fa",
+      "indexed_characters": 57237,
+      "review_scope": "FULL_TEXT_INDEXED_ABSTRACT_AND_SELECTED_TOPIC_PASSAGES_COMPARED",
+      "relevance": "Kapsam sınırı",
+      "contribution_to_cosmology_tr": "Birlikte gerçekleşme ve tamamlanmışlık sorusunu karşılaştır; uygarlık uygulamasını kozmik mekanizma veya tamamlanmış evre sayma.",
+      "selected_topic_line_ranges": [
+        {
+          "start": 26,
+          "end": 26
+        },
+        {
+          "start": 160,
+          "end": 160
+        },
+        {
+          "start": 208,
+          "end": 208
+        }
+      ],
+      "entire_manuscript_line_by_line_reread": false,
+      "all_cited_external_literature_reread": false
+    },
+    {
+      "id": null,
+      "code": "NK-AXIO-C08",
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Newroza Kawa Aksiyolojisi",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
+      "contribution_to_cosmology_tr": "Toplumsal/alan adayı yalnız konu çerçevesi düzeyinde karşılaştırıldı; kozmolojik mekanizma veya fiziksel kanıt sağlamaz."
+    },
+    {
+      "id": null,
+      "code": "NK-RAS-C09",
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Rasterast Toplumsal Yaklaşımı",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
+      "contribution_to_cosmology_tr": "Toplumsal/alan adayı yalnız konu çerçevesi düzeyinde karşılaştırıldı; kozmolojik mekanizma veya fiziksel kanıt sağlamaz."
+    },
+    {
+      "id": null,
+      "code": "NK-SOC-C10",
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Aile ve Toplumsal Gelişim",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
+      "contribution_to_cosmology_tr": "Toplumsal/alan adayı yalnız konu çerçevesi düzeyinde karşılaştırıldı; kozmolojik mekanizma veya fiziksel kanıt sağlamaz."
+    },
+    {
+      "id": null,
+      "code": "NK-ECO-C11",
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Ekoloji ve Uygarlık",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
+      "contribution_to_cosmology_tr": "Toplumsal/alan adayı yalnız konu çerçevesi düzeyinde karşılaştırıldı; kozmolojik mekanizma veya fiziksel kanıt sağlamaz."
+    },
+    {
+      "id": null,
+      "code": "NK-HEALTH-C12",
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Sağlık ve İnsan Bütünlüğü",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
+      "contribution_to_cosmology_tr": "Toplumsal/alan adayı yalnız konu çerçevesi düzeyinde karşılaştırıldı; kozmolojik mekanizma veya fiziksel kanıt sağlamaz."
+    },
+    {
+      "id": null,
+      "code": "NK-HIST-C13",
+      "execution_order": null,
+      "phase": "NK",
+      "title": "Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş",
+      "source_path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "source_commit": "e7c933c6688cedfa52f7311e1bfc25ef33bf1a0f",
+      "review_scope": "CANDIDATE_OUTLINE_ONLY_NO_EXISTING_FULL_MANUSCRIPT",
+      "question_tr": "Kurumsal dönüşümle çöküş hangi bağımsız göstergelerde ayrılır?",
+      "contribution_to_cosmology_tr": "Toplumsal/alan adayı yalnız konu çerçevesi düzeyinde karşılaştırıldı; kozmolojik mekanizma veya fiziksel kanıt sağlamaz."
+    }
+  ],
+  "external": [
+    {
+      "id": "S1",
+      "authors": "Ellis; van Elst",
+      "title": "Cosmological Models (Cargese lectures 1998)",
+      "url": "https://arxiv.org/pdf/gr-qc/9812046",
+      "version": "v5 (2008)",
+      "scope": "Selected metric, FLRW equations and model passages in sections 4.1-4.3; returned lines 1850-1958. No full 87-page reread.",
+      "used_for": "Conditional GR background and examples, not current observational constraints"
+    },
+    {
+      "id": "S2",
+      "authors": "Scherrer",
+      "title": "Purely Kinetic k-Essence as Unified Dark Matter",
+      "url": "https://arxiv.org/pdf/astro-ph/0402316",
+      "version": "v3 (2004)",
+      "scope": "Section II selected pressure/density/sound-speed equations and extremum regime; returned lines 67-229.",
+      "used_for": "Existing unified-field comparison, not novelty or contemporary viability"
+    },
+    {
+      "id": "S3",
+      "authors": "Schutte; Reines",
+      "title": "Black hole triggered star formation in the dwarf galaxy Henize 2-10",
+      "url": "https://arxiv.org/html/2201.08396v1",
+      "version": "v1 (2022)",
+      "scope": "Main observations/outflow interpretation, gas density and star-formation passages; returned lines 28-68 and selected diagnostics.",
+      "used_for": "Restricted environmental feedback example, not horizon-interior conversion"
+    },
+    {
+      "id": "S4",
+      "authors": "Carroll",
+      "title": "Lecture Notes on General Relativity",
+      "url": "https://arxiv.org/pdf/gr-qc/9712019",
+      "version": "v1 (1997)",
+      "scope": "Section 7 Schwarzschild metric and exterior interpretation; returned lines 10114-10209.",
+      "used_for": "Conditional exterior static-clock relation, not universal cosmic clock ordering"
+    },
+    {
+      "id": "S5",
+      "authors": "Kunz",
+      "title": "The dark degeneracy: On the number and nature of dark components",
+      "url": "https://arxiv.org/pdf/astro-ph/0702615",
+      "version": "v2 (2007); journal 2009",
+      "scope": "Selected background construction equations 3-4 and total-stress discussion; returned lines 24-193.",
+      "used_for": "Known dark-degeneracy construction, explicitly not a new theorem"
+    },
+    {
+      "id": "S6",
+      "authors": "Ma; Bertschinger",
+      "title": "Cosmological Perturbation Theory in the Synchronous and Conformal Newtonian Gauges",
+      "url": "https://arxiv.org/pdf/astro-ph/9506072",
+      "version": "v1 (1995)",
+      "scope": "Sections 2, 4 and fluid perturbation passage; returned lines 193-317, 564-585 and 796-880.",
+      "used_for": "Metric, source and closure distinctions; no full Boltzmann reproduction"
+    },
+    {
+      "id": "S7",
+      "authors": "Clowe et al.",
+      "title": "A Direct Empirical Proof of the Existence of Dark Matter",
+      "url": "https://arxiv.org/pdf/astro-ph/0608407",
+      "version": "v1 (2006)",
+      "scope": "Abstract, introduction, selected mass/lensing distribution discussion; returned lines 21-64 and 248-299.",
+      "used_for": "Visible and gravitational distribution comparison, not unconditional exclusion of every alternative gravity theory"
+    }
+  ],
+  "novelty_review_complete": false,
+  "observational_viability_review_complete": false,
+  "independent_peer_review_complete": false
+}

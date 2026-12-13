@@ -1,3 +1,7 @@
+## ZS-COS-C02 · complete English e01 · 13 December 2026
+
+The author explicitly corrected the publication language to English. The complete v01-r01 English research preprint is published at https://doi.org/10.5281/zenodo.25150446 with exactly five English files. No Turkish or Kurmanji manuscript is deposited at Zenodo. Current reading: publications/ZS-COS-C02/v01-r01/en.html; full Kurmanji companion: ku.html in the same directory. The earlier English synopsis is not the current publication manuscript. Final scientific author review, independent language review and peer review remain open. Supporting verification files exist only in zanistarast-ai-native-model/verification/ZS-COS-C02/v01-r01/. Preserve all other 70 catalogue rows and 71/35/36 counts. Historical Turkish working drafts and previous releases of other articles retain their own identities.
+
 ## Öz, Tek ve Yek: Kimlik ve Bütünlük · v01-r02 · 12 Aralık 2026
 
 Kullanıcının bu makale için açık DOI/yayın ve bu depoya yazma onayıyla `publications/ZS-HEB-C06/v01-r02/index.html` altında Türkçe, English ve tam Kurmancî metinler yayımlandı. Kalıcı `makaleler/ZS-HEB-C06.html` girişi Hebûn içindedir. Özgün Türkçe beş dosya Zenodo’da [10.5281/zenodo.25135781](https://doi.org/10.5281/zenodo.25135781), CC BY 4.0 ile yayımlandı. İngilizce/Kurmancî Zenodo’ya yüklenmedi; çeviriler ayrı DOI almaz. Doğrulama kaynakları yalnız `verification/ZS-HEB-C06/v01-r02/` altındadır. Son bilimsel yazar incelemesi, bağımsız dil incelemesi veya hakemlik tamamlandı diye gösterme. 71/35/36 sayımı, Graph ve başka makalelerin dosya/sürüm/başvuru kayıtları korunur.
@@ -55,5 +59,6 @@ eşzamanlı değişikliği koru ve aynı committen içerik geri okumasını doğ
 
 Mira'nın AGENTS.md'yi otomatik okuduğunu varsayma. Üretim sağlayıcısına verilen
 bağlam ayrı bir kod yoludur; bağlantı ve test kanıtı olmadan “Mira öğrendi” deme.
+
 
 

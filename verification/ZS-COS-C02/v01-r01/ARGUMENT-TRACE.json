@@ -1,0 +1,149 @@
+{
+  "author_review_pending": true,
+  "arguments": [
+    {
+      "id": "A01",
+      "claim_tr": "Ortak kaynak ayrı bireylerle bağdaşır.",
+      "premises_tr": "Ehad ortak kurucu kaynak; yaratılmış Tek’ler tekildir.",
+      "result_tr": "Kaynak ortaklığından sayısal özdeşlik çıkmaz.",
+      "status": "Kavramsal çıkarım",
+      "section": "§3",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A02",
+      "claim_tr": "Zemin ile yerel kuruluş farklı açıklama görevleridir.",
+      "premises_tr": "Yerel parçalar ilişkilenme koşullarını tek başına tüketmez.",
+      "result_tr": "Daha kapsayıcı koşullar ayrıca araştırılır.",
+      "status": "Kurucu analojiden geliştirilen çıkarım",
+      "section": "§§1,3",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A03",
+      "claim_tr": "Merkez rolü tek uzaysal noktayı gerektirmez.",
+      "premises_tr": "Geometrik, işlevsel, kurucu merkezler farklıdır.",
+      "result_tr": "Ehad uzaysal kara delik merkezi diye atanmaz.",
+      "status": "Kavramsal çıkarım",
+      "section": "§4",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A04",
+      "claim_tr": "Öncelik her zaman tarih değildir.",
+      "premises_tr": "Kurucu bağımlılık, fiziksel sıra ve bilme sırası farklıdır.",
+      "result_tr": "Kurucu öncelikten fiziksel takvim türetilmez.",
+      "status": "Kavramsal çıkarım",
+      "section": "§5",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A05",
+      "claim_tr": "Güçlü karanlık madde–mekân savı korunur.",
+      "premises_tr": "Kurucu zemin savı, mevcut geometri içindeki etkiden güçlüdür.",
+      "result_tr": "Geometrinin ortaya çıkışına ek bağ araştırılmalıdır.",
+      "status": "Açık kurucu hipotez",
+      "section": "§6",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A06",
+      "claim_tr": "Zamanın sıra ve süre görevleri ayrılır.",
+      "premises_tr": "A önce B bilgisi süre birimini belirlemez.",
+      "result_tr": "Saat/geometri bağı ayrıca gerekir.",
+      "status": "Kavramsal çıkarım",
+      "section": "§7",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A07",
+      "claim_tr": "Ortak zemin farklı görevleri taşıyabilir.",
+      "premises_tr": "Aynı kaynaktan gelen durumların davranışları aynı olmak zorunda değildir.",
+      "result_tr": "Kümelenme ve basıncı birlikte açıklayan durum/dinamik araştırılabilir.",
+      "status": "Olumlu araştırma önerisi",
+      "section": "§8",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A08",
+      "claim_tr": "Kara deliğin atom evresi rol sınıflamasıdır.",
+      "premises_tr": "Güncel sistem haritası ve kurucu açıklama.",
+      "result_tr": "Atomla fiziksel özdeşlik veya tek saat hızı çıkmaz.",
+      "status": "Kurucu sınıflama ve yorum",
+      "section": "§9",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A09",
+      "claim_tr": "Dönüşümün çoklu sonuçları vardır.",
+      "premises_tr": "İnek örneğinin büyüme/ürün/üreme/çevre anlamı.",
+      "result_tr": "Kara delik, yığılma çevresi ve galaktik gaz ayrı sistem sınırlarıyla incelenir.",
+      "status": "Kurucu açıklamadan gerekçeli çıkarım",
+      "section": "§9.3",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A10",
+      "claim_tr": "Yerel geri dönüşüm genel kozmik döngüyü göstermez.",
+      "premises_tr": "Sistem sınırları ve tarihleri farklıdır.",
+      "result_tr": "Kozmik periyodiklik ve entropi hesabı ek dinamik ister.",
+      "status": "Kavramsal sınır",
+      "section": "§10",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A11",
+      "claim_tr": "İç madde–ışınım aktarımı tek başına hızlanma vermez.",
+      "premises_tr": "GR/FLRW, pozitif toz ve serbest ışınım; toplam Q=0.",
+      "result_tr": "Toplam rho+3p negatif olmaz; daha geniş modeller açık.",
+      "status": "Devralınan koşullu fiziksel sonuç",
+      "section": "§11",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A12",
+      "claim_tr": "Aynı genişleme farklı ayrışımlarla kurulabilir.",
+      "premises_tr": "Düz GR modelinde toplam rho=0.3a^-3+0.7, farklı pozitif mu.",
+      "result_tr": "H(a) ayrışımı tekilleştirmez.",
+      "status": "Kunz’dan devralınan yapının açık uygulaması",
+      "section": "§12",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A13",
+      "claim_tr": "Artık bileşen için pozitif kanonik alan karşılığı kurulabilir.",
+      "premises_tr": "0<mu<0.3, tanımlanan K(a), V(a), monoton phi(a).",
+      "result_tr": "Arka plan alanla temsil edilebilir; geometri veya ruh kimliği türetilmez.",
+      "status": "Koşullu türetim; genel özgünlük iddiası yok",
+      "section": "§12.1",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A14",
+      "claim_tr": "Ek düzgünlük varsayımı büyümeyi ayırır.",
+      "premises_tr": "Aynı başlangıç büyümesi ve H; X düzgün, GR doğrusal ufuk altı yaklaşım.",
+      "result_tr": "Kaynak mu değişince D değişir; tam pertürbasyon eşlenirse ayrım kapanabilir.",
+      "status": "Koşullu sayısal karşılaştırma",
+      "section": "§13",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A15",
+      "claim_tr": "Geometriyi varsayan model geometri kökenini tek başına açıklamaz.",
+      "premises_tr": "FLRW karşılaştırması başlangıçta metrik içerir.",
+      "result_tr": "Dinamik etki ile güçlü oluş savı farklı kanıt yükleri taşır.",
+      "status": "Kavramsal çıkarım",
+      "section": "§§11,15",
+      "independent_empirical_confirmation_claimed": false
+    },
+    {
+      "id": "A16",
+      "claim_tr": "Kurucu dönüş, fiziksel kapalı çevrim değildir.",
+      "premises_tr": "İlkson/Hüküm–Ahlak–Hüküm aynı kaynak ve varış ilişkisini anlatır.",
+      "result_tr": "Bu şema tek başına periyodik evren veya zamanın ters akışını vermez.",
+      "status": "Kurucu çerçeveye sadık çıkarım",
+      "section": "§§2,10",
+      "independent_empirical_confirmation_claimed": false
+    }
+  ]
+}

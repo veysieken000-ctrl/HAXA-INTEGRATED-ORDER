@@ -1,0 +1,136 @@
+{
+  "article": "ZS-COS-C02",
+  "version": "v01-r01",
+  "english_variant": "e01",
+  "questions": [
+    {
+      "id": "Q01",
+      "topic_en": "Constitution of geometry",
+      "question_en": "How can measurable distance and causal structure be obtained from the dark-ground proposal?",
+      "current_state_en": "The strong founder claim is retained; FLRW assumes geometry at the outset.",
+      "resolved": false,
+      "source_section": "§§6,11,15"
+    },
+    {
+      "id": "Q02",
+      "topic_en": "Dark matter and space",
+      "question_en": "What exactly connects being the constitutive ground of space with clustering within an existing geometry?",
+      "current_state_en": "The dynamical branch is developed; neither identity nor an origin mechanism is established.",
+      "resolved": false,
+      "source_section": "§6"
+    },
+    {
+      "id": "Q03",
+      "topic_en": "Dark energy and time",
+      "question_en": "Through which relationship is the constitution of time connected with influence on cosmic expansion history?",
+      "current_state_en": "Order/duration and the dynamical branch are explained.",
+      "resolved": false,
+      "source_section": "§7"
+    },
+    {
+      "id": "Q04",
+      "topic_en": "Bearer of the shared ground",
+      "question_en": "How will relationships among the roles of ruh, esir, Kalem and a physical field be justified?",
+      "current_state_en": "No physical field is directly identified with these names.",
+      "resolved": false,
+      "source_section": "§§3,8"
+    },
+    {
+      "id": "Q05",
+      "topic_en": "Clustering closure",
+      "question_en": "What are the proposed dark states' sound speeds, pressure perturbations and early-time behaviour?",
+      "current_state_en": "Smooth X is only an assumption of a particular comparison.",
+      "resolved": false,
+      "source_section": "§§8,13"
+    },
+    {
+      "id": "Q06",
+      "topic_en": "Observational comparison",
+      "question_en": "Against which joint distance, growth, lensing and early-time data will a complete model be tested?",
+      "current_state_en": "No new fit to data was performed.",
+      "resolved": false,
+      "source_section": "§14"
+    },
+    {
+      "id": "Q07",
+      "topic_en": "Transformation inside the horizon",
+      "question_en": "Which model and relationship of access address the final quantum state of the constitution crossing the horizon?",
+      "current_state_en": "The accretion environment does not determine this by itself.",
+      "resolved": false,
+      "source_section": "§9.3"
+    },
+    {
+      "id": "Q08",
+      "topic_en": "Source history",
+      "question_en": "How does a black-hole production claim account for cosmic beginnings, abundance, distribution and propagation?",
+      "current_state_en": "A late astrophysical source and a primordial source are different hypotheses.",
+      "resolved": false,
+      "source_section": "§14"
+    },
+    {
+      "id": "Q09",
+      "topic_en": "Environmental reconstitution",
+      "question_en": "Which outflow supports or suppresses star formation under which conditions?",
+      "current_state_en": "One environmental observation was not generalized to every black hole.",
+      "resolved": false,
+      "source_section": "§9.3"
+    },
+    {
+      "id": "Q10",
+      "topic_en": "Stage and clock",
+      "question_en": "How can the founder's stage classification be connected with specified process times?",
+      "current_state_en": "No universal fast/slow clock ratio is assigned to a stage.",
+      "resolved": false,
+      "source_section": "§9.4"
+    },
+    {
+      "id": "Q11",
+      "topic_en": "Criterion of cosmic Yek",
+      "question_en": "Within which scope are boundary, integration and persistence sufficient for the physical cosmos as a whole?",
+      "current_state_en": "Conceptual wholeness is proposed; a single biological organism is not inferred.",
+      "resolved": false,
+      "source_section": "§4"
+    },
+    {
+      "id": "Q12",
+      "topic_en": "Clock comparisons",
+      "question_en": "Between which observers and worldlines will local proper times be compared?",
+      "current_state_en": "A restricted Schwarzschild-exterior example was calculated.",
+      "resolved": false,
+      "source_section": "§§7,9.4"
+    },
+    {
+      "id": "Q13",
+      "topic_en": "Cosmic cycle",
+      "question_en": "What dynamical and entropy account would be needed to propose a global cycle beyond local transformations?",
+      "current_state_en": "No periodic-universe model is currently constructed.",
+      "resolved": false,
+      "source_section": "§10"
+    },
+    {
+      "id": "Q14",
+      "topic_en": "Independent contribution",
+      "question_en": "What does the developed conceptual arrangement do differently from existing philosophy-of-cosmology approaches and methods performing the same task?",
+      "current_state_en": "Kunz, Scherrer and standard perturbation results are not presented as new discoveries.",
+      "resolved": false,
+      "source_section": "§16"
+    },
+    {
+      "id": "Q15",
+      "topic_en": "Author review of new definitions",
+      "question_en": "Do the eight editorial definitions adequately carry the relationships intended by the founder?",
+      "current_state_en": "Version-specific final scientific acceptance has not been recorded.",
+      "resolved": false,
+      "source_section": "CONCEPTS.json"
+    },
+    {
+      "id": "Q16",
+      "topic_en": "Complete English manuscript",
+      "question_en": "How is a complete English counterpart established as the Turkish scientific structure progresses through final review?",
+      "current_state_en": "The complete English e01 manuscript is now prepared under the author's publication-language correction; final scientific and independent language review remain open.",
+      "resolved": false,
+      "source_section": "English synopsis"
+    }
+  ],
+  "inherited_22_physics_questions_modified": false
+}

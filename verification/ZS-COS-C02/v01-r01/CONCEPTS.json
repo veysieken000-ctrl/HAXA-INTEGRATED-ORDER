@@ -1,0 +1,110 @@
+{
+  "status": "EDITORIAL_DEFINITION_PROPOSALS_FOR_AUTHOR_REVIEW",
+  "founder_quotes_are_not_replaced": true,
+  "concepts": [
+    {
+      "id": "C01",
+      "term_tr": "Kuruluş zemini",
+      "definition_tr": "Bir varlığın veya ilişkinin mümkün ve gerçekleşebilir olmasını sağlayan, mevcut bileşen listesiyle tüketilmeyen koşullar ve bağımlılıklar.",
+      "manuscript_section": "§3",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C02",
+      "term_tr": "Yerel kuruluş",
+      "definition_tr": "Belirli taşıyıcı ve ilişkilerin, açıklanmış sınır ve devamlılık koşullarında belirli bütün olarak gerçekleşmesi.",
+      "manuscript_section": "§§3–4",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C03",
+      "term_tr": "Kozmik bütünlük",
+      "definition_tr": "Yerel varlıkların ayrılığını koruyarak kuruluş, ilişkiler ve tarihlerini ortak düzende birlikte açıklayabilme.",
+      "manuscript_section": "§4",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C04",
+      "term_tr": "Mekân",
+      "definition_tr": "Varlıkların birlikte bulunmasının, ayrılmasının, konumlanmasının ve fiziksel ilişkiler kurabilmesinin düzeni.",
+      "manuscript_section": "§6",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C05",
+      "term_tr": "Zaman",
+      "definition_tr": "Kuruluşların gerçekleşme, değişim ve devamlılık ilişkilerinin sırası; uygun saat bağı kurulduğunda ölçülen süre.",
+      "manuscript_section": "§7",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C06",
+      "term_tr": "Oluşum",
+      "definition_tr": "Daha önce seçilen kapsamda gerçekleşmeyen belirli bir kuruluşun gerçekleşmesi.",
+      "manuscript_section": "§5",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C07",
+      "term_tr": "Gelişim",
+      "definition_tr": "Gerçekleşen kuruluşun imkânlarının tarih içinde açılması, değişmesi veya fıtratına uygun olgunlaşması; Öz’ün değişmesi değil.",
+      "manuscript_section": "§5",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    },
+    {
+      "id": "C08",
+      "term_tr": "Yeniden kuruluş",
+      "definition_tr": "Önceki dönüşümün değiştirdiği taşıyıcı ve koşulların başka bütünün oluşumuna katılması.",
+      "manuscript_section": "§10",
+      "source_foundation": [
+        "ANA-SENTEZ-01 v06-r07",
+        "Current HEBUN-CONTEXT",
+        "ZS-PHY-C01 v01-r03",
+        "Current founder cosmology statements"
+      ],
+      "approved_as_founder_definition": false
+    }
+  ]
+}
