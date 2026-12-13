@@ -17,7 +17,7 @@
     "tr",
     "kmr"
   ],
-  "status": "PUBLICATION_PREPARED",
+  "status": "OPEN_RESEARCH_PREPRINT",
   "licence": "CC-BY-4.0",
   "author_release_approval_recorded": true,
   "independent_language_review_complete": false,
@@ -26,7 +26,7 @@
   "journal_assigned": false,
   "journal_submission_reported": false,
   "doi": "10.5281/zenodo.25165310",
-  "zenodo_state": "draft",
+  "zenodo_state": "published",
   "zenodo_url": "https://zenodo.org/records/25165310",
   "zenodo_original_language_only": true,
   "zenodo_files": [
