@@ -695,23 +695,45 @@
       "phase": "ZS",
       "component": "ZS-PHY",
       "primary_topic": "fizik",
-      "related_topics": [],
+      "related_topics": [
+        "hebun",
+        "zanabun"
+      ],
       "science_order": 12,
       "science_section": 3,
       "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
       "title_en": "Quantum Physics and the Physical Foundations of Being",
-      "question": "Bir ölçüm düzeni hangi iki fiziksel öngörüyü ayırır?",
+      "question": "Bir bütünün kuruluşu, devamlılığı, çözülmesi ve başka kuruluşlara etkisi hangi ilişkilerle açıklanır; bu açıklamanın doğruluk karşılığına hangi izlerden ulaşılır?",
       "route": "makaleler/ZS-PHY-C01.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r03",
+      "full_text": [
+        {
+          "language": "tr",
+          "path": "publications/ZS-PHY-C01/v01-r03/tr.html"
+        },
+        {
+          "language": "en",
+          "path": "publications/ZS-PHY-C01/v01-r03/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ZS-PHY-C01/v01-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/ZS-PHY-C01/v01-r03/index.html",
+      "machine_path": "publications/ZS-PHY-C01/v01-r03/MACHINE-READABLE.json",
       "related_articles": [
         "L2-RUH-ZAMAN-01",
         "L2-K04",
         "VAROLMA-DUZEN-SISTEM-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25142839",
+      "doi_language": "tr",
+      "zenodo_url": "https://zenodo.org/records/25142839",
+      "zenodo_status": "published",
+      "scientific_status": "research_draft_preprint",
+      "scientific_final_author_review_complete": false
     },
     {
       "key": "ZS-COS-C02",

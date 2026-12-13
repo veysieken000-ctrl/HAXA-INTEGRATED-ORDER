@@ -1,0 +1,445 @@
+{
+  "schema": "zanistarast.source-review.v3",
+  "version": "v01-r03",
+  "as_of": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "corpus_base": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+  "founder_framework": "../../../RESEARCH-FRAMEWORK-CONTEXT.json",
+  "inherited_reviews": [
+    {
+      "path": "../r01/SOURCE-REVIEW.json",
+      "scope": "Historical internal and legacy reference review; no fresh claim of reading all books or full old papers."
+    },
+    {
+      "path": "../r02/SOURCE-REVIEW.json",
+      "scope": "Light, quantum and ontology comparison lineage retained."
+    },
+    {
+      "path": "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/SOURCE-REVIEW.json",
+      "scope": "Verse, hidden sector, FLRW, scalar and k-essence selected passages inherited; no fresh current-viability audit."
+    }
+  ],
+  "fresh_corpus_reads": [
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/AUTHOR-DIRECTION.json",
+      "git_blob": "0b74f94a628c20b61e277e38270fe68aeb41404b",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/CONTINUATION.md",
+      "git_blob": "f72a1a549d0b8e78bf6f91ad0fbe4b7b5fe64d2a",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/SOURCE-REVIEW.json",
+      "git_blob": "9413c5e932f322cb695090b5750479010be4d71d",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/CLAIM-COVERAGE.json",
+      "git_blob": "42ff2b79860d73851d76f288ef77dbbcddd0f784",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUR-ARTICLE-FRAMEWORK-TR.md",
+      "git_blob": "2d7a8121c01ce35ba0a44086ce1697fd6dd53cad",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUNDER-STATEMENT-2026-12-13.txt",
+      "git_blob": "3a817344c46e21e1a8459f49b62a1bf4618823cc",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUNDER-SUPPLEMENT-2026-12-13.txt",
+      "git_blob": "fd642bf310ed05c9f564953ef32e70d2dc8195a9",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUNDER-PARTICLES-CLARIFICATION-2026-12-13.txt",
+      "git_blob": "f4bd68557f6bfc32add210be69eb11c6a2aa4ab1",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUNDER-ESIR-CLARIFICATION-2026-12-13.txt",
+      "git_blob": "06a1a8a1184ca0bb709990897562ac124d1d967b",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/FOUNDER-LIGHT-RESEARCH-REQUEST-2026-12-13.txt",
+      "git_blob": "5a2dcf7a6d74086e4de5a121d18303a6c2c50175",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r01/research-notes/Alev-Plazma-Isik-Arastirma-Notu-v01.md",
+      "git_blob": "b62971f9334d8a954439d4c15f3b6add1049ac6b",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/README.md",
+      "git_blob": "2ac121634de231bcd0832d77ef771f76c484e9c8",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/CONTINUATION.md",
+      "git_blob": "a3959678780e5453d902d52db8075fcfdb5d2701",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/ARTICLE-METADATA.json",
+      "git_blob": "7aad8f0e3f01fae034a25bcae31f30a712125962",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/SOURCE-REVIEW.json",
+      "git_blob": "1f49f7cc802a31da5927c1f498139ec2a65f5caf",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/ARGUMENT-TRACE.json",
+      "git_blob": "c56906b0c7312844d97ee7f3eac24d27e510434d",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/CLAIM-COVERAGE.json",
+      "git_blob": "2cd6c0bea038f8455ab15ab7494ec6ac3dfd2c71",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/CALCULATION.py",
+      "git_blob": "adf0662b7358381793e8b8441e9eabf959fd9c3f",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/CALCULATION-CHECK.json",
+      "git_blob": "7ce95308c8d0d29c040434a4b737e1d09249643d",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/RASTERAST-REVIEW.md",
+      "git_blob": "5712b07297e0f9ddc53c2ed808dde8a54a10a827",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/ZS-PHY-C01-TR-v01-r02.md",
+      "git_blob": "faeb0aebdd847ef4f24bc9280d28a75251289b99",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/ZS-PHY-C01-EN-v01-r02.md",
+      "git_blob": "98a535d807adefaba7303c0bf473130b13159746",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/r02/build_preview.py",
+      "git_blob": "90bd8412a472f1fb09330003e01bdce957218d3f",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/Duman-Isiksiz-Enerji-Karanlik-Sektor-Arastirma-Notu-v01.md",
+      "git_blob": "e2b1f87a2683235553c32c5d775f1c821b1335d8",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt",
+      "git_blob": "9fb622a6c7674238f5b03d0955e325a57a1df02e",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/SOURCE-REVIEW.json",
+      "git_blob": "5bedcb15fdc53bf1be6ea6664d9dafa256ccec02",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/CLAIM-TRACE.json",
+      "git_blob": "4f258edd2a0edb6cf972488a76373646cdebe17a",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/MODEL-CHECK.py",
+      "git_blob": "529dc3e6c1bc39b4c98fc0ed701d8f03851c0938",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-PHY-C01-v01/research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/MODEL-CHECK.json",
+      "git_blob": "769d40a512b48eb95c0b3ec2810485d316615c69",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "01-kanonik-denetim/KURUCU-ARASTIRMA-CERCEVESI-ONCELIGI-2026-12-13.txt",
+      "git_blob": "1d4b4197af0781f6b60796a9cbf85a1fc1eab4d4",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt",
+      "git_blob": "c94f2e5af0ef42fad62f4e9c7149b4226df4e0f2",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/MASTER-ROADMAP.md",
+      "git_blob": "90dad1ae006033ee0ec4e675d3b175e62f54a897",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/PROJECT-ARCHITECTURE.json",
+      "git_blob": "48713bd2d3c7a22da1d0f39ff535e777ee0f3ff3",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/PROTECTED-SUBMISSIONS.json",
+      "git_blob": "1b991c1a11999114bac821ae463e5a2689b71ce1",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/ARTICLE-REGISTRY.json",
+      "git_blob": "a2615ff733b2e407b9479ec2b2b44f60cae2e912",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/JOURNAL-EXCLUSION-LEDGER.json",
+      "git_blob": "1d7188e94e0a94d30ceea6642195ea8918b62b9c",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/CHINA-JOURNAL-REGISTRY.json",
+      "git_blob": "ee6c8534b2c0fbff94b14687171ed939eeba5fe9",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/RESEARCH-GAPS.json",
+      "git_blob": "8755086616970c372aed0bba9b1eab29fa05a62e",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/CHANGELOG.md",
+      "git_blob": "796af4097ba3b820c9ceaf25e467f2424932f11a",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "34dd4025ab7598839880f6c4b833a964bb91b34b",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "00-AKTIF-YONETIM/ACTIVE-TASK.json",
+      "git_blob": "04060ef5f9a1b0c86190627a3d1b54e65ed8323f",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Current rules and relevant records; not a fresh audit of every historical entry."
+    },
+    {
+      "path": "RESEARCH-FRAMEWORK-CONTEXT.json",
+      "git_blob": "e0755e1774ae778c2487a24970079ada728269c5",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "docs/KURUCU-ARASTIRMA-CERCEVESI-2026-12-13.md",
+      "git_blob": "571f54db46c1aa07161993f55d8fdc5f731030a9",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "HEBUN-CONTEXT.json",
+      "git_blob": "5ce74cd6e00b21b57d114a0414a49bc529a2d63b",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    },
+    {
+      "path": "ZANABUN-CONTEXT.json",
+      "git_blob": "d725afa9ebb8b860ff4aa1e90be6e9b2ff882044",
+      "commit": "3522bb70a4d52d20b4c7046191422e3b32c17efd",
+      "scope": "Retrieved complete source; relevant conceptual, founder or scientific content reviewed."
+    }
+  ],
+  "new_source_comparisons": [
+    {
+      "id": "BH1",
+      "kind": "PRIMARY_RESEARCH_ABSTRACT",
+      "title": "Black-hole-triggered star formation in the dwarf galaxy Henize 2–10",
+      "authors": [
+        "Zachary Schutte",
+        "Amy E. Reines"
+      ],
+      "year": 2022,
+      "doi": "10.1038/s41586-021-04215-6",
+      "url": "https://arxiv.org/abs/2201.08396",
+      "reviewed_scope": "Author abstract and indexed primary journal metadata; full PDF attempts unsuccessful.",
+      "supports": "An outflow-related triggered-star-formation interpretation for Henize 2-10.",
+      "raw_data_reanalysed": false
+    },
+    {
+      "id": "BH2",
+      "kind": "PRIMARY_RESEARCH_SELECTED_FULLTEXT",
+      "title": "The ALMA View of Positive Black Hole Feedback in the Dwarf Galaxy Henize 2–10",
+      "authors": [
+        "Hansung B. Gim",
+        "Amy E. Reines"
+      ],
+      "year": 2024,
+      "doi": "10.3847/1538-4357/ad1b62",
+      "url": "https://arxiv.org/html/2401.02486v1",
+      "reviewed_scope": "Abstract, introduction, observational/data description, III.2.4–6 and IV. Not a full rederivation or raw ALMA reanalysis.",
+      "supports": "Molecular-gas excitation/compression supports positive feedback; higher-resolution needs retained.",
+      "limitations": "Excitation interpretation, resolution and potential alternatives are not erased; no proof of material returning from interior.",
+      "raw_data_reanalysed": false
+    },
+    {
+      "id": "BH3",
+      "kind": "PRIMARY_RESEARCH_SELECTED_FULLTEXT",
+      "authors": [
+        "Michael Kesden"
+      ],
+      "year": 2012,
+      "doi": "10.1103/PhysRevD.85.024037",
+      "url": "https://arxiv.org/pdf/1109.6329",
+      "reviewed_scope": "Abstract and introduction, especially equation (1) and warning about Newtonian approximation near horizon.",
+      "supports": "Order-of-magnitude tidal scaling and need for spin/relativity/capture; old forecasts not used as current results."
+    },
+    {
+      "id": "BH4",
+      "kind": "PRIMARY_SIMULATION_SELECTED_FULLTEXT",
+      "authors": [
+        "Alexander Tchekhovskoy",
+        "Ramesh Narayan",
+        "Jonathan C. McKinney"
+      ],
+      "year": 2011,
+      "doi": "10.1111/j.1745-3933.2011.01147.x",
+      "url": "https://arxiv.org/pdf/1108.0412",
+      "reviewed_scope": "Abstract, introduction, energy-flux/efficiency definitions and numerical setup; non-radiative GRMHD, chosen magnetic flux and spin.",
+      "supports": "Existing rotational energy can contribute to outflows under modeled conditions.",
+      "limitations": "Simulation result; not a new simulation or universal efficiency law."
+    },
+    {
+      "id": "BH5",
+      "kind": "OFFICIAL_INSTITUTIONAL_EXPLANATION",
+      "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+      "reviewed_scope": "Event horizon, accretion, particle jets and singularity passages.",
+      "supports": "Distinguishing exterior accretion from interior causal scope and unknown quantum completion."
+    },
+    {
+      "id": "B1",
+      "kind": "PRIMARY_RESEARCH_AUTHOR_INSTITUTION_ABSTRACT",
+      "authors": [
+        "R.W. Weaver",
+        "J.A. Entry",
+        "A. Graves"
+      ],
+      "year": 2005,
+      "doi": "10.1139/w05-071",
+      "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=178331",
+      "reviewed_scope": "Complete USDA ARS metadata, interpretive summary and technical abstract; indexed PubMed abstract. Not full tables.",
+      "supports": "Culture-based bacterial populations in fresh/dry manure; used solely to resolve scale/whole distinction."
+    },
+    {
+      "id": "B2",
+      "kind": "OFFICIAL_TECHNICAL_MANUAL_SELECTED_PASSAGES",
+      "organization": "USDA NRCS",
+      "year": 2012,
+      "url": "https://directives.nrcs.usda.gov/sites/default/files2/1720533147/Chapter%2005%20-%20Role%20of%20Soils%20in%20Manure%20Management.pdf",
+      "reviewed_scope": "Chapter 5, relevant 651.0501–3 soil phases, biodegradation and mineralization passages.",
+      "supports": "Environmental transformation depends on biological, chemical and physical conditions."
+    },
+    {
+      "id": "B3",
+      "kind": "OFFICIAL_CONSENSUS_BOOK_INDEXED_PASSAGE",
+      "organization": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2021,
+      "doi": "10.17226/25806",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK600598/",
+      "metadata_url": "https://www.nationalacademies.org/projects/DELS-BANR-13-02/publication/25806",
+      "reviewed_scope": "Indexed Energy chapter passage listing maintenance, milk, pregnancy, growth and reserves; official book metadata. Direct chapter access returned verification wall.",
+      "supports": "A comparison for multiple energy-use outcomes; no numerical animal budget or current feeding advice."
+    },
+    {
+      "id": "G1",
+      "kind": "PRIMARY_RESOLUTION_EXPLANATION_SELECTED_FULLTEXT",
+      "authors": [
+        "Andrej Prša et al."
+      ],
+      "year": 2016,
+      "doi": "10.3847/0004-6256/152/2/41",
+      "url": "https://arxiv.org/pdf/1605.09788",
+      "reviewed_scope": "Introduction, section 3 and Table 1 with nominal solar radius and mass parameter.",
+      "supports": "Exact nominal conversion values, not perfectly known actual solar properties."
+    },
+    {
+      "id": "BH6",
+      "kind": "PRIMARY_EFFECTIVE_QUANTUM_GRAVITY_SELECTED_FULLTEXT",
+      "authors": [
+        "Abhay Ashtekar",
+        "Javier Olmedo",
+        "Parampreet Singh"
+      ],
+      "year": 2018,
+      "doi": "10.1103/PhysRevD.98.126003",
+      "url": "https://arxiv.org/pdf/1806.02406",
+      "version": "v3",
+      "reviewed_scope": "Abstract, introduction and opening of II, VI selected discussion/limitations especially full quantum dynamics and eternal-versus-collapse/evaporation scope. Not all 47 pages.",
+      "supports": "An effective LQG-inspired geometric transition replaces a classical singularity within the model.",
+      "limitations": "Vacuum ideal geometry, not a composition calculation for swallowed stars, not empirical confirmation or full quantum/collapse dynamics."
+    }
+  ],
+  "inherited_dark_source_id_map": {
+    "R9": "D01/D02",
+    "R10": "D02",
+    "DS1": "D03",
+    "DS2": "D04",
+    "DS3": "D05",
+    "DS4": "D06"
+  },
+  "access_failures_retained": [
+    "Schutte/Reines full PDF routes",
+    "PubMed direct reCAPTCHA; USDA author record accessible",
+    "NASEM chapter direct verification wall; indexed relevant passage and official metadata accessible"
+  ],
+  "scientific_final_author_review_complete": false,
+  "independent_contribution_verified": false,
+  "limits": [
+    "No full-transcript access to all previous conversations claimed.",
+    "No complete rereading of all historical books or reference lists claimed.",
+    "No independent experiment, astronomical data reanalysis, cow budget or black-hole interior computation.",
+    "No comprehensive current observational viability or originality review.",
+    "References are summaries within the stated reading scope, with original sources linked."
+  ]
+}

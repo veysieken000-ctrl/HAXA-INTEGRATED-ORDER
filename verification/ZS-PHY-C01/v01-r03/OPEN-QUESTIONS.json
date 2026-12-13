@@ -1,0 +1,444 @@
+{
+  "schema": "zanistarast.open-questions.v1",
+  "version": "v01-r03",
+  "as_of": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "article": "ZS-PHY-C01",
+  "record_type": "PRESERVED_RESEARCH_QUESTIONS_NOT_NEW_OFFICIAL_CANDIDATES",
+  "foundations": [
+    "Hebûn",
+    "Zanabûn",
+    "Rasterast"
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "question_tr": "Bütünlük hangi ölçekte?",
+      "question_en": "At which scale is wholeness evaluated?",
+      "status": "PARTIAL_CONCEPTUAL_ANSWER",
+      "sections": "2,6.4,11.3",
+      "current_answer_tr": "Öz, Tek, Yek ve Varlıksı farklı görevler taşır; inek, ot, dışkı karışımı ve mikroorganizma aynı ölçekte değerlendirilmez.",
+      "missing_bridge_tr": "Her örnekte sınır, devamlılık ve bütünlük ölçütünü açıkça seçmek.",
+      "next_step_tr": "Aynı malzemenin farklı ölçekte statü kazanmasını örneklerle karşılaştır; değişmez Öz ile değişen katmanları ayrı izle.",
+      "depends_on": [],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json",
+        "../../../01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q02",
+      "question_tr": "İki üçlü hangi kuruluşları anlatıyor?",
+      "question_en": "Which constitutions are meant by the two triples?",
+      "status": "OPEN_FOUNDER_MEANING",
+      "sections": "6.1",
+      "current_answer_tr": "Proton/nötron değerlik kuarkları ve atomik bağ, açıklayıcı örneklerdir; kurucunun kesin iki üçlü listesi değildir.",
+      "missing_bridge_tr": "Hangi bileşen sayımının ve kuruluş ilişkisinin kastedildiği.",
+      "next_step_tr": "Üçlü sayımı zorunlu evrensel biçim yapmadan seçenekleri koru.",
+      "depends_on": [
+        "Q01"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q03",
+      "question_tr": "“Kanun olur”, ruh/zemin ve gerçekleşme nasıl bağlanır?",
+      "question_en": "How do kanun olur, ruh/ground and realization connect?",
+      "status": "OPEN_ONTOLOGICAL_BRIDGE",
+      "sections": "4,6.3,6.4",
+      "current_answer_tr": "Kuruluş bağı, verilmiş düzenin gerçekleşmesi ve yeni yasanın ortaya çıkması üç yorum olanağıdır.",
+      "missing_bridge_tr": "Ontolojik zeminle belirli kuruluş arasında argüman; fiziksel ek etki istenirse dinamik model.",
+      "next_step_tr": "Her yorumu ilk atom örneğine uygula; açıklama döngüsü ve eksik öncülü göster.",
+      "depends_on": [
+        "Q01",
+        "Q02"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q04",
+      "question_tr": "Kalem, kâğıt ve mürekkebin görevleri nasıl birlikte işler?",
+      "question_en": "How do Pen, paper and ink roles work together?",
+      "status": "PARTIAL_EDITORIAL_SYNTHESIS",
+      "sections": "3–5,6.4",
+      "current_answer_tr": "Kaynak, zemin, içerik, gerçekleşme ve okuma görevleri ayrıldı; bu eşleme editoryal yorumdur.",
+      "missing_bridge_tr": "Benzerliğin hangi açıklama görevinde korunduğu ve kurucu tarafından son değerlendirmesi.",
+      "next_step_tr": "İskelet–et ve inek örneğinde aynı görevlerin hangi soruları açtığını karşılaştır.",
+      "depends_on": [
+        "Q01",
+        "Q03"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q05",
+      "question_tr": "İskelet–et metaforu neyi açıklıyor?",
+      "question_en": "What does skeleton–flesh explain?",
+      "status": "PARTIAL_CONCEPTUAL_ANSWER",
+      "sections": "6,6.4",
+      "current_answer_tr": "Bileşenlerin listesiyle gerçekleşmiş bütünün ayrımı kuruldu; C,R,S,B,κ soru düzeni önerildi.",
+      "missing_bridge_tr": "Gerekli koşullardan yeterli kuruluş koşullarına geçiş.",
+      "next_step_tr": "Hidrojen bağlı durumu ile fiilî oluşumunu ayır; canlılara ilişkin evrensel kemik koşulu yükleme.",
+      "depends_on": [
+        "Q01",
+        "Q03"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json",
+        "FOUNDER-SYNTHESIS-REQUEST-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q06",
+      "question_tr": "Duman hâlindeki sema ile düzenlenme nasıl açıklanır?",
+      "question_en": "How can smoke and ordering of the heaven be understood?",
+      "status": "SOURCE_IDENTIFIED_BRIDGE_OPEN",
+      "sections": "5.3",
+      "current_answer_tr": "Doğru bağlam Fussilet 41:11–12; teknik plazma/karanlık madde özdeşliği ayetin lafzında kurulmuş değildir.",
+      "missing_bridge_tr": "Kaynak anlamından seçilmiş ontolojik argümana ve fiziksel modele geçiş.",
+      "next_step_tr": "Ayet, yorum, fiziksel süreç ve gözlem için ayrı gerekçe ver; soru kaydını koru.",
+      "depends_on": [
+        "Q04",
+        "Q05"
+      ],
+      "source_records": [
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q07",
+      "question_tr": "Ateşin tersi / ışıksız dönüşüm mümkün mü?",
+      "question_en": "Can a process transform energy without visible fire?",
+      "status": "PARTIAL_PHYSICAL_COMPARISON",
+      "sections": "7.1–5",
+      "current_answer_tr": "Enerji aktarımı görünür ateşe zorunlu değildir; çeşitli ters/ışıksız süreçler ayrı ayrı tanımlanabilir.",
+      "missing_bridge_tr": "Kurucunun sezgisinden seçilen özgül süreç ve durum tanımı.",
+      "next_step_tr": "Maddeyi yeniden adlandırmak yerine etkileşim, enerji taşıyıcısı ve dolaylı iz belirle.",
+      "depends_on": [
+        "Q06"
+      ],
+      "source_records": [
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q08",
+      "question_tr": "Karanlık ışınım tek başına hızlanma sağlar mı?",
+      "question_en": "Can dark radiation alone produce acceleration?",
+      "status": "CONDITIONAL_NEGATIVE_RESULT",
+      "sections": "7.6–7",
+      "current_answer_tr": "GR/FLRW, pozitif basınçsız madde ve serbest izotropik relativistik ışınım altında ρ+3p=ρm+2ρr≥0; iç Q aktarımı sonucu değiştirmez.",
+      "missing_bridge_tr": "Bu sınırlı model dışına çıkılacaksa ek gerilim, alan veya yerçekimi ilişkisi.",
+      "next_step_tr": "Denklem/varsayımı değiştiriyorsan hangi adımın değiştiğini belirt; mevcut hesabı bütün modellere genelleme.",
+      "depends_on": [
+        "Q07"
+      ],
+      "source_records": [
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q09",
+      "question_tr": "Aynı alan farklı rejimlerde madde ve karanlık enerji benzeri etki verebilir mi?",
+      "question_en": "Can one field have matter-like and dark-energy-like regimes?",
+      "status": "PUBLISHED_COMPARATORS_FOUND_MODEL_OPEN",
+      "sections": "7.6",
+      "current_answer_tr": "Kanonik alan için V>2K eşiği ve farklı bir k-essence karşılaştırması bulundu; bunlar aynı model değildir.",
+      "missing_bridge_tr": "Eylem, parametreler, kararlı çözüm, toplam ivme ve gözlem uyumu.",
+      "next_step_tr": "Kanonik örnek, Scherrer modeli ve kurucunun önerisini ayrı kurup hangi soruyu yanıtladıklarını karşılaştır.",
+      "depends_on": [
+        "Q08"
+      ],
+      "source_records": [
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q10",
+      "question_tr": "Görünmeyen süreç hakkında hangi iz bilgi verir?",
+      "question_en": "Which traces can identify an invisible process?",
+      "status": "OPEN_PHYSICAL_DISCRIMINATION",
+      "sections": "7.3–7,8–10",
+      "current_answer_tr": "Görünür ışık tek erişim yolu değildir; eksik enerji gibi kanallar örneklenir.",
+      "missing_bridge_tr": "Sinyal dağılımı, alternatif nedenler, aygıt yanıtı ve ayırt edici öngörü.",
+      "next_step_tr": "Önerilen süreç için en az iki alternatif modelin aynı ve farklı kayıtlarını hesapla.",
+      "depends_on": [
+        "Q07",
+        "Q09"
+      ],
+      "source_records": [
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q11",
+      "question_tr": "İnek–kara delik benzetmesinin çoklu sonuçları hangi ilişkide korunur?",
+      "question_en": "Which multiple-outcome relation carries across cow and black hole?",
+      "status": "PARTIAL_RELATIONAL_SYNTHESIS",
+      "sections": "11.1–5",
+      "current_answer_tr": "Alım, devamlılık/büyüme, farklı ürün/akışlar ve çevre koşullarına etki birlikte kuruldu.",
+      "missing_bridge_tr": "Alanlar arasında korunan ilişkinin kapsamı; fiziksel mekanizmaların ayrı kurulması.",
+      "next_step_tr": "Sistem sınırı ve zaman aralığını seç; iç birikim, dış akış, ışınım ve mevcut enerji rezervlerini ayır.",
+      "depends_on": [
+        "Q01",
+        "Q05"
+      ],
+      "source_records": [
+        "../../../01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt",
+        "FOUNDER-ANALOGY-MEANING-CLARIFICATION-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q12",
+      "question_tr": "Ufuk içindeki madde hangi kuantum duruma gider?",
+      "question_en": "What quantum state does infalling matter reach inside the horizon?",
+      "status": "THEORETICAL_COMPARATOR_FOUND_INTERIOR_OPEN",
+      "sections": "11.4,11.6",
+      "current_answer_tr": "Dış gaz, ufuk ve son kuantum durum ayrıldı. Etkin Kruskal modelinde geometrik geçiş karşılaştırması bulundu; yutulan yıldız maddesinin son durumu hesaplanmadı.",
+      "missing_bridge_tr": "Dinamik teori, rejim ve son durum tanımı; erişilebilir fark.",
+      "next_step_tr": "Etkin geometrik geçiş ile madde durumu, gerçek çökme/buharlaşma ve erişilebilir iz arasındaki bağı araştır; Q12 çözülmüş sayılmaz.",
+      "depends_on": [
+        "Q11"
+      ],
+      "source_records": [
+        "../../../01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q13",
+      "question_tr": "Çözülen kuruluş başka oluşumlara hangi yoldan katılır?",
+      "question_en": "By which path can dissolved constitution participate in new formations?",
+      "status": "OPEN_STRONG_FOUNDER_QUESTION",
+      "sections": "11.5–7",
+      "current_answer_tr": "Çevredeki koşulları değiştirmenin yeni oluşumlara etkisiyle, ufuk içinden maddenin çıkması ayrı savlardır.",
+      "missing_bridge_tr": "Dönüşüm yeri, bileşenlerin devamlılığı ve sonraki kuruluşla fiziksel bağlantı.",
+      "next_step_tr": "Çevresel geribesleme, yıldız parçalanması ve iç kuantum süreçlerini ayrı modellerle izle.",
+      "depends_on": [
+        "Q11",
+        "Q12"
+      ],
+      "source_records": [
+        "../../../01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt",
+        "FOUNDER-ANALOGY-MEANING-CLARIFICATION-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q14",
+      "question_tr": "Büyüme, üreme ve yeni merkezler için daha genel ilişki var mı?",
+      "question_en": "Is there a more general relation among growth, reproduction and new centres?",
+      "status": "OPEN_EDITORIAL_EXTENSION",
+      "sections": "11.2–3",
+      "current_answer_tr": "Üreme vurgusu korundu; kara deliğe aynı biyolojik süreç atanmadı.",
+      "missing_bridge_tr": "Genellemenin ölçütü, örnekleri ve karşı örnekleri.",
+      "next_step_tr": "Organizma üremesi ile fiziksel yapı oluşumunu görev ve mekanizma bakımından karşılaştır; benzerliği varsayma.",
+      "depends_on": [
+        "Q11",
+        "Q13"
+      ],
+      "source_records": [
+        "FOUNDER-ANALOGY-MEANING-CLARIFICATION-2026-12-13.txt",
+        "FOUNDER-SYNTHESIS-REQUEST-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q15",
+      "question_tr": "Karanlık madde mekânın zemini olabilir mi?",
+      "question_en": "Could dark matter ground the constitution of space?",
+      "status": "OPEN_ONTOLOGICAL_AND_PHYSICAL_BRIDGE",
+      "sections": "11.8",
+      "current_answer_tr": "Kurucunun güçlü mekânın kuruluşu savı ve okyanus benzetmesi korunur.",
+      "missing_bridge_tr": "Mekân/geometri tanımı, zemin ilişkisi, dinamik ve gözlem farkı.",
+      "next_step_tr": "Var olan uzayzamandaki kaynak etkisiyle uzayzamanın kuruluşunu ayrı açıkla.",
+      "depends_on": [
+        "Q03",
+        "Q09"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json",
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q16",
+      "question_tr": "Karanlık enerji zamanın zemini olabilir mi?",
+      "question_en": "Could dark energy ground temporal constitution?",
+      "status": "OPEN_ONTOLOGICAL_AND_PHYSICAL_BRIDGE",
+      "sections": "7.6,11.8",
+      "current_answer_tr": "Saat süresi, kozmik genişleme ve enerji basıncı aynı kavram sayılmaz; kurucu soru korunur.",
+      "missing_bridge_tr": "Zamanın hangi anlamı ve hangi kuruluş ilişkisi; ölçülebilir fark.",
+      "next_step_tr": "İvme denklemi ile zamanın ontolojik kuruluşu arasında eksik öncülleri göster.",
+      "depends_on": [
+        "Q08",
+        "Q09",
+        "Q15"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json",
+        "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q17",
+      "question_tr": "Olasılıklı fizikte doğruluk karşılığı nasıl kesinleşir?",
+      "question_en": "How is a truth counterpart established in probabilistic physics?",
+      "status": "PARTIAL_EPISTEMOLOGICAL_APPLICATION",
+      "sections": "8–10",
+      "current_answer_tr": "İkinci bilen ikinci insan değildir; Z/X örneği farklı erişimlerin farklı ayrım gücünü gösterir.",
+      "missing_bridge_tr": "Yasa düzeyinde uygun sınama ve sonlu verinin belirsizliği.",
+      "next_step_tr": "Gerçek aygıt hatası ve hazırlama koşullarıyla olasılık modelini kur; tek olayı kesin ontolojik kimliğe atlama.",
+      "depends_on": [
+        "Q10"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q18",
+      "question_tr": "Önerilen yöntemin bağımsız katkısı nedir?",
+      "question_en": "What is the method's independent contribution?",
+      "status": "OPEN_COMPARATIVE_CONTRIBUTION",
+      "sections": "10.1,13",
+      "current_answer_tr": "Kuruluş–dönüşüm–iz görevleriyle soru üretimi gösterildi; üstünlük ve kapsamlı özgünlük doğrulanmadı.",
+      "missing_bridge_tr": "Daha geniş birincil literatür ve aynı görevde karşılaştırma ölçütü.",
+      "next_step_tr": "Mevcut tanı/analojik çıkarım yaklaşımlarıyla aynı örnekte hangi eksik sorunun yakalandığını değerlendir.",
+      "depends_on": [
+        "Q04",
+        "Q05",
+        "Q11",
+        "Q17"
+      ],
+      "source_records": [
+        "FOUNDER-SYNTHESIS-REQUEST-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q19",
+      "question_tr": "Gübre, canlılık ve geri dönüş hangi ölçekte tanımlanır?",
+      "question_en": "At which scale are manure, life and environmental return defined?",
+      "status": "PARTIAL_SCALE_RESOLUTION",
+      "sections": "11.2–3",
+      "current_answer_tr": "Ot bütünlüğünün kaybı ile mikroorganizmaların canlılığı birlikte düşünülebilir; girdiler tek ürüne gitmez.",
+      "missing_bridge_tr": "Belirli karışımın bileşimi ve dönüşüm koşulları.",
+      "next_step_tr": "Canlı organizma, canlı hücre ve biyolojik kökeni farklı ölçütlerle izle; yeni canlı deneyi yapılmış sayma.",
+      "depends_on": [
+        "Q01",
+        "Q11"
+      ],
+      "source_records": [
+        "../../../01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt",
+        "FOUNDER-ANALOGY-MEANING-CLARIFICATION-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q20",
+      "question_tr": "İçerik 12'de mi, 13'te mi, başka çalışmada mı büyümeli?",
+      "question_en": "Should material grow in article 12, 13 or another study?",
+      "status": "OPEN_AUTHOR_SCOPE_DECISION",
+      "sections": "12.1",
+      "current_answer_tr": "12 ana çalışmadır; 13–15 yalnız ortak çerçeve. Yeni aday/sayı veya kesin aktarım kararı yok.",
+      "missing_bridge_tr": "Bağımsız soru, literatür farkı, sonuç ve tekrar değerlendirmesi.",
+      "next_step_tr": "Önce mevcut soruları geliştir; resmî aday ekleme veya sayıları değiştirmeden seçenekleri karşılaştır.",
+      "depends_on": [
+        "Q08",
+        "Q13",
+        "Q18"
+      ],
+      "source_records": [
+        "FOUNDER-SYNTHESIS-REQUEST-2026-12-13.txt"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q21",
+      "question_tr": "Esir/mürekkep fiziksel bir modele nasıl bağlanabilir?",
+      "question_en": "How could esir/ink connect to a physical model?",
+      "status": "OPEN_PHYSICAL_BRIDGE",
+      "sections": "4,5.1,10.1",
+      "current_answer_tr": "Risale'de esir–mürekkep metinsel bağı var; kuantum alanıyla fiziksel özdeşlik henüz kurulmadı.",
+      "missing_bridge_tr": "Durum/alan tanımı, etkileşim, simetri ve alternatiften ayrılan sonuç.",
+      "next_step_tr": "Ontolojik taşıyıcı görev ile fiziksel mekanizma savını ayrı gerekçelendir.",
+      "depends_on": [
+        "Q03",
+        "Q04",
+        "Q10"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    },
+    {
+      "id": "Q22",
+      "question_tr": "Bağlı durumun varlığı atomun fiilî oluşumunu açıklar mı?",
+      "question_en": "Does a bound-state solution explain actual atomic formation?",
+      "status": "PARTIAL_CONDITIONAL_ANSWER",
+      "sections": "6.2,6.4",
+      "current_answer_tr": "Coulomb modelinde bağlı durum hesaplandı; bu tek başına yakalanma ve oluşum sürecini hesaplamaz.",
+      "missing_bridge_tr": "Enerji/impuls aktarımı, çevre ve başlangıç koşulları.",
+      "next_step_tr": "Işımalı birleşme veya çevreyle etkileşim gibi seçilmiş oluşum süreçlerini ayrı modelle.",
+      "depends_on": [
+        "Q05",
+        "Q07"
+      ],
+      "source_records": [
+        "../r01/AUTHOR-DIRECTION.json"
+      ],
+      "formulation": "EDITORIAL_RESEARCH_QUESTION_DERIVED_FROM_PRESERVED_FOUNDER_SOURCES",
+      "not_found_does_not_mean_impossible": true
+    }
+  ],
+  "counts": {
+    "total": 71,
+    "ZS": 35,
+    "NK": 36
+  },
+  "decision_to_transfer_content": false,
+  "official_candidates_added": 0
+}

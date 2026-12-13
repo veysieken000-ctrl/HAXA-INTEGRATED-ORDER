@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-13",
+  "version": "v01-r03",
+  "kind": "EXACT_SYMBOLIC_INSTRUCTIONAL_CHECK",
+  "data_source": "Explicit ideal states and Coulomb-model assumptions",
+  "quantum_device_executed": false,
+  "new_experiment": false,
+  "new_physics_or_theorem_claimed": false,
+  "probabilities": {
+    "rho_plus": {
+      "Z": [
+        "1/2",
+        "1/2"
+      ],
+      "X": [
+        "1",
+        "0"
+      ]
+    },
+    "rho_mix": {
+      "Z": [
+        "1/2",
+        "1/2"
+      ],
+      "X": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  },
+  "mixed_state_n_successive_plus": "2**(-n), IID ideal preparations only",
+  "hydrogen_model": {
+    "assumptions": [
+      "Nonrelativistic electron-proton Coulomb model",
+      "Centre-of-mass separated",
+      "Spin, relativistic and QED corrections excluded",
+      "r > 0; unnormalized radial trial eigenfunction exp(-r/a)"
+    ],
+    "a": "hbar**2/(k*mu)",
+    "energy": "-k**2*mu/(2*hbar**2)",
+    "eigenvalue_residual": "0",
+    "NIST_measurement_reproduced_or_fitted": false
+  },
+  "photon_example": {
+    "kind": "HYPOTHETICAL_VACUUM_WAVELENGTH_NOT_OBSERVATION",
+    "constants_source": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+    "wavelength_nm": 500,
+    "wavelength_m_exact": "1/2000000",
+    "frequency_hz_exact": "599584916000000",
+    "h_joule_second_exact": "132521403/200000000000000000000000000000000000000000",
+    "c_m_per_second_exact": "299792458",
+    "joule_per_ev_exact": "801088317/5000000000000000000000000000",
+    "energy_joule_exact": "19864458571489287/50000000000000000000000000000000000",
+    "energy_joule_decimal": "3.972891714297857e-19",
+    "energy_ev_exact": "6621486190496429/2670294390000000",
+    "energy_ev_decimal": "2.479683968664005",
+    "source_identity_inferred": false
+  },
+  "checks": {
+    "states_normalized": true,
+    "states_positive": true,
+    "effects_complete": true,
+    "Z_distributions_equal": true,
+    "X_distributions_differ": true,
+    "Coulomb_ground_state_energy_residual_zero": true,
+    "Coulomb_ground_state_energy_negative": true,
+    "photon_joule_ev_conversion_residual_zero": true,
+    "photon_hnu_equals_hc_over_lambda": true,
+    "photon_energy_positive": true
+  },
+  "all_checks_passed": true,
+  "limits": [
+    "A calculation checks the stated model, not the ontological premises.",
+    "Finite outcomes do not guarantee state discrimination.",
+    "Bound-state existence does not compute cosmological capture/formation.",
+    "Photon energy alone does not identify the source or its ontological ground."
+  ]
+}

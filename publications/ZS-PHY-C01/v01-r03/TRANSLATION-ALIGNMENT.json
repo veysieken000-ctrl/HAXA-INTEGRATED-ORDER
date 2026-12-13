@@ -1,0 +1,266 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "ZS-PHY-C01",
+  "scientific_version": "v01-r03",
+  "translation_version": "t01",
+  "original_language": "tr",
+  "languages": [
+    "tr",
+    "en",
+    "kmr"
+  ],
+  "complete_manuscript_translation": true,
+  "independent_language_review_complete": false,
+  "source_version_doi": "10.5281/zenodo.25142839",
+  "translation_separate_doi": null,
+  "ai_translation_disclosure": "English and Kurmanji translations use substantive AI assistance; no independent language review is claimed. Bibliographic work titles remain in the source language.",
+  "checks": {
+    "numbered_sections_14_equal": true,
+    "subsections_27_equal": true,
+    "bibliography_ids_62_equal": true,
+    "display_equations_12_retained": true,
+    "tables_13_retained": true,
+    "kurmanji_tex_equations_byte_equal_to_turkish": true,
+    "external_bibliography_urls_equal": true
+  },
+  "sections": [
+    {
+      "number": "1",
+      "texts": {
+        "tr": {
+          "title": "Soru ve araştırmanın yönü",
+          "sha256": "284d872d0b8baf1d98eebcee79706216ccb5b39b3999502f4e36dedd6700e46b"
+        },
+        "en": {
+          "title": "The question and direction of investigation",
+          "sha256": "90f36ac0b16fe80e8f9f60acedfdf3aeb9f15edf6255a14818848eadc1a09721"
+        },
+        "kmr": {
+          "title": "Pirs û arasteya lêkolînê",
+          "sha256": "34682aea13b0d9724402a7b0c522fef9e129a71b55844fe6a42ec1d6aeda8a6f"
+        }
+      }
+    },
+    {
+      "number": "2",
+      "texts": {
+        "tr": {
+          "title": "Hebûn: kaynak, Öz, Tek ve Yek",
+          "sha256": "a3f00893279598b42db7dda44a4a4214cf8094dd5eb72cedaf0306b5f31d2eca"
+        },
+        "en": {
+          "title": "Hebûn: source, essence, Tek and Yek",
+          "sha256": "2f82257be54a4ee286d761866046ec9f02cb2c2a4045c19bb72960f612c51f32"
+        },
+        "kmr": {
+          "title": "Hebûn: çavkanî, Öz, Tek û Yek",
+          "sha256": "f9fdee83c3cbb42ad5644883a07ba3d8b312c680ace42e215ad39a6177a29134"
+        }
+      }
+    },
+    {
+      "number": "3",
+      "texts": {
+        "tr": {
+          "title": "İlkson: Hüküm → Ahlak → Hüküm",
+          "sha256": "6b4dd6db690beadc215160dcec44a54523b7a3cb103021bc56fff0d26c3ab498"
+        },
+        "en": {
+          "title": "Ilkson: Judgment → Ahlak → Judgment",
+          "sha256": "3dc519445501f7f30173e3b831a6e710cf2ef64014603041562f6bbfe9b54ba9"
+        },
+        "kmr": {
+          "title": "İlkson: Hüküm → Ahlak → Hüküm",
+          "sha256": "90f17aa9f75043ec4d0fac248f29a0298a0f66146134dad1505692a761065ff3"
+        }
+      }
+    },
+    {
+      "number": "4",
+      "texts": {
+        "tr": {
+          "title": "Kalem, beyaz kâğıt, mürekkep ve iz",
+          "sha256": "9c85d1cdaff1808622fa1c5e1a1caddd344d37d0e04adeaee882856b0b7283cb"
+        },
+        "en": {
+          "title": "The Pen, white paper, ink and trace",
+          "sha256": "5e8818a540fc3fa472c9da2ee16198f49724b28841d8ca08ce8f2c64e7c607f2"
+        },
+        "kmr": {
+          "title": "Kalem, kaxeza spî, hibr û şop",
+          "sha256": "ca3a463a5a6ed83834040a987f532fbb0dd37f0964c53204c573ea7877552f58"
+        }
+      }
+    },
+    {
+      "number": "5",
+      "texts": {
+        "tr": {
+          "title": "Dinî kaynakla kurucu yorumun ilişkisi",
+          "sha256": "03123a2ec04ef5b5ec0c2d940581282770a76ece0ad0b584ece544739c4ba0cd"
+        },
+        "en": {
+          "title": "Religious sources and the founder’s interpretation",
+          "sha256": "55de99547ded265e6e9658ddfa39dc5d770d1d8b58e061aca65796bb726cee65"
+        },
+        "kmr": {
+          "title": "Têkiliya çavkaniya olî û şîroveya damezrîner",
+          "sha256": "7d7b16cb1853217fbc8a265c61d07ce264cde8b3d77b0a87e7a1affb46b93b57"
+        }
+      }
+    },
+    {
+      "number": "6",
+      "texts": {
+        "tr": {
+          "title": "Kemik–canlı bütünlüğü: öncül koşul neyi açıklar?",
+          "sha256": "230eeb7245e246a0ce047a9067f70fe03f5891d00e7b687b5bd716794cb5ef73"
+        },
+        "en": {
+          "title": "Bone and living wholeness: what does a precondition explain?",
+          "sha256": "a77e008978948d88a67d3c9fdc6f757a62280507ef55eb6c49b69d396a1706c9"
+        },
+        "kmr": {
+          "title": "Hestî–yekparebûna zindî: şerta pêşîn çi rave dike?",
+          "sha256": "adbdfec2118fc6e8e453feb514b57eb618572bd700bd0824d7fd384198e5d95c"
+        }
+      }
+    },
+    {
+      "number": "7",
+      "texts": {
+        "tr": {
+          "title": "Işığı üreten kuruluş, enerji aktarımı ve kayda geçen iz",
+          "sha256": "7f94a5c83a996d6f977377a26a029068c05267fda82264310bb9326e77f3ff7a"
+        },
+        "en": {
+          "title": "Light-producing constitution, energy transfer and recorded traces",
+          "sha256": "77ac7d2b4a058ad242217a9ea1b107a5457152f704f253eb8e672c5592e26671"
+        },
+        "kmr": {
+          "title": "Avabûna ku ronahiyê hilberîne, veguhestina enerjiyê û şopa tomarbûyî",
+          "sha256": "13d21f2ba736d9a294fb70a74700118c36f18cef775539727acf0f37a0fcdaf9"
+        }
+      }
+    },
+    {
+      "number": "8",
+      "texts": {
+        "tr": {
+          "title": "Zanabûn: nesne, kayıt ve doğruluk karşılığı",
+          "sha256": "23fe12d2dbcd7426a0c3357f6db56190ec78f0db27964291be49c98dcf495b14"
+        },
+        "en": {
+          "title": "Zanabûn: object, record and truth counterpart",
+          "sha256": "dea7fa40c850cdef185a4913b28cb68e5c87a74b0541f2d7e23e04c5747a9adc"
+        },
+        "kmr": {
+          "title": "Zanabûn: heyber, tomar û hevberiya rastiyê",
+          "sha256": "307950907a95318c07537396eaa65c5116cb89305c4f89cab14757b74a363399"
+        }
+      }
+    },
+    {
+      "number": "9",
+      "texts": {
+        "tr": {
+          "title": "İşlenmiş örnek: aynı iz türü iki durumu ayırmayabilir",
+          "sha256": "11097543585fed61b5fe119b67f954334db546f607ac43efc0be521ad2b714bb"
+        },
+        "en": {
+          "title": "Worked example: one kind of trace can fit different states",
+          "sha256": "74abecfd2dafb606204ebfd43a97f5cceb300125d35070e7aab41f431f278f76"
+        },
+        "kmr": {
+          "title": "Mînaka xebitandî: heman cureyê şopê dikare du rewşan ji hev cuda neke",
+          "sha256": "55fffdfc0f8c9ddcf6836fbbad8d07abf6d838f45a86eea4fb9db92e7bc66485"
+        }
+      }
+    },
+    {
+      "number": "10",
+      "texts": {
+        "tr": {
+          "title": "İki yönün mantıksal bağı ve ontolojik yorum",
+          "sha256": "135a3dad15f812095d038b65fc20125f03007224019440f6d1cd7355a2968026"
+        },
+        "en": {
+          "title": "The two directions and ontological interpretation",
+          "sha256": "490b895714ee705abc68b36aa70b0780079a12114ab4b1cd6ab9e7aadd3e7d5b"
+        },
+        "kmr": {
+          "title": "Girêdana mantiqî ya her du arasteyan û şîroveya ontolojîk",
+          "sha256": "d3a4c1c239687bc41101854c027d4d9a9fa7df25402653e36b3ddaf2c3b41159"
+        }
+      }
+    },
+    {
+      "number": "11",
+      "texts": {
+        "tr": {
+          "title": "İnek ve kara delik: dönüşümün çoklu sonuçlarını anlamak",
+          "sha256": "8439f1c837455e4a40e2fb4e2886b42469a151356f5de3b577b9209fd0c79280"
+        },
+        "en": {
+          "title": "Cow and black hole: understanding multiple outcomes of transformation",
+          "sha256": "90f5b477b7bbc1253a423697f90fd8bd81547b86f91148b1b07586b434a85859"
+        },
+        "kmr": {
+          "title": "Çêlek û kuna reş: fêmkirina encamên piralî yên veguherînê",
+          "sha256": "e0b36722c70459ba8cfe4aae486b15b7bf9d9320ae1ffd2f37f0298500436c94"
+        }
+      }
+    },
+    {
+      "number": "12",
+      "texts": {
+        "tr": {
+          "title": "D1–D6 içinde dört makalenin yeri",
+          "sha256": "a940a399b350bb00423453b2429837d740d8c73149c2aa5edfb6485a7be5b306"
+        },
+        "en": {
+          "title": "The four articles within D1–D6",
+          "sha256": "733bff21d0e29011b1f849436fc0bae8e986e94334a1046bc0ffdc0adb90c9a9"
+        },
+        "kmr": {
+          "title": "Cihê çar gotaran di nav D1–D6 de",
+          "sha256": "4c928cd79df5bd966644921964e11a3373ad665b2648f98deefebf04936f8a24"
+        }
+      }
+    },
+    {
+      "number": "13",
+      "texts": {
+        "tr": {
+          "title": "İtirazlar ve ilerleme ölçütü",
+          "sha256": "02ff6984a678dcb8ac9224e19d46df1f098c84eed39e3b56c71d452eae218e14"
+        },
+        "en": {
+          "title": "Objections and criteria for progress",
+          "sha256": "31461e512e67d4ccc3b96cac045778b1b8e7465d4cb124bc2bd45d5695f6672b"
+        },
+        "kmr": {
+          "title": "Îtîraz û pîvana pêşketinê",
+          "sha256": "c7c0a8b3776f79422245d73f7cd210c8c23122b57325117a0c0065e2e0c4ebbd"
+        }
+      }
+    },
+    {
+      "number": "14",
+      "texts": {
+        "tr": {
+          "title": "Sonuç",
+          "sha256": "bc4e626f0e22405a87537f787b80bd0867aeb056c0406b659d9a911150753734"
+        },
+        "en": {
+          "title": "Conclusion",
+          "sha256": "5eac4723c2306dd98a48c1076061c3ed80f54df4070e80c3250766639831a290"
+        },
+        "kmr": {
+          "title": "Encam",
+          "sha256": "a823253d71dd0479cf07d414fac8e99fe415680f5490b70806c548323a81c268"
+        }
+      }
+    }
+  ]
+}

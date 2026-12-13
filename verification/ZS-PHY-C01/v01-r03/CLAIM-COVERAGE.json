@@ -1,0 +1,421 @@
+{
+  "as_of": "2026-12-13",
+  "records": [
+    {
+      "id": "F01",
+      "content": "Dört makaleyi ontolojik ve epistemolojik olarak açıklama",
+      "type": "RESEARCH_DIRECTION",
+      "location": "§§1,12; ../r01/FOUR-ARTICLE-FRAMEWORK-TR.md",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F02",
+      "content": "Sistem haritası, Hebûn, Zanabûn, Rasterast",
+      "type": "SOURCE_AND_METHOD",
+      "location": "§§2–3,8,12–13",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F03",
+      "content": "D4–D6’nın akıl ve mantıkla tanımlanması",
+      "type": "ONTOLOGICAL_ARGUMENT",
+      "location": "§12",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F04",
+      "content": "Bilime yeni evre kazandırma",
+      "type": "RESEARCH_AIM",
+      "location": "§13",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F05",
+      "content": "İlkson: aynı hükümden çıkış ve hükme varış",
+      "type": "FOUNDER_ONTOLOGICAL_PREMISE",
+      "location": "§3",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F06",
+      "content": "Ehad’ın ilk iradeli belirlemesi ve ahlakı",
+      "type": "FOUNDER_THEOLOGICAL_PREMISE",
+      "location": "§3",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F07",
+      "content": "İlk yaratılan kalem",
+      "type": "RELIGIOUS_SOURCE_AND_INTERPRETATION",
+      "location": "§5",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F08",
+      "content": "Kuantum alanına Kalem alanı adı",
+      "type": "FOUNDER_NAMING",
+      "location": "§4",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F09",
+      "content": "Ehad Öz’dür; yaratılmış Öz ve Tekler",
+      "type": "FOUNDER_ONTOLOGICAL_PREMISE",
+      "location": "§2",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F10",
+      "content": "Kâlû Belâ ve ruhların tanıklığı",
+      "type": "THEOLOGICAL_READING",
+      "location": "§5",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F11",
+      "content": "Beyaz kâğıt ruhtur",
+      "type": "GROUND_ANALOGY",
+      "location": "§4",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F12",
+      "content": "Mürekkep kuantum düzeyidir",
+      "type": "PHYSICAL_REALIZATION_ANALOGY",
+      "location": "§§4,7.3",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F13",
+      "content": "İz, çizgi ve atomik varlığın görünmesi",
+      "type": "CONSTITUTION_AND_ACCESS",
+      "location": "§§4,6–9",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F14",
+      "content": "Kemik ve et; kuantum parçacıkları öncül koşuldur",
+      "type": "ANALOGY",
+      "location": "§§6,6.4,14",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F15",
+      "content": "Fıtrî ve iradîyi ortak Ahlak olarak ele alma",
+      "type": "FOUNDER_TERMINOLOGY",
+      "location": "§3",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F16",
+      "content": "Kara delik atom gibi tekil bir varlık",
+      "type": "FOUNDER_CLASSIFICATION",
+      "location": "§11",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F17",
+      "content": "Kara delik galaksiyi tutar",
+      "type": "EMPIRICAL_PREMISE_REQUIRING_CORRECTION",
+      "location": "§11.8",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json",
+      "recheck_note": "Retained in revised §11; see ARGUMENT-TRACE.json for the updated role and source mapping."
+    },
+    {
+      "id": "F18",
+      "content": "Karanlık madde mekânın zeminidir",
+      "type": "FOUNDER_ONTOLOGICAL_AND_PHYSICAL_PROPOSAL",
+      "location": "§11.8; Q15; scope routing undecided",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json",
+      "recheck_note": "Retained in revised §11; see ARGUMENT-TRACE.json for the updated role and source mapping."
+    },
+    {
+      "id": "F19",
+      "content": "Karanlık enerji zamanın zeminidir",
+      "type": "FOUNDER_ONTOLOGICAL_AND_PHYSICAL_PROPOSAL",
+      "location": "§§7.6,11.8; Q16",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json",
+      "recheck_note": "Retained in revised §11; see ARGUMENT-TRACE.json for the updated role and source mapping."
+    },
+    {
+      "id": "F20",
+      "content": "Yıldız/gezegen gemi, karanlık madde okyanus, karanlık enerji zaman",
+      "type": "ANALOGY",
+      "location": "§11",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json",
+      "recheck_note": "Retained in revised §11; see ARGUMENT-TRACE.json for the updated role and source mapping."
+    },
+    {
+      "id": "F21",
+      "content": "İki üç bileşen ve atomun kuruluşu",
+      "type": "FOUNDER_PARTICLE_DIRECTION",
+      "location": "§6.1",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F22",
+      "content": "Atomun oluşumu kanun olur",
+      "type": "FOUNDER_PROPOSAL_WITH_OPEN_MEANING",
+      "location": "§§6.1,6.3",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F23",
+      "content": "Ruh zemin, melekler düzenleyici görev gibi",
+      "type": "ONTOLOGICAL_ROLE_ANALOGY",
+      "location": "§6.1",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F24",
+      "content": "Tanrı’nın ruhundan üflemesi",
+      "type": "THEOLOGICAL_SOURCE_AND_MAPPING",
+      "location": "§6.1",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F25",
+      "content": "Önceden tanımlanan kuantum parçacıklarından yararlanma",
+      "type": "CLARIFICATION",
+      "location": "§6.1",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F26",
+      "content": "Risale-i Nur’daki esir bu mürekkeptir",
+      "type": "FOUNDER_SOURCE_MAPPING",
+      "location": "§5.1",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "source_record": "../r01/AUTHOR-DIRECTION.json"
+    },
+    {
+      "id": "F27",
+      "content": "Dumansız alev, plazma ve ışığın nasıl oluştuğunu araştırma",
+      "type": "FOUNDER_RESEARCH_REQUEST",
+      "source_record": "../r01/FOUNDER-LIGHT-RESEARCH-REQUEST-2026-12-13.txt",
+      "location": "§§5.2,7.1–7.4",
+      "language_coverage": [
+        "tr",
+        "en"
+      ],
+      "preserved": true
+    },
+    {
+      "id": "F28",
+      "content": "Duman hâlindeki sema ve düzenleme",
+      "type": "SOURCE_AND_INTERPRETATION",
+      "location": "§5.3",
+      "source_record": "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "F29",
+      "content": "Ateşin yayan maddesi yerine ateş süreci ve ışıksız enerji",
+      "type": "PROCESS_RESEARCH_QUESTION",
+      "location": "§§7.5–7.7",
+      "source_record": "../research-notes/Duman-Isiksiz-Enerji-Karanlik-Sektor-v01/FOUNDER-RESEARCH-REQUEST.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "F30",
+      "content": "Kara delik, inek, ot ve gübre dönüşüm ilişkisi",
+      "type": "FOUNDER_ANALOGY",
+      "location": "§11",
+      "source_record": "../../../01-kanonik-denetim/KARADELIK-INEK-OT-GUBRE-BENZETMESI-KURUCU-2026-12-13.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "F31",
+      "content": "Önce Hebûn–Zanabûn–Rasterast içinde değerlendirme",
+      "type": "FOUNDER_METHOD_DIRECTION",
+      "location": "§§1–3,8,13",
+      "source_record": "../../../01-kanonik-denetim/KURUCU-ARASTIRMA-CERCEVESI-ONCELIGI-2026-12-13.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "F32",
+      "content": "Soruları ve hikâyeleri koruyarak geniş sentez; kelime sınırı yok",
+      "type": "FOUNDER_SYNTHESIS_DIRECTION",
+      "location": "§§1,6.4,11–14; OPEN-QUESTIONS.json",
+      "source_record": "FOUNDER-SYNTHESIS-REQUEST-2026-12-13.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "F33",
+      "content": "Yeni aday/kozmoloji aktarımı ihtimali; henüz karar yok",
+      "type": "OPEN_SCOPE_DECISION",
+      "location": "§12.1; Q20",
+      "source_record": "FOUNDER-SYNTHESIS-REQUEST-2026-12-13.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    },
+    {
+      "id": "F34",
+      "content": "Et, süt, kıl, büyüme, üreme; anlam ve sonuçlardan çıkarım",
+      "type": "FOUNDER_MEANING_CLARIFICATION",
+      "location": "§§1.1,11.1–5,14",
+      "source_record": "FOUNDER-ANALOGY-MEANING-CLARIFICATION-2026-12-13.txt",
+      "preserved": true,
+      "language_coverage": [
+        "tr",
+        "en"
+      ]
+    }
+  ],
+  "schema": "zanistarast.founder-coverage.v3",
+  "version": "v01-r03",
+  "inherited_source_record": "../r01/CLAIM-COVERAGE.json",
+  "note": "All prior 27 founder-topic contents retained; seven additional topics include the founder correction. Coverage is not scientific confirmation."
+}
