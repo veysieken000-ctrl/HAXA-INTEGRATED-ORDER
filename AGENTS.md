@@ -1,3 +1,7 @@
+## 16 · v01-r03 · açık yayın kaydı · 13 Aralık 2026
+
+EVREN-GENISLEME-01 İngilizce ön baskı [10.5281/zenodo.25165310](https://doi.org/10.5281/zenodo.25165310) olarak yayımlandı; Zenodo’da yalnız dört İngilizce PDF/Word/HTML/JSON vardır. Aynı ilk kaydı ya da çeviri DOI’si oluşturma. Bu depodaki [güncel tam metin ve dosyalar](publications/EVREN-GENISLEME-01/v01-r03/index.html), [yayın metadatası](publications/EVREN-GENISLEME-01/v01-r03/PUBLICATION.json) ve kalıcı dil kuralı PUBLICATION-LANGUAGE-POLICY.json önce okunur. Araştırma sitesi İngilizce, Türkçe ve Kurmancî tam metinleri ve kaynak/doğrulama paketini içerir. Üç dil 14 ana bölüm, 10 alt bölüm, 17 denklem, 8 tablo ve 53 kaynak kimliğini korur. Bağımsız dil/hakem incelemesi açıktır; 11 kontrol grubu koşullu hesapları sınar. Kaynak r03 ve 15. makalenin ayrı işi değişmedi. Aşağıdaki yayın yapılmadı/hazırlanıyor notları önceki durumlarıdır. Canlı Pages sonucunu ayrıca doğrula; repo kaydı tek başına dağıtım alındısı değildir.
+
 ## Kalıcı yayın dili kuralı · 13 Aralık 2026
 
 Önce [PUBLICATION-LANGUAGE-POLICY.json](PUBLICATION-LANGUAGE-POLICY.json) ve [SITE-LANGUAGE-POLICY.json](SITE-LANGUAGE-POLICY.json) okunur. Son açık kurucu talimat bütün sonraki yayın ve güncellemelerde geçerlidir: **Zenodo yalnız İngilizce; Hebûn–Zanabûn tam Kurmancî ve İngilizce; .org araştırma sitesi tam Kurmancî, İngilizce ve Türkçe; dergi başvurusu derginin istediği dilde.** Hazır olmayan çeviriyi tam gösterme. Kurmancî veya Türkçe çeviriye ayrı Zenodo DOI’si oluşturma. Tarihsel yayınları ve başka çalışmaların kayıtlarını koru.
