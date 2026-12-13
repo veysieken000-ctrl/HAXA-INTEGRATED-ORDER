@@ -1,0 +1,51 @@
+{
+  "schema": "zanistarast.publication-language-policy.v2",
+  "date": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "authority": "DIRECT_FOUNDER_INSTRUCTION",
+  "permanent_for_future_work": true,
+  "verbatim_instruction": "Zenodoya ingilizce hebûn zanabûn deposuna Kurmanci ve ingilizce ve siteye Kurmanci ingilizce ve türkçe bu hep böyle olsun. Dergilere ise derginin istediği dilde",
+  "targets": {
+    "zenodo": {
+      "required_full_text_languages": [
+        "en"
+      ],
+      "translation_uploads": false,
+      "separate_translation_doi": false
+    },
+    "hebun_zanabun": {
+      "repository": "veysieken000-ctrl/hebun-zanabun",
+      "required_full_text_languages": [
+        "kmr",
+        "en"
+      ]
+    },
+    "research_site": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "required_full_text_languages": [
+        "kmr",
+        "en",
+        "tr"
+      ],
+      "intended_domain": "zanistarast.org",
+      "current_base_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/"
+    },
+    "journals": {
+      "language": "The language required by the target journal; prepare that version for the actual submission."
+    }
+  },
+  "workflow": [
+    "Apply this routing to every new publication and article update.",
+    "Prepare complete texts and label the actual translation and review status accurately.",
+    "Provide reading HTML and machine-readable full texts and stable article links.",
+    "Keep the English Zenodo record as the DOI-bearing original; do not create translation DOIs.",
+    "Preserve existing historical releases and unrelated publication/submission records."
+  ],
+  "scope": {
+    "retroactive_bulk_deletion": false,
+    "domain_registration": false,
+    "changes_article_order": false,
+    "changes_counts": false,
+    "publication_authorization_is_article_specific": true
+  }
+}

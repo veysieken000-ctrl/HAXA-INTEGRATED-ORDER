@@ -3,23 +3,27 @@
   "date": "2026-12-13",
   "timezone": "Europe/Istanbul",
   "authority": "DIRECT_FOUNDER_INSTRUCTION",
-  "verbatim_instruction": "Siteye türkçe de ekle bunu tüm çalışma sohbetleride yapsın. Her iki siteye değil org sitesi olacak siteye",
+  "verbatim_instruction": "Zenodoya ingilizce hebûn zanabûn deposuna Kurmanci ve ingilizce ve siteye Kurmanci ingilizce ve türkçe bu hep böyle olsun. Dergilere ise derginin istediği dilde",
   "applies_to": "All article publication/update work conversations that read the project instructions",
   "research_site": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
     "intended_domain": "zanistarast.org",
     "current_base_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/",
     "required_full_text_languages": [
+      "kmr",
       "en",
-      "tr",
-      "kmr"
+      "tr"
     ],
     "turkish_addition_target": true
   },
   "other_showcase": {
     "repository": "veysieken000-ctrl/hebun-zanabun",
     "automatically_mirror_new_turkish_fulltexts": false,
-    "existing_publications_preserved": true
+    "existing_publications_preserved": true,
+    "required_full_text_languages": [
+      "kmr",
+      "en"
+    ]
   },
   "zenodo": {
     "publication_language": "en",
@@ -45,6 +49,13 @@
     "README.md scientific-site role",
     "future/site/CNAME contains the intended zanistarast.org marker; no root CNAME was added by this change"
   ],
-  "current_article": "ZS-COS-C02",
-  "separate_authorized_order_decision": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
+  "current_article": "EVREN-GENISLEME-01",
+  "separate_authorized_order_decision": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
+  "previous_verbatim_instruction": "Siteye türkçe de ekle bunu tüm çalışma sohbetleride yapsın. Her iki siteye değil org sitesi olacak siteye",
+  "canonical_policy": "PUBLICATION-LANGUAGE-POLICY.json",
+  "permanent_for_future_work": true,
+  "journals": {
+    "language": "The language required by the target journal; prepare that version for the actual submission."
+  },
+  "latest_policy_version": "zanistarast.publication-language-policy.v2"
 }

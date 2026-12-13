@@ -1,3 +1,9 @@
+## Kalıcı yayın dili kuralı · 13 Aralık 2026
+
+Önce [PUBLICATION-LANGUAGE-POLICY.json](PUBLICATION-LANGUAGE-POLICY.json) ve [SITE-LANGUAGE-POLICY.json](SITE-LANGUAGE-POLICY.json) okunur. Son açık kurucu talimat bütün sonraki yayın ve güncellemelerde geçerlidir: **Zenodo yalnız İngilizce; Hebûn–Zanabûn tam Kurmancî ve İngilizce; .org araştırma sitesi tam Kurmancî, İngilizce ve Türkçe; dergi başvurusu derginin istediği dilde.** Hazır olmayan çeviriyi tam gösterme. Kurmancî veya Türkçe çeviriye ayrı Zenodo DOI’si oluşturma. Tarihsel yayınları ve başka çalışmaların kayıtlarını koru.
+
+16. EVREN-GENISLEME-01 v01-r03 için kurucu Zenodo, Hebûn–Zanabûn ve site yayınını açıkça istedi. Güncel görev bu yayını hazırlayıp gerçek sonucunu doğrulamaktır; önceki “yayın istenmedi/yapılmadı” notları yeni talimattan önceki durumlarıdır. Yayın izni, bağımsız hakemlik veya dil incelemesi tamamlandı anlamına gelmez.
+
 ## Chemistry 14 · Zenodo publication verified · 13 December 2026
 
 ZS-CHEM-C03 v01-r02 is published at https://doi.org/10.5281/zenodo.25158544 (concept DOI 10.5281/zenodo.25158543), CC BY 4.0. Exactly FOUR complete English files are deposited: PDF, DOCX, HTML and full-text JSON; all four MD5 checksums were verified in the public record. Markdown remains available in the public reading package; its failed transfer was removed before publication. Full English/Kurmanji readings are open here; the full Turkish companion is only on the research site. Preserve current 72/36/36 catalogue, all other releases and the no-journal policy for research resources 12–15. Scientific author review, independent language review and empirical chemical validation remain open.
