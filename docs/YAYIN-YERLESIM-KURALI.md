@@ -1,3 +1,7 @@
+## 13 Aralık 2026 — güncel kurucu sırası
+
+Toplam 72 çalışma: 36 Zanistarast ve 36 Newroza Kawa. EVREN-GENISLEME-01, bilimsel sırada 16. Önceki 16–35 sıraları 17–36 oldu; kalıcı kodlar, özgün 1–58 numaraları ve eski sürümler değişmedi. 12–15 dergiye gönderilmeyecek araştırma kaynaklarıdır. Aşağıdaki tarihsel 71/35/36 ifadeleri bu güncellemeden önceki durumu kaydeder.
+
 ## Güncel dil kapsamı · 13 Aralık 2026
 
 [Kalıcı site/dil kuralı](../SITE-LANGUAGE-POLICY.json): İngilizce + Türkçe + Kurmancî tam metinler bu .org araştırma sitesinde birlikte sunulur; yeni Türkçe ilave diğer vitrine veya .com yüzüne otomatik aynalanmaz. Zenodo İngilizce kalır. Aşağıdaki ortak konu yerleşimi kuralı bu dil kapsamına göre uygulanır.

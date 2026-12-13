@@ -1,0 +1,267 @@
+{
+  "article": "ZS-CHEM-C03",
+  "version": "v01-r02",
+  "date": "2026-12-13",
+  "kind": "EXACT_CONDITIONAL_MARKED_EVENT_AND_ISOTOPOLOGUE_MODEL",
+  "assumptions": [
+    "Three equivalent binary-labelled linker sites; well-mixed buffered bath label fraction 1/2",
+    "Ideal isotope-neutral rates; no precipitation, yield loss, or mass-signal response bias",
+    "Local events replace one bar through a path retaining at least two original-anchor bridges; no overlapping open-bar events",
+    "Reset events break the declared original-anchor scaffold and redraw three labels independently",
+    "Events are an unresolved fast-event limit; no real intermediate lifetimes are fitted",
+    "Balanced first preparation is half count-0, half count-3; second preparation is count-0 under the same bath and rates",
+    "tau=lambda*t; local attempt rate per bar alpha*lambda, reset rate 2*(1-alpha)*lambda",
+    "Scaffold survival is a declared physical-history predicate, not a measured essence or proof of numerical molecular identity"
+  ],
+  "generators_dimensionless": {
+    "local": [
+      [
+        "-3/2",
+        "3/2",
+        "0",
+        "0"
+      ],
+      [
+        "1/2",
+        "-3/2",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "-3/2",
+        "1/2"
+      ],
+      [
+        "0",
+        "0",
+        "3/2",
+        "-3/2"
+      ]
+    ],
+    "reset": [
+      [
+        "-7/4",
+        "3/4",
+        "3/4",
+        "1/4"
+      ],
+      [
+        "1/4",
+        "-5/4",
+        "3/4",
+        "1/4"
+      ],
+      [
+        "1/4",
+        "3/4",
+        "-5/4",
+        "1/4"
+      ],
+      [
+        "1/4",
+        "3/4",
+        "3/4",
+        "-7/4"
+      ]
+    ]
+  },
+  "stationary_distribution": [
+    0.125,
+    0.375,
+    0.375,
+    0.125
+  ],
+  "shared_timecourse": {
+    "p0_and_p3": "(1+3*exp(-2*tau))/8",
+    "p1_and_p2": "3*(1-exp(-2*tau))/8"
+  },
+  "survival": "exp(-2*(1-alpha)*tau)",
+  "closed_topology_survival": "exp(-(2+alpha)*tau)",
+  "control_mean": "1.5*(1-exp(-(2-alpha)*tau))",
+  "control_inversion": "alpha=2+log(1-2*mu/3)/tau",
+  "survival_from_control": "exp(2*tau)*(1-2*mu/3)**2",
+  "synthetic_example": {
+    "alpha": 0.6,
+    "tau": 0.6931471805599453,
+    "balanced_fractions": [
+      0.21875,
+      0.28125,
+      0.28125,
+      0.21875
+    ],
+    "control_fractions": [
+      0.38146573921617644,
+      0.36149649479287044,
+      0.20100350520712956,
+      0.0560342607838237
+    ],
+    "control_mean": 0.9316062875586006,
+    "recovered_alpha": 0.6000000000000003,
+    "survival": 0.5743491774985175,
+    "endmember_survival_range": [
+      0.25,
+      1.0
+    ],
+    "absolute_mean_error": 0.01,
+    "deterministic_survival_interval": [
+      0.5543174010561568,
+      0.594736509496434
+    ]
+  },
+  "numerical_errors": {
+    "population_formula": 2.831068712794149e-15,
+    "normalization": 2.1094237467877974e-15,
+    "control_mean": 1.1546319456101628e-14,
+    "survival_formula": 5.044575868140555e-15
+  },
+  "checks": [
+    {
+      "id": "D01",
+      "name": "Local and reset generators have zero row sums",
+      "passed": true
+    },
+    {
+      "id": "D02",
+      "name": "Endmember off-diagonal rates are nonnegative",
+      "passed": true
+    },
+    {
+      "id": "D03",
+      "name": "The two generators are different",
+      "passed": true
+    },
+    {
+      "id": "D04",
+      "name": "Binomial distribution stationary for both endmembers",
+      "passed": true
+    },
+    {
+      "id": "D05",
+      "name": "Balanced preparation excites only common rate-two mode in L",
+      "passed": true
+    },
+    {
+      "id": "D06",
+      "name": "Balanced preparation excites the same mode in R",
+      "passed": true
+    },
+    {
+      "id": "D07",
+      "name": "Shared population formula solves every competing-route ODE",
+      "passed": true
+    },
+    {
+      "id": "D08",
+      "name": "Shared population formula has the prescribed initial state and normalization",
+      "passed": true
+    },
+    {
+      "id": "D09",
+      "name": "Eight-site-state process lumps exactly to the four-count local generator",
+      "passed": true
+    },
+    {
+      "id": "D10",
+      "name": "Three ideal linker bridges in K2,3",
+      "passed": true
+    },
+    {
+      "id": "D11",
+      "name": "Sequential removal of one bar preserves at least two anchor paths",
+      "passed": true
+    },
+    {
+      "id": "D12",
+      "name": "Removing all linker bonds interrupts the defined scaffold",
+      "passed": true
+    },
+    {
+      "id": "D13",
+      "name": "Killed generator records total reset hazard including isotope-silent events",
+      "passed": true
+    },
+    {
+      "id": "D14",
+      "name": "Survival hazard is independent of the current isotope count",
+      "passed": true
+    },
+    {
+      "id": "D15",
+      "name": "Control first moment exposes rate 2-alpha",
+      "passed": true
+    },
+    {
+      "id": "D16",
+      "name": "Matrix exponentials match the shared formula over 11 route weights and 121 times",
+      "passed": true
+    },
+    {
+      "id": "D17",
+      "name": "All sampled population vectors are normalized and nonnegative",
+      "passed": true
+    },
+    {
+      "id": "D18",
+      "name": "Killed matrix exponentials match first-passage survival",
+      "passed": true
+    },
+    {
+      "id": "D19",
+      "name": "Prepared-control mean matches analytic formula",
+      "passed": true
+    },
+    {
+      "id": "D20",
+      "name": "Control inversion recovers the synthetic competing-route weight",
+      "passed": true
+    },
+    {
+      "id": "D21",
+      "name": "Control prediction recovers the declared scaffold-survival probability",
+      "passed": true
+    },
+    {
+      "id": "D22",
+      "name": "The endmember mean-gap optimum is tau=log(2), gap=3/8",
+      "passed": true
+    },
+    {
+      "id": "D23",
+      "name": "Deterministic mean-error interval contains the synthetic survival",
+      "passed": true
+    },
+    {
+      "id": "D24",
+      "name": "An imbalanced preparation generally breaks endmember equality",
+      "passed": true
+    },
+    {
+      "id": "D25",
+      "name": "The same single-reset matching formula does not generalize to four sites",
+      "passed": true
+    },
+    {
+      "id": "D26",
+      "name": "Infinitesimal multi-label jumps distinguish pure endmember paths",
+      "passed": true
+    },
+    {
+      "id": "D27",
+      "name": "Closed-topology and scaffold durability rank the endmembers oppositely",
+      "passed": true
+    }
+  ],
+  "check_count": 27,
+  "passed": true,
+  "experimental_data_used": false,
+  "experimental_rate_fit": false,
+  "global_novelty_verified": false,
+  "limits": [
+    "No claim that both routes occur in a published cage",
+    "No exact equivalence claimed after finite-event, isotope-effect, reservoir or response assumptions are relaxed",
+    "The interval is conditional to this route family, not universal",
+    "Error interval is deterministic, not a statistical confidence interval"
+  ]
+}

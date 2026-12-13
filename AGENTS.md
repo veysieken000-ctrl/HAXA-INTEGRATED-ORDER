@@ -1,3 +1,9 @@
+## Chemistry 14 and current 72-work sequence · 13 December 2026
+
+ZS-CHEM-C03 v01-r02 is publicly released at the author's instruction as an open research resource. Read publications/ZS-CHEM-C03/v01-r02/index.html and PUBLICATION.json for actual Zenodo state. English is the only Zenodo deposit language, with exactly five files. Full Kurmanji companion is available; full Turkish companion is only in zanistarast-ai-native-model. No independent peer review, final scientific author review, linguistic acceptance or empirical chemical validation is implied. Verification files exist only on the research site. Articles 12–15 are research resources excluded from the journal queue.
+
+Current founder-directed catalogue is 72 total / 36 Zanistarast / 36 Newroza Kawa. EVREN-GENISLEME-01 is saved as order 16, without a full manuscript. Earlier ZS orders 16–35 are now 17–36. Stable codes, legacy 1–58 numbers, prior DOIs and all other scientific releases remain unchanged. Earlier 71/35/36 instructions below describe history and do not override this update. Newroza Kawa scientific development remains after completion of Zanistarast.
+
 ## Tüm çalışma sohbetleri · Türkçe yalnız .org araştırma sitesine · 13 Aralık 2026
 
 Önce [kalıcı dil ve hedef kuralını](SITE-LANGUAGE-POLICY.json) ve [açıklamasını](docs/SITE-LANGUAGE-POLICY-2026-12-13.md) oku. Kurucu Türkçe tam metni de istedi ve ilaveyi yalnız `.org` sitesi olacak bu araştırma deposuyla sınırlandırdı. Yeni/güncellenen makalelerde tam EN + TR + Kurmancî metinleri, kalıcı dil bağlantıları ve makine okumasıyla bu sitede sun. Türkçe ilaveyi Hebûn–Zanabûn veya .com yüzüne otomatik çoğaltma. Zenodo yayını İngilizce kalır; çeviriye ayrı DOI yoktur. Hazır olmayan çeviriyi tamamlandı gösterme; mevcut yayınları silme. Bu kural bütün makale çalışma sohbetlerine yöneliktir; bilimsel sıra ve gönderim yetkisini değiştirmez.

@@ -30,7 +30,8 @@
       "A08",
       "A24",
       "H03",
-      "VAROLMA-DUZEN-SISTEM-01"
+      "VAROLMA-DUZEN-SISTEM-01",
+      "ZS-CHEM-C03"
     ],
     "status": "OPEN_PREPRINTS_LISTED_BELOW; OTHER_PUBLIC_RELEASES_USE_VERSIONED_RECORDS_UNDER_PUBLICATIONS"
   },
@@ -211,7 +212,10 @@
     "PUBLICATION-NAVIGATION-LOCK.json",
     "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
     "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/PUBLICATION.json",
-    "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json"
+    "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+    "publications/ZS-CHEM-C03/v01-r02/index.html",
+    "publications/ZS-CHEM-C03/v01-r02/PUBLICATION.json",
+    "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -637,6 +641,86 @@
       "author_revision_accepted": true,
       "zenodo_original_language_only": true,
       "zenodo_file_count": 12
+    },
+    {
+      "schema": "zanistarast.publication.v4",
+      "article_id": "ZS-CHEM-C03",
+      "title": "Chemistry and Molecular Systems of Being",
+      "title_tr": "Kimya ve Moleküler Varlık Sistemleri",
+      "title_kmr": "Kîmya û Pergalên Hebûna Molekuler",
+      "version": "v01-r02",
+      "public_presentation": "p01",
+      "date": "2026-12-13",
+      "author": {
+        "name": "Veysi yê MALA SAF",
+        "orcid": "https://orcid.org/0009-0000-8560-6826"
+      },
+      "original_language": "en",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "status": "OPEN_RESEARCH_RESOURCE_DRAFT",
+      "purpose": "RESEARCH_RESOURCE_FOR_FUTURE_STUDIES",
+      "licence": "CC-BY-4.0",
+      "author_release_approval_recorded": true,
+      "scientific_final_author_review_complete": false,
+      "independent_language_review_complete": false,
+      "independent_contribution_verified": false,
+      "peer_reviewed": false,
+      "empirical_validation_claimed": false,
+      "journal_assigned": false,
+      "excluded_from_journal_queue": true,
+      "doi": "10.5281/zenodo.25158544",
+      "zenodo_state": "draft",
+      "zenodo_original_language_only": true,
+      "zenodo_file_count": 5,
+      "zenodo_files": [
+        {
+          "name": "ZS-CHEM-C03-EN-v01-r02-p01.pdf",
+          "bytes": 366191,
+          "sha256": "1829735843085c83777ab55d98143df3a5c4e437e30362acc48b3521f182b714",
+          "md5": "45409a75e58490df0cc71d0561146576"
+        },
+        {
+          "name": "ZS-CHEM-C03-EN-v01-r02-p01.docx",
+          "bytes": 281056,
+          "sha256": "c979a37de9139988dc84e485162faffda6ef49e7a9f31db513818c2f3a2d4c50",
+          "md5": "7253ad100abd4cb55ce04ec0ac7ffc5d"
+        },
+        {
+          "name": "ZS-CHEM-C03-EN-v01-r02-p01.md",
+          "bytes": 36291,
+          "sha256": "0bf37a31cb831dbf60aebf53c283c6b993eb37155558b7100153e774ba725fcb",
+          "md5": "4ac3a349bbb7ed9dc25f40719f9e14d4"
+        },
+        {
+          "name": "ZS-CHEM-C03-EN-v01-r02-p01.html",
+          "bytes": 402157,
+          "sha256": "fce31800e432b8189303d085f7465cf89e09b9f593598ead88c07db9a5363e22",
+          "md5": "46d724cce89558ac95ef82260453f6aa"
+        },
+        {
+          "name": "ZS-CHEM-C03-EN-v01-r02-p01.fulltext.json",
+          "bytes": 111772,
+          "sha256": "db28a898d53cb2dc0bfa1b61491c01b220278be828fe9032fc660e0c4a65f5a1",
+          "md5": "3b37bc39b314cd69dae5500ee95f91d2"
+        }
+      ],
+      "zenodo_url": null,
+      "source_commit": "9312d99d9c95d6dced4d6be338dbcb0cf7c1f304",
+      "scientific_source_sha256": "a92582fc0362954ca3e5d37f3431184a034a5df30eba40851130134d1930d8dd",
+      "scientific_source_unchanged": true,
+      "ai_assistance": "Substantial conceptual and kinetic construction, source retrieval, symbolic and numerical analysis, figures, drafting, translation and publication preparation.",
+      "translation_has_separate_doi": false,
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-CHEM-C03/v01-r02/index.html",
+      "reading_page": "publications/ZS-CHEM-C03/v01-r02/index.html",
+      "original": "publications/ZS-CHEM-C03/v01-r02/en.html",
+      "kurmanci": "publications/ZS-CHEM-C03/v01-r02/ku.html",
+      "machine_readable": "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
+      "record": "publications/ZS-CHEM-C03/v01-r02/PUBLICATION.json",
+      "turkish": "publications/ZS-CHEM-C03/v01-r02/tr.html"
     }
   ],
   "central_synthesis": {
@@ -658,8 +742,8 @@
     "catalog": "publication-catalog.json",
     "entry": "makaleler.html",
     "counts": {
-      "total": 71,
-      "ZS": 35,
+      "total": 72,
+      "ZS": 36,
       "NK": 36
     },
     "rule": "docs/YAYIN-YERLESIM-KURALI.md"
@@ -670,5 +754,8 @@
     "tr",
     "kmr"
   ],
-  "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY"
+  "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY",
+  "release_policy_exceptions": {
+    "articles_12_to_15": "Research resources; no journal selection or submission; open publication authorized."
+  }
 }

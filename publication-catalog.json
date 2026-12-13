@@ -1,14 +1,14 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
-  "version": "publication-navigation-2026-12-12-v1",
-  "updated_on": "2026-12-12",
+  "version": "publication-navigation-2026-12-13-v2",
+  "updated_on": "2026-12-13",
   "author": "Veysi yê MALA SAF",
   "counts": {
-    "total": 71,
-    "ZS": 35,
+    "total": 72,
+    "ZS": 36,
     "NK": 36
   },
-  "ordering_note": "ZS uses the existing 1–35 science sequence. NK is grouped for navigation; legacy article numbers remain unchanged.",
+  "ordering_note": "Founder-directed 13 December insertion: EVREN-GENISLEME-01 at science order 16; former orders 16–35 shift to 17–36. Stable article codes, legacy numbers and historical releases are preserved.",
   "homepage_topics": [
     "hebun",
     "zanabun",
@@ -733,7 +733,10 @@
       "zenodo_url": "https://zenodo.org/records/25142839",
       "zenodo_status": "published",
       "scientific_status": "research_draft_preprint",
-      "scientific_final_author_review_complete": false
+      "scientific_final_author_review_complete": false,
+      "purpose": "research_resource_for_future_studies",
+      "journal_selection_required": false,
+      "excluded_from_journal_queue": true
     },
     {
       "key": "ZS-COS-C02",
@@ -786,7 +789,10 @@
         "tr",
         "kmr"
       ],
-      "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY"
+      "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY",
+      "purpose": "research_resource_for_future_studies",
+      "journal_selection_required": false,
+      "excluded_from_journal_queue": true
     },
     {
       "key": "ZS-CHEM-C03",
@@ -798,19 +804,48 @@
       "related_topics": [],
       "science_order": 14,
       "science_section": 3,
-      "title": "Kimya ve Moleküler Varlık Sistemleri",
+      "title": "Chemistry and Molecular Systems of Being",
       "title_en": "Chemistry and Molecular Systems of Being",
-      "question": "Tepkimede yapısal süreklilik hangi ölçütle korunur?",
+      "question": "Can identical isotope-population curves conceal different scaffold histories, and which preparation identifies the missing kinetic mode?",
       "route": "makaleler/ZS-CHEM-C03.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r02",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/ZS-CHEM-C03/v01-r02/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/ZS-CHEM-C03/v01-r02/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ZS-CHEM-C03/v01-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/ZS-CHEM-C03/v01-r02/index.html",
+      "machine_path": "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
       "related_articles": [
         "VAROLMA-DUZEN-SISTEM-01",
         "Y03-GECIS-01",
         "A03"
+      ],
+      "purpose": "research_resource_for_future_studies",
+      "journal_selection_required": false,
+      "excluded_from_journal_queue": true,
+      "title_tr": "Kimya ve Moleküler Varlık Sistemleri",
+      "doi": "10.5281/zenodo.25158544",
+      "doi_language": "en",
+      "publication_language": "en",
+      "zenodo_status": "draft",
+      "zenodo_url": null,
+      "scientific_status": "research_resource_draft",
+      "scientific_final_author_review_complete": false,
+      "site_languages": [
+        "en",
+        "tr",
+        "kmr"
       ]
     },
     {
@@ -836,7 +871,10 @@
         "JEOLOJI-01",
         "L2-K02",
         "Y03-GECIS-01"
-      ]
+      ],
+      "purpose": "research_resource_for_future_studies",
+      "journal_selection_required": false,
+      "excluded_from_journal_queue": true
     },
     {
       "key": "ZAMAN-01",
@@ -848,7 +886,7 @@
       "related_topics": [
         "hebun"
       ],
-      "science_order": 16,
+      "science_order": 17,
       "science_section": 4,
       "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
       "title_en": "Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment",
@@ -871,7 +909,7 @@
       "component": "ZS-TIME",
       "primary_topic": "zaman",
       "related_topics": [],
-      "science_order": 17,
+      "science_order": 18,
       "science_section": 4,
       "title": "Zaman, entropi ve olgunlaşma: açık akışlı karşı model",
       "title_en": "Time, Entropy and Maturation: An Open-Flow Countermodel",
@@ -894,7 +932,7 @@
       "component": "ZS-TIME",
       "primary_topic": "zaman",
       "related_topics": [],
-      "science_order": 18,
+      "science_order": 19,
       "science_section": 4,
       "title": "Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman",
       "title_en": "Ruh, Dark Matter, Dark Energy and Time in Quantum Physics",
@@ -917,7 +955,7 @@
       "component": "ZS-TIME",
       "primary_topic": "zaman",
       "related_topics": [],
-      "science_order": 19,
+      "science_order": 20,
       "science_section": 4,
       "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
       "title_en": "Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis",
@@ -952,7 +990,7 @@
         "hebun",
         "ahlak"
       ],
-      "science_order": 20,
+      "science_order": 21,
       "science_section": 5,
       "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
       "title_en": "Self, Feeling, Reason and Ethics in an Integrated Human Being",
@@ -985,7 +1023,7 @@
       "component": "ZS-MIND",
       "primary_topic": "insan-bilgi",
       "related_topics": [],
-      "science_order": 21,
+      "science_order": 22,
       "science_section": 5,
       "title": "Duygunun oluşumu ve ölçümü",
       "title_en": "Emotion Formation and Measurement",
@@ -1020,7 +1058,7 @@
       "related_topics": [
         "zanabun"
       ],
-      "science_order": 22,
+      "science_order": 23,
       "science_section": 5,
       "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
       "title_en": "From Existing Knowledge to New Knowledge: Novelty and Akıl",
@@ -1056,7 +1094,7 @@
         "zanabun",
         "egitim"
       ],
-      "science_order": 23,
+      "science_order": 24,
       "science_section": 5,
       "title": "Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri",
       "title_en": "From Task Success to Capacity: Warrants for Interpreting Knowledge Production",
@@ -1082,7 +1120,7 @@
       "related_topics": [
         "zanabun"
       ],
-      "science_order": 24,
+      "science_order": 25,
       "science_section": 5,
       "title": "İkinci bilen ve belirli bir hata",
       "title_en": "A Second Knower and a Specified Error: What Another Assessment Adds",
@@ -1108,7 +1146,7 @@
       "related_topics": [
         "zanabun"
       ],
-      "science_order": 25,
+      "science_order": 26,
       "science_section": 5,
       "title": "Sevgi, bilmeye yöneliş ve epistemik gerekçe",
       "title_en": "Love, the Orientation to Knowing, and Epistemic Warrant",
@@ -1141,7 +1179,7 @@
       "component": "ZS-MIND",
       "primary_topic": "insan-bilgi",
       "related_topics": [],
-      "science_order": 26,
+      "science_order": 27,
       "science_section": 5,
       "title": "Zihin, Zekâ ve Akıl",
       "title_en": "Mind, Intelligence and Reason",
@@ -1168,7 +1206,7 @@
       "component": "ZS-HIST",
       "primary_topic": "varlik-tarihi",
       "related_topics": [],
-      "science_order": 27,
+      "science_order": 28,
       "science_section": 6,
       "title": "Varlık tarihinde bağımlılık, kronoloji ve sorumluluk",
       "title_en": "Dependence, Chronology, and Responsibility in a History of Being",
@@ -1200,7 +1238,7 @@
       "component": "ZS-HIST",
       "primary_topic": "varlik-tarihi",
       "related_topics": [],
-      "science_order": 28,
+      "science_order": 29,
       "science_section": 6,
       "title": "Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları",
       "title_en": "Geological Preparation, Biological Function, and the Limits of Reset Explanations",
@@ -1223,7 +1261,7 @@
       "component": "ZS-HIST",
       "primary_topic": "varlik-tarihi",
       "related_topics": [],
-      "science_order": 29,
+      "science_order": 30,
       "science_section": 6,
       "title": "İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk",
       "title_en": "Human History: Evidence, Voluntary Agency, and Institutional Responsibility",
@@ -1246,7 +1284,7 @@
       "component": "ZS-HIST",
       "primary_topic": "varlik-tarihi",
       "related_topics": [],
-      "science_order": 30,
+      "science_order": 31,
       "science_section": 6,
       "title": "Jeolojik daralma, rakip öngörüler ve örnekleme",
       "title_en": "Geological Contraction, Rival Predictions and Sampling: A Body-Mass Pilot Protocol",
@@ -1269,7 +1307,7 @@
       "component": "ZS-HIST",
       "primary_topic": "varlik-tarihi",
       "related_topics": [],
-      "science_order": 31,
+      "science_order": 32,
       "science_section": 6,
       "title": "Arkeolojik dönem göstergeleri ve ahlaki faillik",
       "title_en": "Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility",
@@ -1303,7 +1341,7 @@
       "related_topics": [
         "rasterast-bilim"
       ],
-      "science_order": 32,
+      "science_order": 33,
       "science_section": 7,
       "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
       "title_en": "Composition, Revisable Verification and Termination in Zanistarast Operators",
@@ -1329,7 +1367,7 @@
       "related_topics": [
         "rasterast-bilim"
       ],
-      "science_order": 33,
+      "science_order": 34,
       "science_section": 7,
       "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
       "title_en": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
@@ -1356,7 +1394,7 @@
         "zanabun",
         "rasterast-bilim"
       ],
-      "science_order": 34,
+      "science_order": 35,
       "science_section": 7,
       "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
       "title_en": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
@@ -1382,7 +1420,7 @@
       "related_topics": [
         "rasterast-bilim"
       ],
-      "science_order": 35,
+      "science_order": 36,
       "science_section": 7,
       "title": "Bilimsel kanıttan sorumlu kabule",
       "title_en": "From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast",
@@ -2359,6 +2397,41 @@
         "ANADOLU-MILLET-01",
         "VARLIK-TARIHI-01"
       ]
+    },
+    {
+      "key": "EVREN-GENISLEME-01",
+      "code": "EVREN-GENISLEME-01",
+      "legacy_number": null,
+      "phase": "ZS",
+      "component": "ZS-COS",
+      "primary_topic": "kozmoloji",
+      "related_topics": [
+        "fizik",
+        "biyoloji",
+        "zaman"
+      ],
+      "science_order": 16,
+      "science_section": 3,
+      "title": "Evrenin Genişlemesi",
+      "title_en": "The Expansion of the Universe",
+      "question": "Bir boyutun başka bir boyut içinde genişlemesi, fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle hangi ontolojik ve epistemolojik gerekçelerle açıklanabilir?",
+      "route": "makaleler/EVREN-GENISLEME-01.html",
+      "reading_status": "research_core",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "ZS-PHY-C01",
+        "ZS-COS-C02",
+        "ZS-CHEM-C03",
+        "ZS-BIO-C04",
+        "ZAMAN-01",
+        "L2-RUH-ZAMAN-01",
+        "H01",
+        "H02"
+      ],
+      "development_status": "topic_and_questions_saved; scientific_fulltext_not_prepared"
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "article": "ZS-CHEM-C03",
+  "version": "v01-r02",
+  "inherited_r01_questions_preserved_in": "../r01/OPEN-QUESTIONS.json",
+  "blanket_closure_of_r01_questions": false,
+  "questions": [
+    {
+      "id": "R02-Q01",
+      "question": "Which real cage and conditions justify the sequential local path and the scaffold-breaking reset path?",
+      "next_step": "Validate a chemical event network rather than infer path marks from isotope populations alone.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q02",
+      "question": "How large are finite-event, overlap, isotope-effect and bath-depletion corrections?",
+      "next_step": "Build and compare an extended generator and observation model; do not transfer the exact equality automatically.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q03",
+      "question": "Can the buffered-bath initial preparation be changed without changing the rates?",
+      "next_step": "Design matched physical conditions and independent calibration of lambda and isotope response.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q04",
+      "question": "What structural or orthogonal tracer information tests the scaffold criterion?",
+      "next_step": "Evaluate anchor crossover or a validated time-resolved structural observation with detection limits.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q05",
+      "question": "Do alternative networks reproduce both proposed preparations?",
+      "next_step": "Challenge one-parameter model identification with explicit competing mechanisms.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q06",
+      "question": "What is the nearest prior cage-specific analysis and is the exact construction already known?",
+      "next_step": "Broaden primary literature comparison; no historical first or superiority claim yet.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q07",
+      "question": "Does the author endorse this physical integration criterion and interpretation?",
+      "next_step": "Conduct version-specific scientific review; do not infer it from the development instruction.",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02-Q08",
+      "question": "What language and publication work remains?",
+      "next_step": "Complete full Turkish/Kurmanji reading counterparts at the appropriate stage and investigate any journal separately.",
+      "status": "OPEN"
+    }
+  ]
+}

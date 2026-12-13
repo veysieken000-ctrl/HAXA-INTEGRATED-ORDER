@@ -1,0 +1,193 @@
+{
+  "article": "ZS-CHEM-C03",
+  "version": "v01-r02",
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Ehad, timeless Öz and distinct Tek/Yek roles are current founder context.",
+      "standing": "FOUNDER_ONTOLOGICAL_CONTEXT",
+      "sources": [
+        "HEBUN-CONTEXT.json"
+      ],
+      "limit": "Not an experimental molecular property."
+    },
+    {
+      "id": "C02",
+      "claim": "Select the integration and bearer before assessing continuity.",
+      "standing": "INHERITED_CONCEPTUAL_METHOD_APPLIED",
+      "sources": [
+        "Z2",
+        "Z5",
+        "Z6"
+      ],
+      "limit": "A scaffold is not automatically the numerically identical full cage."
+    },
+    {
+      "id": "C03",
+      "claim": "[2+3] imine cage isotope scrambling is an experimentally studied class.",
+      "standing": "PRIMARY_LITERATURE_CONTEXT",
+      "sources": [
+        "S10"
+      ],
+      "limit": "No published rate curve is fitted or digitised."
+    },
+    {
+      "id": "C04",
+      "claim": "Use K2,3 as an ideal building-block skeleton.",
+      "standing": "DECLARED_CHEMICAL_IDEALISATION",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Not an energy landscape or measured intermediate structure."
+    },
+    {
+      "id": "C05",
+      "claim": "The selected two-anchor criterion retains two paths during one-bar removal.",
+      "standing": "CONDITIONAL_GRAPH_RESULT",
+      "sources": [
+        "CALCULATION-CHECK.json"
+      ],
+      "limit": "Sequential non-overlap assumption; not a universal Yek definition."
+    },
+    {
+      "id": "C06",
+      "claim": "Local/redraw and full-reset routes have different generators.",
+      "standing": "CONSTRUCTED_MARKED_EVENT_MODELS",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Buffered half-labelled bath and isotope-neutral rates."
+    },
+    {
+      "id": "C07",
+      "claim": "The competing generator parameter is a rate weight, not a raw event fraction.",
+      "standing": "MODEL_DEFINITION",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Actual event frequencies differ between the local and reset components."
+    },
+    {
+      "id": "C08",
+      "claim": "Balanced initial population excites the same rate-two eigenmode for every rate weight.",
+      "standing": "EXACT_SYMBOLIC_RESULT",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Specific three-site preparation; not every experiment."
+    },
+    {
+      "id": "C09",
+      "claim": "All four population trajectories coincide for every time across the family.",
+      "standing": "EXACT_CONDITIONAL_IDENTIFIABILITY_COUNTEREXAMPLE",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Not equivalence of complete transition kernels, NMR signals or microscopic paths."
+    },
+    {
+      "id": "C10",
+      "claim": "Unbroken scaffold survival equals exp[-2(1-alpha)tau].",
+      "standing": "MARKED_FIRST_PASSAGE_RESULT",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Requires physical validation of which events interrupt the scaffold."
+    },
+    {
+      "id": "C11",
+      "claim": "Silent reset events contribute to the survival-loss hazard.",
+      "standing": "MODEL_AND_SURVIVAL_CONSEQUENCE",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Observed count transition rates cannot replace physical event marks."
+    },
+    {
+      "id": "C12",
+      "claim": "The continuity target spans exp(-2tau) to 1 within the declared family.",
+      "standing": "CONDITIONAL_IDENTIFIED_SET",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Not a universal bound over all networks."
+    },
+    {
+      "id": "C13",
+      "claim": "Closed-topology survival equals exp[-(2+alpha)tau] and ranks routes differently.",
+      "standing": "CRITERION_DEPENDENT_MODEL_RESULT",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Full closure and retained scaffold are distinct physical targets."
+    },
+    {
+      "id": "C14",
+      "claim": "Initially unlabelled cages reveal a mean-count mode depending on alpha.",
+      "standing": "EXACT_CONTROL_PREPARATION_RESULT",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Same buffered bath, calibration and kinetic parameters must apply."
+    },
+    {
+      "id": "C15",
+      "claim": "Control mean identifies alpha and predicts scaffold survival in the family.",
+      "standing": "CONDITIONAL_INVERSION_RESULT",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "No identification claim across every possible mechanism."
+    },
+    {
+      "id": "C16",
+      "claim": "tau=ln2 maximises the pure-route mean-count gap, equal to 3/8.",
+      "standing": "EXACT_LIMITED_DESIGN_OPTIMUM",
+      "sources": [
+        "CALCULATIONS.py"
+      ],
+      "limit": "Not a Fisher-information or universal laboratory optimum."
+    },
+    {
+      "id": "C17",
+      "claim": "The displayed numerical values and error interval are synthetic.",
+      "standing": "CONDITIONAL_NUMERICAL_ILLUSTRATION",
+      "sources": [
+        "CALCULATION-CHECK.json"
+      ],
+      "limit": "No laboratory estimate, confidence interval or fitted rate."
+    },
+    {
+      "id": "C18",
+      "claim": "Continuous/intermittent survival is an existing chemical distinction.",
+      "standing": "ACKNOWLEDGED_PRIMARY_ANTECEDENT",
+      "sources": [
+        "S11"
+      ],
+      "limit": "No discovery claim for first-passage analysis."
+    },
+    {
+      "id": "C19",
+      "claim": "Initial conditions can hide isotope-kinetic dynamics in prior models.",
+      "standing": "ACKNOWLEDGED_PRIMARY_ANTECEDENT",
+      "sources": [
+        "S12"
+      ],
+      "limit": "Their metabolic model is not this cage construction."
+    },
+    {
+      "id": "C20",
+      "claim": "The revision supplies an explicit integration/ambiguity/control case.",
+      "standing": "DEMONSTRATED_CONDITIONAL_ANALYTICAL_DEVELOPMENT",
+      "sources": [
+        "C05",
+        "C09",
+        "C10",
+        "C13",
+        "C15",
+        "C16"
+      ],
+      "limit": "Chemical realisation, global priority and comparative superiority remain unverified."
+    }
+  ]
+}

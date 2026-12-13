@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 AI = 'https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/'
-VERSION = 'publication-navigation-2026-12-12-v1'
+VERSION = 'publication-navigation-2026-12-13-v2'
 CSS = '''*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#091119;color:#f4f7fb;font:18px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#a9dcff;text-underline-offset:.2em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #78dbff;outline-offset:5px}header,main,footer{width:min(1120px,100%);margin:auto;padding:1.4rem clamp(1rem,4vw,2rem)}header{border-bottom:1px solid #314455}header nav,.catalog-actions,.topic-links{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:center}.brand{color:white;font-weight:800;font-size:1.1rem;text-decoration:none}.catalog-breadcrumb{font-size:.95rem;margin:0 0 1.4rem;color:#aebdcb}.catalog-breadcrumb a{display:inline-block;padding:.25rem 0}.catalog-kicker{font-size:.9rem;color:#9cbdcf;margin:0 0 .5rem}h1{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.15;margin:.5rem 0 1rem;max-width:33ch}h2{font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.3;margin:.1rem 0 1rem}h3{font-size:1.15rem;line-height:1.4;margin:.4rem 0}p{margin:.7rem 0 1rem;max-width:80ch}.catalog-section,.catalog-hero{padding:clamp(1.2rem,3vw,2rem);margin:0 0 1.4rem;border:1px solid #34414e;border-radius:24px;background:#121c27;min-width:0;scroll-margin-top:1rem}.catalog-hero{background:linear-gradient(135deg,#122638,#15202b)}.catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}.catalog-card{border:1px solid #3b5266;border-radius:16px;background:#0b1723;padding:1.1rem;min-width:0;overflow-wrap:anywhere}.catalog-card h3 a{color:#edf7ff}.catalog-card p{font-size:1rem;color:#c2d0db}.catalog-meta{font-size:.9rem;color:#b3c3ce}.catalog-state{font-size:.95rem;color:#c5d6e6}.catalog-actions{margin:1rem 0}.catalog-pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.55rem 1.05rem;border:1px solid #b9e8ff;border-radius:999px;background:linear-gradient(135deg,#0987ba,#215ae0);color:#fff;font-weight:700;text-decoration:none;text-align:center;line-height:1.4}.catalog-pill:hover{background:#1763b9}.catalog-note{border-left:3px solid #6dc9f1;padding:.5rem 1rem;background:#0a1723}.catalog-count{color:#9dddff;font-weight:750}.catalog-reading-links{padding-left:1.3rem}.catalog-reading-links li{margin:.7rem 0}.catalog-english{color:#bacddc;font-size:1rem}.catalog-back{display:inline-flex;min-height:44px;align-items:center}.catalog-article-link{display:block;min-height:44px}.catalog-related{margin-top:1rem}summary{cursor:pointer;min-height:44px;display:list-item;font-weight:700}details[open]>summary{margin-bottom:1rem}footer{color:#a9bdcc;font-size:.95rem;border-top:1px solid #314455}code{overflow-wrap:anywhere}.catalog-abstract{max-width:78ch}@media(max-width:560px){body{font-size:17px}.topic-links{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.topic-links .catalog-pill{font-size:1rem;min-width:0;padding:.65rem .4rem}.catalog-actions{gap:.55rem}.catalog-actions .catalog-pill{flex:1 1 140px}.catalog-section,.catalog-hero{border-radius:20px}.catalog-grid{grid-template-columns:1fr}header nav{gap:.5rem 1rem}h1{overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}'''
 
 def esc(value):
@@ -28,11 +28,11 @@ def load(root):
 
 def validate_data(d):
     rows=d['articles']; topics={t['key']:t for t in d['topics']}
-    assert len(rows)==71, 'The catalogue must contain exactly 71 records'
-    assert Counter(r['phase'] for r in rows)=={'ZS':35,'NK':36}, 'Phase counts changed'
+    assert len(rows)==72, 'The catalogue must contain exactly 72 records'
+    assert Counter(r['phase'] for r in rows)=={'ZS':36,'NK':36}, 'Phase counts changed'
     ids=[r['key'] for r in rows]
-    assert len(set(ids))==71, 'Duplicate article identity'
-    assert sorted(r['science_order'] for r in rows if r['phase']=='ZS')==list(range(1,36)), 'Science sequence changed'
+    assert len(set(ids))==72, 'Duplicate article identity'
+    assert sorted(r['science_order'] for r in rows if r['phase']=='ZS')==list(range(1,37)), 'Science sequence changed'
     assert next(r for r in rows if r['key']=='H03')['phase']=='ZS', 'H03 is counted once in ZS'
     for r in rows:
         assert r['primary_topic'] in topics
@@ -54,14 +54,14 @@ def render(root):
 
     def page(path,title,body,crumbs=(),items=()):
         p=pref(path)
-        bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html','71 çalışma')
+        bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html','72 çalışma')
         for url,label in crumbs: bread+=' / '+anchor(p+url,label)
         ld={'@context':'https://schema.org','@type':'CollectionPage' if items else 'WebPage','name':title,'url':AI+path,'inLanguage':'tr','author':{'@type':'Person','name':d['author']}}
         if items: ld['mainEntity']={'@type':'ItemList','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':r['title'],'url':AI+r['route']} for i,r in enumerate(items)]}
         js=json.dumps(ld,ensure_ascii=False).replace('</','<\\/')
         return f'''<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="71 çalışma kataloğu"><script type="application/ld+json">{js}</script></head>
-<body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header><nav aria-label="Ana gezinme">{anchor(p+'index.html','Zanistarast','brand')}{anchor(p+'makaleler.html','Tüm çalışmalar · 71')}{anchor(p+'zanistarast.html','Zanistarast · 35')}{anchor(p+'newroza-kawa.html','Newroza Kawa · 36')}</nav></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="72 çalışma kataloğu"><script type="application/ld+json">{js}</script></head>
+<body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header><nav aria-label="Ana gezinme">{anchor(p+'index.html','Zanistarast','brand')}{anchor(p+'makaleler.html','Tüm çalışmalar · 72')}{anchor(p+'zanistarast.html','Zanistarast · 36')}{anchor(p+'newroza-kawa.html','Newroza Kawa · 36')}</nav></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
 
     def state(r):
         return {'public_full_text':'Tam metin açık','not_yet_published':'Tam metin henüz yayımlanmadı','candidate':'Geliştirme başlığı · tam metin henüz yayımlanmadı','research_core':'Araştırma çekirdeği · tam metin henüz yayımlanmadı'}[r['reading_status']]
@@ -144,12 +144,12 @@ def render(root):
             body+=f'<section class="catalog-section"><h2>Ortak bilimsel temel</h2><p>Rasterast’ın bilimdeki doğrulama filtresi ile toplumdaki yaklaşımı birbirine bağlanır. H03, Zanistarast dizisinde bir kez sayılır.</p><p>{anchor(p+byid["H03"]["route"],"H03 · Rasterast ana makalesi")}</p></section>'
         outputs[path]=page(path,phase_label[phase],body,items=selected)
 
-    body='<section class="catalog-hero"><p class="catalog-kicker">Kalıcı konu ve makale dizini</p><h1>71 çalışma</h1><p>35 Zanistarast ve 36 Newroza Kawa çalışması. Makaleler ilgili konu bağlantısının altında bulunur; yayımlanmış tam metinlere dil seçenekleriyle erişilir.</p><div class="catalog-actions">'+anchor('zanistarast.html','Zanistarast · 35','catalog-pill')+anchor('newroza-kawa.html','Newroza Kawa · 36','catalog-pill')+'</div></section>'
+    body='<section class="catalog-hero"><p class="catalog-kicker">Kalıcı konu ve makale dizini</p><h1>72 çalışma</h1><p>36 Zanistarast ve 36 Newroza Kawa çalışması. Makaleler ilgili konu bağlantısının altında bulunur; yayımlanmış tam metinlere dil seçenekleriyle erişilir.</p><div class="catalog-actions">'+anchor('zanistarast.html','Zanistarast · 36','catalog-pill')+anchor('newroza-kawa.html','Newroza Kawa · 36','catalog-pill')+'</div></section>'
     body+='<section class="catalog-section"><h2>Konular</h2>'+topic_links(d['homepage_topics'],'')+'</section>'
     for phase in ('ZS','NK'):
         selected=[r for r in rows if r['phase']==phase]
         body+=f'<section class="catalog-section"><h2>{anchor(phase_route[phase],phase_label[phase])} · {len(selected)}</h2>'+cards(selected,'')+'</section>'
-    outputs['makaleler.html']=page('makaleler.html','71 çalışma · konu ve makale dizini',body,items=rows)
+    outputs['makaleler.html']=page('makaleler.html','72 çalışma · konu ve makale dizini',body,items=rows)
 
     for old,target in d['aliases'].items():
         p=pref(old)
@@ -186,7 +186,7 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,default=Path('.'));ap.add_argument('--check',action='store_true');a=ap.parse_args()
     outputs=render(a.root)
     if a.check:
-        check(a.root,outputs);print(f'PASS: 71 unique articles; ZS 35 / NK 36; {len(outputs)} generated files; all reading and topic links resolve.')
+        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None);print(f'PASS: 72 unique articles; ZS 36 / NK 36; {len(outputs)} generated files; all reading and topic links resolve.')
     else:
         for path,value in outputs.items():
             dest=a.root/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(value)

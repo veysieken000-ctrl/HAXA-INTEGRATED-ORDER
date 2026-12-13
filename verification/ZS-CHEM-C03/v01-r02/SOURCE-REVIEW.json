@@ -1,0 +1,71 @@
+{
+  "article": "ZS-CHEM-C03",
+  "version": "v01-r02",
+  "date": "2026-12-13",
+  "source_snapshot_commit": "5d69fbf365543c83057a9a31404beb6f9b593fbf",
+  "inherited_sources": {
+    "record": "../r01/SOURCE-REVIEW.json",
+    "scope": "The previous 19 reference identities and reading limitations are inherited, not represented as freshly read full manuscripts or papers."
+  },
+  "current_context": [
+    {
+      "path": "HEBUN-CONTEXT.json",
+      "reading": "Current Ehad/Öz/Tek/Yek and two-direction research statements revisited."
+    },
+    {
+      "path": "ZANABUN-CONTEXT.json",
+      "reading": "Current truth-counterpart and Rasterast definitions applied."
+    },
+    {
+      "path": "RESEARCH-FRAMEWORK-CONTEXT.json",
+      "reading": "Founder-first interpretation with external comparison and claim-status distinction."
+    },
+    {
+      "path": "SITE-LANGUAGE-POLICY.json",
+      "reading": "English source manuscript; public-release routing retained; no release performed."
+    }
+  ],
+  "new_external_sources": [
+    {
+      "id": "S10",
+      "authors": "Schick, Rominger and Mastalerz",
+      "year": 2020,
+      "doi": "10.1021/acs.joc.0c01887",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7659045/",
+      "reading_scope": "Primary introduction, cage/isotope characterisation, and selected scrambling discussion; partial later retrieval encountered recaptcha. No supporting spectral arrays reanalysed.",
+      "use": "Chemical setting only; no fitted rates or attributed occurrence of both constructed mechanisms.",
+      "full_paper_review_claimed": false
+    },
+    {
+      "id": "S11",
+      "author": "Alenka Luzar",
+      "year": 2000,
+      "doi": "10.1063/1.1320826",
+      "url": "https://extras.csc.fi/chem/courses/gmx2007/analysis/luzar2000a.pdf",
+      "reading_scope": "Selected sections I–III on history-sensitive correlations and first-passage definitions.",
+      "use": "Prior chemical distinction between return and uninterrupted survival.",
+      "full_paper_review_claimed": false
+    },
+    {
+      "id": "S12",
+      "authors": "Breanna Guppy, Colleen Mitchell and Eric B. Taylor",
+      "year": "2025; online 2024",
+      "doi": "10.1007/s11538-024-01386-x",
+      "url": "https://link.springer.com/article/10.1007/s11538-024-01386-x",
+      "reading_scope": "Abstract, introduction, selected section 4.2.3 and related two-metabolite discussion.",
+      "use": "Antecedent for preparation-dependent visibility and tracer identifiability.",
+      "full_paper_review_claimed": false
+    }
+  ],
+  "discovery_only_not_used_as_support": [
+    {
+      "title": "Soluble Congeners of Prior Insoluble Shape-Persistent Imine Cages",
+      "doi": "10.1002/chem.202100666",
+      "scope": "Search discovery; full live PMC page blocked by recaptcha. Not used as evidence that this manuscript event routes occur in a selected cage."
+    }
+  ],
+  "new_raw_experimental_data_downloaded": false,
+  "experimental_rate_fit": false,
+  "all_71_manuscripts_reread": false,
+  "comprehensive_literature_novelty_review_complete": false
+}

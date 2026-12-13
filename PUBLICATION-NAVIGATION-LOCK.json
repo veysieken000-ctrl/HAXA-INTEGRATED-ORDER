@@ -1,10 +1,10 @@
 {
   "schema": "zanistarast.publication-navigation-lock.v1",
-  "version": "publication-navigation-2026-12-12-v1",
-  "founder_instruction_date": "2026-12-12",
+  "version": "publication-navigation-2026-12-13-v2",
+  "founder_instruction_date": "2026-12-13",
   "counts": {
-    "total": 71,
-    "ZS": 35,
+    "total": 72,
+    "ZS": 36,
     "NK": 36
   },
   "catalog": "publication-catalog.json",
@@ -23,9 +23,10 @@
     "cross_references_allowed": true
   },
   "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-  "scientific_submission_order_changed": false,
+  "scientific_submission_order_changed": true,
   "original_article_ids_and_numbers_preserved": true,
   "unpublished_full_text_implied": false,
   "build_command": "python3 scripts/build-publication-navigation.py",
-  "check_command": "python3 scripts/build-publication-navigation.py --check"
+  "check_command": "python3 scripts/build-publication-navigation.py --check",
+  "order_note": "Founder-directed 13 December insertion: EVREN-GENISLEME-01 at science order 16; former orders 16–35 shift to 17–36. Stable article codes, legacy numbers and historical releases are preserved."
 }
