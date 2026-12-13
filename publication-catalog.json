@@ -845,8 +845,8 @@
       "doi": "10.5281/zenodo.25158544",
       "doi_language": "en",
       "publication_language": "en",
-      "zenodo_status": "draft",
-      "zenodo_url": null,
+      "zenodo_status": "published",
+      "zenodo_url": "https://zenodo.org/records/25158544",
       "scientific_status": "research_resource_draft",
       "scientific_final_author_review_complete": false,
       "site_languages": [
@@ -855,7 +855,9 @@
         "kmr"
       ],
       "journal_submission_allowed": false,
-      "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
+      "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
+      "zenodo_file_count": 4,
+      "markdown_source_on_site": true
     },
     {
       "key": "ZS-BIO-C04",
