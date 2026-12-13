@@ -1,0 +1,546 @@
+{
+  "schema": "zanistarast.expansion.argument-trace.v1",
+  "date": "2026-12-13",
+  "current_framework": "DOMAIN-INCLUSION-CONTEXT.json",
+  "claim_count": 43,
+  "claims": [
+    {
+      "id": "A01",
+      "claim": "D1–D6 current inclusion chain",
+      "status": "FOUNDER_DEFINITION",
+      "sources": [
+        "F2"
+      ],
+      "sections": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "A02",
+      "claim": "D4 current name is fıtrat and includes D1–D3",
+      "status": "FOUNDER_DEFINITION",
+      "sources": [
+        "F2"
+      ],
+      "sections": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "A03",
+      "claim": "D5 is included in D6",
+      "status": "FOUNDER_DEFINITION",
+      "sources": [
+        "F2"
+      ],
+      "sections": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "A04",
+      "claim": "Transitive inclusions preserve all earlier domain roles",
+      "status": "CONDITIONAL_FORMAL_REPRESENTATION",
+      "sources": [
+        "F2"
+      ],
+      "sections": [
+        3
+      ]
+    },
+    {
+      "id": "A05",
+      "claim": "Two upper groups preserve six distinct domains",
+      "status": "FOUNDER_GROUPING_AND_FORMAL_REPRESENTATION",
+      "sources": [
+        "F1",
+        "F2"
+      ],
+      "sections": [
+        4
+      ]
+    },
+    {
+      "id": "A06",
+      "claim": "D4 ruh/angels and D5 fıtrî/iradî stages are separate internal enumerations",
+      "status": "FOUNDER_CONTEXT",
+      "sources": [
+        "F1",
+        "C1",
+        "C2"
+      ],
+      "sections": [
+        4
+      ]
+    },
+    {
+      "id": "A07",
+      "claim": "Öz immutable; Tek singularity; Yek realized integration",
+      "status": "CURRENT_FOUNDER_CONTEXT",
+      "sources": [
+        "C1"
+      ],
+      "sections": [
+        2
+      ]
+    },
+    {
+      "id": "A08",
+      "claim": "Lower realization is investigated through the relation to its encompassing whole",
+      "status": "EDITORIAL_METHOD_DEVELOPMENT",
+      "sources": [
+        "F1",
+        "F2",
+        "C1",
+        "C2"
+      ],
+      "sections": [
+        5
+      ]
+    },
+    {
+      "id": "A09",
+      "claim": "Cow outputs include continuity, products, descendants and environmental return",
+      "status": "FOUNDER_MEANING_AND_INHERITED_EXAMPLE",
+      "sources": [
+        "C5",
+        "C9"
+      ],
+      "sections": [
+        7
+      ]
+    },
+    {
+      "id": "A10",
+      "claim": "100-unit carbon account balances under disjoint stipulated exports",
+      "status": "INHERITED_CONDITIONAL_ACCOUNTING",
+      "sources": [
+        "C9"
+      ],
+      "sections": [
+        7
+      ]
+    },
+    {
+      "id": "A11",
+      "claim": "Same source total permits different recipient support",
+      "status": "CONSTRUCTED_CONDITIONAL_EXAMPLE",
+      "sources": [
+        "C9"
+      ],
+      "sections": [
+        8
+      ]
+    },
+    {
+      "id": "A12",
+      "claim": "Both resource minima hold exactly on L<=x<=Q-R",
+      "status": "CONDITIONAL_DERIVATION",
+      "sources": [],
+      "sections": [
+        9
+      ]
+    },
+    {
+      "id": "A13",
+      "claim": "Continuation before nonessential surplus is a normative premise",
+      "status": "CURRENT_FOUNDER_NORMATIVE_CONTEXT",
+      "sources": [
+        "C1"
+      ],
+      "sections": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "A14",
+      "claim": "Selected two-qubit family has equal marginals and phase-dependent XX correlation",
+      "status": "STANDARD_CONDITIONAL_QUANTUM_CALCULATION",
+      "sources": [
+        "C15"
+      ],
+      "sections": [
+        10
+      ]
+    },
+    {
+      "id": "A15",
+      "claim": "Declared exponential scale factor gives exponential separation ratio",
+      "status": "CONDITIONAL_PHYSICAL_ILLUSTRATION",
+      "sources": [
+        "P1",
+        "P2"
+      ],
+      "sections": [
+        11
+      ]
+    },
+    {
+      "id": "A16",
+      "claim": "Rotational energy can contribute to modeled accretion outflow",
+      "status": "PUBLISHED_SIMULATION_COMPARATOR",
+      "sources": [
+        "P5"
+      ],
+      "sections": [
+        11
+      ]
+    },
+    {
+      "id": "A17",
+      "claim": "Dark-sector space/time grounding is a founder research direction",
+      "status": "FOUNDER_RESEARCH_CLAIM",
+      "sources": [
+        "C5",
+        "C6"
+      ],
+      "sections": [
+        11
+      ]
+    },
+    {
+      "id": "A18",
+      "claim": "Second knower names established truth counterpart",
+      "status": "CURRENT_FOUNDER_CONTEXT",
+      "sources": [
+        "C3"
+      ],
+      "sections": [
+        12
+      ]
+    },
+    {
+      "id": "A19",
+      "claim": "Rasterast checks and corrects the developed argument at affected links",
+      "status": "CURRENT_CONTEXT_AND_APPLICATION",
+      "sources": [
+        "C4"
+      ],
+      "sections": [
+        12
+      ]
+    },
+    {
+      "id": "A20",
+      "claim": "Civilizational application follows the same person across institutions",
+      "status": "EXISTING_PROJECT_CONNECTION",
+      "sources": [
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "sections": [
+        13
+      ]
+    },
+    {
+      "id": "A21",
+      "claim": "Individual layers are evidence for the general domains",
+      "status": "DIRECT_FOUNDER_EVIDENCE_DIRECTION",
+      "sources": [
+        "F5"
+      ],
+      "sections": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "A22",
+      "claim": "Same brain-bearing animal integrates physical, biological and mental functioning in fıtrat",
+      "status": "FOUNDER_EXAMPLE_AND_EDITORIAL_DEVELOPMENT",
+      "sources": [
+        "F4",
+        "C2"
+      ],
+      "sections": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "A23",
+      "claim": "Each animal individual represents general cosmic order through its own layers",
+      "status": "FOUNDER_GENERAL_PARTICULAR_INTERPRETATION",
+      "sources": [
+        "F4",
+        "C2"
+      ],
+      "sections": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "A24",
+      "claim": "Human voluntary morality encompasses the use of given functioning and expresses judgment",
+      "status": "FOUNDER_CONCEPTUAL_ARGUMENT",
+      "sources": [
+        "F4"
+      ],
+      "sections": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "A25",
+      "claim": "Ehad/Allah source conclusion under explicit adequate-ground, knowing/willing-source, uncreated-ground and unity premises",
+      "status": "CONDITIONAL_METAPHYSICAL_ARGUMENT",
+      "sources": [
+        "F4",
+        "C1",
+        "C2",
+        "F6",
+        "F7"
+      ],
+      "sections": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "A26",
+      "claim": "Scriptural passages provide textual grounds for constitution, justice and final judgment",
+      "status": "RELIGIOUS_TEXT_AND_EXPLICIT_INTERPRETATION",
+      "sources": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "B1",
+        "Q7",
+        "Q8"
+      ],
+      "sections": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "A27",
+      "claim": "Aquinas and Leibniz supply selected useful source-and-order arguments",
+      "status": "PRIMARY_PHILOSOPHICAL_SOURCE_USE",
+      "sources": [
+        "PH1",
+        "PH2",
+        "PH3"
+      ],
+      "sections": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "A28",
+      "claim": "Five directions are organized within Judgment → Ahlak → Judgment",
+      "status": "FOUNDER_WORDING_AND_EDITORIAL_ARRANGEMENT",
+      "sources": [
+        "F4"
+      ],
+      "sections": [
+        "12.1"
+      ]
+    },
+    {
+      "id": "A29",
+      "claim": "Specified learning controls can inform the animal orientation case",
+      "status": "PUBLISHED_EMPIRICAL_FINDING_WITH_SCOPED_USE",
+      "sources": [
+        "BIO1"
+      ],
+      "sections": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "A30",
+      "claim": "D6 is widest among six domains; Ehad/Allah encompasses D6",
+      "status": "CURRENT_FOUNDER_DEFINITION",
+      "sources": [
+        "F6",
+        "F7"
+      ],
+      "sections": [
+        "1",
+        "3.1",
+        "5.3.1"
+      ]
+    },
+    {
+      "id": "A31",
+      "claim": "D6 and H6 share the judgment function through domain-layer similarity",
+      "status": "FOUNDER_CORRESPONDENCE_AND_EXPLANATION",
+      "sources": [
+        "F6"
+      ],
+      "sections": [
+        "4",
+        "5.2"
+      ]
+    },
+    {
+      "id": "A32",
+      "claim": "Judgment manifests through Oz, feeling, reason and ahlak as voluntary moral realization",
+      "status": "FOUNDER_CONCEPTUAL_EXPLANATION",
+      "sources": [
+        "F6"
+      ],
+      "sections": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "A33",
+      "claim": "Judgments moral content and measure are grounded in Ehad/Allah",
+      "status": "FOUNDER_SOURCE_ARGUMENT",
+      "sources": [
+        "F6",
+        "F7",
+        "PH2",
+        "Q7",
+        "Q8"
+      ],
+      "sections": [
+        "5.2",
+        "5.3"
+      ]
+    },
+    {
+      "id": "A34",
+      "claim": "World unity connects particular layer evidence with general order through explicit Gamma conditions",
+      "status": "FOUNDER_PRINCIPLE_AND_EDITORIAL_BRIDGE",
+      "sources": [
+        "F6"
+      ],
+      "sections": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "A35",
+      "claim": "Nine distinct Tek can form one integrated Yek with a specified integration relation",
+      "status": "FOUNDER_EXAMPLE_AND_CONDITIONAL_REPRESENTATION",
+      "sources": [
+        "F6"
+      ],
+      "sections": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "A36",
+      "claim": "Nine labeled units admit21147 set partitions and30 integer size profiles",
+      "status": "STANDARD_FINITE_COMBINATORIAL_DERIVATION",
+      "sources": [],
+      "sections": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "A37",
+      "claim": "Unity of ultimate source is an explicit metaphysical premise, distinct from arithmetic constituent counting",
+      "status": "ARGUMENT_SCOPE_CLARIFICATION",
+      "sources": [
+        "F6",
+        "F7",
+        "PH3"
+      ],
+      "sections": [
+        "5.3",
+        "5.6"
+      ]
+    },
+    {
+      "id": "A38",
+      "claim": "Upper domain scope and operation of worldly modes are different predicates",
+      "status": "EDITORIAL_PHASE_AND_SCOPE_REPRESENTATION",
+      "sources": [
+        "F6",
+        "F7"
+      ],
+      "sections": [
+        "3.1",
+        "12.2"
+      ]
+    },
+    {
+      "id": "A39",
+      "claim": "Mathematical ilm follows from number/numeral presence under the founder dependence premise",
+      "status": "CONDITIONAL_METAPHYSICAL_INFERENCE",
+      "sources": [
+        "F7",
+        "Q11"
+      ],
+      "sections": [
+        "5.3.1"
+      ]
+    },
+    {
+      "id": "A40",
+      "claim": "Allah owns divine names; Ehad names the same source to clarify Tek and Yek",
+      "status": "FOUNDER_THEOLOGICAL_CLARIFICATION",
+      "sources": [
+        "F7",
+        "Q9",
+        "Q10"
+      ],
+      "sections": [
+        "2",
+        "5.3.1"
+      ]
+    },
+    {
+      "id": "A41",
+      "claim": "Five directions summarize the world in the human inner world",
+      "status": "FOUNDER_INNER_WORLD_INTERPRETATION",
+      "sources": [
+        "F7"
+      ],
+      "sections": [
+        "12.1",
+        "12.2"
+      ]
+    },
+    {
+      "id": "A42",
+      "claim": "Esmaul-husna is the upper horizon of development in the founder account",
+      "status": "FOUNDER_THEOLOGICAL_HORIZON",
+      "sources": [
+        "F7",
+        "Q9",
+        "Q14",
+        "Q15",
+        "Q16",
+        "Q17"
+      ],
+      "sections": [
+        "3.1",
+        "5.3.1",
+        "12.2"
+      ]
+    },
+    {
+      "id": "A43",
+      "claim": "Qiyamah closes the first5 worldly modes and D6 constitutes eternal paradise/hell with renewed ahlak",
+      "status": "FOUNDER_THEOLOGICAL_MAPPING_WITH_PHASE_CLARIFICATION",
+      "sources": [
+        "F7",
+        "Q12",
+        "Q13"
+      ],
+      "sections": [
+        "12.2"
+      ]
+    }
+  ],
+  "mathematical_examples_do_not_establish_all_ontological_premises": true,
+  "revision": "v01-r03",
+  "new_section_map": {
+    "source_argument": "5.3",
+    "layers_as_evidence": "5.1",
+    "five_directions": "12.1",
+    "mathematical_source": "5.3.1",
+    "nine_Tek_one_Yek": "5.6",
+    "eternal_new_order": "12.2"
+  }
+}

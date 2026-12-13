@@ -1,0 +1,65 @@
+{
+  "schema": "zanistarast.logical-review-response.v1",
+  "revision": "v01-r03",
+  "reviewed_source_commit": "2f34d7fcf8c18ce3d68bd58636cfe6b894b35a26",
+  "previous_review": "../r02/LOGIC-REVIEW-2026-12-13/README.md",
+  "items": [
+    {
+      "id": "L01",
+      "status": "ADDRESSED_IN_REVISED_TEXT",
+      "sections": [
+        "1",
+        "3.1"
+      ],
+      "change": "Superseded largest-scope wording removed from current scientific texts; D6 widest among6 and Ehad encompassing D6."
+    },
+    {
+      "id": "L02",
+      "status": "ADDRESSED_IN_REVISED_TEXT",
+      "sections": [
+        "5.1",
+        "5.6"
+      ],
+      "change": "Unity principle and Gamma retention/added-relation/common-bearer conditions developed; local/general scope retained."
+    },
+    {
+      "id": "L03",
+      "status": "ADDRESSED_IN_REVISED_TEXT",
+      "sections": [
+        "5.3",
+        "5.3.1"
+      ],
+      "change": "Adequate ground, intention, independence and unity premises justified at their stated metaphysical level; math-ilm conditional inference added."
+    },
+    {
+      "id": "L04",
+      "status": "ADDRESSED_IN_REVISED_TEXT",
+      "sections": [
+        "12.1",
+        "12.2"
+      ],
+      "change": "Typed relations and natural/epistemic meanings specified; human inner-world route made explicit."
+    },
+    {
+      "id": "L05",
+      "status": "ADDRESSED_IN_REVISED_TEXT",
+      "sections": [
+        "3.1",
+        "5.3.1",
+        "12.2"
+      ],
+      "change": "D6 maximal domain distinguished from Allahs encompassing source; names upper development horizon; worldly closure/new eternal order phase indexed."
+    },
+    {
+      "id": "L06",
+      "status": "ADDRESSED_IN_REVISED_TEXT",
+      "sections": [
+        "12.1"
+      ],
+      "change": "English attribution changed to initial deduction; constitutive label explicitly editorial in both languages."
+    }
+  ],
+  "founder_definitions_changed_by_assistant": false,
+  "whole_ontology_independently_proved": false,
+  "remaining": "Independent philosophical, scientific and language review; empirical realization of proposed cases remains open."
+}

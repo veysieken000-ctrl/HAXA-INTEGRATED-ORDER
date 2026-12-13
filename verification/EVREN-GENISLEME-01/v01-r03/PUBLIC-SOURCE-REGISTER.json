@@ -1,0 +1,221 @@
+{
+  "schema": "zanistarast.public-sources.v1",
+  "article_id": "EVREN-GENISLEME-01",
+  "reading_scope": "The source ledger gives exact repository paths, snapshot identities and the relation of each source to the draft. The labels below identify used sources. Surveyed material not used in the argument is recorded separately.",
+  "source_identifiers": 53,
+  "references": [
+    {
+      "id": "F1",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. Initial founder request for *The Expansion of the Universe*, 13 December. Original topic, upper two-stage system, D4 and D5 internal stages, and eighteen research questions."
+    },
+    {
+      "id": "F2",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. Direct instructions in this conversation: begin article 16; separate development of article 15; hierarchy “Biyoloji fiziği kapsar … hüküm ahlakı kapsar”; useful source recovery. Current source and scope clarifications are F6–F7. Historical wording remains in `AUTHOR-DIRECTION.json`."
+    },
+    {
+      "id": "F3",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Hüküm, fıtrî ahlak ve iki yönün buluşması*, 30 October, §§1–4; *İki Bir, Hüküm–Ahlak–Hüküm, Oluşum ve Devamlılık*, 4 November. Current clarification governs terminology."
+    },
+    {
+      "id": "C1",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Hebûn Ontology — Öz, Ehad's Constitutive Judgment and Voluntary Morality in Human Life*, v14 working text; `HEBUN-CONTEXT.json`, 12 December. §§2–4 and 6 used."
+    },
+    {
+      "id": "C2",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice*, v06-r07. [DOI 10.5281/zenodo.25076369](https://doi.org/10.5281/zenodo.25076369). Source–individual–knowledge and human-world relationships used under the latest hierarchy."
+    },
+    {
+      "id": "C3",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. `ZANABUN-CONTEXT.json`, current second-knower and Rasterast clarification, 12 December."
+    },
+    {
+      "id": "C4",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Rasterast in Science and Society: Verification, Truth and Responsible Correction*, H03 v13-r01."
+    },
+    {
+      "id": "C5",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Quantum Physics and the Physical Foundations of Being*, ZS-PHY-C01 v01-r03, especially constitution, traces and §§11–13."
+    },
+    {
+      "id": "C6",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Cosmology: The Origin and Physical Evolution of the Universe*, ZS-COS-C02 v01-r02, complete English e01."
+    },
+    {
+      "id": "C7",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Chemistry and Molecular Systems of Being*, ZS-CHEM-C03 v01-r02."
+    },
+    {
+      "id": "C8",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Development and Maturation in Being: Zelal–Delal, Obstruction and Repair*, L2-VARLIK v08-r02."
+    },
+    {
+      "id": "C9",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Biology: The Emergence and Development of Life*, ZS-BIO-C04 v01-r02, pre-existing source snapshot; later work continues separately."
+    },
+    {
+      "id": "C10",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. A03 v13, centre–environment relations; Y03-GECIS-01 v02, transitions and continuity."
+    },
+    {
+      "id": "C11",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. *Zeman*, ZAMAN-01 v16; L2-K04 v14, time, entropy and maturation."
+    },
+    {
+      "id": "C12",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. A13 v05-p01, self, feeling, reason and shared conditions of life."
+    },
+    {
+      "id": "C13",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. A07 v09, natural order and voluntary ethics."
+    },
+    {
+      "id": "C14",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. A08 v09, intention, action, consequence and responsibility."
+    },
+    {
+      "id": "C15",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. L2-RUH-ZAMAN-01 v02, physical comparators, joint states and observational access."
+    },
+    {
+      "id": "C16",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. NEWROZA-KAWA-01, existing Turkish main work, English v01 and 11 December research core."
+    },
+    {
+      "id": "C17",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. A10 v10, Rabûn governance."
+    },
+    {
+      "id": "C18",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. A25 v04, Mabûn economy and the social ecosystem; A26 v03, timely usable support."
+    },
+    {
+      "id": "P1",
+      "entry_markdown": "Davis, T. M., and C. H. Lineweaver. 2004. “Expanding Confusion.” *Publications of the Astronomical Society of Australia* 21:97–109. [doi:10.1071/AS03040](https://doi.org/10.1071/AS03040). Selected relativistic expansion definitions examined."
+    },
+    {
+      "id": "P2",
+      "entry_markdown": "Carroll, S. M. 2001. “The Cosmological Constant.” *Living Reviews in Relativity* 4:1. [doi:10.12942/lrr-2001-1](https://doi.org/10.12942/lrr-2001-1). Distance and scale-factor definitions examined."
+    },
+    {
+      "id": "P3",
+      "entry_markdown": "Montévil, M., and M. Mossio. 2015. “Biological organisation as closure of constraints.” *Journal of Theoretical Biology* 372:179–191. [doi:10.1016/j.jtbi.2015.02.029](https://doi.org/10.1016/j.jtbi.2015.02.029). §§4–5 and environmental openness examined for useful organizational detail."
+    },
+    {
+      "id": "P4",
+      "entry_markdown": "Laland, K., B. Matthews, and M. W. Feldman. 2016. “An introduction to niche construction theory.” *Evolutionary Ecology* 30:191–202. [doi:10.1007/s10682-016-9821-z](https://doi.org/10.1007/s10682-016-9821-z). Introduction and definitions examined for environmental transformation."
+    },
+    {
+      "id": "P5",
+      "entry_markdown": "Tchekhovskoy, A., R. Narayan, and J. C. McKinney. 2011. “Efficient generation of jets from magnetically arrested accretion on a rapidly spinning black hole.” *MNRAS Letters* 418:L79–L83. [doi:10.1111/j.1745-3933.2011.01147.x](https://doi.org/10.1111/j.1745-3933.2011.01147.x). Energy-source discussion examined; simulations not reproduced."
+    },
+    {
+      "id": "P6",
+      "entry_markdown": "Scherrer, R. J. 2004. “Purely kinetic k-essence as unified dark matter.” *Physical Review Letters* 93:011301. [doi:10.1103/PhysRevLett.93.011301](https://doi.org/10.1103/PhysRevLett.93.011301). Model formulation examined as an existing physical example."
+    },
+    {
+      "id": "F4",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. Direct animal/human, source-and-law, religious-evidence and five-direction instruction in this conversation. Verbatim message 4 in this revision's `AUTHOR-DIRECTION.json`."
+    },
+    {
+      "id": "F5",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. “Yani katmanlar delil boyutlara.” Direct clarification; verbatim message 5 in `AUTHOR-DIRECTION.json`."
+    },
+    {
+      "id": "BIO1",
+      "entry_markdown": "Quinn, W. G., W. A. Harris, and S. Benzer. 1974. “Conditioned behavior in Drosophila melanogaster.” *PNAS* 71(3):708–712. [doi:10.1073/pnas.71.3.708](https://doi.org/10.1073/pnas.71.3.708). Introduction, reciprocal-training design and stated controls examined; no experiment reproduced."
+    },
+    {
+      "id": "Q1",
+      "entry_markdown": "Qur'an 67:3–4; Diyanet *Kur'an Yolu*, official [text and indexed commentary](https://kuran.diyanet.gov.tr/kuran?ayet=5&mode=tefsir&sure=67). Ordered creation and its examination."
+    },
+    {
+      "id": "Q2",
+      "entry_markdown": "Qur'an 87:2–3; Diyanet [official commentary](https://kuran.diyanet.gov.tr/tefsir/sure/87/ayet/1?kaynak=1). Constitution and guidance."
+    },
+    {
+      "id": "Q3",
+      "entry_markdown": "Qur'an 30:30; Diyanet [official commentary](https://kuran.diyanet.gov.tr/tefsir/Rum-suresi/3439/30-32-ayet-tefsiri). Human fıtrat."
+    },
+    {
+      "id": "Q4",
+      "entry_markdown": "Qur'an 75:36; Diyanet [official text](https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/kiyamet-suresi-75/ayet-39/kuran-yolu-meali-5). Human responsibility and resurrection context."
+    },
+    {
+      "id": "Q5",
+      "entry_markdown": "Qur'an 21:47; Diyanet [official commentary](https://kuran.diyanet.gov.tr/tefsir/Enbiy%C3%A2-suresi/2530/47-ayet-tefsiri). Justice in final judgment."
+    },
+    {
+      "id": "Q6",
+      "entry_markdown": "Qur'an 99:7–8; Diyanet [official commentary](https://kuran.diyanet.gov.tr/tefsir/Zilz%C3%A2l-suresi/6145/7-8-ayet-tefsiri). Consequences of good and evil deeds."
+    },
+    {
+      "id": "B1",
+      "entry_markdown": "*New American Bible, Revised Edition*, Romans 2:6–16. [USCCB primary text](https://bible.usccb.org/bible/romans/2). Selected Christian witness to deeds, conscience and divine judgment."
+    },
+    {
+      "id": "PH1",
+      "entry_markdown": "Thomas Aquinas. *Summa theologiae* I, q.2, a.3, fifth way and reply to objection 2. Fathers of the English Dominican Province, 1920 translation, [New Advent edition](https://www.newadvent.org/summa/1002.htm)."
+    },
+    {
+      "id": "PH2",
+      "entry_markdown": "Thomas Aquinas. *Summa theologiae* I–II, q.93, a.1 and a.4, reply 1. Same translation, [New Advent edition](https://www.newadvent.org/summa/2093.htm). Eternal law and divine wisdom."
+    },
+    {
+      "id": "PH3",
+      "entry_markdown": "G. W. Leibniz. *Monadology* (1714), §§32–38 and 56–62. Robert Latta's 1898 translation, [UC Davis primary-text transcription](https://hume.ucdavis.edu/kant/MONADOLO.HTM). Sufficient reason and individual representation of the universe."
+    },
+    {
+      "id": "F6",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. Direct instruction to address six review findings while retaining the current definitions; D6 widest, domain–layer similarity, judgment and ahlak, nine Tek and one Yek. Verbatim message 8 in `AUTHOR-DIRECTION.json`."
+    },
+    {
+      "id": "F7",
+      "entry_markdown": "Veysi yê MALA SAF. 2026. Direct mathematical-ilm, Allah/Ehad, divine-names, inner-world and qiyāmah/eternity clarification. Verbatim message 9 in `AUTHOR-DIRECTION.json`."
+    },
+    {
+      "id": "Q7",
+      "entry_markdown": "Quran 4:58; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/kuran?ayet=58&mode=tefsir&sure=4). Human judgment, justice and its moral measure. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q8",
+      "entry_markdown": "Quran 6:57; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/846/57-59-ayet-tefsiri). Judgment belonging to Allah in the stated prophetic and punishment context. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q9",
+      "entry_markdown": "Quran 7:180; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/tefsir/sure/7/ayet/180?kaynak=1). Allah as owner of the divine names. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q10",
+      "entry_markdown": "Quran 112:1; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/tefsir/sure/112/ayet/1?kaynak=1). Allah and ahad; uniqueness and the name Ehad. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q11",
+      "entry_markdown": "Quran 72:28; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/cin-suresi-72/ayet-14/kuran-yolu-meali-5). Encompassing knowledge and counting. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q12",
+      "entry_markdown": "Quran 14:48; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/mushaf/kuran-meal-2/ibrahim-suresi-14/ayet-48/diyanet-isleri-baskanligi-meali-1). Changed earth and heavens. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q13",
+      "entry_markdown": "Quran 64:9–10; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/tefsir/Teg%C3%A2b%C3%BCn-suresi/5205/6-10-ayet-tefsiri). Gathering, judgment and enduring paradise/hell outcomes. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q14",
+      "entry_markdown": "Quran 2:32; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/kuran?ayet=31&mode=tefsir&sure=2). al-Alim and al-Hakim. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q15",
+      "entry_markdown": "Quran 59:23; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/tefsir/Ha%C5%9Fr-suresi/5149/23-ayet-tefsiri). al-Malik and encompassing authority. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q16",
+      "entry_markdown": "Quran 2:255; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/kuran?ayet=255&mode=tefsir&sure=2). al-Qayyum and sustaining governance. Selected indexed text/commentary."
+    },
+    {
+      "id": "Q17",
+      "entry_markdown": "Quran 57:3; Diyanet official [primary passage](https://kuran.diyanet.gov.tr/tefsir/Had%C3%AEd-suresi/5078/3-ayet-tefsiri). al-Akhir and the ultimate enduring source. Selected indexed text/commentary."
+    }
+  ],
+  "role_note": "Published primary sources, founder premises and prior corpus contributions retain the roles stated in the article."
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "zanistarast.machine-index.v2",
+  "article_id": "EVREN-GENISLEME-01",
+  "version": "v01-r03",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "doi": "10.5281/zenodo.25165310",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "full_texts": [
+    {
+      "language": "en",
+      "path": "en.html",
+      "markdown": "EVREN-GENISLEME-01-EN-v01-r03-p01.md",
+      "machine_readable": "EVREN-GENISLEME-01-EN-v01-r03-p01.fulltext.json",
+      "translation": false
+    },
+    {
+      "language": "tr",
+      "path": "tr.html",
+      "markdown": "EVREN-GENISLEME-01-TR-v01-r03-p01.md",
+      "machine_readable": "EVREN-GENISLEME-01-TR-v01-r03-p01.fulltext.json",
+      "translation": true
+    },
+    {
+      "language": "kmr",
+      "path": "ku.html",
+      "markdown": "EVREN-GENISLEME-01-KU-v01-r03-t01.md",
+      "machine_readable": "EVREN-GENISLEME-01-KU-v01-r03-t01.fulltext.json",
+      "translation": true
+    }
+  ],
+  "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v01-r03/index.html"
+}

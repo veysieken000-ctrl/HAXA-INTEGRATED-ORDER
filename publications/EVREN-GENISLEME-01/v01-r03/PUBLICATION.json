@@ -1,0 +1,85 @@
+{
+  "schema": "zanistarast.publication.v4",
+  "article_id": "EVREN-GENISLEME-01",
+  "title": "The Expansion of the Universe",
+  "title_tr": "Evrenin Genişlemesi",
+  "title_kmr": "Berfirehbûna Gerdûnê",
+  "version": "v01-r03",
+  "public_presentation": "p01",
+  "date": "2026-12-13",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "original_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "status": "PUBLICATION_PREPARED",
+  "licence": "CC-BY-4.0",
+  "author_release_approval_recorded": true,
+  "independent_language_review_complete": false,
+  "peer_reviewed": false,
+  "empirical_validation_claimed": false,
+  "journal_assigned": false,
+  "journal_submission_reported": false,
+  "doi": "10.5281/zenodo.25165310",
+  "zenodo_state": "draft",
+  "zenodo_url": "https://zenodo.org/records/25165310",
+  "zenodo_original_language_only": true,
+  "zenodo_files": [
+    {
+      "name": "EVREN-GENISLEME-01-EN-v01-r03-p01.pdf",
+      "bytes": 630322,
+      "sha256": "04c71c6a14e37d1d6534f66a7ae56e46e49da2768116d4efc6b30d9116a61877",
+      "md5": "f018ad8a02abdb919eddf6773c607fb6"
+    },
+    {
+      "name": "EVREN-GENISLEME-01-EN-v01-r03-p01.docx",
+      "bytes": 235825,
+      "sha256": "56ff4b0660f9eb10260847d05f06205526abbcce03f18b1f1e6b2d118c5067da",
+      "md5": "9c18d8cfb84d1c6bc81bd412fff942c0"
+    },
+    {
+      "name": "EVREN-GENISLEME-01-EN-v01-r03-p01.html",
+      "bytes": 117715,
+      "sha256": "ca84c23d8b449f21d7198307316ac8e499e02a58402b38db51920a0a37d490a2",
+      "md5": "b3c9af4bb976f2faa400d314d0a65d28"
+    },
+    {
+      "name": "EVREN-GENISLEME-01-EN-v01-r03-p01.fulltext.json",
+      "bytes": 104411,
+      "sha256": "895daafd9974a222da965a5d6a98cc6d9741db138ab748bf2aa2eaa143e8dc77",
+      "md5": "a9514d03dc33d1409eeeacd09f3d2002"
+    }
+  ],
+  "read": [
+    {
+      "language": "en",
+      "path": "en.html",
+      "markdown": "EVREN-GENISLEME-01-EN-v01-r03-p01.md",
+      "machine_readable": "EVREN-GENISLEME-01-EN-v01-r03-p01.fulltext.json",
+      "translation": false
+    },
+    {
+      "language": "tr",
+      "path": "tr.html",
+      "markdown": "EVREN-GENISLEME-01-TR-v01-r03-p01.md",
+      "machine_readable": "EVREN-GENISLEME-01-TR-v01-r03-p01.fulltext.json",
+      "translation": true
+    },
+    {
+      "language": "kmr",
+      "path": "ku.html",
+      "markdown": "EVREN-GENISLEME-01-KU-v01-r03-t01.md",
+      "machine_readable": "EVREN-GENISLEME-01-KU-v01-r03-t01.fulltext.json",
+      "translation": true
+    }
+  ],
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v01-r03/index.html",
+  "source_scientific_revision": "9e660299497a211284f5d3a75dcb658b77d442c4",
+  "previous_article_15_untouched": true,
+  "language_policy": "../../../PUBLICATION-LANGUAGE-POLICY.json"
+}

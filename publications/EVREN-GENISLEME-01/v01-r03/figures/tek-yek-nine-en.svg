@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title"><title id="title">Nine Tek · one whole, different relation patterns</title><rect width="1000" height="460" fill="#f8fafc"/><text x="500" y="40" text-anchor="middle" font-size="23" font-family="DejaVu Sans,Arial">Nine Tek · one whole, different relation patterns</text>
+<rect x="35" y="75" width="430" height="340" rx="16" fill="#e8eff7" stroke="#34516c"/>
+<line x1="100.00" y1="170.00" x2="200.00" y2="170.00" stroke="#416985" stroke-width="3"/>
+<line x1="200.00" y1="170.00" x2="300.00" y2="170.00" stroke="#416985" stroke-width="3"/>
+<line x1="300.00" y1="170.00" x2="300.00" y2="260.00" stroke="#416985" stroke-width="3"/>
+<line x1="300.00" y1="260.00" x2="200.00" y2="260.00" stroke="#416985" stroke-width="3"/>
+<line x1="200.00" y1="260.00" x2="100.00" y2="260.00" stroke="#416985" stroke-width="3"/>
+<line x1="100.00" y1="260.00" x2="100.00" y2="350.00" stroke="#416985" stroke-width="3"/>
+<line x1="100.00" y1="350.00" x2="200.00" y2="350.00" stroke="#416985" stroke-width="3"/>
+<line x1="200.00" y1="350.00" x2="300.00" y2="350.00" stroke="#416985" stroke-width="3"/>
+<circle cx="100.00" cy="170.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="100.00" y="176.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T1</text>
+<circle cx="200.00" cy="170.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="200.00" y="176.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T2</text>
+<circle cx="300.00" cy="170.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="300.00" y="176.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T3</text>
+<circle cx="300.00" cy="260.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="300.00" y="266.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T4</text>
+<circle cx="200.00" cy="260.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="200.00" y="266.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T5</text>
+<circle cx="100.00" cy="260.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="100.00" y="266.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T6</text>
+<circle cx="100.00" cy="350.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="100.00" y="356.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T7</text>
+<circle cx="200.00" cy="350.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="200.00" y="356.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T8</text>
+<circle cx="300.00" cy="350.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="300.00" y="356.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T9</text>
+<text x="250" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="18">Path:9 vertices,8 relations</text>
+<rect x="535" y="75" width="430" height="340" rx="16" fill="#e8eff7" stroke="#34516c"/>
+<line x1="750.00" y1="260.00" x2="865.00" y2="260.00" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="831.32" y2="341.32" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="750.00" y2="375.00" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="668.68" y2="341.32" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="635.00" y2="260.00" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="668.68" y2="178.68" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="750.00" y2="145.00" stroke="#416985" stroke-width="3"/>
+<line x1="750.00" y1="260.00" x2="831.32" y2="178.68" stroke="#416985" stroke-width="3"/>
+<circle cx="750.00" cy="260.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="750.00" y="266.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T1</text>
+<circle cx="865.00" cy="260.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="865.00" y="266.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T2</text>
+<circle cx="831.32" cy="341.32" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="831.32" y="347.32" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T3</text>
+<circle cx="750.00" cy="375.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="750.00" y="381.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T4</text>
+<circle cx="668.68" cy="341.32" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="668.68" y="347.32" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T5</text>
+<circle cx="635.00" cy="260.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="635.00" y="266.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T6</text>
+<circle cx="668.68" cy="178.68" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="668.68" y="184.68" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T7</text>
+<circle cx="750.00" cy="145.00" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="750.00" y="151.00" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T8</text>
+<circle cx="831.32" cy="178.68" r="20" fill="#fff" stroke="#254862" stroke-width="2"/><text x="831.32" y="184.68" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="15">T9</text>
+<text x="750" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="18">Star:9 vertices,8 relations</text>
+</svg>

@@ -1,0 +1,336 @@
+{
+  "version": "v01-r03",
+  "date": "2026-12-13",
+  "groups": [
+    {
+      "name": "cumulative_inclusion_representation",
+      "passed": true,
+      "adjacent_inclusions": 5,
+      "transitive_inclusions": 15,
+      "represented_scope_sizes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "status": "CHECK_OF_STATED_FORMAL_REPRESENTATION",
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "upper_stage_grouping",
+      "passed": true,
+      "first": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "second": [
+        5,
+        6
+      ],
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "inherited_carbon_account",
+      "passed": true,
+      "input": 100,
+      "terms": {
+        "retained_body_change": 15,
+        "milk": 12,
+        "hair": 1,
+        "offspring": 2,
+        "excreta": 30,
+        "respiration": 40,
+        "other": 0
+      },
+      "measured_bovine_proportions": false,
+      "maintenance_counted_twice": false,
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "source_and_recipient",
+      "passed": true,
+      "source_total": 30,
+      "transfers": [
+        [
+          20,
+          10
+        ],
+        [
+          5,
+          25
+        ]
+      ],
+      "recipient_minimum": 10,
+      "continuation_results": [
+        true,
+        false
+      ],
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "two_continuations",
+      "passed": true,
+      "integer_families": 1053,
+      "allocation_comparisons": 7371,
+      "Q": [
+        0,
+        12
+      ],
+      "L_R": [
+        0,
+        8
+      ],
+      "witness": {
+        "Q": 10,
+        "L": 3,
+        "R": 4,
+        "valid_integer_x": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "real_interval_proof": "Manuscript section 9; enumeration checks only finite integer cases.",
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "joint_quantum_relation",
+      "passed": true,
+      "preparations": 9,
+      "states_normalized": true,
+      "both_reduced_states": "I_2 / 2",
+      "expectation": "cos(theta)",
+      "results": [
+        {
+          "theta_over_pi": 0.0,
+          "xx": 0.9999999999999998
+        },
+        {
+          "theta_over_pi": 0.25,
+          "xx": 0.7071067811865475
+        },
+        {
+          "theta_over_pi": 0.5,
+          "xx": 6.123233995736765e-17
+        },
+        {
+          "theta_over_pi": 0.75,
+          "xx": -0.7071067811865474
+        },
+        {
+          "theta_over_pi": 1.0,
+          "xx": -0.9999999999999998
+        },
+        {
+          "theta_over_pi": 1.25,
+          "xx": -0.7071067811865476
+        },
+        {
+          "theta_over_pi": 1.5,
+          "xx": -1.8369701987210294e-16
+        },
+        {
+          "theta_over_pi": 1.75,
+          "xx": 0.7071067811865472
+        },
+        {
+          "theta_over_pi": 2.0,
+          "xx": 0.9999999999999998
+        }
+      ],
+      "experimental_measurement": false,
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "declared_scale_factor",
+      "passed": true,
+      "cases": [
+        {
+          "H0": 0.1,
+          "delta_t": 0.25,
+          "ratio": 1.0253151205244289
+        },
+        {
+          "H0": 0.1,
+          "delta_t": 0.5,
+          "ratio": 1.051271096376024
+        },
+        {
+          "H0": 0.1,
+          "delta_t": 1.0,
+          "ratio": 1.1051709180756477
+        },
+        {
+          "H0": 0.5,
+          "delta_t": 0.25,
+          "ratio": 1.1331484530668263
+        },
+        {
+          "H0": 0.5,
+          "delta_t": 0.5,
+          "ratio": 1.2840254166877416
+        },
+        {
+          "H0": 0.5,
+          "delta_t": 1.0,
+          "ratio": 1.6487212707001282
+        },
+        {
+          "H0": 1.0,
+          "delta_t": 0.25,
+          "ratio": 1.2840254166877414
+        },
+        {
+          "H0": 1.0,
+          "delta_t": 0.5,
+          "ratio": 1.6487212707001282
+        },
+        {
+          "H0": 1.0,
+          "delta_t": 1.0,
+          "ratio": 2.718281828459045
+        }
+      ],
+      "a": "exp(H0*t)",
+      "cosmological_parameter_fit": false,
+      "origin": "RETAINED_CONDITIONAL_EXAMPLE"
+    },
+    {
+      "name": "nine_Tek_one_whole_different_relations",
+      "passed": true,
+      "constituents": 9,
+      "represented_whole_count": 1,
+      "path_degree_profile": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "star_degree_profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        8
+      ],
+      "each_edge_count": 8,
+      "same_count_disconnected_example_components": 3,
+      "actual_ontological_integration_certified": false,
+      "meaning": "Constituent and whole counts have different units; actual integration needs its own relation."
+    },
+    {
+      "name": "diversity_of_nine_constituents",
+      "passed": true,
+      "Bell9_by_recurrence": 21147,
+      "Bell9_by_independent_enumeration": 21147,
+      "Stirling9_by_group_count": [
+        1,
+        255,
+        3025,
+        7770,
+        6951,
+        2646,
+        462,
+        36,
+        1
+      ],
+      "integer_size_profiles": 30,
+      "integer_partitions_by_independent_dp": 30,
+      "actual_Yek_count_claimed": false,
+      "source_uniqueness_proved_by_counting": false
+    },
+    {
+      "name": "conditional_mathematical_ilm_and_source_argument",
+      "passed": true,
+      "ilm_truth_assignments": 8,
+      "admitted_with_dependence_and_presence": [
+        {
+          "I_m": true,
+          "N": false,
+          "Z": true
+        },
+        {
+          "I_m": true,
+          "N": true,
+          "Z": false
+        },
+        {
+          "I_m": true,
+          "N": true,
+          "Z": true
+        }
+      ],
+      "without_dependence_premise_countermodel": {
+        "I_m": false,
+        "N": true,
+        "Z": false
+      },
+      "unity_premise_required_in_source_abstraction": true,
+      "source_models_with_nonempty_premise": 3,
+      "source_models_with_explicit_unity_premise": 2,
+      "metaphysical_premises_empirically_proved": false,
+      "meaning": "Conditional validity and role of premises; not divine existence by enumeration."
+    },
+    {
+      "name": "typed_judgment_and_phase_scope_representation",
+      "passed": true,
+      "maximal_numbered_domain": 6,
+      "source_is_seventh_domain": false,
+      "distinct_relation_types": 5,
+      "first5_worldly_active_before": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "first5_worldly_active_after": [],
+      "earlier_roles_within_D6_scope": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "worldly_moral_realization_label": "A_w",
+      "new_eternal_moral_order_label": "A_e",
+      "same_phase_same_mode_both_active_and_inactive_claimed": false,
+      "empirical_confirmation_of_eternity": false
+    }
+  ],
+  "group_count": 11,
+  "all_passed": true,
+  "limits": [
+    "No new experiment or observational fit.",
+    "No numerical result proves the six-domain ontology.",
+    "No moral criterion is derived from resource conservation.",
+    "No physical mechanism is inferred from the dimensional labels.",
+    "Combinatorial groupings are not all actual integrated Yek.",
+    "Source and divine-name premises remain explicit philosophical/theological premises.",
+    "Phase-indexed closure and renewal represent the founder theological account; not a physical prediction tested here."
+  ],
+  "manuscript_structure": {
+    "main_sections": 14,
+    "numbered_subsections": 10,
+    "numbered_equations": 17,
+    "tables": 8,
+    "claim_count": 43,
+    "bibliography_labels": 53
+  },
+  "bilingual_math_parity": true
+}

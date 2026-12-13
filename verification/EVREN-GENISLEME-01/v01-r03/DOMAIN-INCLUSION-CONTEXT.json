@@ -1,0 +1,142 @@
+{
+  "schema": "zanistarast.expansion.domain-inclusion.v1",
+  "date": "2026-12-13",
+  "authority": "DIRECT_FOUNDER_CLARIFICATION",
+  "source": "Founder premises stated in article sections 1–5 and 12; source register F1–F7.",
+  "domains": [
+    {
+      "id": "D1",
+      "dimensions": 1,
+      "name_tr": "Fizik",
+      "name_en": "Physics",
+      "included_domains": []
+    },
+    {
+      "id": "D2",
+      "dimensions": 2,
+      "name_tr": "Biyoloji",
+      "name_en": "Biology",
+      "included_domains": [
+        "D1"
+      ]
+    },
+    {
+      "id": "D3",
+      "dimensions": 3,
+      "name_tr": "Zihin",
+      "name_en": "Mind",
+      "included_domains": [
+        "D1",
+        "D2"
+      ]
+    },
+    {
+      "id": "D4",
+      "dimensions": 4,
+      "name_tr": "Fıtrat",
+      "name_en": "Fıtrat",
+      "included_domains": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    },
+    {
+      "id": "D5",
+      "dimensions": 5,
+      "name_tr": "Ahlak",
+      "name_en": "Morality",
+      "included_domains": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    },
+    {
+      "id": "D6",
+      "dimensions": 6,
+      "name_tr": "Hüküm",
+      "name_en": "Judgment",
+      "included_domains": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ]
+    }
+  ],
+  "adjacent_inclusions": [
+    [
+      "D1",
+      "D2"
+    ],
+    [
+      "D2",
+      "D3"
+    ],
+    [
+      "D3",
+      "D4"
+    ],
+    [
+      "D4",
+      "D5"
+    ],
+    [
+      "D5",
+      "D6"
+    ]
+  ],
+  "first_three_in_d4": [
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "upper_stage_one": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "upper_stage_two": [
+    "D5",
+    "D6"
+  ],
+  "d4_current_name": "Fıtrat",
+  "d4_internal_stages_preserved": [
+    "Ruh",
+    "Melekler"
+  ],
+  "d5_internal_stages_preserved": [
+    "Fıtrî ahlak",
+    "İradî ahlak"
+  ],
+  "latest_explicit_size_order": "D1 < D2 < D3 < D4 < D5 < D6",
+  "human_layers_and_research_levels_are_separate": true,
+  "human_h6_is_cosmic_d6": false,
+  "Ehad": "Allah, owner of the divine names; uncreated source encompassing all six domains including D6. The name clarifies Tek and Yek.",
+  "scope": "This new research manuscript and its continuation. Historical source manuscripts and the global graph are not rewritten.",
+  "research_method": "Recover useful contributions and develop these definitions; do not substitute rival definitions for the current founder framework.",
+  "empirical_confirmation_claimed": false,
+  "revision": "v01-r03",
+  "latest_source": "AUTHOR-DIRECTION.json#/verbatim_messages/8",
+  "hierarchy_source": "AUTHOR-DIRECTION.json#/verbatim_messages/2",
+  "layer_evidence_direction": "Individual layers → cosmic domains, within the stated ontological interpretation.",
+  "explanation_direction": "General domains → relationships investigated in the same individual.",
+  "animal_example": "One brain-bearing animal with physical, biological and mental layers integrated as its fıtrat.",
+  "human_example": "Voluntary morality encompasses the use of given functioning and expresses human judgment; D6 encompasses morality and final assessment.",
+  "source_argument": "Explicit adequate-ground, knowing/willing-source, uncreated-ground and unity premises; mathematical and divine-name themes developed within them.",
+  "five_directions_record": "JUDGMENT-DIRECTIONS.json",
+  "widest_domain": "D6",
+  "domains_and_layers_similar": true,
+  "D6_H6_shared_function": "Judgment; H6 manifests in the person through Oz, feeling, reason and ahlak. D6 is the encompassing domain.",
+  "source_encompassment_is_additional_numbered_domain": false,
+  "development_upper_horizon": "Esmaul-husna, whose owner is Allah",
+  "worldly_closure": "The first five domains worldly realization closes at qiyamah; D6 constitutes the eternal order of paradise and hell, producing renewed ahlak.",
+  "closure_representation": "Phase indices distinguish worldly mode from constitutive/evaluative scope; the first5 are not asserted both active and inactive in the same phase.",
+  "mathematical_ilm_argument": "Number/numeral -> constitutive mathematical ilm under the stated dependence premise; source identification uses Gamma_H.",
+  "nine_Tek_one_Yek": "Nine distinct constituents, one integrated whole; count units and integration relation are specified.",
+  "five_directions": "Human as summary of the world; inner-world route with typed source, realization, epistemic, practical and assessment relations."
+}

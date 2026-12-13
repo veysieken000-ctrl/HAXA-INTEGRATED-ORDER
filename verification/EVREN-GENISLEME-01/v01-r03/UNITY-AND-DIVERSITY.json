@@ -1,0 +1,13 @@
+{
+  "revision": "v01-r03",
+  "source": "F6",
+  "distinct_constituents": 9,
+  "whole_count": 1,
+  "whole_representation": "Y=(V,R)",
+  "count_units_distinct": true,
+  "integration_relation_required": true,
+  "set_partition_count": 21147,
+  "integer_size_profile_count": 30,
+  "counting_proves_Ehad_uniqueness": false,
+  "graph_connectivity_certifies_actual_ontological_Yek": false
+}

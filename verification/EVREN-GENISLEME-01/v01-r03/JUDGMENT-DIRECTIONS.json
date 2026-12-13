@@ -1,0 +1,54 @@
+{
+  "schema": "zanistarast.expansion.judgment-directions.v1",
+  "revision": "v01-r03",
+  "verbatim_source": "AUTHOR-DIRECTION.json#/verbatim_messages/3",
+  "arrangement_status": "EDITORIAL_EXPLANATION_OF_FOUNDER_WORDING",
+  "directions": [
+    {
+      "id": "TD0",
+      "name_tr": "Kurucu tümdengelim",
+      "subject": "Ehad",
+      "task_tr": "Kurucu iradî hükümden verilmiş kuruluş ve imkânlara",
+      "label_status": "EDITORIAL_SOURCE_CONTEXT_LABEL_FOR_FOUNDER_INITIAL_DEDUCTION",
+      "relation_type": "SOURCE_CONSTITUTION"
+    },
+    {
+      "id": "TI_f",
+      "name_tr": "Fıtrî tümevarım",
+      "subject": "Verilmiş varlık düzeni",
+      "task_tr": "Doğal kuruluş, ilişki ve bütünleşmenin gerçekleşmesi",
+      "relation_type": "NATURAL_REALIZATION"
+    },
+    {
+      "id": "TI_i",
+      "name_tr": "İradî tümevarım",
+      "subject": "İnsan bilen",
+      "task_tr": "Katman delilinden genel düzenin gerekçeli kavranışına",
+      "relation_type": "EPISTEMIC_INFERENCE"
+    },
+    {
+      "id": "TD_i",
+      "name_tr": "İradî tümdengelim",
+      "subject": "İnsan fail",
+      "task_tr": "Benimsenen hükümden tercih, eylem ve sonuca",
+      "relation_type": "PRACTICAL_DETERMINATION"
+    },
+    {
+      "id": "TD_h",
+      "name_tr": "Hükmî tümdengelim",
+      "subject": "Nihai hüküm",
+      "task_tr": "Ahlaki gerçekleşmenin kapsayan hükümde değerlendirilmesi",
+      "relation_type": "FINAL_ASSESSMENT"
+    }
+  ],
+  "macro": "Hüküm → Ahlak → Hüküm; tümdengelim → tümevarım → yeniden tümdengelim",
+  "additional_cosmic_domains_created": false,
+  "human_judgment_is_final_divine_judgment": false,
+  "latest_source": "AUTHOR-DIRECTION.json#/verbatim_messages/8",
+  "inner_world": "The human as a summary of the world realizes this route in the inner world.",
+  "macro_extended": "Hukum -> Ahlak -> Hukum -> renewed Ahlak",
+  "arrows_are_single_logical_implication": false,
+  "arrows_are_strict_inclusions": false,
+  "eternal_extension": "Qiyamah closes first5 worldly modes; D6 judgment constitutes enduring paradise/hell and new ahlak.",
+  "development_horizon": "Esmaul-husna; Ehad/Allah encompasses D6."
+}

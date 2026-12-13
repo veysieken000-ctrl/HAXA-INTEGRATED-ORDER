@@ -927,11 +927,24 @@
       "title_en": "The Expansion of the Universe",
       "question": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?",
       "route": "makaleler/EVREN-GENISLEME-01.html",
-      "reading_status": "research_outline",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/EVREN-GENISLEME-01/v01-r03/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/EVREN-GENISLEME-01/v01-r03/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/EVREN-GENISLEME-01/v01-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/EVREN-GENISLEME-01/v01-r03/index.html",
+      "machine_path": "publications/EVREN-GENISLEME-01/v01-r03/MACHINE-READABLE.json",
       "related_articles": [
         "ZS-PHY-C01",
         "ZS-COS-C02",
@@ -942,11 +955,28 @@
         "H01",
         "H02"
       ],
-      "development_status": "topic_and_questions_saved; scientific_fulltext_not_prepared",
+      "development_status": "scientific_fulltext_prepared; open_publication_authorized",
       "outline_path": "research/EVREN-GENISLEME-01/v01-outline-r01/index.html",
-      "scientific_fulltext_prepared": false,
+      "scientific_fulltext_prepared": true,
       "journal_assigned": false,
-      "question_count": 18
+      "question_count": 18,
+      "title_tr": "Evrenin Genişlemesi",
+      "title_kmr": "Berfirehbûna Gerdûnê",
+      "site_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "publication_language": "en",
+      "doi": "10.5281/zenodo.25165310",
+      "doi_language": "en",
+      "zenodo_status": "draft",
+      "zenodo_url": "https://zenodo.org/records/25165310",
+      "zenodo_file_count": 0,
+      "scientific_status": "research_preprint",
+      "independent_language_review_complete": false,
+      "peer_reviewed": false,
+      "journal_submission_reported": false
     },
     {
       "key": "ZAMAN-01",
