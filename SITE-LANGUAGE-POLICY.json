@@ -1,0 +1,49 @@
+{
+  "schema": "zanistarast.site-language-policy.v1",
+  "date": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "authority": "DIRECT_FOUNDER_INSTRUCTION",
+  "verbatim_instruction": "Siteye türkçe de ekle bunu tüm çalışma sohbetleride yapsın. Her iki siteye değil org sitesi olacak siteye",
+  "applies_to": "All article publication/update work conversations that read the project instructions",
+  "research_site": {
+    "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+    "intended_domain": "zanistarast.org",
+    "current_base_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/",
+    "required_full_text_languages": [
+      "en",
+      "tr",
+      "kmr"
+    ],
+    "turkish_addition_target": true
+  },
+  "other_showcase": {
+    "repository": "veysieken000-ctrl/hebun-zanabun",
+    "automatically_mirror_new_turkish_fulltexts": false,
+    "existing_publications_preserved": true
+  },
+  "zenodo": {
+    "publication_language": "en",
+    "turkish_or_kurmanji_fulltexts_uploaded": false,
+    "separate_translation_doi": false,
+    "existing_records_not_rewritten_by_this_rule": true
+  },
+  "workflow": [
+    "Prepare the complete English publication and complete Turkish and Kurmanji reading counterparts when an article is developed or updated.",
+    "Add all three to the research site and its stable article/language/file links and machine-readable index.",
+    "Apply the Turkish addition to the future .org research site only; do not automatically mirror it to the other showcase or .com presentation surface.",
+    "Do not mark an absent translation as complete, fabricate a DOI or change existing scientific/submission states.",
+    "Read this policy at the start of publication work; record actual target repository and deployed reading links."
+  ],
+  "scope_limits": {
+    "does_not_register_or_connect_domain": true,
+    "does_not_bulk_translate_undeveloped_articles": true,
+    "does_not_delete_existing_pages": true,
+    "does_not_change_article_order_or_counts": true
+  },
+  "mapping_evidence": [
+    "CURRENT.json role: scientific site, .org researcher view, .com narrative/video view",
+    "README.md scientific-site role",
+    "future/site/CNAME contains the intended zanistarast.org marker; no root CNAME was added by this change"
+  ],
+  "current_article": "ZS-COS-C02"
+}

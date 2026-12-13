@@ -1,3 +1,7 @@
+## Güncel dil kapsamı · 13 Aralık 2026
+
+[Kalıcı site/dil kuralı](../SITE-LANGUAGE-POLICY.json): İngilizce + Türkçe + Kurmancî tam metinler bu .org araştırma sitesinde birlikte sunulur; yeni Türkçe ilave diğer vitrine veya .com yüzüne otomatik aynalanmaz. Zenodo İngilizce kalır. Aşağıdaki ortak konu yerleşimi kuralı bu dil kapsamına göre uygulanır.
+
 # Makale yerleşim kuralı · 12 Aralık 2026
 
 Kurucunun onayladığı düzen: **konu bağlantısı → alt konu → kalıcı makale girişi → yayımlanmış HTML tam metin**. Gerektiğinde bir alt konu daha açılır. Hebûn ana makalesi Hebûn altında, ilişkili çalışmalar da ilgili diğer başlıkların altında bulunur. Rasterast bilim ve toplum alt bağlantılarıyla aynı düzende yer alır.

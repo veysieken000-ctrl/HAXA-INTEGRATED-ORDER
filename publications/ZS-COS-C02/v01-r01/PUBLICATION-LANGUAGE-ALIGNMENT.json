@@ -21,5 +21,17 @@
     "6_tables_retained": true
   },
   "english_markdown_sha256": "c330391b317b81aa6b0f6d79221409cce4941aff246220656adac8aed59963f8",
-  "kurmanji_markdown_sha256": "7ac5d39ecc600f9bc4c7e75a2c4f4d3541c0f6900e3cee4f25c151094fffac38"
+  "kurmanji_markdown_sha256": "7ac5d39ecc600f9bc4c7e75a2c4f4d3541c0f6900e3cee4f25c151094fffac38",
+  "site_languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "complete_turkish_online_manuscript": true,
+  "turkish_online_target": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "turkish_markdown_sha256": "b98a5a8cc699d87e1076bfd4676e4af2626bae036ec9485e2303de384dc8d096",
+  "turkish_working_draft_sha256": "97a31d3db1e13688a1b4be78c923afb0d6e90514f311b1dc0791ad3c87875048",
+  "turkish_working_draft_unchanged": true,
+  "turkish_separate_doi": null,
+  "turkish_structure_matches_english_and_kurmanji": true
 }

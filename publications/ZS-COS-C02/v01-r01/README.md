@@ -1,3 +1,7 @@
+## Türkçe okuma ve tek site kapsamı · 13 Aralık 2026
+
+[Tam Türkçe metin](tr.html) · [Türkçe Markdown](source-tr/ZS-COS-C02-TR-v01-r01.md) · [Türkçe tam metin JSON](source-tr/fulltext-tr.json). Türkçe ilave, kurucunun son talimatıyla yalnız .org araştırma sitesi olacak bu depoya yapıldı. [Tüm çalışma sohbetleri için kalıcı dil kuralı](../../../SITE-LANGUAGE-POLICY.json). Zenodo’daki beş İngilizce dosya ve DOI aynıdır.
+
 # Cosmology: The Origin and Physical Evolution of the Universe
 
 Veysi yê MALA SAF · v01-r01 · Complete English research preprint

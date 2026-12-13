@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-13",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -663,5 +663,12 @@
       "NK": 36
     },
     "rule": "docs/YAYIN-YERLESIM-KURALI.md"
-  }
+  },
+  "site_language_policy": "SITE-LANGUAGE-POLICY.json",
+  "research_site_languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY"
 }

@@ -757,6 +757,10 @@
           "path": "publications/ZS-COS-C02/v01-r01/en.html"
         },
         {
+          "language": "tr",
+          "path": "publications/ZS-COS-C02/v01-r01/tr.html"
+        },
+        {
           "language": "ku",
           "path": "publications/ZS-COS-C02/v01-r01/ku.html"
         }
@@ -776,7 +780,13 @@
       "zenodo_url": "https://zenodo.org/records/25150446",
       "zenodo_status": "published",
       "scientific_status": "research_draft_preprint",
-      "scientific_final_author_review_complete": false
+      "scientific_final_author_review_complete": false,
+      "site_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY"
     },
     {
       "key": "ZS-CHEM-C03",

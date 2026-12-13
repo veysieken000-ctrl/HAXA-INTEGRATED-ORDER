@@ -23,20 +23,31 @@
   "translations_separate_doi": null,
   "complete_full_text": {
     "en": "original/fulltext-en.json",
-    "kmr": "translation/fulltext-ku.json"
+    "kmr": "translation/fulltext-ku.json",
+    "tr": "source-tr/fulltext-tr.json"
   },
   "markdown": {
     "en": "original/ZS-COS-C02-EN-v01-r01.md",
-    "kmr": "translation/ZS-COS-C02-KU-v01-r01-t01.md"
+    "kmr": "translation/ZS-COS-C02-KU-v01-r01-t01.md",
+    "tr": "source-tr/ZS-COS-C02-TR-v01-r01.md"
   },
   "html": {
     "en": "en.html",
-    "kmr": "ku.html"
+    "kmr": "ku.html",
+    "tr": "tr.html"
   },
   "earlier_english_synopsis_is_current_manuscript": false,
   "kurmanji_translation_version": "t01",
   "open_questions": 16,
   "conditional_calculation_checks": 11,
   "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v01-r01/index.html",
-  "ai_assistance": "Substantial source/corpus comparison, calculations, conceptual development, drafting and language preparation; not merely language correction."
+  "ai_assistance": "Substantial source/corpus comparison, calculations, conceptual development, drafting and language preparation; not merely language correction.",
+  "site_languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "turkish_text_role": "Complete Turkish research counterpart on the future .org research site only",
+  "turkish_separate_doi": null,
+  "site_language_policy": "../../../SITE-LANGUAGE-POLICY.json"
 }

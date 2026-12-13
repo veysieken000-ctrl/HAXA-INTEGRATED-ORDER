@@ -1,3 +1,9 @@
+## Tüm çalışma sohbetleri · Türkçe yalnız .org araştırma sitesine · 13 Aralık 2026
+
+Önce [kalıcı dil ve hedef kuralını](SITE-LANGUAGE-POLICY.json) ve [açıklamasını](docs/SITE-LANGUAGE-POLICY-2026-12-13.md) oku. Kurucu Türkçe tam metni de istedi ve ilaveyi yalnız `.org` sitesi olacak bu araştırma deposuyla sınırlandırdı. Yeni/güncellenen makalelerde tam EN + TR + Kurmancî metinleri, kalıcı dil bağlantıları ve makine okumasıyla bu sitede sun. Türkçe ilaveyi Hebûn–Zanabûn veya .com yüzüne otomatik çoğaltma. Zenodo yayını İngilizce kalır; çeviriye ayrı DOI yoktur. Hazır olmayan çeviriyi tamamlandı gösterme; mevcut yayınları silme. Bu kural bütün makale çalışma sohbetlerine yöneliktir; bilimsel sıra ve gönderim yetkisini değiştirmez.
+
+ZS-COS-C02 v01-r01 Türkçe okuma girişi `publications/ZS-COS-C02/v01-r01/tr.html`; EN e01/Kurmancî metinler ve beş İngilizce Zenodo dosyası korunur. Eski “Türkçe yalnız araştırma geçmişinde” notları bu yeni site ilavesinden önceki durumdur.
+
 ## ZS-COS-C02 · complete English e01 · 13 December 2026
 
 The author explicitly corrected the publication language to English. The complete v01-r01 English research preprint is published at https://doi.org/10.5281/zenodo.25150446 with exactly five English files. No Turkish or Kurmanji manuscript is deposited at Zenodo. Current reading: publications/ZS-COS-C02/v01-r01/en.html; full Kurmanji companion: ku.html in the same directory. The earlier English synopsis is not the current publication manuscript. Final scientific author review, independent language review and peer review remain open. Supporting verification files exist only in zanistarast-ai-native-model/verification/ZS-COS-C02/v01-r01/. Preserve all other 70 catalogue rows and 71/35/36 counts. Historical Turkish working drafts and previous releases of other articles retain their own identities.
