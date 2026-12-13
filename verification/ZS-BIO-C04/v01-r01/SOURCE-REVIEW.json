@@ -1,0 +1,23 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r01",
+  "corpus_review_scope": "Common four-article framework, current Hebun/Zanabun statements, founder cow clarification, new direct request and full current chemistry r02. No claim to reread all 72 manuscripts.",
+  "primary_sources": [
+    {
+      "id": "S1",
+      "url": "https://protobiology.org/wp3/wp-content/uploads/2013/11/Adamala_Szostak_Science_2013.pdf",
+      "doi": "10.1126/science.1241888",
+      "reading": "Selected main-text passages on coupled compartment and copying conditions, pp1098-1100. No supplementary-data reanalysis.",
+      "access_note": "PMC direct open returned a browser check; author-hosted primary PDF used."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nist.gov/publications/design-and-synthesis-minimal-bacterial-genome",
+      "doi": "10.1126/science.aad6253",
+      "reading": "Author/institution abstract plus PubMed bibliographic identity. Full experimental paper not claimed read."
+    }
+  ],
+  "date": "2026-12-13",
+  "new_experiment": false,
+  "independent_review": false
+}

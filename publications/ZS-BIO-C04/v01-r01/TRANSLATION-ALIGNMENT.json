@@ -1,0 +1,59 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r01",
+  "structural_alignment_checked": true,
+  "independent_language_review_complete": false,
+  "languages": {
+    "en": {
+      "numbered_sections": 12,
+      "display_equations": 4,
+      "tables": 1,
+      "reference_ids": [
+        "Z1",
+        "Z2",
+        "Z3",
+        "Z4",
+        "Z5",
+        "Z6",
+        "S1",
+        "S2"
+      ],
+      "source_sha256": "20a01272dcf3c98aa3483cad8ffa5936328ea9043123aab867d79aa598663067",
+      "frozen_manuscript_sha256": "20a01272dcf3c98aa3483cad8ffa5936328ea9043123aab867d79aa598663067"
+    },
+    "tr": {
+      "numbered_sections": 12,
+      "display_equations": 4,
+      "tables": 1,
+      "reference_ids": [
+        "Z1",
+        "Z2",
+        "Z3",
+        "Z4",
+        "Z5",
+        "Z6",
+        "S1",
+        "S2"
+      ],
+      "source_sha256": "d1a4d1db2a8d995436608fec1b94a64558fb187d27ae0375dd7ac9c77b09bf8f",
+      "frozen_manuscript_sha256": "d1a4d1db2a8d995436608fec1b94a64558fb187d27ae0375dd7ac9c77b09bf8f"
+    },
+    "ku": {
+      "numbered_sections": 12,
+      "display_equations": 4,
+      "tables": 1,
+      "reference_ids": [
+        "Z1",
+        "Z2",
+        "Z3",
+        "Z4",
+        "Z5",
+        "Z6",
+        "S1",
+        "S2"
+      ],
+      "source_sha256": "95f604aafd2cc66da8b92da50cf1cc958438007e3086cac9d8e158630d5c57a2",
+      "frozen_manuscript_sha256": "95f604aafd2cc66da8b92da50cf1cc958438007e3086cac9d8e158630d5c57a2"
+    }
+  }
+}

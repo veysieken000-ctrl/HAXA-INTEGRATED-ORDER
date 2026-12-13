@@ -57,6 +57,9 @@ def render(root):
         bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html','72 çalışma')
         for url,label in crumbs: bread+=' / '+anchor(p+url,label)
         ld={'@context':'https://schema.org','@type':'CollectionPage' if items else 'WebPage','name':title,'url':AI+path,'inLanguage':'tr','author':{'@type':'Person','name':d['author']}}
+        entry=next((r for r in rows if r['route']==path),None)
+        if entry and entry['key']=='L2-VARLIK' and entry.get('doi'):
+            ld['mainEntity']={'@type':'ScholarlyArticle','@id':'https://doi.org/'+entry['doi'],'name':entry['title'],'inLanguage':'tr','identifier':{'@type':'PropertyValue','propertyID':'DOI','value':entry['doi']}}
         if items: ld['mainEntity']={'@type':'ItemList','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':r['title'],'url':AI+r['route']} for i,r in enumerate(items)]}
         js=json.dumps(ld,ensure_ascii=False).replace('</','<\\/')
         return f'''<!doctype html>
@@ -64,7 +67,7 @@ def render(root):
 <body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header><nav aria-label="Ana gezinme">{anchor(p+'index.html','Zanistarast','brand')}{anchor(p+'makaleler.html','Tüm çalışmalar · 72')}{anchor(p+'zanistarast.html','Zanistarast · 36')}{anchor(p+'newroza-kawa.html','Newroza Kawa · 36')}</nav></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
 
     def state(r):
-        return {'public_full_text':'Tam metin açık','not_yet_published':'Tam metin henüz yayımlanmadı','candidate':'Geliştirme başlığı · tam metin henüz yayımlanmadı','research_core':'Araştırma çekirdeği · tam metin henüz yayımlanmadı'}[r['reading_status']]
+        return {'public_full_text':'Tam metin açık','not_yet_published':'Tam metin henüz yayımlanmadı','candidate':'Geliştirme başlığı · tam metin henüz yayımlanmadı','research_core':'Araştırma çekirdeği · tam metin henüz yayımlanmadı','research_outline':'Araştırma konusu ve 18 açık soru · tam makale henüz hazırlanmadı'}[r['reading_status']]
 
     def reading_links(r,p):
         return ''.join(anchor(p+f['path'],{'tr':'Türkçe tam metin','en':'English · Full text','ku':'Kurmancî · Metna tam'}[f['language']],'catalog-pill') for f in r['full_text'])
@@ -93,8 +96,12 @@ def render(root):
         path=r['route'];p=pref(path);t=topics[r['primary_topic']]
         crumbs=[(phase_route[r['phase']],phase_label[r['phase']]),(t['route'],t['label'])]
         body=f'<article class="catalog-hero" data-catalog-entry="{esc(r["key"])}"><p class="catalog-kicker">{esc(phase_label[r["phase"]])} · {esc(r["key"])}</p><h1>{esc(r["title"])}</h1><p class="catalog-english" lang="en">{esc(r["title_en"])}</p><p>{esc(d["author"])}</p><p class="catalog-state">{esc(state(r))}</p><p class="catalog-abstract">{esc(r["question"])}</p>'
+        if r.get('purpose')=='RESEARCH_RESOURCE_FOR_FUTURE_STUDIES':body+='<p class="catalog-note">Gelecek araştırmalar için açık kaynak. Kurucunun kararıyla dergiye gönderilmeyecek.</p>'
+        if r.get('science_order'):body+=f'<p class="catalog-meta">Zanistarast sırası: {r["science_order"]}</p>'
+        if r.get('outline_path'):body+=f'<p>{anchor(p+r["outline_path"],"Konu, kurucu açıklaması ve 18 araştırma sorusu","catalog-pill")}</p>'
         if r['full_text']:
             body+=f'<p>Açık okuma sürümü: <strong>{esc(r["public_version"])}</strong>.</p><div class="catalog-actions">{reading_links(r,p)}</div>'
+            if r['key']=='L2-VARLIK' and r.get('doi'):body+=f'<p data-source-doi="{esc(r["doi"])}">Özgün Türkçe ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p>'
             body+=f'<p>{anchor(p+r["files_path"],"Dosyalar, kaynakça ve atıf bilgileri")}</p>'
             if r.get('machine_path'):body+=f'<p>{anchor(p+r["machine_path"],"Makinece okunabilir tam metin")}</p>'
         else:
@@ -145,6 +152,7 @@ def render(root):
         outputs[path]=page(path,phase_label[phase],body,items=selected)
 
     body='<section class="catalog-hero"><p class="catalog-kicker">Kalıcı konu ve makale dizini</p><h1>72 çalışma</h1><p>36 Zanistarast ve 36 Newroza Kawa çalışması. Makaleler ilgili konu bağlantısının altında bulunur; yayımlanmış tam metinlere dil seçenekleriyle erişilir.</p><div class="catalog-actions">'+anchor('zanistarast.html','Zanistarast · 36','catalog-pill')+anchor('newroza-kawa.html','Newroza Kawa · 36','catalog-pill')+'</div></section>'
+    body+='<p>'+anchor('research/physics-chemistry-biology/index.html','12–16 · Araştırma kaynakları ve yeni genişleme konusu','catalog-pill')+'</p>'
     body+='<section class="catalog-section"><h2>Konular</h2>'+topic_links(d['homepage_topics'],'')+'</section>'
     for phase in ('ZS','NK'):
         selected=[r for r in rows if r['phase']==phase]

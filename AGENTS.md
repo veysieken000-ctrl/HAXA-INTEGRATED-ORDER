@@ -1,3 +1,7 @@
+## Güncel kurucu kararı · 13 Aralık 2026
+
+Önce [araştırma kaynakları ve yeni 16 kuralını](RESEARCH-RESOURCES-12-15-AND-ORDER16.json) oku. 12–15 dergiye gönderilmeyen açık araştırma kaynaklarıdır: dergi seçme, editörle temas kurma veya gönderme. 16. sıraya Evrenin Genişlemesi eklendi; önceki 16–35 şimdi 17–36. Güncel sayım **72 / ZS 36 / NK 36**; kalıcı kodlar, eski numaralar, DOI sürümleri ve bekleyen başvurular korunur. Aşağıdaki önceki 71/35/36 koruma notları kendi tarihçesidir; bu açık yeni sıra kararını engellemez. [12–16 okuma girişi](research/physics-chemistry-biology/index.html). Yeni 16 konu ve 18 açık sorudur; bitmiş makale değildir. İki üst evre: D1–D4 kombinasyonla tek; D5 ahlak + D6 hüküm. D4 ruh/melek, D5 fıtrî/iradî iç evreleri bu üst sayımla karıştırılmaz. Yeni Türkçe tam metinler yalnız .org araştırma sitesinde; vitrin EN/KU sağlar.
+
 ## Chemistry 14 and current 72-work sequence · 13 December 2026
 
 ZS-CHEM-C03 v01-r02 is publicly released at the author's instruction as an open research resource. Read publications/ZS-CHEM-C03/v01-r02/index.html and PUBLICATION.json for actual Zenodo state. English is the only Zenodo deposit language, with exactly five files. Full Kurmanji companion is available; full Turkish companion is only in zanistarast-ai-native-model. No independent peer review, final scientific author review, linguistic acceptance or empirical chemical validation is implied. Verification files exist only on the research site. Articles 12–15 are research resources excluded from the journal queue.

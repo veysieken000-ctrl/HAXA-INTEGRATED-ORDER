@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "resource_orders": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "resource_article_ids": [
+    "ZS-PHY-C01",
+    "ZS-COS-C02",
+    "ZS-CHEM-C03",
+    "ZS-BIO-C04"
+  ],
+  "purpose": "OPEN_RESEARCH_RESOURCES_FOR_FUTURE_INVESTIGATIONS",
+  "journal_submission_allowed": false,
+  "journal_selection_required": false,
+  "author_publication_authorized": true,
+  "new_topic": {
+    "code": "EVREN-GENISLEME-01",
+    "order": 16,
+    "title_tr": "Evrenin Genişlemesi",
+    "scientific_fulltext_prepared": false,
+    "question_count": 18,
+    "journal_assigned": false
+  },
+  "counts": {
+    "total": 72,
+    "ZS": 36,
+    "NK": 36
+  },
+  "identity_rule": "Permanent IDs, legacy numbers and existing DOI versions remain unchanged. Earlier ZS execution orders 16–35 become 17–36. NK records are not individually renumbered.",
+  "upper_binary_stages": {
+    "first": "D1–D4 combine as one",
+    "second": "D5 morality and D6 judgment"
+  },
+  "internal_stages": {
+    "D4": [
+      "ruh",
+      "melek"
+    ],
+    "D5": [
+      "fıtrî morality",
+      "voluntary morality"
+    ]
+  },
+  "empirical_validation_claimed": false,
+  "new_doi_created": false,
+  "turkish_fulltext_target": "FUTURE_ORG_RESEARCH_SITE_ONLY",
+  "research_collection": "research/physics-chemistry-biology/index.html",
+  "founder_original": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/research/EVREN-GENISLEME-01/v01-outline-r01/FOUNDER-REQUEST-VERBATIM-2026-12-13.txt"
+}

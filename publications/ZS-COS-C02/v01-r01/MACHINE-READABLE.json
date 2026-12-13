@@ -49,5 +49,9 @@
   ],
   "turkish_text_role": "Complete Turkish research counterpart on the future .org research site only",
   "turkish_separate_doi": null,
-  "site_language_policy": "../../../SITE-LANGUAGE-POLICY.json"
+  "site_language_policy": "../../../SITE-LANGUAGE-POLICY.json",
+  "purpose": "RESEARCH_RESOURCE_FOR_FUTURE_STUDIES",
+  "journal_submission_allowed": false,
+  "journal_selection_required": false,
+  "current_resource_policy": "../../../RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
 }

@@ -28,5 +28,7 @@
   "unpublished_full_text_implied": false,
   "build_command": "python3 scripts/build-publication-navigation.py",
   "check_command": "python3 scripts/build-publication-navigation.py --check",
-  "order_note": "Founder-directed 13 December insertion: EVREN-GENISLEME-01 at science order 16; former orders 16–35 shift to 17–36. Stable article codes, legacy numbers and historical releases are preserved."
+  "order_note": "Founder-directed 13 December insertion: EVREN-GENISLEME-01 at science order 16; former orders 16–35 shift to 17–36. Stable article codes, legacy numbers and historical releases are preserved.",
+  "order_change_scope": "New topic at 16; later ZS execution orders shift by one. No journal action authorized.",
+  "research_resource_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
 }

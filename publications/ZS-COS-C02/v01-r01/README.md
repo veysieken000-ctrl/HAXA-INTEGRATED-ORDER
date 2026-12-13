@@ -1,3 +1,7 @@
+## Current intention — 13 December 2026
+
+Retained as an open research resource for future investigations. The author excludes this article from journal submission. Existing scientific bodies and DOI versions remain unchanged. [Research collection](../../../research/physics-chemistry-biology/index.html).
+
 ## Türkçe okuma ve tek site kapsamı · 13 Aralık 2026
 
 [Tam Türkçe metin](tr.html) · [Türkçe Markdown](source-tr/ZS-COS-C02-TR-v01-r01.md) · [Türkçe tam metin JSON](source-tr/fulltext-tr.json). Türkçe ilave, kurucunun son talimatıyla yalnız .org araştırma sitesi olacak bu depoya yapıldı. [Tüm çalışma sohbetleri için kalıcı dil kuralı](../../../SITE-LANGUAGE-POLICY.json). Zenodo’daki beş İngilizce dosya ve DOI aynıdır.

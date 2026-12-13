@@ -1,0 +1,187 @@
+{
+  "article": "EVREN-GENISLEME-01",
+  "version": "v01-outline-r01",
+  "source": "01-kanonik-denetim/ARASTIRMA-KAYNAKLARI-12-15-VE-EVREN-GENISLEMESI-KURUCU-2026-12-13.txt",
+  "development_after": [
+    "ZS-PHY-C01",
+    "ZS-COS-C02",
+    "ZS-CHEM-C03",
+    "ZS-BIO-C04"
+  ],
+  "questions": [
+    {
+      "id": "EXP-Q01",
+      "topic_tr": "Genişleme",
+      "question_tr": "Genişleme; geometrik uzaklık, kütle/hacim artışı, çoğalma, örgütlenme imkânı veya kuruluş kapsamından hangisidir? Her kullanımın ölçütü ne olacak?",
+      "founder_claims": [
+        "F01",
+        "F02"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q02",
+      "topic_tr": "İçinde olma",
+      "question_tr": "Bir boyutun diğerinin içinde olması; mekânsal içerilme, ontolojik dayanak, kurucu koşul, çevresel imkân veya bunların belirli ilişkisi midir?",
+      "founder_claims": [
+        "F01",
+        "F03"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q03",
+      "topic_tr": "Zorunluluk",
+      "question_tr": "Bir boyutun başka bir boyut içinde genişlemesinin yalnız mümkün değil zorunlu olduğu hangi öncüllerle gösterilecek? Hangi karşı örnek araştırılacak?",
+      "founder_claims": [
+        "F01"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q04",
+      "topic_tr": "Fizik–biyoloji",
+      "question_tr": "Fiziksel süreçlerin biyolojik kuruluş içindeki genişlemesi hangi somut ilişkiyle açıklanır? Biyolojik organizma öncesi kozmik süreçler bu kapsamda nasıl yorumlanır?",
+      "founder_claims": [
+        "F02",
+        "F06"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q05",
+      "topic_tr": "Biyoloji–zihin",
+      "question_tr": "Zihin burada yalnız sinir sistemi yetisi mi, daha kapsayıcı kuruluş alanı mı? Bitki, bakteri ve tek hücre örnekleri hangi tanım ve sınırla değerlendirilecek?",
+      "founder_claims": [
+        "F02",
+        "F05"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q06",
+      "topic_tr": "Üçlü birleşim ve D4",
+      "question_tr": "Fizik–biyoloji–zihin birleşiminin D4 ile ilişkisi nasıl tanımlanır? Üç bileşenin listesi ile bunların bir bütün olması arasındaki ek kurucu bağ nedir?",
+      "founder_claims": [
+        "F02"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q07",
+      "topic_tr": "Kanun ve dayanak",
+      "question_tr": "Hiçbir kanun kendi kendine olmaz öncülünde kanun doğal düzenlilik, zorunluluk veya iradî norm anlamlarından hangisinde kullanılır? D4–D5 geçişini sağlayan ek gerekçe nedir?",
+      "founder_claims": [
+        "F03"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q08",
+      "topic_tr": "İradî ahlakın kapsamı",
+      "question_tr": "Dört boyutlu varlık düzeninin D5 içinde olması ile tek insanın iradî tercih yapması nasıl bağlanır? Ontolojik öncelik ile insanın tarihsel ortaya çıkışı nasıl ayrılacak?",
+      "founder_claims": [
+        "F03",
+        "F04"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q09",
+      "topic_tr": "İki üst evre",
+      "question_tr": "D1–D4 kombinasyonunun tek birinci evre ve D5–D6 ilişkisinin ikinci evre olması hangi bütünlük ölçütüne dayanır? Bu üst gruplama alt boyut evrelerinden nasıl ayrılacak?",
+      "founder_claims": [
+        "F07"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q10",
+      "topic_tr": "Boyut içi evreler",
+      "question_tr": "D4 içindeki ruh/melek ve D5 içindeki fıtrî/iradî ahlak evreleri kendi görevleriyle nasıl tanımlanır? İnsan katmanları H1–H6 ile eşleme hangi noktada sınırlıdır?",
+      "founder_claims": [
+        "F08"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q11",
+      "topic_tr": "Fıtrî ahlakın iki konumu",
+      "question_tr": "İlk dört boyutun fıtrî işleyişi ile D5’in birinci iç evresinin fıtrî ahlak olması farklı sınıflandırma düzeylerinde nasıl birlikte açıklanır?",
+      "founder_claims": [
+        "F04",
+        "F07",
+        "F08"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q12",
+      "topic_tr": "İnsan ve hüküm",
+      "question_tr": "İnsanın iki üst evredeki konumu; bilgi, niyet, tercih, fiil ve sonuç ilişkileriyle nasıl açıklanır? H6 insan hükmü ile D6 nihai hüküm nasıl ayırt edilir?",
+      "founder_claims": [
+        "F04",
+        "F07"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q13",
+      "topic_tr": "İnek ve çoklu sonuç",
+      "question_tr": "Ot alımı; et, süt, kıl, büyüme, üreme ve gübre/çevresel dönüşe nasıl dağılır? Hangi ilişkinin sürmesi veya yeni kuruluşu mümkün kılması genişleme diye adlandırılır?",
+      "founder_claims": [
+        "F05"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q14",
+      "topic_tr": "Gübrenin delil rolü",
+      "question_tr": "Gübre–toprak–bitki–beslenme ilişkisinden zihin alanının kurucu gerekliliğine hangi açık ara öncülle geçilir? Gözlenen dönüşüm, kurucu yorum ve aynı izi verebilen alternatifler nasıl ayrılır?",
+      "founder_claims": [
+        "F05"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q15",
+      "topic_tr": "Fiziksel boyut sayısı",
+      "question_tr": "Tek boyutlu fizik ve iki boyutlu biyoloji ifadesi kozmik/kurucu sayımda neyi belirtir? Uzaysal koordinat veya uzay-zaman boyutlarıyla karşılaştırmada aynı sözcüğün farklı anlamları nasıl korunur?",
+      "founder_claims": [
+        "F06"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q16",
+      "topic_tr": "Kozmik geometri",
+      "question_tr": "Bu ontolojik genişleme ilkesi ile kozmolojideki ölçek faktörü, uzaklık, öz-zaman ve yapı oluşumu hangi açık ilişkiyle bağlanır? Mevcut geometrinin içindeki değişim ile geometrinin kuruluşu nasıl ayrılır?",
+      "founder_claims": [
+        "F01",
+        "F02",
+        "F09"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q17",
+      "topic_tr": "Kara delik ve karanlık sektör",
+      "question_tr": "Kara deliğin içi, ufuk dışı çevre, karanlık madde ve karanlık enerjinin görevleri hangi kuruluş, kaynak, dağılım ve zaman koşullarıyla ilişkilendirilecek?",
+      "founder_claims": [
+        "F09"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "EXP-Q18",
+      "topic_tr": "Doğruluk karşılığı ve katkı",
+      "question_tr": "Yeni açıklamanın mevcut yöntemlere katkısı hangi somut ayrımı çözmesinde veya hangi araştırmayı yönlendirmesinde gösterilecek? Hangi iz veya karşı örnek yorumu yeniden açar?",
+      "founder_claims": [
+        "F01",
+        "F09"
+      ],
+      "resolved": false
+    }
+  ],
+  "new_experiments": false
+}

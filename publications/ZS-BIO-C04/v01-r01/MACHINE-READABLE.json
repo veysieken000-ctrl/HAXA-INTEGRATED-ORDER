@@ -1,0 +1,44 @@
+{
+  "schema": "zanistarast.open-research-resource.v1",
+  "article_id": "ZS-BIO-C04",
+  "version": "v01-r01",
+  "author": "Veysi yê MALA SAF",
+  "primary_publication_language": "en",
+  "license": "CC-BY-4.0",
+  "purpose": "RESEARCH_RESOURCE_FOR_FUTURE_STUDIES",
+  "journal_submission_allowed": false,
+  "journal_selection_required": false,
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "empirical_validation_claimed": false,
+  "new_experiments": false,
+  "new_doi_created": false,
+  "full_text": {
+    "en": {
+      "html": "en.html",
+      "markdown": "source/ZS-BIO-C04-EN-v01-r01.md",
+      "fulltext_json": "fulltext-en.json",
+      "jsonld": "en.jsonld"
+    },
+    "tr": {
+      "html": "tr.html",
+      "markdown": "source/ZS-BIO-C04-TR-v01-r01.md",
+      "fulltext_json": "fulltext-tr.json",
+      "jsonld": "tr.jsonld"
+    },
+    "ku": {
+      "html": "ku.html",
+      "markdown": "source/ZS-BIO-C04-KU-v01-r01.md",
+      "fulltext_json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld"
+    }
+  },
+  "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-BIO-C04/v01-r01/index.html",
+  "conditional_calculation_checks": 7,
+  "open_question_count": 9,
+  "ai_assistance": "Substantial conceptual organisation, source comparison, calculations, drafting and translation; not merely language correction.",
+  "primary_source_sha256": "20a01272dcf3c98aa3483cad8ffa5936328ea9043123aab867d79aa598663067",
+  "resource_policy": "../../../RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
+  "frozen_english_scientific_sha256": "20a01272dcf3c98aa3483cad8ffa5936328ea9043123aab867d79aa598663067"
+}

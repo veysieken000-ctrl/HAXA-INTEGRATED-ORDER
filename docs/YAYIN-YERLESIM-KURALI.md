@@ -1,3 +1,7 @@
+## Güncel sıra kararı · 13 Aralık 2026
+
+Kurucu yeni 16. Evrenin Genişlemesi konusunu ekledi. Güncel sayım 72: 36 Zanistarast ve 36 Newroza Kawa. ZS 16–35 sırası 17–36 oldu; özgün kimlikler ve NK kayıtları değişmedi. 12–15 dergiye gönderilmeyen açık araştırma kaynaklarıdır. Yeni 16 yalnız konu ve 18 soru programıdır. Eski sayımlar aşağıda tarihçedir. Güncel üretici 72 kaydı, ZS 1–36 sırasını ve 36 NK kaydını denetler.
+
 ## 13 Aralık 2026 — güncel kurucu sırası
 
 Toplam 72 çalışma: 36 Zanistarast ve 36 Newroza Kawa. EVREN-GENISLEME-01, bilimsel sırada 16. Önceki 16–35 sıraları 17–36 oldu; kalıcı kodlar, özgün 1–58 numaraları ve eski sürümler değişmedi. 12–15 dergiye gönderilmeyecek araştırma kaynaklarıdır. Aşağıdaki tarihsel 71/35/36 ifadeleri bu güncellemeden önceki durumu kaydeder.

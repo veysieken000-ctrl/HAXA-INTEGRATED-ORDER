@@ -1,0 +1,62 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r01",
+  "date": "2026-12-13",
+  "kind": "ELEMENTARY_CONDITIONAL_ACCOUNTING_AND_HISTORY_CHECKS",
+  "passed": 7,
+  "checks": [
+    {
+      "name": "tracked_mass_conserved",
+      "passed": true,
+      "scope": "Exactly rational material redistribution under the stipulated no-uptake/no-loss limit."
+    },
+    {
+      "name": "terminal_counts_and_unit_masses",
+      "passed": true,
+      "scope": "Equal binary-division construction; not a growth-rate law."
+    },
+    {
+      "name": "history_counts",
+      "passed": true,
+      "scope": "Explicitly generated histories match event and occurrence formulae."
+    },
+    {
+      "name": "same_mass_different_histories",
+      "passed": true,
+      "scope": "One aggregate observation cannot distinguish these constructed histories."
+    },
+    {
+      "name": "initial_unit_vs_descendants",
+      "passed": true,
+      "scope": "Uses the explicitly stated individual-history convention; does not measure essence."
+    },
+    {
+      "name": "carbon_ledger_balanced",
+      "passed": true,
+      "scope": "Illustrative, disjoint tracked-carbon outputs; no measured cow proportions."
+    },
+    {
+      "name": "recipient_conditions",
+      "passed": true,
+      "scope": "Alternative accessibility conditions, not simultaneous allocations."
+    }
+  ],
+  "n4": {
+    "terminal_units": 16,
+    "events": 15,
+    "all_unit_occurrences": 31,
+    "total_tracked_mass": "1"
+  },
+  "illustrative_carbon_allocation": {
+    "body_change": 15,
+    "milk": 12,
+    "hair": 1,
+    "offspring": 2,
+    "excreta": 30,
+    "respiration": 40,
+    "other": 0
+  },
+  "empirical_validation": false,
+  "new_experiment": false,
+  "independent_contribution_verified": false
+}

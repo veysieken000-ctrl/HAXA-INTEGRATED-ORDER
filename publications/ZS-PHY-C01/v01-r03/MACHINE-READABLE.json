@@ -49,7 +49,12 @@
   "open_questions": 22,
   "conditional_calculation_checks": 36,
   "new_experiments_claimed": false,
-  "articles_13_to_15": "Shared outlines only; not completed articles",
   "new_candidates_added": 0,
-  "definitive_cosmology_transfer_decided": false
+  "definitive_cosmology_transfer_decided": false,
+  "purpose": "RESEARCH_RESOURCE_FOR_FUTURE_STUDIES",
+  "journal_submission_allowed": false,
+  "journal_selection_required": false,
+  "current_resource_policy": "../../../RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
+  "historical_preparation_note": "Shared outlines only; not completed articles",
+  "current_resource_collection": "../../../research/physics-chemistry-biology/index.html"
 }
