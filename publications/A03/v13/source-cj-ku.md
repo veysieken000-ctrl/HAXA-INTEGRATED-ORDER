@@ -4,7 +4,7 @@
 
 **Wergera Kurmancî:** v13-ku-t01. Wergera bi arîkariya AI ya preprinta nivîskar; pejirandina dawî ya wergerê ji aliyê mirovekî ve nehatiye tomarkirin. [DOI ya çavkaniya özgûn](https://doi.org/10.5281/zenodo.24929940); ev werger DOI-yeke cuda nagire û li Zenodo nayê barkirin. CC BY 4.0.
 
-**Arîkarî û berpirsiyarî:** OpenAI ChatGPT/Codex di amadekirina gotarê û vê wergerê de arîkarî kir. Nivîskar berpirsiyariya naveroka dawî hildigire. Gotar ji Journal for General Philosophy of Science re hatiye şandin; pejirandina kovarê an encama hakemtiya serbixwe ya derve nayê îdiakirin.
+**Arîkarî û berpirsiyarî:** OpenAI ChatGPT/Codex di amadekirina gotarê û vê wergerê de arîkarî kir. Nivîskar berpirsiyariya naveroka dawî hildigire. Gotar wek pêşçap hatiye weşandin; pejirandina kovarê an encama hakemtiya serbixwe ya derve nayê îdiakirin.
 
 # Çavkaniya Cj ji bo diwanzdeh gotarên sererastkirî
 

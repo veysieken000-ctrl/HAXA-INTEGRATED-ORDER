@@ -14,4 +14,4 @@ Licence: CC BY 4.0. Original author preprint v13-p01, 7 December 2026.
 
 No Kurmancî translation is included in this Zenodo deposit. Separate Kurmancî translations cite the original DOI and receive no DOI of their own.
 
-The work is an author preprint submitted to Journal for General Philosophy of Science. Journal acceptance, external peer review and empirical validation are not claimed. OpenAI ChatGPT/Codex assisted with source comparison, argument development, drafting, translation, calculation and document preparation. The sole author takes full responsibility. The author founded the Zanistarast framework; no external funding is declared.
+The work is an author preprint. Journal acceptance, external peer review and empirical validation are not claimed. OpenAI ChatGPT/Codex assisted with source comparison, argument development, drafting, translation, calculation and document preparation. The sole author takes full responsibility. The author founded the Zanistarast framework; no external funding is declared.

@@ -6,7 +6,7 @@ Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
 
 This package contains the original English manuscript as PDF and Markdown, structured metadata, and this README. It presents the submitted etmp-w01 scientific text with author/ORCID and preprint-status information added. The scientific body, tables, abstract, source descriptions and AI disclosure are unchanged.
 
-The manuscript was submitted to Ethical Theory and Moral Practice on 1 December 2026 and is at technical check. This is not editorial acceptance or completed external peer review. Its cases and counts are finite synthetic internal checks.
+This is an author preprint. This is not editorial acceptance or completed external peer review. Its cases and counts are finite synthetic internal checks.
 
 The source-evidence PDF and Source Cj PDF supplied for journal assessment are related files in the journal submission and are not part of this four-file public deposit. The underlying private corpus is not being released by this package. Referenced public literature is identified in the manuscript.
 

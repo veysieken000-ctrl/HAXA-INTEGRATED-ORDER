@@ -1,0 +1,311 @@
+{
+  "scope": "Website reading copies only. Submission destination labels omitted. Scientific content, cited sources, licences and existing DOI references preserved. These hashes describe site copies, not a change to archived DOI versions.",
+  "files": [
+    {
+      "path": "publications/A03/v13/original/A03-v13-preprint.pdf",
+      "site_sha256": "5279030e33acae5964f973912b701f544f49238adf34feb51c913b4a55ccf55d",
+      "bytes": 630993,
+      "prior_site_sha256": "4cd2efbd1ed6ab7a3737860b90032eefd6cdae1e6566c369061588fdf4d03c45"
+    },
+    {
+      "path": "publications/A03/v13/original/README.md",
+      "site_sha256": "b45944f928bed8cedbc0e8d073af5a089ae94debcc03d7f903f5937b3e132704",
+      "bytes": 1164,
+      "prior_site_sha256": "c0469edaf7b577c9f4477cd648df0912843ec4ad1375f02bfb71ced09d03a1a4"
+    },
+    {
+      "path": "publications/A03/v13/source-cj-ku.md",
+      "site_sha256": "5e3426ff45d0e60c47d0e6f2a6dab8a7679c7b0f0a5e771e825827ad7ab4a0e3",
+      "bytes": 7351,
+      "prior_site_sha256": "40a6056d44c308ef8d84cefa38111107351e0f6eaa91d3ded19a876d61670bb1"
+    },
+    {
+      "path": "publications/A07/v09/original/A07-v09-preprint.pdf",
+      "site_sha256": "f00ad97bd81ee71d555abde056807ae26e58be562357edfa0cc18a7b57718dc7",
+      "bytes": 199298,
+      "prior_site_sha256": "11904624d08e7af46da2bd535d7bad6e040c83901aceb56d22244955e58dadc6"
+    },
+    {
+      "path": "publications/A11/v08/A11-Rabun-Representation-v08-Preprint.pdf",
+      "site_sha256": "5791fd4da112f78f8a174334c52f88ea67ecd473af500dfa0e423d929db35ef5",
+      "bytes": 215896,
+      "prior_site_sha256": "6daf8958711c180c1f6d33a4009e4d760abb36598f585e9b1610893408ad64c5"
+    },
+    {
+      "path": "publications/A11/v08/A11-v08-README.md",
+      "site_sha256": "718d14d695bb567816f40ee90253afd4c66e25f2253bea6b72d97cafb201ee28",
+      "bytes": 1285,
+      "prior_site_sha256": "800878e106eab8b050dc356f2c6e11e62ab084c8917d6ac98161dfc8334590e0"
+    },
+    {
+      "path": "publications/A11/v08/A11-v08-metadata.json",
+      "site_sha256": "ae8344df3c23cce5b0be9d459ad57b93792f7aef0ddac1539ac702d1753b1f75",
+      "bytes": 3055,
+      "prior_site_sha256": "295252153082b82e067b86bed1cffe2a89ac7980c456edbbe86b280e4cd41783"
+    },
+    {
+      "path": "publications/A12/v04/original/A12-v04-p01-manuscript.pdf",
+      "site_sha256": "83c6c4365b543ecf5ca5d89e39d7ba119fa1442c85d3aaeba6b3460636a436bc",
+      "bytes": 254496,
+      "prior_site_sha256": "b5e66db8aa57b47af794f6f14359517d42af0421898004dce846f120d1afea62"
+    },
+    {
+      "path": "publications/A12/v04/original/A12-v04-p01-research-materials.html",
+      "site_sha256": "b8738160acbf49fd1199ce06f0e30e015c90132c628a14bc5539250abea78644",
+      "bytes": 13728,
+      "prior_site_sha256": "7ac95a86544c3e05bc6ee60c07b9bc558838d378105d972fd6353f8478f676ad"
+    },
+    {
+      "path": "publications/A12/v04/original/A12-v04-p01-research-materials.md",
+      "site_sha256": "798a4fe1e51b5b024ec2af83c049c5a74e3f63fdb4a94180d9220083444eaef2",
+      "bytes": 11032,
+      "prior_site_sha256": "1e3c9562bf42d459067fbc345db719984ce1b15398e43aa4617a6303595951ba"
+    },
+    {
+      "path": "publications/A12/v04/original/A12-v04-p01-research-materials.pdf",
+      "site_sha256": "aa28a61f99597b32fe2ea8f6962465236f17f34aaea1c9dde7016f8cf00eeaaa",
+      "bytes": 88237,
+      "prior_site_sha256": "24d66a9403e39eba1e73df4f5244de6af69fccb9f8ebc3e59b5f4ee45f624fe4"
+    },
+    {
+      "path": "publications/A12/v04/original/README.md",
+      "site_sha256": "243522c631638d378f790f4d2b611bd530000cfd9b284ea1a67edad195e96867",
+      "bytes": 2562,
+      "prior_site_sha256": "60d12e22f0707a335b7dadf649a6d637b451bc94ca4baaa7003e9470f0d76412"
+    },
+    {
+      "path": "publications/A22/v09/A22-v09-EN.docx",
+      "site_sha256": "6833b54dac4b0b106459d2deae0f7a48007d49c7af6d4a15e87ae4eb1a174bf6",
+      "bytes": 34072,
+      "prior_site_sha256": "f7c9738ed51ea359cdc8f9228f9f47b52d54890fdfd4da726406ee83040abbbb"
+    },
+    {
+      "path": "publications/A22/v09/A22-v09-EN.pdf",
+      "site_sha256": "3ab28287c2b95c1e7b732abb81abff73d6741655622614b07c0ab4b78cb776d0",
+      "bytes": 243397,
+      "prior_site_sha256": "12c751a77d8cf3044734491d26be724e638a40a7c6cf5c605b8a0348dd1efdaa"
+    },
+    {
+      "path": "publications/A22/v09/medium-en.html",
+      "site_sha256": "72d2076e29cb4700be894f1c44693b7583f4fbf019a69199b6adf476d3a93e31",
+      "bytes": 58523,
+      "prior_site_sha256": "398fe95ed7c5df76bb47234efea60ea644383234d64a32364c943d68a743f8e5"
+    },
+    {
+      "path": "publications/A22/v09/medium-ku.html",
+      "site_sha256": "4473b0fbcd2fa98b6151954993e524f44d2f3b90ebd7982070f4e8cd0062d000",
+      "bytes": 63576,
+      "prior_site_sha256": "a03ea714902f6b81186f4d92dc63377e8f76275b887f7bf785dbafd2b6696b7c"
+    },
+    {
+      "path": "publications/H01/v13/H01-Hebun-Ontology-v13-Preprint.pdf",
+      "site_sha256": "a6f085404222b5749aa841ede852f900aa51bfb72f5bf0fef5556d49d1030f1f",
+      "bytes": 299621,
+      "prior_site_sha256": "550579e6693ae60d57b0bfff37633263599488308d03f1795886045849ca05f9"
+    },
+    {
+      "path": "publications/H02/v12/H02-Zanabun-Epistemology-v12-Preprint.pdf",
+      "site_sha256": "2aeac36cf02041caf29ec325f12b60f678d8a99a14fd61a9564ccafb83fea161",
+      "bytes": 353577,
+      "prior_site_sha256": "7648f5d3b7928ea29d5be2fa1307a933f6d570b7b24ff8586d37f8524cfca29f"
+    },
+    {
+      "path": "publications/H05/v08/H05-v08-EN-README.md",
+      "site_sha256": "d385fa53db5bb23b40264209f443c13d3a5ff59664dd5b0cfb19741632b0be03",
+      "bytes": 2925,
+      "prior_site_sha256": "450f96135665370a7574bd3d077a939169264b0ee8f349232bc2ad490c4a4e59"
+    },
+    {
+      "path": "publications/H05/v08/H05-v08-EN-metadata.json",
+      "site_sha256": "0b310d9dcf1a93ee5fae4bd933ae7a35d85d76a3a5f194e23359922a8014ea92",
+      "bytes": 4197,
+      "prior_site_sha256": "af76abe81115dc6ab0571a380f978bf291896e652d3d7ac3411423a586c1575c"
+    },
+    {
+      "path": "publications/H05/v08/H05-v08-EN.docx",
+      "site_sha256": "15a4e605f0554168a7df283ff74da8e7719b14eff5a96264aacbecff517c79c5",
+      "bytes": 29413,
+      "prior_site_sha256": "ef2815deffa72de710183cfaca82e69da10fed6f820ffc4b0dd15e5583b8b578"
+    },
+    {
+      "path": "publications/H05/v08/H05-v08-EN.html",
+      "site_sha256": "bb83ba6f42e8299996e4397d26aeecab5097927ab20efe7719880c9553d0a58d",
+      "bytes": 54491,
+      "prior_site_sha256": "377b263c605fd927532e9c903fcd06d6865847ba75b776b843dbed0d1ed4b13f"
+    },
+    {
+      "path": "publications/H05/v08/medium-en.html",
+      "site_sha256": "fb95f1435c02580c65f2b5754d534ed9a32691e8425df904ebeca18ecf9bf49b",
+      "bytes": 47841,
+      "prior_site_sha256": "d711ec0ebeeeddd9daea0bac77bf0fc38807b450792dfd8cb1fb7fe37a92d043"
+    },
+    {
+      "path": "publications/H05/v08/medium-ku.html",
+      "site_sha256": "9691789b4bec76101d9640fed9692e972895b1fabd93dfdf7eff044b6a4083b9",
+      "bytes": 50462,
+      "prior_site_sha256": "9f0fa7dd0a4cae4a33add3bc15c517d5f7d3a8bbaa83ca48c18ae3a17ef98811"
+    },
+    {
+      "path": "publications/L2-K01/v08/original/L2-K01-v08-p01-EN-metadata.json",
+      "site_sha256": "72c4ceab77e805f1971f0442da10a38bca15f61e97c2a472568ab4b63628890a",
+      "bytes": 1646,
+      "prior_site_sha256": "cd50ae9cb509e81f54ef5f2453b262b80b85db30c288ffe606d661756b0b98a3"
+    },
+    {
+      "path": "publications/L2-K01/v08/original/L2-K01-v08-p01-EN.docx",
+      "site_sha256": "4e5e8ad1687cb8f0ce04aaeb0a1e141e8c8abd918dc5741a1d83c069b19deb47",
+      "bytes": 26424,
+      "prior_site_sha256": "fc34e51294004f334f79e348ebb24f4214250853435b0c8e387d615d5e984347"
+    },
+    {
+      "path": "publications/L2-K01/v08/original/L2-K01-v08-p01-EN.html",
+      "site_sha256": "2d09399a8c730308f95ff15b9813f2b6e0defc8a7c6ded0a3f511554f858c85b",
+      "bytes": 69872,
+      "prior_site_sha256": "9b0c8099011fe0bc0483785fb5d0ab9322847ec67f34825967a412940b7d3383"
+    },
+    {
+      "path": "publications/L2-K01/v08/original/L2-K01-v08-p01-EN.jsonld",
+      "site_sha256": "c7b6e9ce13de35376e71be2f251fdbed399e34e5385196e04c1b4b884d80abbc",
+      "bytes": 32836,
+      "prior_site_sha256": "29f26e099f16003df5c39ab8a243bd931ac1b1a478b72168b6093a29bc1e098f"
+    },
+    {
+      "path": "publications/L2-K01/v08/original/L2-K01-v08-p01-EN.pdf",
+      "site_sha256": "f28fcf31fac2d316a38d0963213837e57bf8e63d2a96dce34eadbe6fe6e40578",
+      "bytes": 215253,
+      "prior_site_sha256": "b66b14fc1b19887e9b0c2709f120dbe79844430fb0ac589b960bc63a81be1d9c"
+    },
+    {
+      "path": "publications/L2-K01/v08/original/README-L2-K01-EN.md",
+      "site_sha256": "fd62e20e9c769553d318f6e69e67e9a636767ef2c3045336fc1030f5dac33dc0",
+      "bytes": 2223,
+      "prior_site_sha256": "71383954e83f1f149feb50eb6d0038968fd0cc37c70a44f068c50d6836f72714"
+    },
+    {
+      "path": "publications/L2-K03/v09/L2-K03-v09-EN.pdf",
+      "site_sha256": "d99072d19b58d2a19fdfccf7928ba26b87a31e1a55ffb5c3b769e876bcd592d4",
+      "bytes": 185184,
+      "prior_site_sha256": "3b391db04fa7ca81faf7ffb22e63a35c1e79f6695753afe8205821a72e66c518"
+    },
+    {
+      "path": "publications/L2-K03/v09/L2-K03-v09-metadata.json",
+      "site_sha256": "e5c3ee9b08008e609b649d022293f4f5f261a3fe09692b5392070654254005a2",
+      "bytes": 1914,
+      "prior_site_sha256": "72c8a48a7c06e10c42658c08f95a4d598e534cad17af95ce77c1d9bffb67cedb"
+    },
+    {
+      "path": "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN.docx",
+      "site_sha256": "bb292156a35ac5b900824e759ec28354e58e0afe613fb2cef1c41666a7a78003",
+      "bytes": 25147,
+      "prior_site_sha256": "8fd0b31de9cab22e93568cad19e99440452d0d1f47708be5df2ce85275c33008"
+    },
+    {
+      "path": "publications/L2-VARLIK/v07/L2-VARLIK-v07-EN.pdf",
+      "site_sha256": "3ffd1b06095d187e1c89e87d9e3e4573728b4b9f56ac58b26d86da028e1ba6b8",
+      "bytes": 169766,
+      "prior_site_sha256": "7ebe2008b3ed01408c5540dec2d7bdd7be79c77b571c7dd44004cddaebc2e98f"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN.docx",
+      "site_sha256": "da78cbfa134497f05429e53ff2963de141ba31471661724a3a1b21ceee903eec",
+      "bytes": 37546,
+      "prior_site_sha256": "0a47a59b418936b6d64a582b14911b080d2d891ad49f0bb84b00a06c046f2491"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v08/VARLIK-TARIHI-01-v08-EN.pdf",
+      "site_sha256": "085e701d0d71b762a541c18673acdb673f613a1f68b7bbd3da0542789fe15784",
+      "bytes": 310539,
+      "prior_site_sha256": "725a071def65e6f8000dbf98229df391a0c95c7c5a1e09227366ddb7743d267a"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v08/medium-en.html",
+      "site_sha256": "e4550845c60516c6eb915ff254a8b89cb1291c4280b7716fecbe0c1085b57a45",
+      "bytes": 63307,
+      "prior_site_sha256": "9c6ee155c4ccfba6076a28b96144581b14ebcb9b9b3c567603210dba4cdd2aac"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v08/medium-ku.html",
+      "site_sha256": "ad5d30347d26da24f9ee4dba3bccfeece9eeb31ffa10f321cdf8821ec12712c3",
+      "bytes": 66751,
+      "prior_site_sha256": "e878a3bda81f579a05dc44bff0b22b3276c37c08accc47bd4549ef9d7dc04f23"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN.docx",
+      "site_sha256": "0ba79adda7101159dd70b6d4df16d71f2f38537a3c81f1adf1cc26fae0dce47e",
+      "bytes": 31550,
+      "prior_site_sha256": "9d1e20b6a5c1e426d362b09033a799d5e3648c3c89434a2a5b35afc5e88b6791"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN.pdf",
+      "site_sha256": "17ef89bc2e0ca97a47825643de1887d9da04781b465b107cd546d99c740f2dff",
+      "bytes": 175802,
+      "prior_site_sha256": "daeb35a2bb8514616445b2fefbf701f96e0556524fc57a3531861a7687ab0737"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v02/en-text-math.html",
+      "site_sha256": "ffbabad8c7c96da9cdaf45c91cdd9f7adc44bc9e23a8eddeb9c21ac14c0675fa",
+      "bytes": 46008,
+      "prior_site_sha256": "599cd411c5b0859d44ec561812c0f8038aff4b9e88b9c063013c45ff9960e2d1"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v02/fulltext-ku.json",
+      "site_sha256": "b5c2acbba99b5ddbdcfa1b2de9722e2a2034e9358856526954dbbc182cca1c1e",
+      "bytes": 252232,
+      "prior_site_sha256": "af516d8748f62e1214053247b923ec2683c4244ef6b3db9ac2ce7dacbe4e86bf"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v02/ku-text-math.html",
+      "site_sha256": "5440f4ddc851df5ab6fb9af669ac432be1d42dd1e47fe83d3bb98ee3b6de0f3a",
+      "bytes": 45721,
+      "prior_site_sha256": "5c63154b3ef98285dddfc8ca1d6a15ecd8fb8e83cc9af5a01a55fc470d8f6c35"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v02/ku.jsonld",
+      "site_sha256": "0cb4d8a0de387d1c2137eb668f2691216f64bc9669a9cc710dcfe385887df0a2",
+      "bytes": 43113,
+      "prior_site_sha256": "f712cd578167b0af722128d17a5af8cb3e4eee94659c85c80d851b8d7e86c702"
+    },
+    {
+      "path": "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN.docx",
+      "site_sha256": "d4ed097b9d4015bd873d75628a7f4d1ab086875d823ea1714ae618fc0f9dd235",
+      "bytes": 34762,
+      "prior_site_sha256": "993b7048c45070ba5704fc199afc97e5c2b4b138d230dedfaeba21cf5687ac16"
+    },
+    {
+      "path": "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN.pdf",
+      "site_sha256": "855fc37b8bbffd89eccf3a7d78b975e863278bffca3bd95c5637cd5a9a9b88a8",
+      "bytes": 223902,
+      "prior_site_sha256": "0255f714d4b45111f5eb89e43c74c9bf7b36f5ad82f83f185616264794539ce3"
+    },
+    {
+      "path": "publications/Y03-KULTUR-DEGER-01/v03/fulltext-ku.json",
+      "site_sha256": "369fb36a20fef48536e41f7ea94599695a5502123541c948fa5aac25d960013b",
+      "bytes": 419164,
+      "prior_site_sha256": "15788dd98ec8b4fae472c471a3ccacafaf026a6c64181f7d68b796f668b0b3b3"
+    },
+    {
+      "path": "publications/Y03-KULTUR-DEGER-01/v03/ku.jsonld",
+      "site_sha256": "ba7633e292f12113f7906e8bd5576a9c9239d7b1bfdccbf8442d7441cadf35ef",
+      "bytes": 51078,
+      "prior_site_sha256": "2448b4b2e6e75f7331ce3c943399da8d0f9ed4a04d9d3cd2a933a7d0d6c86fb6"
+    },
+    {
+      "path": "publications/Y03-MABUN-FIN-01/v02/Y03-MABUN-FIN-01-v02-metadata.json",
+      "site_sha256": "2f947114d8040c373df5e09741956d2da8f29f0b69d32651e001b4550cf9112e",
+      "bytes": 3422,
+      "prior_site_sha256": "da01c383ec67082bf6702fcd65fbc28366ff541086725c46d45e157a10413d35"
+    },
+    {
+      "path": "publications/Y03-SEVGI-01/v02/original/Y03-SEVGI-01-v02-p01-manuscript.pdf",
+      "site_sha256": "3ede057981e48d3fe31112c13be7c1fa4732cc79b584701800882bbb2cdc1fcc",
+      "bytes": 157733,
+      "prior_site_sha256": "e9bfd48548f43b60da18af360233f3337a969035f39db0abfe40baa17ff3e2ae"
+    },
+    {
+      "path": "publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-EN.pdf",
+      "site_sha256": "a68bf1c21e1c58c77f70f7e215b29f5c8b523c588e9f2c21b42ae4b40008b808",
+      "bytes": 195280,
+      "prior_site_sha256": "b00ce13694197ea6b96e3b35ed7a5483f00b0cc0291276b4fd5da7cf7b8ef55d"
+    }
+  ]
+}

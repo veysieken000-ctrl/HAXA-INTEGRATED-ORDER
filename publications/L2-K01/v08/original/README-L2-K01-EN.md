@@ -2,7 +2,7 @@
 
 Veysi yê MALA SAF · ORCID 0009-0000-8560-6826 · L2-K01 v08-p01
 
-Original English author preprint, L2-K01 v08-p01. Submitted to Philosophy of Management on 8 December 2026. Journal acceptance and completed independent external peer review are not claimed. A repository DOI does not establish peer review or empirical validation.
+Original English author preprint, L2-K01 v08-p01. This is an author preprint. Journal acceptance and completed independent external peer review are not claimed. A repository DOI does not establish peer review or empirical validation.
 
 Source DOI: 10.5281/zenodo.24974586
 
