@@ -1,0 +1,303 @@
+{
+  "schema": "zanistarast.rasterast.article-filter.v1",
+  "policy_id": "RASTERAST-MAKALE-DOGRULAMA-FILTRESI",
+  "version": "1.0.0",
+  "status": "MANDATORY_AUTHOR_ADOPTED",
+  "adopted_on": "2026-12-14",
+  "timezone": "Europe/Istanbul",
+  "author": "Veysi yê MALA SAF",
+  "scope": {
+    "all_current_project_articles": true,
+    "future_articles": true,
+    "preparation": true,
+    "revision": true,
+    "translation": true,
+    "publication_sync": true,
+    "baseline_article_count": 72,
+    "baseline_phase_counts": {
+      "ZS": 36,
+      "NK": 36
+    }
+  },
+  "canonical_basis": {
+    "ontology": "Hebûn",
+    "epistemology": "Zanabûn",
+    "rasterast_local_filter_function": "Nirxandin",
+    "canonical_five_functions_unchanged": true,
+    "existing_RED_REVIEW_HIFZ_meanings_unchanged": true,
+    "second_knower_is_not_reviewer_count": true
+  },
+  "workflow": [
+    {
+      "id": "RR-XW",
+      "name": "Xwendin",
+      "meaning_tr": "Okuma",
+      "application": "Makalenin sorusu, kaynakları, kavramları, öncülleri ve mevcut bilimsel gövdesini bağlamıyla oku."
+    },
+    {
+      "id": "RR-SH",
+      "name": "Şopandin",
+      "meaning_tr": "İzleme / takip",
+      "application": "Savı kaynak ve gerekçesine; metni depo, dosya, sürüm ve içerik kimliğine; değişikliği etkilenen kullanımlara bağla."
+    },
+    {
+      "id": "RR-RX",
+      "name": "Rexne",
+      "meaning_tr": "Eleştiri",
+      "application": "Çıkarımları, karşı örnekleri, alternatif açıklamaları, hesapları, kaynak kullanımını ve anlatımı incele."
+    },
+    {
+      "id": "RR-NR",
+      "name": "Nirxandin",
+      "meaning_tr": "Değerlendirme",
+      "application": "Yerel makale filtresini uygula; her uygun ölçüt için kapsam, dayanak ve gerekçeli durum kaydet."
+    },
+    {
+      "id": "RR-SR",
+      "name": "Sererastkirin",
+      "meaning_tr": "Düzeltme / revizyon",
+      "application": "Gerekçeli düzeltmeyi yeni sürüme, çevirilere ve ilgili yayın dosyalarına aktar; son içeriği geri okuyarak doğrula."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "RF01",
+      "title": "Tek yazarlık ve yazar kimliği",
+      "requirement": "Veysi yê MALA SAF tek insan yazardır; anlatım kendi araştırmasının sorumluluğunu taşıyan doğrudan yazar sesidir.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF02",
+      "title": "Araştırma sorusu ve kapsam",
+      "requirement": "Soru, önem, nesne, kapsam ve hedef okuyucunun gerekli ön bilgisi açıkça kurulmuştur.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF03",
+      "title": "Bağımsız katkı",
+      "requirement": "Yeni açıklama, yöntem veya sonuç yakın ilgili çalışmalar ve diğer makalelerle karşılaştırılarak görünürdür.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF04",
+      "title": "Zanistarast kavram ve temel ilişkileri",
+      "requirement": "Hebûn, Zanabûn ve Rasterast ilgili soruda işlevleriyle kullanılmış; Öz/Tek/Yek ile boyut/katman/evre ayrımları korunmuştur.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF05",
+      "title": "Yöntemin kuruluşu",
+      "requirement": "Başlangıç ilişkisi, çözümleme işlemi, ayırt edilen durum ve değerlendirme yolu açıklanmıştır.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF06",
+      "title": "Mantık, itiraz ve karşı örnek",
+      "requirement": "Öncül-sonuç ilişkileri, iç tutarlılık, güçlü itirazlar ve ilgili alternatif açıklamalar incelenmiştir.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF07",
+      "title": "Savın türü ve dayanağı",
+      "requirement": "Tanım, ontolojik veya normatif öncül, türetim, model ve gözlemsel bulgu kendi gerekçelendirme kapsamıyla sunulmuştur.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF08",
+      "title": "Matematik ve ispat",
+      "requirement": "Semboller, birimler, varsayımlar, ispat adımları, nicelikler ve gerekli/yeterli koşullar doğru ve açıklanmıştır.",
+      "applicability": "mathematics_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF09",
+      "title": "Kod, hesap ve model",
+      "requirement": "Parametreler, girdiler, karşılaştırmalar, ilgili kontroller ve yeniden üretim bilgisi kullanılan hesaplamaya uygundur.",
+      "applicability": "computation_or_model_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF10",
+      "title": "Gözlem ve istatistik",
+      "requirement": "Veri kaynağı, ölçüm, örneklem, analiz, hata ve belirsizlik ilgili ampirik sav için uygundur.",
+      "applicability": "empirical_claim_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF11",
+      "title": "Normatif ve kurumsal gerekçe",
+      "requirement": "Değer, hak, yetki, kaynak, uygulanabilirlik, yük ve sonuç ilişkileri ilgili öneride açıklanmıştır.",
+      "applicability": "normative_or_institutional_claim_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF12",
+      "title": "Tarihsel kaynak ve kronoloji",
+      "requirement": "Kaynak kökeni, bağlam, tarih ve kaynak bağımlılıkları ilgili tarihsel savı taşıyacak biçimde incelenmiştir.",
+      "applicability": "historical_claim_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF13",
+      "title": "Literatür ve atıf doğruluğu",
+      "requirement": "İlgili birincil pasajlar incelenmiş, erişim kapsamı doğru tutulmuş, kaynak bilgileri ve savı destekleyen atıf ilişkisi kontrol edilmiştir.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF14",
+      "title": "Dil ve okunabilirlik",
+      "requirement": "Cümle, özne, gönderme, noktalama, kısaltma ve teknik terimler açık ve tutarlıdır.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF15",
+      "title": "Paragraf, terim ve akış",
+      "requirement": "Paragraflar ana düşünceyi geliştirir; kavramların anlamı ve geçiş ilişkileri tutarlıdır.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF16",
+      "title": "Kararlı bilimsel anlatım",
+      "requirement": "İddia dayanağına uygun güçlü ve kesin ifadeyle sunulur; kapsam ilgili yerde özlüdür; gereksiz savunmacı tekrar çıkarılmıştır.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF17",
+      "title": "Bilimsel gövde ile çalışma kaydının düzeni",
+      "requirement": "Sohbet tarihleri, doğrudan talimatlar, başka sohbetin durumu ve gereksiz işlem günlükleri bilimsel anlatıya taşınmamıştır; ilgili bilimsel ve bibliyografik tarihler korunmuştur.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF18",
+      "title": "Başlık, özet, yapı ve sonuç",
+      "requirement": "Başlık, bağımsız okunabilir özet, araştırma türüne uygun ana yapı ve sonuç aynı tamamlanmış katkıyı yansıtır.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF19",
+      "title": "Tablo, şekil ve gösterim",
+      "requirement": "Görseller araştırmaya katkı verir; açıklama, eksen, birim, değer, kaynak ve okunabilirlik kontrol edilmiştir.",
+      "applicability": "figures_or_tables_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF20",
+      "title": "Çeviri eşdeğerliği",
+      "requirement": "Dillerde iddia, koşul, olumsuzluk, nicelik, ispat ve sonuç aynı bilimsel anlamı taşır; anlatım her dilde doğaldır.",
+      "applicability": "translations_present",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF21",
+      "title": "Biçim ve yayın kimliği uyumu",
+      "requirement": "İlgili PDF/Word/HTML/JSON dosyalarında gövde, başlık, yazar, sürüm, DOI, kaynakça, denklem, tablo ve şekil bilgileri eşleşir.",
+      "applicability": "multiple_formats_or_publication_sync",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF22",
+      "title": "Dürüstlük ve gerekli beyanlar",
+      "requirement": "Gerçek katkı ve sorumluluk açıklanır; AI desteği gerçek kapsamıyla gerekli yerde özlüdür; gerçekleşmemiş inceleme veya hakemlik ileri sürülmez.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF23",
+      "title": "Hedef yayının koşulları",
+      "requirement": "Dergi hedefi söz konusuysa güncel kapsam, biçim, dil, AI, ön baskı ve diğer ilgili koşullar gerçek kaynakla kontrol edilmiştir.",
+      "applicability": "journal_preparation_in_scope",
+      "review_function": "RR-NR"
+    },
+    {
+      "id": "RF24",
+      "title": "Bilimsel içeriğin korunması ve düzeltmenin doğrulanması",
+      "requirement": "Düzenleme bilimsel anlamı korur; bilimsel değişiklikler ayrıca gösterilir; gerekçeli düzeltme son sürüm ve etkilenen kullanımlarda geri okunarak doğrulanır.",
+      "applicability": "all",
+      "review_function": "RR-NR"
+    }
+  ],
+  "criterion_statuses": [
+    "UNREVIEWED",
+    "PASS",
+    "REVISION_REQUIRED",
+    "OPEN",
+    "NOT_APPLICABLE",
+    "OUT_OF_SCOPE"
+  ],
+  "review_states": [
+    "NOT_REVIEWED",
+    "IN_REVIEW",
+    "REVISION_REQUIRED",
+    "PARTIAL_REVIEW_COMPLETE",
+    "REVIEW_COMPLETE_FOR_VERSION",
+    "NO_MANUSCRIPT"
+  ],
+  "review_scopes": [
+    "FULL_MANUSCRIPT",
+    "EDITORIAL_CORRECTION",
+    "SCIENTIFIC_REVISION",
+    "TRANSLATION",
+    "PUBLICATION_SYNC"
+  ],
+  "evidence_requirements": {
+    "exact_manuscript_identity": true,
+    "input_identity_fields": [
+      "repository_or_origin",
+      "path_or_filename",
+      "scientific_version",
+      "language",
+      "git_commit_and_blob_or_sha256"
+    ],
+    "pass_requires": [
+      "specific_locator",
+      "reason",
+      "checked_evidence"
+    ],
+    "not_applicable_requires": "Gerekçeli uygulanabilirlik kararı.",
+    "out_of_scope_requires": "Sınırlı görevin kapsamı ve incelenmeyen alanın açık kaydı.",
+    "review_completion_requires": "Kapsamdaki uygulanabilir ölçütlerin tamamı dayanaklı PASS; eksik/OPEN/REVISION_REQUIRED kalmaz. Düzeltme son sürümde doğrulanır.",
+    "full_manuscript_completion_forbids_out_of_scope": true,
+    "partial_review_cannot_certify_entire_article": true,
+    "material_change_reopens_affected_checks": true,
+    "historical_author_approvals_retained_for_their_versions": true,
+    "new_policy_does_not_reset_historical_author_review": true,
+    "publication_receipt_does_not_prove_scientific_review": true,
+    "review_record_is_not_empirical_truth_or_external_peer_review": true
+  },
+  "author_voice": {
+    "single_human_author": true,
+    "direct_confident_evidence_matched_language": true,
+    "preserve_scientific_content": true,
+    "preserve_founder_concept_meanings": true,
+    "no_chat_instructions_in_manuscript_body": true,
+    "retain_relevant_historical_and_bibliographic_dates": true,
+    "ai_disclosure": "Gerçek kapsamıyla, hedef yayının ve yöntemin gerektirdiği yerde, özlü ve tekrarsız.",
+    "quality_rules_are_operating_instructions_not_manuscript_content": true
+  },
+  "operating_rules": {
+    "read_at_project_chat_start": true,
+    "read_before_drafting_or_editing": true,
+    "record_policy_version_in_each_review": true,
+    "record_in_private_management_or_designated_review_record": true,
+    "do_not_insert_review_template_into_scientific_body": true,
+    "do_not_claim_automatic_compliance_by_other_chats_or_models": true,
+    "preserve_active_task_and_submission_protections": true,
+    "no_new_submission_or_payment_authorization_from_policy_alone": true,
+    "public_rule_mirrors_exclude_private_receipts_and_correspondence": true
+  },
+  "public_document": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/RASTERAST-MAKALE-DOGRULAMA-FILTRESI.md",
+  "public_machine_record": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/RASTERAST-ARTICLE-POLICY.json"
+}
