@@ -1004,16 +1004,39 @@
       "science_section": 4,
       "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
       "title_en": "Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment",
-      "question": "Yek’in zamanı ile hükmün zamanı nasıl ayrılır?",
+      "question": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?",
       "route": "makaleler/ZAMAN-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v17-r02",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/ZAMAN-01/v17-r02/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/ZAMAN-01/v17-r02/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ZAMAN-01/v17-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/ZAMAN-01/v17-r02/index.html",
+      "machine_path": "publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "publication_language": "en",
+      "presentation": "p01",
+      "scientific_status": "AUTHOR_PREPRINT_WITH_FOUR_CONDITIONAL_MATHEMATICAL_PROOFS",
+      "scientific_final_author_review_complete": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "conditional_theorem_count": 4,
+      "doi": null,
+      "zenodo_state": "not_published",
+      "publication_date": "2026-12-14"
     },
     {
       "key": "L2-K04",

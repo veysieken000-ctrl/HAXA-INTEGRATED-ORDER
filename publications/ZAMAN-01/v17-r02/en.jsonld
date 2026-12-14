@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment",
+  "version": "v17-r02-p01",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "sameAs": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "inLanguage": "en",
+  "datePublished": "2026-12-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/en.html",
+  "creativeWorkStatus": "Author preprint with conditional mathematical proofs; independent review remains open.",
+  "isBasedOn": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/SOURCE-REVIEW.json"
+}

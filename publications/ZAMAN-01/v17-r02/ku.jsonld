@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Zeman: Zemana Yekê, zemana aleman û zemana hukumê",
+  "version": "v17-r02-p01",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "sameAs": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "inLanguage": "kmr",
+  "datePublished": "2026-12-14",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/ku.html",
+  "creativeWorkStatus": "Author preprint with conditional mathematical proofs; independent review remains open.",
+  "isBasedOn": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/en.html"
+}

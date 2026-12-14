@@ -1,0 +1,21 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "ZAMAN-01",
+  "version": "v17-r02-p01",
+  "full_languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "each_language": {
+    "main_sections": 14,
+    "subsections": 6,
+    "equations": 18,
+    "tables": 3,
+    "figures": 1,
+    "conditional_theorems": 4
+  },
+  "kurmanji_is_complete_ai_assisted_translation": true,
+  "independent_language_review_complete": false,
+  "separate_translation_doi": false
+}

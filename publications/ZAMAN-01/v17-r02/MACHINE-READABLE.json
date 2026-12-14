@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.machine-readable-index.v1",
+  "article_id": "ZAMAN-01",
+  "version": "v17-r02-p01",
+  "author": "Veysi yê MALA SAF",
+  "fulltexts": [
+    {
+      "language": "en",
+      "reading": "en.html",
+      "markdown": "source/ZAMAN-01-EN-v17-r02-p01.md",
+      "json": "fulltext-en.json",
+      "jsonld": "en.jsonld"
+    },
+    {
+      "language": "tr",
+      "reading": "tr.html",
+      "markdown": "source/ZAMAN-01-TR-v17-r02-p01.md",
+      "json": "fulltext-tr.json",
+      "jsonld": "tr.jsonld"
+    },
+    {
+      "language": "kmr",
+      "reading": "ku.html",
+      "markdown": "source/ZAMAN-01-KU-v17-r02-p01.md",
+      "json": "fulltext-ku.json",
+      "jsonld": "ku.jsonld"
+    }
+  ],
+  "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html",
+  "doi": null,
+  "zenodo_state": "not_published",
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "zanistarast.zeman.r02.model-check.v1",
+  "date": "2026-12-14",
+  "gluing": {
+    "map_pairs": 1841,
+    "commuting_two_point_families": 13658,
+    "nonempty_sides_with_no_common_realization": 216,
+    "route_intersection": [
+      4
+    ],
+    "status": "PASS"
+  },
+  "entropy_reserve": {
+    "cases": 1728,
+    "finite_exit_cases": 1512,
+    "maintained_cases": 216,
+    "example": {
+      "initial_reserves": [
+        3,
+        4,
+        6
+      ],
+      "net_losses": [
+        1,
+        1,
+        2
+      ],
+      "first_exit": "3"
+    },
+    "positive_production_with_maintained_reserve": true,
+    "entropy_to_function_coupling_is_assumed_not_fitted": true,
+    "status": "PASS"
+  },
+  "final_return": {
+    "graph_start_states_checked": 55,
+    "strict_rank_edges_checked": 65,
+    "unbounded_barzakh_stall_counterexample_detected": true,
+    "common_q_event_cases": 8,
+    "renewed_order_preserves_reached_judgment": true,
+    "counters_are_illustrative_not_postmortem_seconds": true,
+    "status": "PASS"
+  },
+  "common_q_joined_model": {
+    "three_subject_initial_states": 24,
+    "reachable_states_across_runs": 810,
+    "strictly_decreasing_edges_across_runs": 1620,
+    "distinct_shared_q_transitions": 8,
+    "no_independent_personal_q_event": true,
+    "waiting_is_a_progress_premise_not_a_predicted_date": true,
+    "status": "PASS"
+  },
+  "identity_and_two_faces": {
+    "transitions_with_preserved_subject_and_two_faces": 960,
+    "omission_of_either_face_changes_the_account": true,
+    "preservation_is_a_founder_premise_encoded_in_the_transition": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "new_empirical_data": false,
+  "physical_measurement_of_ruh": false,
+  "kind": "Exact finite witnesses and countermodels supporting separately written conditional proofs."
+}
