@@ -1,0 +1,110 @@
+{
+  "schema": "zanistarast.publication-pipeline.v1",
+  "updated_on": "2026-12-15",
+  "timezone": "Europe/Istanbul",
+  "stages": [
+    "corpus",
+    "zenodo",
+    "showcase",
+    "research_site"
+  ],
+  "start_commands": [
+    "sıradaki işe başla",
+    "geç",
+    "sıradaki makaleye geç"
+  ],
+  "queue_size": 72,
+  "phase_counts": {
+    "ZS": 36,
+    "NK": 36
+  },
+  "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
+  "queues": {
+    "corpus": {
+      "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+      "branch": "research/chatgpt-academic-2026-10-20",
+      "json": "00-AKTIF-YONETIM/CORPUS-UPDATE-QUEUE.json",
+      "markdown": "00-AKTIF-YONETIM/CORPUS-UPDATE-QUEUE.md",
+      "next": "zenodo"
+    },
+    "zenodo": {
+      "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+      "branch": "research/chatgpt-academic-2026-10-20",
+      "json": "00-AKTIF-YONETIM/ZENODO-UPDATE-QUEUE.json",
+      "markdown": "00-AKTIF-YONETIM/ZENODO-UPDATE-QUEUE.md",
+      "next": "showcase"
+    },
+    "showcase": {
+      "repository": "veysieken000-ctrl/hebun-zanabun",
+      "branch": "main",
+      "json": "HEBUN-ZANABUN-UPDATE-QUEUE.json",
+      "markdown": "HEBUN-ZANABUN-UPDATE-QUEUE.md",
+      "next": "research_site",
+      "languages": [
+        "en",
+        "kmr"
+      ]
+    },
+    "research_site": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "json": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "markdown": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "next": null,
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "intended_domain": "zanistarast.org",
+      "current_base_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/"
+    }
+  },
+  "startup": [
+    "AGENTS.md dosyasından kendi rolünü ve kendi güncel JSON/Markdown listesini oku.",
+    "Yazmadan önce kendi dalını, girdi devrini ve sonraki listenin güncel dalını yeniden oku.",
+    "Makale adı verilmediyse ilk işaretsiz satırı seç; ad verilmişse aynı kimlik ve sürüm kontrolleriyle onu ele al.",
+    "Önceden işaretlenmiş aynı sürümü tekrarlama. Eksik girdi veya meşgul claim varsa nedeni kaydet; satırı sessizce atlama."
+  ],
+  "completion": [
+    "Corpus: aynı sürümün kayıt ve içerik geri okumasını tamamla; kaynağı ve SHA-256 listesini Zenodo listesine aktar.",
+    "Zenodo: gerçek yayın ve indirilen dosya özetlerini doğrula; kendi satırını işaretle, aynı sürümü Hebûn–Zanabûn listesine aktar.",
+    "Hebûn–Zanabûn: tam EN/Kurmancî metinleri, indirmeleri, katalog ve canlı yayını doğrula; kendi satırını işaretle, aynı sürümü .org araştırma sitesi listesine aktar.",
+    "Araştırma sitesi: aynı EN/Kurmancî dosyaları ve eşleşen Türkçe tam metni kullan; canlı yayın, indirme, dil ve katalog kontrolünden sonra yalnız kendi satırını işaretle."
+  ],
+  "handoff_fields": [
+    "queue_position",
+    "article_id",
+    "code",
+    "title",
+    "scientific_version",
+    "source_commit",
+    "source_paths",
+    "files_with_language_format_bytes_sha256",
+    "published_version_doi",
+    "record_or_live_url",
+    "completion_evidence",
+    "claim",
+    "missing_inputs"
+  ],
+  "deduplication": [
+    "article_id",
+    "scientific_version"
+  ],
+  "handoff_rules": [
+    "İşi bitiren sohbet kendi sonucunu işaretler ve yalnız bir sonraki aşamanın aynı numaralı satırını günceller. Sonraki aşamanın işaretini onun yerine koymaz.",
+    "Dört listede 72 satır daima kalır. Sonraki listeye eklemek yeni satır açmak değil, aynı makalenin satırına kesin sürüm ve devir bilgisi eklemektir.",
+    "Bir sonraki hedefe kuyruk kaydı yazma bu zincirin parçasıdır; o hedefin makale metinlerini, sitesini veya DOI kaydını değiştirme yetkisi vermez.",
+    "Hedef kuyruğu kaydedip geri okumadan handoff_state=ENQUEUED yapma. Aktarım başarısızsa kendi gerçek tamamlanma işaretini koru, HANDOFF_PENDING kaydet ve yeni işe geçmeden aktarımı tamamla.",
+    "Dallar arası tek atomik işlem yoktur. Kendi commitini, ardından sonraki hedefin commitini ve aynı article_id@version kimliğini kullan; tekrar denemede aynı kaydı çoğaltma.",
+    "Yeni sürüm geldiğinde eski tamamlanma alındısını history içinde koru ve yeni sürümün satırını aç. Aynı sürümde farklı hash varsa VERSION_CONTENT_CONFLICT kaydet.",
+    "Kendi ve hedef dalın son başını oku, expected-head/fast-forward koruması kullan; eşzamanlı başka değişikliği koru.",
+    "Kuyrukların kurulması yayın başlatmaz. Çalışma, ilgili sohbetin kullanıcı komutuyla başlar."
+  ],
+  "completion_evidence_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
+  "privacy_rule": "Kamu listelerinde yalnız kamuya ayrılan bibliyografik bilgiler, dosya özetleri, yayın ve devir bilgileri bulunur. Özel yazar profili, bilimsel yazım/inceleme kuralları, iç incelemeler, iletişim, dergi hedefleri ve portal alındıları özel Corpus’ta kalır.",
+  "queue_maintenance_authorized_by_current_user": true,
+  "article_content_role_boundaries_preserved": true,
+  "medium_in_pipeline": false,
+  "automatic_background_execution": false
+}

@@ -1,0 +1,3552 @@
+{
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "owner_role": "RESEARCH_SITE_CONVERSATION",
+  "intended_domain": "zanistarast.org",
+  "current_base_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/",
+  "publication_languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "upstream_queue": {
+    "repository": "veysieken000-ctrl/hebun-zanabun",
+    "branch": "main",
+    "json": "HEBUN-ZANABUN-UPDATE-QUEUE.json",
+    "markdown": "HEBUN-ZANABUN-UPDATE-QUEUE.md",
+    "next": "research_site",
+    "languages": [
+      "en",
+      "kmr"
+    ]
+  },
+  "downstream_queue": null,
+  "schema": "zanistarast.publication-stage-queue.v1",
+  "stage": "research_site",
+  "updated_on": "2026-12-15",
+  "timezone": "Europe/Istanbul",
+  "protocol": "PUBLICATION-PIPELINE.json",
+  "start_commands": [
+    "sıradaki işe başla",
+    "geç",
+    "sıradaki makaleye geç"
+  ],
+  "ordered_items": [
+    {
+      "queue_position": 1,
+      "execution_order": 1,
+      "article_id": "ANA-SENTEZ-01",
+      "code": "ZS-04",
+      "legacy_number": 4,
+      "phase": "ZS",
+      "title": "Zanistarast Sentezi",
+      "scientific_version": "v07-r01",
+      "queue_key": "ANA-SENTEZ-01@v07-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/ANA-SENTEZ-01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANA-SENTEZ-01.html",
+            "status": 200,
+            "sha256": "a6bbd23da04d7b9e80f4739e90e9414680259f8ffcf7911f88dfa99ea574c949",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ANA-SENTEZ-01/v07-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/index.html",
+            "status": 200,
+            "sha256": "9d349d2d0e72ae979aadc6e9846ca0b6c9a5d382d93d93946a5aa7ffec5c265e",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "7ec61ebe762ceb6b3ce8e796ba43f5b4fa47eaf7d83cbd4106efbcd245dc67a0",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ANA-SENTEZ-01/v07-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/en.html",
+            "status": 200,
+            "sha256": "06ed5f88fefe60c5244df3f4918122403874d86e5c2419f677224c944bd499a1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ANA-SENTEZ-01/v07-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/tr.html",
+            "status": 200,
+            "sha256": "c4e839fa97001426a24591b39ba713944b188a071a294001b3e4bf9945c88463",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ANA-SENTEZ-01/v07-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/ku.html",
+            "status": 200,
+            "sha256": "3356f8c83583cece9b9d6af03a054d79d76e2913ae4e2f3a832201dd3c63b4ca",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.pdf",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25201252",
+        "checked_at": "2026-12-14T23:18:00.176450+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v07-r01",
+      "article_route": "makaleler/ANA-SENTEZ-01.html",
+      "current_reading_route": "publications/ANA-SENTEZ-01/v07-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25201252",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 2,
+      "execution_order": 2,
+      "article_id": "H01",
+      "code": "ZS-HEB-01",
+      "legacy_number": 1,
+      "phase": "ZS",
+      "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
+      "scientific_version": "v15-r01",
+      "queue_key": "H01@v15-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/H01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H01.html",
+            "status": 200,
+            "sha256": "787bee34b3e353d549bc15ae40faf234890dd0cbb37f1722a42c25eb53948fee",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/H01/v15-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/index.html",
+            "status": 200,
+            "sha256": "6a8ee9b77334ab91ea3cf567fdc8a2ef2de5f3a84d0f55a390ea9fb120379037",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/H01/v15-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "78d7df273d9c428ff6dfd6a62ab684c5f1e520f2aac9eadc51026ad6a68132f8",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/H01/v15-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/en.html",
+            "status": 200,
+            "sha256": "688e339f7a54f0c65ea587863e15809a18be5f7f0a807c4d60b839b36d28d060",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/H01/v15-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/tr.html",
+            "status": 200,
+            "sha256": "76f23b41461f5c3805ef75bf0cd5ed65d5ba18ca01e6cc3b143ba42631e01abb",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/H01/v15-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/ku.html",
+            "status": 200,
+            "sha256": "120cdb344f59b8453e4de870cc023e8f3c09048c997978025df6ad9397b3e26d",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-EN-v15-r01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-EN-v15-r01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-EN-v15-r01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-EN-v15-r01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-KU-v15-r01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-KU-v15-r01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-KU-v15-r01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-KU-v15-r01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-TR-v15-r01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-TR-v15-r01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-TR-v15-r01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/H01-TR-v15-r01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H01/v15-r01/PUBLICATION.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25207847",
+        "checked_at": "2026-12-14T23:18:03.115535+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v15-r01",
+      "article_route": "makaleler/H01.html",
+      "current_reading_route": "publications/H01/v15-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25207847",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 3,
+      "execution_order": 3,
+      "article_id": "H02",
+      "code": "ZS-ZAN-02",
+      "legacy_number": 2,
+      "phase": "ZS",
+      "title": "Zanabûn Epistemolojisi: varlık, bilme, gerekçeli kabul ve sorumlu bilgi",
+      "scientific_version": "v13-r01",
+      "queue_key": "H02@v13-r01",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v12",
+      "article_route": "makaleler/H02.html",
+      "current_reading_route": "publications/H02/v12/index.html",
+      "published_version_doi": "10.5281/zenodo.25213436",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false,
+      "missing_inputs": [
+        "Hebûn–Zanabûn H02 v13-r01 tamamlanma alındısı ve aynı sürüm EN/Kurmancî/Türkçe dosya devri."
+      ]
+    },
+    {
+      "queue_position": 4,
+      "execution_order": 4,
+      "article_id": "H03",
+      "code": "ZS-RAS-03",
+      "legacy_number": 3,
+      "phase": "ZS",
+      "title": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
+      "scientific_version": "v14-r01",
+      "queue_key": "H03@v14-r01",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v13-r01",
+      "article_route": "makaleler/H03.html",
+      "current_reading_route": "publications/H03/v13-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25215323",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 5,
+      "execution_order": 5,
+      "article_id": "VAROLMA-DUZEN-SISTEM-01",
+      "code": "ZS-SYS-22",
+      "legacy_number": 22,
+      "phase": "ZS",
+      "title": "Varolmanın Düzeni ve Sistem Haritası",
+      "scientific_version": "v01-r04",
+      "queue_key": "VAROLMA-DUZEN-SISTEM-01@v01-r04",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+        "files": [
+          {
+            "path": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "status": 200,
+            "sha256": "6694b72e2a4c954c0fb29df0604d7d28238cdbc66487db9cd5aa2b3c7d7aa797",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+            "status": 200,
+            "sha256": "922c4b29be98f52061e62914a92e749b390c7120ecacf2cd6cfa65e01bd4c99d",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "d3cb6578feadb70939f297dd9a9d82ef46f60b2e06233899e6aba3f631f9d554",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
+            "status": 200,
+            "sha256": "9e7ac61cb397b1e5c4f56416b592d766af1f649bcf6336f76536b34e36f21587",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
+            "status": 200,
+            "sha256": "1245449880291aaa254c4e1eab431aebdb5500551f7607d434d4397ea320a4ab",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
+            "status": 200,
+            "sha256": "4d62d469db64af39c5ec57bfba1bfb56edebd39300f1d6a90ac90b054eea8ba2",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/FILE-MANIFEST.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/SUPPLEMENT-A-EN.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/SUPPLEMENT-A-TR.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/fulltext-tr.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/translation/VAROLMA-DUZEN-SISTEM-01-v01-r04-ku-t01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/translation/fulltext-ku.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25134445",
+        "checked_at": "2026-12-14T23:18:05.842369+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r04",
+      "article_route": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+      "current_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+      "published_version_doi": "10.5281/zenodo.25134445",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 6,
+      "execution_order": 6,
+      "article_id": "H04",
+      "code": "ZS-SYS-09",
+      "legacy_number": 9,
+      "phase": "ZS",
+      "title": "6+Tek: imkândan sorumluluğa",
+      "scientific_version": "v14",
+      "queue_key": "H04@v14",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v14",
+      "article_route": "makaleler/H04.html",
+      "current_reading_route": "publications/H04/v14/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 7,
+      "execution_order": 7,
+      "article_id": "A03",
+      "code": "ZS-SYS-20",
+      "legacy_number": 20,
+      "phase": "ZS",
+      "title": "Merkez–çevre ilişkileri ve alanlar arası çıkarım",
+      "scientific_version": "v13",
+      "queue_key": "A03@v13",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v13",
+      "article_route": "makaleler/A03.html",
+      "current_reading_route": "publications/A03/v13/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 8,
+      "execution_order": 8,
+      "article_id": "Y03-GECIS-01",
+      "code": "ZS-SYS-12",
+      "legacy_number": 12,
+      "phase": "ZS",
+      "title": "Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları",
+      "scientific_version": "v02",
+      "queue_key": "Y03-GECIS-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v02",
+      "article_route": "makaleler/Y03-GECIS-01.html",
+      "current_reading_route": "publications/Y03-GECIS-01/v02/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 9,
+      "execution_order": 9,
+      "article_id": "A15",
+      "code": "ZS-SYS-34",
+      "legacy_number": 34,
+      "phase": "ZS",
+      "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
+      "scientific_version": "v08",
+      "queue_key": "A15@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v09-r01",
+      "article_route": "makaleler/A15.html",
+      "current_reading_route": "publications/A15/v09-r01/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 10,
+      "execution_order": 10,
+      "article_id": "L2-VARLIK",
+      "code": "ZS-SYS-13",
+      "legacy_number": 13,
+      "phase": "ZS",
+      "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+      "scientific_version": "v08-r02",
+      "queue_key": "L2-VARLIK@v08-r02",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/index.html",
+        "files": [
+          {
+            "path": "makaleler/L2-VARLIK.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-VARLIK.html",
+            "status": 200,
+            "sha256": "899aef71bac07de0efb00e88f599c4f4dbf3aca27bdec3b1035a0cf4b41c2f37",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-VARLIK/v08-r02/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/index.html",
+            "status": 200,
+            "sha256": "4a753f0b7d682179dc1f2112e4aca5a6b84cdbbda86d48465c6b542f1147bbe1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-VARLIK/v08-r02/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "f2e88e15606a3d66914ed212b182f70c34a5d4d933d3b30d165b4c37c2c34af3",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-VARLIK/v08-r02/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/tr.html",
+            "status": 200,
+            "sha256": "efd58a2b2075ee09268d01390133621d833fb6b07ac8d67b8bd7b2001b684870",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-VARLIK/v08-r02/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/en.html",
+            "status": 200,
+            "sha256": "d69cb4f6d93519b67a6c39fc239f493454501a591e75f0bf08ff4a44853a78ed",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-VARLIK/v08-r02/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/ku.html",
+            "status": 200,
+            "sha256": "18744c219792b4c7768decee712f36d4458775de356996f8547fac5e99411b08",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/PUBLICATION-METADATA.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/original/L2-VARLIK-TR-v08-r02.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/original/L2-VARLIK-TR-v08-r02.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/original/L2-VARLIK-TR-v08-r02.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/original/fulltext-tr.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/translation/L2-VARLIK-EN-v08-r02.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/translation/L2-VARLIK-EN-v08-r02.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/translation/L2-VARLIK-EN-v08-r02.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/translation/L2-VARLIK-KU-v08-r02-t01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/translation/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v08-r02/translation/fulltext-ku.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25136380",
+        "checked_at": "2026-12-14T23:18:09.259900+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v08-r02",
+      "article_route": "makaleler/L2-VARLIK.html",
+      "current_reading_route": "publications/L2-VARLIK/v08-r02/index.html",
+      "published_version_doi": "10.5281/zenodo.25136380",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 11,
+      "execution_order": 11,
+      "article_id": "ZS-HEB-C06",
+      "code": "ZS-HEB-C06",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
+      "scientific_version": "v01-r02",
+      "queue_key": "ZS-HEB-C06@v01-r02",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZS-HEB-C06.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-HEB-C06.html",
+            "status": 200,
+            "sha256": "cd4d85cbd9054a11779211042d4a8132150121029a374a777cca9e057e49d59b",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v01-r02/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/index.html",
+            "status": 200,
+            "sha256": "8c1c8f5760106bb555bfc6bd19d6c88c8a29a035c0047902045b6c2e0934e1fd",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v01-r02/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "88a6bb6343c459cf907e8efba6ed110c3b5c252a5f2d171f292b0c3c48d50459",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v01-r02/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/tr.html",
+            "status": 200,
+            "sha256": "1c4bc41d6f4e6e868a295d20233efd7a2903011ebd4d927de836c5eaabd80d95",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v01-r02/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/en.html",
+            "status": 200,
+            "sha256": "bc5154270b9c3cb73e0e8a0e6576158b14746a173d13b5a4dc2cfbbf6dc7da36",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v01-r02/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/ku.html",
+            "status": 200,
+            "sha256": "2bfa8bef71f7717f607b5a089dc8d255196ac0c2e0fefb0d88164c04f89d9618",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/FILE-MANIFEST.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/original/ZS-HEB-C06-TR-v01-r02.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/original/ZS-HEB-C06-TR-v01-r02.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/original/ZS-HEB-C06-TR-v01-r02.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/original/fulltext-tr.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/translation/ZS-HEB-C06-EN-v01-r02.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/translation/ZS-HEB-C06-KU-v01-r02-t01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/translation/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v01-r02/translation/fulltext-ku.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25135781",
+        "checked_at": "2026-12-14T23:18:09.313738+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r02",
+      "article_route": "makaleler/ZS-HEB-C06.html",
+      "current_reading_route": "publications/ZS-HEB-C06/v01-r02/index.html",
+      "published_version_doi": "10.5281/zenodo.25135781",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 12,
+      "execution_order": 12,
+      "article_id": "ZS-PHY-C01",
+      "code": "ZS-PHY-C01",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
+      "scientific_version": "v01-r03",
+      "queue_key": "ZS-PHY-C01@v01-r03",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZS-PHY-C01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-PHY-C01.html",
+            "status": 200,
+            "sha256": "0730a3b1e58bc0d9cf52e74df8189f6071e728dc1bf485044a08b0690e90d566",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-PHY-C01/v01-r03/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/index.html",
+            "status": 200,
+            "sha256": "c60c836b75d473411af4ead74a8c382372788802bb5272bb4dc4238bb469b41d",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-PHY-C01/v01-r03/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "6225d676eed829bf0497b1a352868b8e39fac1ffeeeae2bf3b2eade01e362245",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-PHY-C01/v01-r03/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/tr.html",
+            "status": 200,
+            "sha256": "50529951bb19917ddbe126dea1b3a4c9a3493d1d8182aef277bc549efe90de0a",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-PHY-C01/v01-r03/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/en.html",
+            "status": 200,
+            "sha256": "dd870e495f2549df9b39ec19fd2eb432e8d97d55218a1ac0f50c9587efaef1ce",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-PHY-C01/v01-r03/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/ku.html",
+            "status": 200,
+            "sha256": "25b6c6e570e13aba3f9666365a4e876bc7ecab0bf42added258af809a4ea18bc",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/PUBLICATION-METADATA.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/original/ZS-PHY-C01-TR-v01-r03.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/original/ZS-PHY-C01-TR-v01-r03.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/original/ZS-PHY-C01-TR-v01-r03.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/original/fulltext-tr.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/translation/ZS-PHY-C01-EN-v01-r03.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/translation/ZS-PHY-C01-KU-v01-r03-t01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/translation/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v01-r03/translation/fulltext-ku.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25142839",
+        "checked_at": "2026-12-14T23:18:25.741687+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r03",
+      "article_route": "makaleler/ZS-PHY-C01.html",
+      "current_reading_route": "publications/ZS-PHY-C01/v01-r03/index.html",
+      "published_version_doi": "10.5281/zenodo.25142839",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 13,
+      "execution_order": 13,
+      "article_id": "ZS-COS-C02",
+      "code": "ZS-COS-C02",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Cosmology: The Origin and Physical Evolution of the Universe",
+      "scientific_version": "v01-r01",
+      "queue_key": "ZS-COS-C02@v01-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZS-COS-C02.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-COS-C02.html",
+            "status": 200,
+            "sha256": "8f344da38af30bb1a3e4445bcc613298b27b048fa96e9422841ef0fa41d477b6",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-COS-C02/v01-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/index.html",
+            "status": 200,
+            "sha256": "4d1ebf61caf2d7a7e2a778c92e5593363640968f747365a873c88857c86e4843",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "1c399d85a64513a5ed24d29e2839ce6319854b01db0292515fd57ee44aa097c4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-COS-C02/v01-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/en.html",
+            "status": 200,
+            "sha256": "5064a5d0a7f986c07bb1bfcbc2f26fd4f4b58dd5be91f8a4891b1297fdc65a93",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-COS-C02/v01-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/tr.html",
+            "status": 200,
+            "sha256": "8cca9f7b4539ef1ae68ee61a6af98b0f2c89c943396cf8b69a124907d50abeb2",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-COS-C02/v01-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/ku.html",
+            "status": 200,
+            "sha256": "554df942eaed0d67a5b1215bcc17ce129961e0b93a3f80f11021a738f154f43d",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/PUBLICATION-LANGUAGE-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/source-tr/ZS-COS-C02-TR-v01-r01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v01-r01/source-tr/fulltext-tr.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25150446",
+        "checked_at": "2026-12-14T23:18:25.798500+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r01",
+      "article_route": "makaleler/ZS-COS-C02.html",
+      "current_reading_route": "publications/ZS-COS-C02/v01-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25150446",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 14,
+      "execution_order": 14,
+      "article_id": "ZS-CHEM-C03",
+      "code": "ZS-CHEM-C03",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Chemistry and Molecular Systems of Being",
+      "scientific_version": "v01-r02",
+      "queue_key": "ZS-CHEM-C03@v01-r02",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZS-CHEM-C03.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-CHEM-C03.html",
+            "status": 200,
+            "sha256": "45a9a2a3f01a8307cdbe79b98a2ba97af6908337c0b2aad73790dde196a24754",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-CHEM-C03/v01-r02/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/index.html",
+            "status": 200,
+            "sha256": "b7dd4c47b2cfb979743603f396bad7b0b1923d1d2456e922ddbf3b89d115137a",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "65b31d5b0f43c0f18def6d83e38f6f5ede840e48ed8c53cfd55c623be9f58186",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-CHEM-C03/v01-r02/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/en.html",
+            "status": 200,
+            "sha256": "fce31800e432b8189303d085f7465cf89e09b9f593598ead88c07db9a5363e22",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-CHEM-C03/v01-r02/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/tr.html",
+            "status": 200,
+            "sha256": "b0f9749a81c0205dcdcf70d831feb8e1e5e590319199f1f427d28ea43c748752",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-CHEM-C03/v01-r02/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/ku.html",
+            "status": 200,
+            "sha256": "72bb2b77e24d520c926220da60a844537700224b46065f8832c93ca4d48c0200",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/ZS-CHEM-C03-EN-v01-r02-p01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/ZS-CHEM-C03-EN-v01-r02-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/ZS-CHEM-C03-EN-v01-r02-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/ZS-CHEM-C03-EN-v01-r02-p01.pdf",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25158544",
+        "checked_at": "2026-12-14T23:18:33.252746+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r02",
+      "article_route": "makaleler/ZS-CHEM-C03.html",
+      "current_reading_route": "publications/ZS-CHEM-C03/v01-r02/index.html",
+      "published_version_doi": "10.5281/zenodo.25158544",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 15,
+      "execution_order": 15,
+      "article_id": "ZS-BIO-C04",
+      "code": "ZS-BIO-C04",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
+      "scientific_version": "v01-r04",
+      "queue_key": "ZS-BIO-C04@v01-r04",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZS-BIO-C04.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-BIO-C04.html",
+            "status": 200,
+            "sha256": "280b905ee0df20f71e484cbf9d313e96b77be96eb5b541928891b21b4850aa43",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-BIO-C04/v01-r04/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/index.html",
+            "status": 200,
+            "sha256": "4d09a6a74b175f011907705d9e7dce329bc22fee7f7b8796f71ac3b684f124f1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "8f65d1246c91ef357f15627d9225988e4bbca6292051a9030750ee3b4591ce77",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-BIO-C04/v01-r04/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/en.html",
+            "status": 200,
+            "sha256": "e6c299787af8d62df0f2065ef378dd6506b199a8c78599c2a8a15b1c3e722982",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-BIO-C04/v01-r04/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/tr.html",
+            "status": 200,
+            "sha256": "ee5d310bcc58a25a90d11439709846ae72b44b8ab22c8d84bbb9b9e8bf423848",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZS-BIO-C04/v01-r04/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/ku.html",
+            "status": 200,
+            "sha256": "20b70dd50e08d622279dca2b6735310e1f9900659ac60f4abde03fd7d7d5ebf8",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/fulltext-ku.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v01-r04/fulltext-tr.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25174857",
+        "checked_at": "2026-12-14T23:18:33.274929+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r04",
+      "article_route": "makaleler/ZS-BIO-C04.html",
+      "current_reading_route": "publications/ZS-BIO-C04/v01-r04/index.html",
+      "published_version_doi": "10.5281/zenodo.25174857",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 16,
+      "execution_order": 16,
+      "article_id": "EVREN-GENISLEME-01",
+      "code": "EVREN-GENISLEME-01",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Evrenin Genişlemesi",
+      "scientific_version": "v01-r03",
+      "queue_key": "EVREN-GENISLEME-01@v01-r03",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/index.html",
+        "files": [
+          {
+            "path": "makaleler/EVREN-GENISLEME-01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EVREN-GENISLEME-01.html",
+            "status": 200,
+            "sha256": "4490d6e11f101c37063bcef6cd5001750c582f8895e60e2e2b0c98cb7a491b07",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/EVREN-GENISLEME-01/v01-r03/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/index.html",
+            "status": 200,
+            "sha256": "00759a099b8b93b1867c2c5e8c8eb96f97b9edac69233d380a0c04c0778c253d",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/EVREN-GENISLEME-01/v01-r03/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "f0458741162367f42d68484c5331b4248819dbd23e34f8e851eed8188c0c2056",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/EVREN-GENISLEME-01/v01-r03/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/en.html",
+            "status": 200,
+            "sha256": "a0f52b2128d6b06a7fb17748a196ae6d9a8b343d7eca562c2fd6074c182fb8e9",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/EVREN-GENISLEME-01/v01-r03/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/tr.html",
+            "status": 200,
+            "sha256": "ebe365e0aadfb992d606e6e13d91f798ffb5cc9b455f8e0f319610414be99d56",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/EVREN-GENISLEME-01/v01-r03/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/ku.html",
+            "status": 200,
+            "sha256": "2c062782db0de5b3a25f45ad03d9a0883fae116a56f9a1abbb15ac7ca06d0a9d",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-EN-v01-r03-p01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-EN-v01-r03-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-EN-v01-r03-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-EN-v01-r03-p01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-KU-v01-r03-t01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-KU-v01-r03-t01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-TR-v01-r03-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/EVREN-GENISLEME-01-TR-v01-r03-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/PUBLICATION.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25165310",
+        "checked_at": "2026-12-14T23:18:41.492751+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v01-r03",
+      "article_route": "makaleler/EVREN-GENISLEME-01.html",
+      "current_reading_route": "publications/EVREN-GENISLEME-01/v01-r03/index.html",
+      "published_version_doi": "10.5281/zenodo.25165310",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 17,
+      "execution_order": 17,
+      "article_id": "ZAMAN-01",
+      "code": "ZS-TIME-44",
+      "legacy_number": 44,
+      "phase": "ZS",
+      "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
+      "scientific_version": "v17-r02",
+      "queue_key": "ZAMAN-01@v17-r02",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZAMAN-01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZAMAN-01.html",
+            "status": 200,
+            "sha256": "5226b52f802bc965ee3c00c54d19dddb60efb98de8f70c12532648e431e1ff3a",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v17-r02/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/index.html",
+            "status": 200,
+            "sha256": "11a84d6c194f03196a695fc078798b0a36029207df4f1cec7f4541cd106f8e87",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "96427f6b6942580a0da32d9bb4a0864ac676e14008e35d43240c2f35bf4ed8ec",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v17-r02/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/en.html",
+            "status": 200,
+            "sha256": "10a3b0a527f87d9c88a86f346b24090fa8a06dc94ef4a60deb86eb6aac5595c4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v17-r02/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/tr.html",
+            "status": 200,
+            "sha256": "dc7462f8bb3fb679f47377fbc98adb1bdaad135214b7dcbd2f79314ea99463a6",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v17-r02/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/ku.html",
+            "status": 200,
+            "sha256": "a7f15b02db71c45bdc7735ba95c6b0bc33e849af0944703cf786514a65045229",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/fulltext-ku.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/fulltext-tr.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25176905",
+        "checked_at": "2026-12-14T23:18:54.122193+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v17-r02",
+      "article_route": "makaleler/ZAMAN-01.html",
+      "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
+      "published_version_doi": "10.5281/zenodo.25176905",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 18,
+      "execution_order": 18,
+      "article_id": "L2-K04",
+      "code": "ZS-TIME-54",
+      "legacy_number": 54,
+      "phase": "ZS",
+      "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
+      "scientific_version": "v15-r01",
+      "queue_key": "L2-K04@v15-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/L2-K04.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K04.html",
+            "status": 200,
+            "sha256": "d1573402b9a096078dacd8a11438efac735273b3aabd429ec5c3536011b70bcc",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v15-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/index.html",
+            "status": 200,
+            "sha256": "bce83732be57ad157d953bf606854aa5522eaa8644ed790b0a441a6181748f7b",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "ccc720cfc655763bad7ba774c0239adda6df01351ab3f6bcc009f80d723830b0",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v15-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/en.html",
+            "status": 200,
+            "sha256": "83147976be13d37a067aae45e6d11ff219dc7a3791574e0e8e5b25e4cd7a4e18",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v15-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/tr.html",
+            "status": 200,
+            "sha256": "9d19d5b08f06415b5d2775805680bceb511c909746c513c8641c7d75dadb1f90",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v15-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/ku.html",
+            "status": 200,
+            "sha256": "e7df07d7747cfb898817d05233b40117305f8964eb29d4a8941c984bffbac744",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/fulltext-ku.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/fulltext-tr.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25177269",
+        "checked_at": "2026-12-14T23:18:56.627542+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v15-r01",
+      "article_route": "makaleler/L2-K04.html",
+      "current_reading_route": "publications/L2-K04/v15-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25177269",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 19,
+      "execution_order": 19,
+      "article_id": "L2-RUH-ZAMAN-01",
+      "code": "ZS-TIME-57",
+      "legacy_number": 57,
+      "phase": "ZS",
+      "title": "Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman",
+      "scientific_version": "v03-r01",
+      "queue_key": "L2-RUH-ZAMAN-01@v03-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/L2-RUH-ZAMAN-01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-RUH-ZAMAN-01.html",
+            "status": 200,
+            "sha256": "63270f3b49a847453c37dac36e47450ec662ad58bb3fe64785796b0cb393f67c",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+            "status": 200,
+            "sha256": "7e98e4acf45cd953a2e0f01ab4e0ca3c4f670f6b14fb0b1621e96dc1106315a1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "198ce882b596ae4c43e69aef138cc745a11cbcf061bda0de641b3725b0f54493",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/en.html",
+            "status": 200,
+            "sha256": "c4d948e48019b212c8ed8510b28e532296f9f5070f01b3a2f13025cc9fbf7883",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/tr.html",
+            "status": 200,
+            "sha256": "4f9ff01cf6378a7da00b0323e5e9251add32f9cf7669e091fe21dd4c49be5e22",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/ku.html",
+            "status": 200,
+            "sha256": "3c07c3a29598581f7c6fcea3825ca6f20c782f9592f21eed66b3e4678a3983a3",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/en.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/en.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/ku.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/ku.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/tr.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/tr.md",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25178829",
+        "checked_at": "2026-12-14T23:18:56.628387+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v03-r01",
+      "article_route": "makaleler/L2-RUH-ZAMAN-01.html",
+      "current_reading_route": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25178829",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 20,
+      "execution_order": 20,
+      "article_id": "ZAMAN-SAPMASI-NUH-01",
+      "code": "ZS-TIME-06",
+      "legacy_number": 6,
+      "phase": "ZS",
+      "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
+      "scientific_version": "v04-r01",
+      "queue_key": "ZAMAN-SAPMASI-NUH-01@v04-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZAMAN-SAPMASI-NUH-01.html",
+            "status": 200,
+            "sha256": "a58bd9a546f7fcf3d84622b3fcab572a27f1c2525fe65e373ee10404debadb00",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+            "status": 200,
+            "sha256": "cea8d5df9de7fb0a4feec16c96934cf5ca2e8cc502c9f9fcd6b38b1daecd0ff3",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "92b118ecd2e60080223a3c89c11d166ab180effbce53c0ceef9e145fd596abb4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/en.html",
+            "status": 200,
+            "sha256": "9ba6fa4817eeb69fc60fdd8beb7a2f5fb3c8362ba19ee1ede46adf4e0368d3ed",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/tr.html",
+            "status": 200,
+            "sha256": "e1eb15770d8864e471601c2aa3582e3146a3f0f683fbc9f84bfc641880f98861",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/ku.html",
+            "status": 200,
+            "sha256": "ba296bd3de58ec35c0c4a0ce14c85fd4a87592f030c9874a1e54ed959d3cee09",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/en.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/fulltext-ku.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/fulltext-tr.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/ku.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/tr.md",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25182045",
+        "checked_at": "2026-12-14T23:18:56.731361+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v04-r01",
+      "article_route": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
+      "current_reading_route": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25182045",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 21,
+      "execution_order": 21,
+      "article_id": "A13",
+      "code": "ZS-MIND-17",
+      "legacy_number": 17,
+      "phase": "ZS",
+      "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
+      "scientific_version": "v05",
+      "queue_key": "A13@v05",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v05",
+      "article_route": "makaleler/A13.html",
+      "current_reading_route": "publications/A13/v05/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 22,
+      "execution_order": 22,
+      "article_id": "A12",
+      "code": "ZS-MIND-24",
+      "legacy_number": 24,
+      "phase": "ZS",
+      "title": "Duygunun Oluşumu ve Ölçümü",
+      "scientific_version": "v05-r01",
+      "queue_key": "A12@v05-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/index.html",
+        "files": [
+          {
+            "path": "makaleler/A12.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A12.html",
+            "status": 200,
+            "sha256": "aa4b81f2582c037735ab07f8cc7df100f1889cf0d9ac07149b0a7b84415058b9",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/A12/v05-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/index.html",
+            "status": 200,
+            "sha256": "a53bbb5af319ad6dd979be499dfb06a4cca75c50ef9a102b03d0e39cb8089a76",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/A12/v05-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "sha256": "e9da7b36dd4191d86421cdfbbe0b88c72356e79e1f7f79a370d00ed5a8e087cb",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/A12/v05-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/en.html",
+            "status": 200,
+            "sha256": "44dde9a0ca8f90474fe2f558cdb2ad618f8a6750121f5e312d0a8e08a7742a19",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/A12/v05-r01/tr.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/tr.html",
+            "status": 200,
+            "sha256": "732e9d7125107d363c09d8c8463a27266ae62ac08fe3c842dd78a0354d2414e6",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/A12/v05-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/ku.html",
+            "status": 200,
+            "sha256": "b194a10b3c8b91f412df06788d296176369fb95041f925412f802cd432e4daa0",
+            "repository_bytes_equal": true
+          }
+        ],
+        "downloads": [
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/A12-EN-v05-r01-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/A12-KU-v05-r01-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/A12-TR-v05-r01-p01.md",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/MACHINE-READABLE.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/PUBLICATION.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/TRANSLATION-ALIGNMENT.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.docx",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.fulltext.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.pdf",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/fulltext-en.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/fulltext-ku.json",
+            "status": 200
+          },
+          {
+            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v05-r01/fulltext-tr.json",
+            "status": 200
+          }
+        ],
+        "published_version_doi": "10.5281/zenodo.25184519",
+        "checked_at": "2026-12-14T23:18:58.973451+00:00"
+      },
+      "history": [],
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v05-r01",
+      "article_route": "makaleler/A12.html",
+      "current_reading_route": "publications/A12/v05-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25184519",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": true
+    },
+    {
+      "queue_position": 23,
+      "execution_order": 23,
+      "article_id": "H05",
+      "code": "ZS-MIND-16",
+      "legacy_number": 16,
+      "phase": "ZS",
+      "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
+      "scientific_version": "v08",
+      "queue_key": "H05@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v08",
+      "article_route": "makaleler/H05.html",
+      "current_reading_route": "publications/H05/v08/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 24,
+      "execution_order": 24,
+      "article_id": "A05",
+      "code": "ZS-MIND-43",
+      "legacy_number": 43,
+      "phase": "ZS",
+      "title": "Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri",
+      "scientific_version": "v04",
+      "queue_key": "A05@v04",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A05.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 25,
+      "execution_order": 25,
+      "article_id": "A06",
+      "code": "ZS-MIND-36",
+      "legacy_number": 36,
+      "phase": "ZS",
+      "title": "İkinci bilen ve belirli bir hata",
+      "scientific_version": "v10",
+      "queue_key": "A06@v10",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A06.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 26,
+      "execution_order": 26,
+      "article_id": "Y03-SEVGI-01",
+      "code": "ZS-MIND-19",
+      "legacy_number": 19,
+      "phase": "ZS",
+      "title": "Sevgi, bilmeye yöneliş ve epistemik gerekçe",
+      "scientific_version": "v02",
+      "queue_key": "Y03-SEVGI-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v02",
+      "article_route": "makaleler/Y03-SEVGI-01.html",
+      "current_reading_route": "publications/Y03-SEVGI-01/v02/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 27,
+      "execution_order": 27,
+      "article_id": "ZS-MIND-C05",
+      "code": "ZS-MIND-C05",
+      "legacy_number": null,
+      "phase": "ZS",
+      "title": "Zihin, Zekâ ve Akıl",
+      "scientific_version": null,
+      "queue_key": "ZS-MIND-C05@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/ZS-MIND-C05.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 28,
+      "execution_order": 28,
+      "article_id": "VARLIK-TARIHI-01",
+      "code": "ZS-HIST-14",
+      "legacy_number": 14,
+      "phase": "ZS",
+      "title": "Varlık tarihinde bağımlılık, kronoloji ve sorumluluk",
+      "scientific_version": "v08",
+      "queue_key": "VARLIK-TARIHI-01@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v08",
+      "article_route": "makaleler/VARLIK-TARIHI-01.html",
+      "current_reading_route": "publications/VARLIK-TARIHI-01/v08/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 29,
+      "execution_order": 29,
+      "article_id": "JEOLOJI-01",
+      "code": "ZS-HIST-30",
+      "legacy_number": 30,
+      "phase": "ZS",
+      "title": "Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları",
+      "scientific_version": "v09",
+      "queue_key": "JEOLOJI-01@v09",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/JEOLOJI-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 30,
+      "execution_order": 30,
+      "article_id": "INSAN-TARIHI-01",
+      "code": "ZS-HIST-29",
+      "legacy_number": 29,
+      "phase": "ZS",
+      "title": "İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk",
+      "scientific_version": "v08",
+      "queue_key": "INSAN-TARIHI-01@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/INSAN-TARIHI-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 31,
+      "execution_order": 31,
+      "article_id": "L2-K02",
+      "code": "ZS-HIST-35",
+      "legacy_number": 35,
+      "phase": "ZS",
+      "title": "Jeolojik daralma, rakip öngörüler ve örnekleme",
+      "scientific_version": "v08",
+      "queue_key": "L2-K02@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/L2-K02.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 32,
+      "execution_order": 32,
+      "article_id": "L2-K03",
+      "code": "ZS-HIST-10",
+      "legacy_number": 10,
+      "phase": "ZS",
+      "title": "Arkeolojik dönem göstergeleri ve ahlaki faillik",
+      "scientific_version": "v09",
+      "queue_key": "L2-K03@v09",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v09",
+      "article_route": "makaleler/L2-K03.html",
+      "current_reading_route": "publications/L2-K03/v09/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 33,
+      "execution_order": 33,
+      "article_id": "Y03-FORMAL-01",
+      "code": "ZS-METHOD-52",
+      "legacy_number": 52,
+      "phase": "ZS",
+      "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
+      "scientific_version": "v03",
+      "queue_key": "Y03-FORMAL-01@v03",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-FORMAL-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 34,
+      "execution_order": 34,
+      "article_id": "Y03-BILIM-DIN-01",
+      "code": "ZS-METHOD-47",
+      "legacy_number": 47,
+      "phase": "ZS",
+      "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
+      "scientific_version": "v02",
+      "queue_key": "Y03-BILIM-DIN-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-BILIM-DIN-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 35,
+      "execution_order": 35,
+      "article_id": "L2-ENF",
+      "code": "ZS-METHOD-32",
+      "legacy_number": 32,
+      "phase": "ZS",
+      "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
+      "scientific_version": "v07",
+      "queue_key": "L2-ENF@v07",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/L2-ENF.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 36,
+      "execution_order": 36,
+      "article_id": "Y03-KANIT-KABUL-01",
+      "code": "ZS-METHOD-27",
+      "legacy_number": 27,
+      "phase": "ZS",
+      "title": "Bilimsel kanıttan sorumlu kabule",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-KANIT-KABUL-01@v03-r01",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-KANIT-KABUL-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 37,
+      "execution_order": null,
+      "article_id": "NEWROZA-KAWA-01",
+      "code": "NK-C07",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Newroza Kawa Uygarlığı",
+      "scientific_version": null,
+      "queue_key": "NEWROZA-KAWA-01@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NEWROZA-KAWA-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 38,
+      "execution_order": null,
+      "article_id": "A11",
+      "code": "NK-RAB-05",
+      "legacy_number": 5,
+      "phase": "NK",
+      "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
+      "scientific_version": "v08",
+      "queue_key": "A11@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v08",
+      "article_route": "makaleler/A11.html",
+      "current_reading_route": "publications/A11/v08/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 39,
+      "execution_order": null,
+      "article_id": "A22",
+      "code": "NK-RAB-15",
+      "legacy_number": 15,
+      "phase": "NK",
+      "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
+      "scientific_version": "v09",
+      "queue_key": "A22@v09",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v09",
+      "article_route": "makaleler/A22.html",
+      "current_reading_route": "publications/A22/v09/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 40,
+      "execution_order": null,
+      "article_id": "Y03-RABUN-HOLDING-01",
+      "code": "NK-RAB-42",
+      "legacy_number": 42,
+      "phase": "NK",
+      "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
+      "scientific_version": "v02",
+      "queue_key": "Y03-RABUN-HOLDING-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-RABUN-HOLDING-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 41,
+      "execution_order": null,
+      "article_id": "A10",
+      "code": "NK-RAB-49",
+      "legacy_number": 49,
+      "phase": "NK",
+      "title": "Rabûn Yönetim Modeli",
+      "scientific_version": "v10",
+      "queue_key": "A10@v10",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A10.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 42,
+      "execution_order": null,
+      "article_id": "Y03-MABUN-FIN-01",
+      "code": "NK-MAB-08",
+      "legacy_number": 8,
+      "phase": "NK",
+      "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
+      "scientific_version": "v02",
+      "queue_key": "Y03-MABUN-FIN-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v02",
+      "article_route": "makaleler/Y03-MABUN-FIN-01.html",
+      "current_reading_route": "publications/Y03-MABUN-FIN-01/v02/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 43,
+      "execution_order": null,
+      "article_id": "A25",
+      "code": "NK-MAB-18",
+      "legacy_number": 18,
+      "phase": "NK",
+      "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
+      "scientific_version": "v04",
+      "queue_key": "A25@v04",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v04",
+      "article_route": "makaleler/A25.html",
+      "current_reading_route": "publications/A25/v04/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 44,
+      "execution_order": null,
+      "article_id": "A26",
+      "code": "NK-MAB-28",
+      "legacy_number": 28,
+      "phase": "NK",
+      "title": "Tahsisattan zamanında kullanılabilir desteğe",
+      "scientific_version": "v03",
+      "queue_key": "A26@v03",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A26.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 45,
+      "execution_order": null,
+      "article_id": "A21",
+      "code": "NK-MAB-45",
+      "legacy_number": 45,
+      "phase": "NK",
+      "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
+      "scientific_version": "v08",
+      "queue_key": "A21@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A21.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 46,
+      "execution_order": null,
+      "article_id": "Y03-OPTIMALLIK-01",
+      "code": "NK-MAB-48",
+      "legacy_number": 48,
+      "phase": "NK",
+      "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
+      "scientific_version": "v02",
+      "queue_key": "Y03-OPTIMALLIK-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-OPTIMALLIK-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 47,
+      "execution_order": null,
+      "article_id": "A27",
+      "code": "NK-MAB-53",
+      "legacy_number": 53,
+      "phase": "NK",
+      "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
+      "scientific_version": "v03",
+      "queue_key": "A27@v03",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A27.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 48,
+      "execution_order": null,
+      "article_id": "Y03-EMEK-EMANET-01",
+      "code": "NK-MAB-58",
+      "legacy_number": 58,
+      "phase": "NK",
+      "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
+      "scientific_version": "v02",
+      "queue_key": "Y03-EMEK-EMANET-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-EMEK-EMANET-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 49,
+      "execution_order": null,
+      "article_id": "Y03-KOTULUK-01",
+      "code": "NK-AXIO-07",
+      "legacy_number": 7,
+      "phase": "NK",
+      "title": "Kötülük, faillik ve varlığın daralması",
+      "scientific_version": "v02",
+      "queue_key": "Y03-KOTULUK-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v02",
+      "article_route": "makaleler/Y03-KOTULUK-01.html",
+      "current_reading_route": "publications/Y03-KOTULUK-01/v02/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 50,
+      "execution_order": null,
+      "article_id": "Y03-KULTUR-DEGER-01",
+      "code": "NK-AXIO-11",
+      "legacy_number": 11,
+      "phase": "NK",
+      "title": "Kültürler arası değer değerlendirmesi",
+      "scientific_version": "v03",
+      "queue_key": "Y03-KULTUR-DEGER-01@v03",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v03",
+      "article_route": "makaleler/Y03-KULTUR-DEGER-01.html",
+      "current_reading_route": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 51,
+      "execution_order": null,
+      "article_id": "A07",
+      "code": "NK-AXIO-21",
+      "legacy_number": 21,
+      "phase": "NK",
+      "title": "Fıtrî düzen ve iradî etik",
+      "scientific_version": "v09",
+      "queue_key": "A07@v09",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v09",
+      "article_route": "makaleler/A07.html",
+      "current_reading_route": "publications/A07/v09/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 52,
+      "execution_order": null,
+      "article_id": "A08",
+      "code": "NK-AXIO-25",
+      "legacy_number": 25,
+      "phase": "NK",
+      "title": "Niyet, eylem, sonuç ve sorumluluk",
+      "scientific_version": "v09",
+      "queue_key": "A08@v09",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v09",
+      "article_route": "makaleler/A08.html",
+      "current_reading_route": "publications/A08/v09/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 53,
+      "execution_order": null,
+      "article_id": "A09",
+      "code": "NK-AXIO-31",
+      "legacy_number": 31,
+      "phase": "NK",
+      "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
+      "scientific_version": "v09",
+      "queue_key": "A09@v09",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A09.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 54,
+      "execution_order": null,
+      "article_id": "Y03-AHLAKI-DIKKAT-01",
+      "code": "NK-AXIO-33",
+      "legacy_number": 33,
+      "phase": "NK",
+      "title": "Ahlaki körlük ve normalleştirme",
+      "scientific_version": "v02",
+      "queue_key": "Y03-AHLAKI-DIKKAT-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 55,
+      "execution_order": null,
+      "article_id": "Y03-TASIYICI-OZERKLIK-01",
+      "code": "NK-AXIO-38",
+      "legacy_number": 38,
+      "phase": "NK",
+      "title": "Destekleyici düzenlemeler, bağımlılık ve özerklik",
+      "scientific_version": "v02",
+      "queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-TASIYICI-OZERKLIK-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 56,
+      "execution_order": null,
+      "article_id": "Y03-ORNEKLIK-01",
+      "code": "NK-AXIO-46",
+      "legacy_number": 46,
+      "phase": "NK",
+      "title": "Kurucu örneklikten kurumsal ölçütlere",
+      "scientific_version": "v02",
+      "queue_key": "Y03-ORNEKLIK-01@v02",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/Y03-ORNEKLIK-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 57,
+      "execution_order": null,
+      "article_id": "NK-AXIO-C08",
+      "code": "NK-AXIO-C08",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Newroza Kawa Aksiyolojisi",
+      "scientific_version": null,
+      "queue_key": "NK-AXIO-C08@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-AXIO-C08.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 58,
+      "execution_order": null,
+      "article_id": "L2-K01",
+      "code": "NK-RAS-23",
+      "legacy_number": 23,
+      "phase": "NK",
+      "title": "Kayıtlı uyarıdan uygulanmış düzeltmeye",
+      "scientific_version": "v08",
+      "queue_key": "L2-K01@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v08",
+      "article_route": "makaleler/L2-K01.html",
+      "current_reading_route": "publications/L2-K01/v08/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 59,
+      "execution_order": null,
+      "article_id": "L3-01",
+      "code": "NK-RAS-40",
+      "legacy_number": 40,
+      "phase": "NK",
+      "title": "Düzeltilmiş kanıttan kurumsal telafiye",
+      "scientific_version": "v08",
+      "queue_key": "L3-01@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/L3-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 60,
+      "execution_order": null,
+      "article_id": "NK-RAS-C09",
+      "code": "NK-RAS-C09",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Rasterast Toplumsal Yaklaşımı",
+      "scientific_version": null,
+      "queue_key": "NK-RAS-C09@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-RAS-C09.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 61,
+      "execution_order": null,
+      "article_id": "A20",
+      "code": "NK-LAW-50",
+      "legacy_number": 50,
+      "phase": "NK",
+      "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
+      "scientific_version": "v07",
+      "queue_key": "A20@v07",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A20.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 62,
+      "execution_order": null,
+      "article_id": "A18",
+      "code": "NK-LAW-51",
+      "legacy_number": 51,
+      "phase": "NK",
+      "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
+      "scientific_version": "v07",
+      "queue_key": "A18@v07",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A18.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 63,
+      "execution_order": null,
+      "article_id": "A19",
+      "code": "NK-LAW-56",
+      "legacy_number": 56,
+      "phase": "NK",
+      "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
+      "scientific_version": "v08",
+      "queue_key": "A19@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A19.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 64,
+      "execution_order": null,
+      "article_id": "A24",
+      "code": "NK-EDU-26",
+      "legacy_number": 26,
+      "phase": "NK",
+      "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
+      "scientific_version": "v08-r01",
+      "queue_key": "A24@v08-r01",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": "v08-r01",
+      "article_route": "makaleler/A24.html",
+      "current_reading_route": "publications/A24/v08-r01/index.html",
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 65,
+      "execution_order": null,
+      "article_id": "A23",
+      "code": "NK-EDU-55",
+      "legacy_number": 55,
+      "phase": "NK",
+      "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
+      "scientific_version": "v07",
+      "queue_key": "A23@v07",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A23.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 66,
+      "execution_order": null,
+      "article_id": "A17",
+      "code": "NK-ART-37",
+      "legacy_number": 37,
+      "phase": "NK",
+      "title": "İkinci estetik değerlendirme ne ekler?",
+      "scientific_version": "v08",
+      "queue_key": "A17@v08",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A17.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 67,
+      "execution_order": null,
+      "article_id": "A16",
+      "code": "NK-ART-41",
+      "legacy_number": 41,
+      "phase": "NK",
+      "title": "Estetik deneyim, sanatsal üretim ve güzellik",
+      "scientific_version": "v07",
+      "queue_key": "A16@v07",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/A16.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 68,
+      "execution_order": null,
+      "article_id": "ANADOLU-MILLET-01",
+      "code": "NK-SOC-39",
+      "legacy_number": 39,
+      "phase": "NK",
+      "title": "Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet",
+      "scientific_version": "v03",
+      "queue_key": "ANADOLU-MILLET-01@v03",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/ANADOLU-MILLET-01.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 69,
+      "execution_order": null,
+      "article_id": "NK-SOC-C10",
+      "code": "NK-SOC-C10",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Aile ve Toplumsal Gelişim",
+      "scientific_version": null,
+      "queue_key": "NK-SOC-C10@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-SOC-C10.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 70,
+      "execution_order": null,
+      "article_id": "NK-ECO-C11",
+      "code": "NK-ECO-C11",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Ekoloji ve Uygarlık",
+      "scientific_version": null,
+      "queue_key": "NK-ECO-C11@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-ECO-C11.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 71,
+      "execution_order": null,
+      "article_id": "NK-HEALTH-C12",
+      "code": "NK-HEALTH-C12",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Sağlık ve İnsan Bütünlüğü",
+      "scientific_version": null,
+      "queue_key": "NK-HEALTH-C12@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-HEALTH-C12.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 72,
+      "execution_order": null,
+      "article_id": "NK-HIST-C13",
+      "code": "NK-HIST-C13",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş",
+      "scientific_version": null,
+      "queue_key": "NK-HIST-C13@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-HIST-C13.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "upstream_checked": false
+    }
+  ],
+  "authoritative_rows": "ordered_items",
+  "deduplication_key": [
+    "article_id",
+    "scientific_version"
+  ],
+  "next_queue_key": "H02@v13-r01",
+  "next_item": "H02@v13-r01",
+  "next_ready_queue_key": null,
+  "counts": {
+    "total": 72,
+    "ZS": 36,
+    "NK": 36,
+    "completed": 15,
+    "unchecked": 57
+  },
+  "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
+  "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
+  "pending_items": [],
+  "completed_items": [
+    {
+      "queue_position": 1,
+      "article_id": "ANA-SENTEZ-01",
+      "version": "v07-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 1
+      }
+    },
+    {
+      "queue_position": 2,
+      "article_id": "H01",
+      "version": "v15-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 2
+      }
+    },
+    {
+      "queue_position": 5,
+      "article_id": "VAROLMA-DUZEN-SISTEM-01",
+      "version": "v01-r04",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 5
+      }
+    },
+    {
+      "queue_position": 10,
+      "article_id": "L2-VARLIK",
+      "version": "v08-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 10
+      }
+    },
+    {
+      "queue_position": 11,
+      "article_id": "ZS-HEB-C06",
+      "version": "v01-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 11
+      }
+    },
+    {
+      "queue_position": 12,
+      "article_id": "ZS-PHY-C01",
+      "version": "v01-r03",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 12
+      }
+    },
+    {
+      "queue_position": 13,
+      "article_id": "ZS-COS-C02",
+      "version": "v01-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 13
+      }
+    },
+    {
+      "queue_position": 14,
+      "article_id": "ZS-CHEM-C03",
+      "version": "v01-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 14
+      }
+    },
+    {
+      "queue_position": 15,
+      "article_id": "ZS-BIO-C04",
+      "version": "v01-r04",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 15
+      }
+    },
+    {
+      "queue_position": 16,
+      "article_id": "EVREN-GENISLEME-01",
+      "version": "v01-r03",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 16
+      }
+    },
+    {
+      "queue_position": 17,
+      "article_id": "ZAMAN-01",
+      "version": "v17-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 17
+      }
+    },
+    {
+      "queue_position": 18,
+      "article_id": "L2-K04",
+      "version": "v15-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 18
+      }
+    },
+    {
+      "queue_position": 19,
+      "article_id": "L2-RUH-ZAMAN-01",
+      "version": "v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 19
+      }
+    },
+    {
+      "queue_position": 20,
+      "article_id": "ZAMAN-SAPMASI-NUH-01",
+      "version": "v04-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 20
+      }
+    },
+    {
+      "queue_position": 22,
+      "article_id": "A12",
+      "version": "v05-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 22
+      }
+    }
+  ]
+}
