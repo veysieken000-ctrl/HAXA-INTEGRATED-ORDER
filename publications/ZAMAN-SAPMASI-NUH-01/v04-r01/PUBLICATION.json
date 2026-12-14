@@ -23,11 +23,11 @@
     "tr",
     "kmr"
   ],
-  "status": "WEB_RELEASED_ZENODO_DRAFT_PENDING",
+  "status": "OPEN_RESEARCH_PREPRINT",
   "licence": "CC-BY-4.0",
-  "doi": null,
-  "zenodo_url": null,
-  "zenodo_state": "draft_save_pending",
+  "doi": "10.5281/zenodo.25182045",
+  "zenodo_url": "https://zenodo.org/records/25182045",
+  "zenodo_state": "published",
   "concept_doi": "10.5281/zenodo.24716765",
   "previous_version_doi": "10.5281/zenodo.24716766",
   "zenodo_english_only": true,
@@ -81,7 +81,5 @@
   "final_scientific_author_review_complete": false,
   "independent_language_review_complete": false,
   "new_empirical_validation_claimed": false,
-  "scientific_model_status": "Conditional proof and finite transition checks; not empirical identification of an angelic agent.",
-  "zenodo_uploaded_file_count": 3,
-  "doi_registered": false
+  "scientific_model_status": "Conditional proof and finite transition checks; not empirical identification of an angelic agent."
 }
