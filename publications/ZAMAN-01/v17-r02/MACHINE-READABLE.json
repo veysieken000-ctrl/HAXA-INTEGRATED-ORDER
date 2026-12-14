@@ -27,9 +27,12 @@
     }
   ],
   "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html",
-  "doi": null,
-  "zenodo_state": "draft",
+  "doi": "10.5281/zenodo.25176905",
+  "zenodo_state": "published",
   "license": "CC-BY-4.0",
   "reserved_doi": "10.5281/zenodo.25176905",
-  "doi_state": "RESERVED_NOT_REGISTERED"
+  "doi_state": "REGISTERED",
+  "zenodo_record_url": "https://zenodo.org/records/25176905",
+  "publication_language": "en",
+  "separate_translation_doi": false
 }

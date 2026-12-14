@@ -9,11 +9,11 @@
   "author": "Veysi yê MALA SAF",
   "orcid": "https://orcid.org/0009-0000-8560-6826",
   "license": "CC-BY-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.25176905",
   "reserved_doi": "10.5281/zenodo.25176905",
-  "doi_state": "RESERVED",
+  "doi_state": "REGISTERED",
   "zenodo_record_id": "25176905",
-  "zenodo_state": "draft",
+  "zenodo_state": "published",
   "zenodo_english_only": true,
   "prepared_english_files": [
     {
@@ -73,8 +73,38 @@
   "english_pdf_pages": 13,
   "native_word_display_equations": 18,
   "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html",
-  "zenodo_draft_url": "https://zenodo.org/uploads/25176905",
   "explicit_new_doi_publication_approval_received": true,
   "zenodo_draft_saved": true,
-  "zenodo_uploaded_checksums_verified": 4
+  "zenodo_uploaded_checksums_verified": 4,
+  "zenodo_record_url": "https://zenodo.org/records/25176905",
+  "zenodo_published": true,
+  "zenodo_file_count": 4,
+  "published_english_files": [
+    {
+      "name": "ZAMAN-01-EN-v17-r02-p01.pdf",
+      "bytes": 344546,
+      "md5": "7729c66fb52679e3305aaa53a39cbb07",
+      "sha256": "c4c9a2b6cea5dc93c1d1bffa6b0491f7d34274392011ae36438fb7f63760cad3"
+    },
+    {
+      "name": "ZAMAN-01-EN-v17-r02-p01.docx",
+      "bytes": 123009,
+      "md5": "0a4d2bb9217fb07c170adf13dda5fca9",
+      "sha256": "5f4ab37a4fac2d380ceb47b3ffc59d61bbbc866de44908cd6e0b9b7d41e46e1b"
+    },
+    {
+      "name": "ZAMAN-01-EN-v17-r02-p01.html",
+      "bytes": 59469,
+      "md5": "21c39fa81495d8a3d86db403e38edce0",
+      "sha256": "c00dfc77eee3943cd43c3e9f12a6ab72514f29e9f0157e588c1c2b66c07eda86"
+    },
+    {
+      "name": "ZAMAN-01-EN-v17-r02-p01.fulltext.json",
+      "bytes": 69016,
+      "md5": "ba542b8a1b8f1640c399be8679abbe65",
+      "sha256": "df4f463c1ca5cd7330b630a25f39eedd3c59984443d0c85f48882fdaed1ff57a"
+    }
+  ],
+  "publication_date": "2026-12-14",
+  "doi_resolver_verified": true
 }
