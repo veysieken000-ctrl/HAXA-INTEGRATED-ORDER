@@ -1,0 +1,31 @@
+{
+  "schema": "zanistarast.fulltext-index.v1",
+  "article_id": "ANA-SENTEZ-01",
+  "version": "v07-r01",
+  "presentation": "v07-r01-p01",
+  "title": "The Zanistarast Synthesis",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "doi": "10.5281/zenodo.25201252",
+  "concept_doi": "10.5281/zenodo.24696846",
+  "zenodo_state": "DRAFT_DOI_RESERVED",
+  "license": "CC-BY-4.0",
+  "languages": {
+    "en": {
+      "reading": "en.html",
+      "fulltext": "files/ANA-SENTEZ-01-EN-v07-r01-p01.fulltext.json",
+      "markdown": "files/ANA-SENTEZ-01-EN-v07-r01-p01.md"
+    },
+    "tr": {
+      "reading": "tr.html",
+      "fulltext": "files/ANA-SENTEZ-01-TR-v07-r01-p01.fulltext.json",
+      "markdown": "files/ANA-SENTEZ-01-TR-v07-r01-p01.md"
+    },
+    "ku": {
+      "reading": "ku.html",
+      "fulltext": "files/ANA-SENTEZ-01-KU-v07-r01-p01.fulltext.json",
+      "markdown": "files/ANA-SENTEZ-01-KU-v07-r01-p01.md"
+    }
+  },
+  "turkish_reading": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/tr.html"
+}

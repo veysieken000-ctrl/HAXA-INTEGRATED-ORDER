@@ -1,0 +1,82 @@
+{
+  "schema": "zanistarast.publication.v3",
+  "article_id": "ANA-SENTEZ-01",
+  "code": "ZS-04",
+  "legacy_number": 4,
+  "scientific_version": "v07-r01",
+  "version": "v07-r01",
+  "presentation": "v07-r01-p01",
+  "status": "AUTHOR_PREPRINT",
+  "central_synthesis": true,
+  "replacement_full_text_available": true,
+  "updated_on": "2026-12-14",
+  "title": "The Zanistarast Synthesis",
+  "title_tr": "Zanistarast Sentezi",
+  "title_kmr": "Senteza Zanistarastê",
+  "author": "Veysi yê MALA SAF",
+  "ORCID": "https://orcid.org/0009-0000-8560-6826",
+  "doi": "10.5281/zenodo.25201252",
+  "concept_doi": "10.5281/zenodo.24696846",
+  "zenodo_state": "DRAFT_DOI_RESERVED",
+  "doi_registered": false,
+  "zenodo_record_id": "25201252",
+  "zenodo_url": "https://zenodo.org/uploads/25201252",
+  "historical_versions": [
+    {
+      "version": "v06-r07",
+      "doi": "10.5281/zenodo.25076369"
+    },
+    {
+      "version": "v05",
+      "doi": "10.5281/zenodo.24696847"
+    }
+  ],
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "original_language": "en",
+  "translation_version": "v07-r01-ku-t01",
+  "human_final_translation_acceptance": "NOT_RECORDED",
+  "independent_peer_review_complete": false,
+  "licence": "CC-BY-4.0",
+  "machine_readable": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/",
+  "version_directory": "publications/ANA-SENTEZ-01/v07-r01/",
+  "original_reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/en.html",
+  "kurmanci_reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/ku.html",
+  "turkish_reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/tr.html",
+  "downloads": {
+    "en": {
+      "pdf": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf",
+      "docx": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.docx",
+      "md": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.md",
+      "html": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.html",
+      "fulltext.json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.fulltext.json"
+    },
+    "tr": {
+      "pdf": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.pdf",
+      "docx": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.docx",
+      "md": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.md",
+      "html": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.html",
+      "fulltext.json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.fulltext.json"
+    },
+    "ku": {
+      "pdf": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.pdf",
+      "docx": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.docx",
+      "md": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.md",
+      "html": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.html",
+      "fulltext.json": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.fulltext.json"
+    }
+  },
+  "zenodo_deposit_languages": [
+    "en"
+  ],
+  "zenodo_deposit_formats": [
+    "pdf",
+    "docx",
+    "html",
+    "fulltext.json"
+  ]
+}
