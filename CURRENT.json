@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-13",
+  "updated_on": "2026-12-14",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -191,13 +191,13 @@
     "publications/A24/v08-r01/fulltext-ku.json",
     "publications/ANA-SENTEZ-01/index.html",
     "publications/ANA-SENTEZ-01/PUBLICATION.json",
-    "publications/ANA-SENTEZ-01/v06-r07/en.html",
-    "publications/ANA-SENTEZ-01/v06-r07/tr.html",
-    "publications/ANA-SENTEZ-01/v06-r07/ku.html",
-    "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
-    "publications/ANA-SENTEZ-01/v06-r07/original/fulltext-en.json",
-    "publications/ANA-SENTEZ-01/v06-r07/source-tr/fulltext-tr.json",
-    "publications/ANA-SENTEZ-01/v06-r07/translation/fulltext-ku.json",
+    "publications/ANA-SENTEZ-01/v07-r01/en.html",
+    "publications/ANA-SENTEZ-01/v07-r01/tr.html",
+    "publications/ANA-SENTEZ-01/v07-r01/ku.html",
+    "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+    "publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.fulltext.json",
+    "publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-TR-v07-r01-p01.fulltext.json",
+    "publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.fulltext.json",
     "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
     "HEBUN-CONTEXT.json",
     "AGENTS.md",
@@ -527,10 +527,10 @@
     },
     {
       "article_id": "ANA-SENTEZ-01",
-      "version": "v06-r07",
-      "title": "The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice",
-      "title_tr": "Zanistarast Sentezi: Öz Merkezli Varlık, Bilgi ve İnsan Dünyası",
-      "doi": "10.5281/zenodo.25076369",
+      "version": "v07-r01",
+      "title": "The Zanistarast Synthesis",
+      "title_tr": "Zanistarast Sentezi",
+      "doi": "10.5281/zenodo.25201252",
       "status": "AUTHOR_PREPRINT",
       "central_synthesis": true,
       "replacement_full_text_available": true,
@@ -541,9 +541,12 @@
         "tr",
         "kmr"
       ],
-      "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
-      "kurmanci_translation": "v06-r07-ku-t01; AI assisted; final human acceptance not recorded",
-      "licence": "CC-BY-4.0"
+      "machine_readable": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+      "kurmanci_translation": "v07-r01-ku-t01; AI assisted; final human acceptance not recorded",
+      "licence": "CC-BY-4.0",
+      "zenodo_state": "PUBLISHED",
+      "doi_registered": true,
+      "presentation": "v07-r01-p01"
     },
     {
       "article_id": "H03",
@@ -756,11 +759,12 @@
   ],
   "central_synthesis": {
     "article_id": "ANA-SENTEZ-01",
-    "version": "v06-r07",
-    "doi": "10.5281/zenodo.25076369",
+    "version": "v07-r01",
+    "doi": "10.5281/zenodo.25201252",
     "reading_page": "publications/ANA-SENTEZ-01/index.html",
-    "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
-    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit."
+    "machine_readable": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit.",
+    "zenodo_state": "PUBLISHED"
   },
   "epistemology_context": {
     "version": "zanabun-rasterast-2026-12-12-r01",

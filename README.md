@@ -26,7 +26,7 @@ Original DOI: https://doi.org/10.5281/zenodo.25084837 · CC BY 4.0
 
 [English full text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/en.html) · [Türkçe](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/tr.html) · [Kurmancî](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/ku.html) · [Files and citation](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html) · [Complete machine-readable text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/MACHINE-READABLE.json)
 
-The full author preprint includes four tables, three maps and six equations. Substantial ChatGPT/OpenAI assistance is disclosed. The complete Kurmancî translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded. Independent peer review is not claimed. The central synthesis remains ANA-SENTEZ-01 v06-r07.
+The full author preprint includes four tables, three maps and six equations. Substantial ChatGPT/OpenAI assistance is disclosed. The complete Kurmancî translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded. Independent peer review is not claimed. The central synthesis remains ANA-SENTEZ-01 v07-r01.
 
 ---
 
@@ -139,9 +139,9 @@ Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI dest
 - [Tam metin JSON](publications/A11/v08/MACHINE-READABLE.json) · [JSON-LD](publications/A11/v08/scholarly-article.jsonld) · [Özgün PDF](publications/A11/v08/A11-Rabun-Representation-v08-Preprint.pdf)
 - DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
-**ANA-SENTEZ-01 v06-r07 — Zanistarast Sentezi, merkez makale**
+**ANA-SENTEZ-01 v07-r01 — Zanistarast Sentezi, merkez makale**
 
-Öz merkezli Hebûn, Zanabûn ve insan dünyası haritaları. [English](publications/ANA-SENTEZ-01/v06-r07/en.html), [Türkçe](publications/ANA-SENTEZ-01/v06-r07/tr.html), [tam Kurmancî çeviri](publications/ANA-SENTEZ-01/v06-r07/ku.html), [PDF](publications/ANA-SENTEZ-01/v06-r07/original/ANA-SENTEZ-01-v06-r07-p01-en.pdf). Özgün DOI: [10.5281/zenodo.25076369](https://doi.org/10.5281/zenodo.25076369). [Tam metin ve makine okuması](publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json). CC BY 4.0.
+Öz merkezli Hebûn, Zanabûn ve insan dünyası haritaları. [English](publications/ANA-SENTEZ-01/v07-r01/en.html), [Türkçe](publications/ANA-SENTEZ-01/v07-r01/tr.html), [tam Kurmancî çeviri](publications/ANA-SENTEZ-01/v07-r01/ku.html), [PDF](publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf). Özgün DOI: [10.5281/zenodo.25201252](https://doi.org/10.5281/zenodo.25201252). [Tam metin ve makine okuması](publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json). CC BY 4.0.
 
 
 **H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).

@@ -480,15 +480,17 @@
   "synthesis_revision_status": {
     "article_id": "ANA-SENTEZ-01",
     "record": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANA-SENTEZ-01/PUBLICATION.json",
-    "replacement_full_text_available": false
+    "replacement_full_text_available": true,
+    "zenodo_state": "PUBLISHED"
   },
   "central_synthesis": {
     "article_id": "ANA-SENTEZ-01",
-    "version": "v06-r07",
-    "doi": "10.5281/zenodo.25076369",
+    "version": "v07-r01",
+    "doi": "10.5281/zenodo.25201252",
     "reading_page": "publications/ANA-SENTEZ-01/index.html",
-    "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
-    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit."
+    "machine_readable": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+    "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit.",
+    "zenodo_state": "PUBLISHED"
   },
   "epistemology_context": {
     "guide": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",

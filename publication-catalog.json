@@ -273,29 +273,30 @@
       ],
       "science_order": 1,
       "science_section": 1,
-      "title": "Zanistarast Sentezi: Öz Merkezli Varlık, Bilgi ve İnsan Dünyası",
-      "title_en": "The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice",
+      "title": "Zanistarast Sentezi",
+      "title_en": "The Zanistarast Synthesis",
       "question": "Öz, varlık ile bilme ve sorumlu uygulamayı nasıl bağlar?",
       "route": "makaleler/ANA-SENTEZ-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v06-r07",
+      "public_version": "v07-r01",
       "full_text": [
         {
-          "language": "tr",
-          "path": "publications/ANA-SENTEZ-01/v06-r07/tr.html"
+          "language": "en",
+          "path": "publications/ANA-SENTEZ-01/v07-r01/en.html"
         },
         {
-          "language": "en",
-          "path": "publications/ANA-SENTEZ-01/v06-r07/en.html"
+          "language": "tr",
+          "path": "publications/ANA-SENTEZ-01/v07-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ANA-SENTEZ-01/v06-r07/ku.html"
+          "path": "publications/ANA-SENTEZ-01/v07-r01/ku.html"
         }
       ],
-      "files_path": "publications/ANA-SENTEZ-01/v06-r07/index.html",
-      "machine_path": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
-      "related_articles": []
+      "files_path": "publications/ANA-SENTEZ-01/v07-r01/index.html",
+      "machine_path": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+      "related_articles": [],
+      "doi": "10.5281/zenodo.25201252"
     },
     {
       "key": "H01",
