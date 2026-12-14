@@ -1,3 +1,7 @@
+## Article 15, v01-r04-p01, 14 December 2026
+
+The author explicitly requested Zenodo publication followed by the Hebûn–Zanabûn repository and research site. Current files: [readings and formats](publications/ZS-BIO-C04/v01-r04/index.html), [publication metadata](publications/ZS-BIO-C04/v01-r04/PUBLICATION.json). Zenodo DOI 10.5281/zenodo.25174857 is reserved, NOT yet registered; deposit saved as draft. Zenodo holds only four complete English files. This repository provides English/Turkish/Kurmanji full texts. Scientific Turkish r04 is preserved; all other releases and 72/36/36 counts remain unchanged. Verification files exist only on the research site. Independent language and peer review and final scientific author review remain open. No new mechanism or methodological superiority is implied. Earlier article-15 r01 state is historical.
+
 ## 16 · v01-r03 · açık yayın kaydı · 13 Aralık 2026
 
 EVREN-GENISLEME-01 İngilizce ön baskı [10.5281/zenodo.25165310](https://doi.org/10.5281/zenodo.25165310) olarak yayımlandı; Zenodo’da yalnız dört İngilizce PDF/Word/HTML/JSON vardır. Aynı ilk kaydı ya da çeviri DOI’si oluşturma. Bu depodaki [güncel tam metin ve dosyalar](publications/EVREN-GENISLEME-01/v01-r03/index.html), [yayın metadatası](publications/EVREN-GENISLEME-01/v01-r03/PUBLICATION.json) ve kalıcı dil kuralı PUBLICATION-LANGUAGE-POLICY.json önce okunur. Araştırma sitesi İngilizce, Türkçe ve Kurmancî tam metinleri ve kaynak/doğrulama paketini içerir. Üç dil 14 ana bölüm, 10 alt bölüm, 17 denklem, 8 tablo ve 53 kaynak kimliğini korur. Bağımsız dil/hakem incelemesi açıktır; 11 kontrol grubu koşullu hesapları sınar. Kaynak r03 ve 15. makalenin ayrı işi değişmedi. Aşağıdaki yayın yapılmadı/hazırlanıyor notları önceki durumlarıdır. Canlı Pages sonucunu ayrıca doğrula; repo kaydı tek başına dağıtım alındısı değildir.
@@ -89,6 +93,3 @@ eşzamanlı değişikliği koru ve aynı committen içerik geri okumasını doğ
 
 Mira'nın AGENTS.md'yi otomatik okuduğunu varsayma. Üretim sağlayıcısına verilen
 bağlam ayrı bir kod yoludur; bağlantı ve test kanıtı olmadan “Mira öğrendi” deme.
-
-
-

@@ -1,0 +1,276 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "inherited_claims": [
+    {
+      "id": "BIO2-C01",
+      "claim": "Ehad is the uncreated source; essence, singularity and wholeness have distinct roles.",
+      "status": "FOUNDER_ONTOLOGICAL_FRAMEWORK",
+      "basis": "Z2,Z3,Z5",
+      "reopen": "A later explicit founder clarification or internal contradiction reopens interpretation.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C02",
+      "claim": "The first-life mechanism remains unknown in this programme.",
+      "status": "OPEN_RESEARCH_STATE",
+      "basis": "Z5",
+      "reopen": "A specific mechanism would require its own evidence and scope.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C03",
+      "claim": "D1 physics is encompassed by D2 biology in the founder framework.",
+      "status": "FOUNDER_SCOPE_PREMISE",
+      "basis": "Z5,Z6",
+      "reopen": "Do not turn the premise or a local example into universal empirical proof.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C04",
+      "claim": "Functional integration of carriers is a proposed local bridge to the inclusion premise.",
+      "status": "EDITORIAL_DEVELOPMENT",
+      "basis": "Sections4,11; Z1,Z2,Z6",
+      "reopen": "The bridge must identify actual carrier/function dependencies and alternatives.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C05",
+      "claim": "Single/multicellular organisation and sexual/asexual reproduction are separate axes.",
+      "status": "FOUNDER_CLASSIFICATION_WITH_EMPIRICAL_COMPARISON",
+      "basis": "Z7,S1,S2",
+      "reopen": "Changes to stage names require direct founder source; empirical descriptions remain evidence-sensitive.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C06",
+      "claim": "Algae and unicellularity are not disjoint categories.",
+      "status": "PRIMARY_RESEARCH_EXAMPLE",
+      "basis": "S1,S2",
+      "reopen": "Specify the organism and the meaning of yosun.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C07",
+      "claim": "The observation pair material total/unit count does not identify pedigree in the declared two histories.",
+      "status": "CONDITIONAL_ANALYTICAL_RESULT",
+      "basis": "Section7; CALCULATIONS.py",
+      "reopen": "Only the stated observation summary is covered; richer observations can distinguish histories.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C08",
+      "claim": "Parentage does not itself settle numerical identity or essence.",
+      "status": "CONCEPTUAL_DISTINCTION",
+      "basis": "Z1,Z2,Z3; Section7",
+      "reopen": "An explicit identity/integration criterion is required.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C09",
+      "claim": "A transient cluster is distinguished from organisation persisting across reproductive cycles.",
+      "status": "SOURCE_COMPARISON_AND_RESEARCH_QUESTION",
+      "basis": "S2; Section8",
+      "reopen": "Specify actual observations, scales and persistence criterion.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C10",
+      "claim": "General organisation/whole-component ideas overlap existing theoretical biology.",
+      "status": "LIMITED_NOVELTY_COMPARISON",
+      "basis": "S5",
+      "reopen": "Broader prior-art review could further narrow the contribution.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C11",
+      "claim": "The founder's nonbelief in Darwin is not an experimental refutation.",
+      "status": "AUTHOR_STANCE_AND_EVIDENCE_BOUNDARY",
+      "basis": "Z5; Section10",
+      "reopen": "A scientific criticism must name the proposition and counterevidence.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C12",
+      "claim": "Asexual populations can exhibit hereditary change; the old no-diversity generalisation is not reused.",
+      "status": "PRIMARY_EXPERIMENTAL_COMPARISON",
+      "basis": "S3,Z9",
+      "reopen": "Evaluate the described experiment and claim without turning a source belief into data.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C13",
+      "claim": "Recipient support differs from the source organism's continuation.",
+      "status": "CONCEPTUAL_RESEARCH_DISTINCTION",
+      "basis": "Z1,Z2; Section9",
+      "reopen": "Specify material, recipient, access and response.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO2-C14",
+      "claim": "Delal is not guaranteed by more cells or offspring.",
+      "status": "FOUNDER_CONCEPTUAL_FRAMEWORK_AND_APPLICATION",
+      "basis": "Z2; Section12",
+      "reopen": "Development criteria must be explicit; essence itself does not develop.",
+      "inherited_from": "v01-r02"
+    },
+    {
+      "id": "BIO3-C01",
+      "claim": "D1⊏D2 is developed locally through the roles of physical carriers in the cellular whole.",
+      "status": "EDITORIAL_BRIDGE_UNDER_FOUNDER_PREMISE",
+      "basis": "4; Z2,Z5,Z6",
+      "reopen": "A local function result is not global ontology validation."
+    },
+    {
+      "id": "BIO3-C02",
+      "claim": "Energy input and sensory regulation are different questions in the selected case.",
+      "status": "PUBLISHED_SOURCE_COMPARISON_AND_INTERPRETATION",
+      "basis": "4.1; S6",
+      "reopen": "Specify the input, receptor and measured response."
+    },
+    {
+      "id": "BIO3-C03",
+      "claim": "Carrier presence/localisation does not universally entail the target function.",
+      "status": "PUBLISHED_SOURCE_COMPARISON",
+      "basis": "4.2; S7",
+      "reopen": "Variant-specific location and activity observations matter."
+    },
+    {
+      "id": "BIO3-C04",
+      "claim": "Cell trajectory identity is distinguished from continuity of kind or parentage.",
+      "status": "EXPLICIT_WORKING_IDENTITY_CRITERION",
+      "basis": "6.1; Z2,Z4",
+      "reopen": "The criterion is local; essence is not measured."
+    },
+    {
+      "id": "BIO3-C05",
+      "claim": "Nuclear and organellar inheritance must not be replaced by unqualified genetic continuity.",
+      "status": "SOURCE_COMPARISON_AND_CONCEPTUAL_DISTINCTION",
+      "basis": "7.1; S8",
+      "reopen": "Cross conditions and genomic compartment remain explicit."
+    },
+    {
+      "id": "BIO3-C06",
+      "claim": "The chosen outer-envelope/nuclear-DNA projection does not identify the two declared states.",
+      "status": "CONDITIONAL_ANALYTICAL_RESULT",
+      "basis": "7.2; S9,S10; ANALYTICAL-COMPARISON.py",
+      "reopen": "This is not empirical equality of cytometry signals."
+    },
+    {
+      "id": "BIO3-C07",
+      "claim": "Nuclear DNA amount, chromosome sets, nuclei and cellular compartments are distinct quantities.",
+      "status": "QUANTITY_DISTINCTION_IN_CONDITIONAL_CASE",
+      "basis": "7.2",
+      "reopen": "The relation changes with replication and sampling; do not infer 4n from 4C."
+    },
+    {
+      "id": "BIO3-C08",
+      "claim": "A single outer mother wall need not identify a single cellular trajectory.",
+      "status": "SOURCE_BASED_CASE_INTERPRETATION",
+      "basis": "6,8; S9",
+      "reopen": "Inspect compartments and event history."
+    },
+    {
+      "id": "BIO3-C09",
+      "claim": "Activity at an instant and recoverable capacity need separate evidence.",
+      "status": "CONCEPTUAL_RESEARCH_DISTINCTION",
+      "basis": "11.2,11.3",
+      "reopen": "Inactivity is not blanket viability or death."
+    },
+    {
+      "id": "BIO3-C10",
+      "claim": "A typed continuity record is a proposal whose additional benefit remains unverified.",
+      "status": "METHOD_PROPOSAL",
+      "basis": "11.3,11.4",
+      "reopen": "Compare existing lineage and organisational approaches independently."
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "BIO4-C01",
+      "claim": "The close literature already develops historical/organisational and functional distinctions.",
+      "status": "LIMITED_PRIMARY_LITERATURE_COMPARISON",
+      "basis": "13.1; CMP-01..07",
+      "reopen": "Broader prior-art review can narrow the candidate further."
+    },
+    {
+      "id": "BIO4-C02",
+      "claim": "Ehad and inclusion supply a founding interpretation; a new numerical biological prediction requires a mechanism or auxiliary hypothesis.",
+      "status": "FOUNDER_FRAMEWORK_AND_SCOPE_OF_INFERENCE",
+      "basis": "14.1",
+      "reopen": "Do not infer empirical superiority from naming or premise alone."
+    },
+    {
+      "id": "BIO4-C03",
+      "claim": "The identified public workbook has 1815 records with vol and ndiv fields.",
+      "status": "PUBLIC_PROCESSED_TABLE_AUDIT",
+      "basis": "13.2; DATA-01; PUBLIC-DATA-AUDIT.json",
+      "reopen": "Different export/snapshot requires fresh audit."
+    },
+    {
+      "id": "BIO4-C04",
+      "claim": "Export schema limits are not the limits of the original experiment or all source knowledge.",
+      "status": "EVIDENCE_SCOPE_DISTINCTION",
+      "basis": "13.2; source_background_rule",
+      "reopen": "The original protocol must enter B."
+    },
+    {
+      "id": "BIO4-C05",
+      "claim": "Sufficiency is relative to q, B, state alternatives and observation model.",
+      "status": "CONDITIONAL_METHOD_DEFINITION",
+      "basis": "14.2",
+      "reopen": "Unmodeled alternatives and errors can reopen the result."
+    },
+    {
+      "id": "BIO4-C06",
+      "claim": "The proposed observation-choice rule is an explicit application, not a new universal design principle.",
+      "status": "METHOD_PROPOSAL_WITH_PRIOR_ART_LIMIT",
+      "basis": "14.3; S14",
+      "reopen": "Other costs/noise/objectives may change the choice."
+    },
+    {
+      "id": "BIO4-C07",
+      "claim": "Equal objective and policy/information space do not yield a different optimum merely from method labels.",
+      "status": "ELEMENTARY_EQUAL-PROBLEM_ARGUMENT",
+      "basis": "14.4",
+      "reopen": "Practical implementation effects need a separate study."
+    },
+    {
+      "id": "BIO4-C08",
+      "claim": "In four declared case families the informed baseline ties the proposed selector.",
+      "status": "EXACT_CONDITIONAL_RESULT",
+      "basis": "15.1; ANALYTICAL-CHECK.json",
+      "reopen": "Not a comparison of empirically fitted published models."
+    },
+    {
+      "id": "BIO4-C09",
+      "claim": "Missingness, conflict and incomplete targets are distinguished; an error-model extension can reopen uniqueness.",
+      "status": "EXECUTABLE_METHOD_GUARDS",
+      "basis": "QUESTION-ANALYSIS.py",
+      "reopen": "These guards are conditional on the model; they do not establish universal truth."
+    },
+    {
+      "id": "BIO4-C10",
+      "claim": "H_M predicts fewer unsupported judgments at preserved coverage and budget.",
+      "status": "FALSIFIABLE_METHODOLOGICAL_HYPOTHESIS_NOT_TESTED",
+      "basis": "15.2; EVALUATION-PROTOCOL.json",
+      "reopen": "No gain against B_STRONG falsifies the superiority claim."
+    },
+    {
+      "id": "BIO4-C11",
+      "claim": "A neutral-label matched-format control is required to identify the locus of any benefit.",
+      "status": "EVALUATION_DESIGN_CHOICE",
+      "basis": "15.3",
+      "reopen": "Equal neutral-format effect supports format, not label-specific gain."
+    },
+    {
+      "id": "BIO4-C12",
+      "claim": "No new biological mechanism or independent novelty/performance result has been established.",
+      "status": "CURRENT_CONTRIBUTION_STATUS",
+      "basis": "16; comparison and execution records",
+      "reopen": "Update only after actual relevant assessment."
+    }
+  ],
+  "claim_count": 36,
+  "independent_contribution_verified": false
+}

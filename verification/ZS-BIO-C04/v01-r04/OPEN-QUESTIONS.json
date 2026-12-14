@@ -1,0 +1,196 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "predecessor": "v01-r03",
+  "questions": [
+    {
+      "id": "BIO-Q01",
+      "question_en": "Which organism, boundary and integration criterion will be investigated?",
+      "resolved": false,
+      "revision_note": "Chlamydomonas selected; exact organism boundary/integration criterion still to specify.",
+      "progress_r03": "Chlamydomonas selected; a cellular trajectory criterion specified for this case; general integration criterion still open."
+    },
+    {
+      "id": "BIO-Q02",
+      "question_en": "Which observation can distinguish individual continuity from material and lineage continuity?",
+      "resolved": false,
+      "revision_note": "Conditional counterexample deepened; actual observations still open.",
+      "progress_r03": "Selected literature and conditional DNA/envelope example now distinguish several observation roles; no new data application."
+    },
+    {
+      "id": "BIO-Q03",
+      "question_en": "How will reversible inactivity and irreversible disruption be discriminated under suitable conditions?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q04",
+      "question_en": "Which compartment, reaction and exchange conditions must operate together in the selected synthetic comparison?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q05",
+      "question_en": "How does the chosen individual-history criterion treat division and fusion?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q06",
+      "question_en": "What material, recipient, transformation and response establish actual environmental support?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q07",
+      "question_en": "How does this ledger compare with existing accounts making the same distinctions?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q08",
+      "question_en": "Which intermediate premises connect the biological examples to the founder expansion programme at order16?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q09",
+      "question_en": "Do the editorial distinctions preserve the founder meaning after scientific and language review?",
+      "resolved": false,
+      "revision_note": "Retained; this revision does not claim full resolution."
+    },
+    {
+      "id": "BIO-Q10",
+      "question_tr": "Biyolojik kapsama tezinin seçilen hücredeki süreç–işlev köprüsü hangi gözlemlerle desteklenir?",
+      "resolved": false,
+      "progress_r03": "Local carrier/function bridge developed in §§4 and11; universal ontology proof not claimed."
+    },
+    {
+      "id": "BIO-Q11",
+      "question_tr": "Chlamydomonas için tek hücre, çoğalma kümesi ve süren hücre birliği hangi ölçütle ayrılır?",
+      "resolved": false,
+      "progress_r03": "Mother-wall clustering and continuing organisation distinguished; independent operational assessment open."
+    },
+    {
+      "id": "BIO-Q12",
+      "question_tr": "Eşeyli ve eşeysiz tarihlerde aynı birey ile ebeveynlik devamı nasıl ayrı kaydedilir?",
+      "resolved": false,
+      "progress_r03": "Division/fusion trajectory convention and compartment-specific inheritance developed; general identity question open."
+    },
+    {
+      "id": "BIO-Q13",
+      "question_tr": "Yosun örneğinde hangi takson ve hangi tarihsel soru incelenmelidir?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q14",
+      "question_tr": "Kurucunun Darwin’e itirazı geliştirilecekse hangi tarihsel veya güncel önermeye yönelir ve dayanağı nedir?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q15",
+      "question_tr": "Mevcut soy takibi ve örgütsel kapanış yöntemleri karşısında öneri hangi ek açıklığı sağlar?",
+      "resolved": false,
+      "progress_r04": "Close primary approaches compared; processed table audit performed; utility evaluation not executed."
+    },
+    {
+      "id": "BIO-Q16",
+      "question_tr": "Somut kaynak/gözlem vakası koşullu karşı örneğin hangi kısmını destekler?",
+      "resolved": false,
+      "progress_r03": "Biological premises linked to selected primary sources; the conditional comparison is not an empirical equality claim."
+    },
+    {
+      "id": "BIO-Q17",
+      "question_tr": "Yeni tez ifadesi ve fiziksel taşıyıcı yorumu son bilimsel yazar değerlendirmesinde kabul ediliyor mu?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q18",
+      "question_tr": "Işığın enerji ve sinyal işlevini seçilen koşullarda hangi kontrol ayırır?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q19",
+      "question_tr": "HAP2 varyantlarında miktar, yerleşim, yapışma ve birleşme etkinliği nasıl ayrı karşılaştırılır?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q20",
+      "question_tr": "4C karşılaştırması gerçek veriye uygulanırsa çekirdek özgüllüğü, arka plan ve örnek birimi nasıl belirlenir?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q21",
+      "question_tr": "Organel işareti ve ebeveynlik hangi çaprazlama koşullarında birbirinden ayrılır?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q22",
+      "question_tr": "Hücresel seyir ölçütü bölünme, birleşme ve değişen sınırlar karşısında nasıl gerekçelendirilir?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q23",
+      "question_tr": "İşlevin geçici kaybı ile geri dönüşsüz hasar hangi uygun geri kazanım gözlemiyle ayrılır?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q24",
+      "question_tr": "Mevcut yöntemler karşısında önerilen kaydın ek katkısı hangi uygulamada görülebilir?",
+      "resolved": false,
+      "progress_r04": "Close primary approaches compared; processed table audit performed; utility evaluation not executed."
+    },
+    {
+      "id": "BIO-Q25",
+      "question_tr": "Geliştirilen yerel kapsama argümanı ve devamlılık tablosu son bilimsel yazar değerlendirmesinde kabul ediliyor mu?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q26",
+      "question_tr": "S_B’nin kaynak protokolü, izinli durumları ve hata modelinin kapsamı nasıl gerekçelendirilecek?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q27",
+      "question_tr": "Gerçek ölçüm maliyetleri ve müdahale etkileri hangi verilerle belirlenecek?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q28",
+      "question_tr": "Sınama için yeni kaynak aileleri ve yeterli olay/genetik kayıtları nasıl seçilecek?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q29",
+      "question_tr": "Cevapların kaynak dayanağı bağımsız ve ontolojik etiketlerden habersiz nasıl değerlendirilecek?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q30",
+      "question_tr": "Güçlü karşılaştırmayla bilgi, açık soru, süre ve bütçe eşitliği nasıl sağlanacak?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q31",
+      "question_tr": "İşlenmiş tablo dışındaki kaynak kayıtları hangi soruların cevabını gerekçelendirebilir?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q32",
+      "question_tr": "Olası kazanımın biçim, anlam veya ontolojik adlandırmadan kaynaklandığı nasıl ayrılacak?",
+      "resolved": false
+    },
+    {
+      "id": "BIO-Q33",
+      "question_tr": "Uygulama düzeyindeki bu adayın bağımsız yeniliği ve son bilimsel yazar kabulü nasıl değerlendirilecek?",
+      "resolved": false
+    }
+  ],
+  "scoped_findings_completed": [
+    "Close prior-art overlap documented",
+    "Identified public processed-table schema/descriptives audited",
+    "Finite conditional selector tied an equally informed baseline",
+    "Falsifiable utility protocol drafted"
+  ],
+  "independent_novelty_verified": false
+}

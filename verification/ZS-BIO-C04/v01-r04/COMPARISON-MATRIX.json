@@ -1,0 +1,92 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "comparisons": [
+    {
+      "id": "CMP-01",
+      "sources": [
+        "S6",
+        "S11"
+      ],
+      "approach": "Gametic conversion and reactivation",
+      "already_explains": "Different histories and response mechanisms are already described.",
+      "remaining_candidate": "Typed relation/observation record as an application, not discovery of the distinction.",
+      "status": "PRIOR_ART_OVERLAP"
+    },
+    {
+      "id": "CMP-02",
+      "sources": [
+        "S9",
+        "S12"
+      ],
+      "approach": "Multiple-fission models",
+      "already_explains": "State-dependent growth/division and probabilistic behavior are already modeled.",
+      "remaining_candidate": "Audit transfer of model output to other continuity questions.",
+      "status": "PRIOR_ART_OVERLAP; MODEL_NOT_REFITTED"
+    },
+    {
+      "id": "CMP-03",
+      "sources": [
+        "S7"
+      ],
+      "approach": "Fusion biology",
+      "already_explains": "Location and function are experimentally distinguishable.",
+      "remaining_candidate": "Make the supported relation explicit in a shared case.",
+      "status": "PRIOR_ART_OVERLAP"
+    },
+    {
+      "id": "CMP-04",
+      "sources": [
+        "S8"
+      ],
+      "approach": "Compartment inheritance",
+      "already_explains": "Parental contributions differ by compartment.",
+      "remaining_candidate": "Prevent unqualified whole-genome inference from one marker.",
+      "status": "PRIOR_ART_OVERLAP"
+    },
+    {
+      "id": "CMP-05",
+      "sources": [
+        "S5"
+      ],
+      "approach": "Organisational closure",
+      "already_explains": "Functional interdependence and boundaries have an existing theory.",
+      "remaining_candidate": "Operational source/question/data record.",
+      "status": "PRIOR_ART_OVERLAP"
+    },
+    {
+      "id": "CMP-06",
+      "sources": [
+        "S13"
+      ],
+      "approach": "Hybrid historical-relational identity",
+      "already_explains": "History, organisation and purpose-relative criteria are explicitly combined.",
+      "remaining_candidate": "Concrete executable and evaluable case application; first-priority claim not verified.",
+      "status": "STRONG_PRIOR_ART_OVERLAP"
+    },
+    {
+      "id": "CMP-07",
+      "sources": [
+        "S14"
+      ],
+      "approach": "Identifiability",
+      "already_explains": "Partial observations and experimental planning already have formal methods.",
+      "remaining_candidate": "Finite target-support application; not a new general statistical method.",
+      "status": "ADAPTATION_NOT_NEW_STATISTICAL_PRINCIPLE"
+    },
+    {
+      "id": "CMP-08",
+      "sources": [
+        "Z2",
+        "Z4",
+        "Z6"
+      ],
+      "approach": "Ehad and D1 inclusion",
+      "already_explains": "Founder ontological/epistemological premises frame the inquiry.",
+      "remaining_candidate": "Interpretive unity; additional biological predictions require auxiliary hypotheses.",
+      "status": "NOT_AN_EMPIRICAL_COMPETITOR_MODEL"
+    }
+  ],
+  "systematic_review": false,
+  "independent_novelty_verified": false
+}

@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-13",
+  "updated_on": "2026-12-14",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 72,
@@ -874,23 +874,23 @@
       "question": "Canlı bütünün devamı, soyun sürmesi ve çevreye etkisi hangi ölçüt ve gözlemlerle ayrılır?",
       "route": "makaleler/ZS-BIO-C04.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r01",
+      "public_version": "v01-r04",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZS-BIO-C04/v01-r01/en.html"
+          "path": "publications/ZS-BIO-C04/v01-r04/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZS-BIO-C04/v01-r01/tr.html"
+          "path": "publications/ZS-BIO-C04/v01-r04/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZS-BIO-C04/v01-r01/ku.html"
+          "path": "publications/ZS-BIO-C04/v01-r04/ku.html"
         }
       ],
-      "files_path": "publications/ZS-BIO-C04/v01-r01/index.html",
-      "machine_path": "publications/ZS-BIO-C04/v01-r01/MACHINE-READABLE.json",
+      "files_path": "publications/ZS-BIO-C04/v01-r04/index.html",
+      "machine_path": "publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
       "related_articles": [
         "JEOLOJI-01",
         "L2-K02",
@@ -903,8 +903,20 @@
       "journal_submission_allowed": false,
       "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
       "publication_language": "en",
-      "scientific_status": "OPEN_RESEARCH_RESOURCE",
-      "scientific_final_author_review_complete": false
+      "scientific_status": "OPEN_RESEARCH_DRAFT_METHOD_APPLICATION_CANDIDATE",
+      "scientific_final_author_review_complete": false,
+      "previous_public_versions": [
+        "v01-r01"
+      ],
+      "doi": null,
+      "reserved_doi": "10.5281/zenodo.25174857",
+      "zenodo_state": "draft",
+      "publication_date": "2026-12-14",
+      "presentation": "p01",
+      "english_fulltext_complete": true,
+      "kurmanji_fulltext_complete": true,
+      "independent_language_review_complete": false,
+      "method_superiority_established": false
     },
     {
       "key": "EVREN-GENISLEME-01",

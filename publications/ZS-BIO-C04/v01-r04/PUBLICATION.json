@@ -1,0 +1,66 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "presentation": "p01",
+  "date": "2026-12-14",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "license": "CC-BY-4.0",
+  "doi": null,
+  "reserved_doi": "10.5281/zenodo.25174857",
+  "doi_state": "RESERVED_NOT_REGISTERED",
+  "zenodo_record_id": "25174857",
+  "zenodo_state": "draft",
+  "zenodo_english_only": true,
+  "zenodo_files": [
+    {
+      "name": "ZS-BIO-C04-EN-v01-r04-p01.pdf",
+      "bytes": 409112,
+      "md5": "25d83f3b62ac7fcceae2ebf7a0d49825",
+      "sha256": "a150b0636cc75a57872c1fd0b936815d332e61f963a7def743d37bf47bb59558"
+    },
+    {
+      "name": "ZS-BIO-C04-EN-v01-r04-p01.docx",
+      "bytes": 140822,
+      "md5": "98e0508413c0a98cd766c40c23d10c3b",
+      "sha256": "8d3b6815569e622ce2f579db053aa484c21f108d30b84b7b1a663bfadeed20ac"
+    },
+    {
+      "name": "ZS-BIO-C04-EN-v01-r04-p01.html",
+      "bytes": 69462,
+      "md5": "5fc6c87e7309780b0a4a6b52661311c0",
+      "sha256": "c44f4f5993c9ad65738c55916aee5046cb61d54b93de9bcdaaca095d7e0a940e"
+    },
+    {
+      "name": "ZS-BIO-C04-EN-v01-r04-p01.fulltext.json",
+      "bytes": 55780,
+      "md5": "4ed10fb7171471844b0ebc211c28ce0a",
+      "sha256": "b68fb4db24be340db208155e9a828e0dad5e2edd2aa7a92c22e6f4146a59f6dc"
+    }
+  ],
+  "word_download_source": "https://raw.githubusercontent.com/veysieken000-ctrl/hebun-zanabun/main/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.docx",
+  "docx_mirrored_in_this_repository": false,
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "source_commit": "dea4b5318759b9c404bfe22840077404131208a1",
+  "source_revision": "v01-r04",
+  "source_draft_language": "tr",
+  "english_publication_based_on_turkish_working_draft": true,
+  "full_translations_prepared": true,
+  "publication_language": "en",
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "scientific_final_author_review_complete": false,
+  "new_biological_mechanism_established": false,
+  "method_superiority_established": false,
+  "processed_rows_audited": 1815,
+  "unique_independent_cells_established": false,
+  "conditional_strong_baseline_ties": 4,
+  "evaluation_protocol_executed": false,
+  "journal_submission_allowed": false,
+  "prior_public_version_preserved": "v01-r01"
+}

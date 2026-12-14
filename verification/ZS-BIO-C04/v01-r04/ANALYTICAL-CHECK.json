@@ -1,0 +1,68 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "kind": "EXACT_DECLARED_STATE_ANALYSIS_NOT_EMPIRICAL_EVALUATION",
+  "families": [
+    {
+      "family": "DNA",
+      "target": "cell_count",
+      "initial_distinct_target_values": 2,
+      "selected_measurement": "cell_image",
+      "proposed_worst_remaining_target_values": 1,
+      "fully_informed_baseline_worst_remaining_target_values": 1,
+      "fixed_cell_image_worst_remaining_target_values": 1,
+      "advantage_over_fully_informed_baseline": false
+    },
+    {
+      "family": "FUSION",
+      "target": "fusion_function",
+      "initial_distinct_target_values": 2,
+      "selected_measurement": "fusion_assay",
+      "proposed_worst_remaining_target_values": 1,
+      "fully_informed_baseline_worst_remaining_target_values": 1,
+      "fixed_cell_image_worst_remaining_target_values": 2,
+      "advantage_over_fully_informed_baseline": false
+    },
+    {
+      "family": "RECOVERY",
+      "target": "recovery_mode",
+      "initial_distinct_target_values": 2,
+      "selected_measurement": "relight_curve",
+      "proposed_worst_remaining_target_values": 1,
+      "fully_informed_baseline_worst_remaining_target_values": 1,
+      "fixed_cell_image_worst_remaining_target_values": 2,
+      "advantage_over_fully_informed_baseline": false
+    },
+    {
+      "family": "PARENTAGE",
+      "target": "parent_count",
+      "initial_distinct_target_values": 2,
+      "selected_measurement": "parentage_record",
+      "proposed_worst_remaining_target_values": 1,
+      "fully_informed_baseline_worst_remaining_target_values": 1,
+      "fixed_cell_image_worst_remaining_target_values": 2,
+      "advantage_over_fully_informed_baseline": false
+    }
+  ],
+  "same_data_different_question": {
+    "DNA_amount_question": "MODEL_CONDITIONAL_UNIQUE",
+    "cell_count_question": "UNRESOLVED"
+  },
+  "guards": {
+    "missing_observation": "MISSING_OBSERVATION",
+    "contradictory_observation": "MODEL_CONFLICT",
+    "unmodeled_target": "INCOMPLETE_TARGET",
+    "before_error_model_extension": "MODEL_CONDITIONAL_UNIQUE",
+    "after_error_model_extension": "UNRESOLVED",
+    "label_renaming_preserves_value": true
+  },
+  "summary": {
+    "declared_states": 8,
+    "case_families": 4,
+    "equal_information_strong_baseline_ties": 4,
+    "fixed_image_resolves_families": 1
+  },
+  "interpretation": "Conditional sufficiency depends on the question; no superiority over an equally informed target-aware baseline is shown.",
+  "empirical_performance_claimed": false,
+  "biological_mechanism_discovered": false
+}

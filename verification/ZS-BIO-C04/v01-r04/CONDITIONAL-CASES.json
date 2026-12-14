@@ -1,0 +1,138 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "kind": "DECLARED_FINITE_CASES_NOT_EMPIRICAL_DATA",
+  "assay_costs": {
+    "cell_image": 1,
+    "fusion_assay": 1,
+    "relight_curve": 1,
+    "parentage_record": 1
+  },
+  "cost_scope": "Illustrative equal unit costs; not laboratory estimates.",
+  "budget": 1,
+  "case_families": [
+    {
+      "family": "DNA",
+      "source": "r03 §7.2; S9,S10",
+      "target": "cell_count",
+      "base": {
+        "outer_envelope": 1,
+        "nuclear_DNA_C": 4
+      },
+      "states": [
+        {
+          "id": "A",
+          "target": 4,
+          "obs": {
+            "cell_image": 4,
+            "fusion_assay": "not_informative",
+            "relight_curve": "not_informative",
+            "parentage_record": "not_informative"
+          }
+        },
+        {
+          "id": "B",
+          "target": 1,
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": "not_informative",
+            "relight_curve": "not_informative",
+            "parentage_record": "not_informative"
+          }
+        }
+      ]
+    },
+    {
+      "family": "FUSION",
+      "source": "S7; qualitative declared alternatives, not assay data",
+      "target": "fusion_function",
+      "base": {
+        "surface_present": 1,
+        "localization": 1
+      },
+      "states": [
+        {
+          "id": "A",
+          "target": "reference",
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": "reference",
+            "relight_curve": "not_informative",
+            "parentage_record": "not_informative"
+          }
+        },
+        {
+          "id": "B",
+          "target": "impaired",
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": "impaired",
+            "relight_curve": "not_informative",
+            "parentage_record": "not_informative"
+          }
+        }
+      ]
+    },
+    {
+      "family": "RECOVERY",
+      "source": "S11; qualitative declared alternatives, not kinetic measurements",
+      "target": "recovery_mode",
+      "base": {
+        "current_mating_ability": 0
+      },
+      "states": [
+        {
+          "id": "A",
+          "target": "slow_conversion",
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": 0,
+            "relight_curve": "slow_conversion",
+            "parentage_record": "not_informative"
+          }
+        },
+        {
+          "id": "B",
+          "target": "rapid_reactivation",
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": 0,
+            "relight_curve": "rapid_reactivation",
+            "parentage_record": "not_informative"
+          }
+        }
+      ]
+    },
+    {
+      "family": "PARENTAGE",
+      "source": "S8 and declared clonal/sexual marker example; not observed individuals",
+      "target": "parent_count",
+      "base": {
+        "cp_marker": "plus"
+      },
+      "states": [
+        {
+          "id": "A",
+          "target": 1,
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": "not_informative",
+            "relight_curve": "not_informative",
+            "parentage_record": 1
+          }
+        },
+        {
+          "id": "B",
+          "target": 2,
+          "obs": {
+            "cell_image": 1,
+            "fusion_assay": "not_informative",
+            "relight_curve": "not_informative",
+            "parentage_record": 2
+          }
+        }
+      ]
+    }
+  ],
+  "source_limit": "Published mechanisms motivate the kinds of distinctions. All numerical observation assignments and cross-assay constants are explicit model assumptions."
+}

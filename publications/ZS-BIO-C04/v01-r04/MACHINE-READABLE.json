@@ -1,0 +1,33 @@
+{
+  "schema": "zanistarast.machine-readable-index.v1",
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "presentation": "p01",
+  "doi": null,
+  "reserved_doi": "10.5281/zenodo.25174857",
+  "zenodo_state": "draft",
+  "author": "Veysi yê MALA SAF",
+  "full_texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "json": "fulltext-en.json",
+      "markdown": "source/ZS-BIO-C04-EN-v01-r04-p01.md"
+    },
+    {
+      "language": "tr",
+      "html": "tr.html",
+      "json": "fulltext-tr.json",
+      "markdown": "source/ZS-BIO-C04-TR-v01-r04-p01.md"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "json": "fulltext-ku.json",
+      "markdown": "source/ZS-BIO-C04-KU-v01-r04-p01.md"
+    }
+  ],
+  "publication_metadata": "PUBLICATION.json",
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "sources_and_verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-BIO-C04/v01-r04/index.html"
+}

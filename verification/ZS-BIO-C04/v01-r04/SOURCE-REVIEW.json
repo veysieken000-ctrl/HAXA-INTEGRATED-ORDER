@@ -1,0 +1,163 @@
+{
+  "schema": "zanistarast.bio15.source-review.v1",
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "date": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "corpus_snapshot": {
+    "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+    "branch": "research/chatgpt-academic-2026-10-20",
+    "commit": "a6e1995ffe190da1c3dab1793a49d7e98105118e"
+  },
+  "inherited_sources": {
+    "review": "../r03/SOURCE-REVIEW.json",
+    "blob": "4a69d77d4298fcc40aad57ec5c559a6eb960be00",
+    "ids": "Z1–Z10 and S1–S10",
+    "not_claimed_reread_as_new_work": true
+  },
+  "current_context_sources": [
+    {
+      "path": "06-disiplinlerarasi/ZS-BIO-C04-v01/r03/ZS-BIO-C04-TR-v01-r03.md",
+      "blob": "12c817a7863e9e7236dfa93e57f3f06651b6143c",
+      "reading": "Existing body reused and relevant concepts/argument passages reviewed"
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-BIO-C04-v01/r03/SOURCE-REVIEW.json",
+      "blob": "4a69d77d4298fcc40aad57ec5c559a6eb960be00",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-BIO-C04-v01/r03/OPEN-QUESTIONS.json",
+      "blob": "30dc9d201568b59945495ba4c3b0376bd91b60bf",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-BIO-C04-v01/r03/ARTICLE-METADATA.json",
+      "blob": "b269f061c189b36c6ce1fe46203634e299df6793",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "HEBUN-CONTEXT.json",
+      "blob": "5ce74cd6e00b21b57d114a0414a49bc529a2d63b",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "ZANABUN-CONTEXT.json",
+      "blob": "d725afa9ebb8b860ff4aa1e90be6e9b2ff882044",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "RESEARCH-FRAMEWORK-CONTEXT.json",
+      "blob": "6b21c2db361903443ad618917a0457b71997827a",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
+      "blob": "1c1038f1b7ffcd75df0dee023db7ae7729b6e9e8",
+      "reading": "Existing body reused and relevant concepts/argument passages reviewed"
+    },
+    {
+      "path": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
+      "blob": "2ad5fb763ea74296699910980bfbe8ab49afe92e",
+      "reading": "Existing body reused and relevant concepts/argument passages reviewed"
+    },
+    {
+      "path": "docs/KURUCU-ARASTIRMA-CERCEVESI-2026-12-13.md",
+      "blob": "af47cc66555fbe68eb3124726a71b4b8a1f79e85",
+      "reading": "Existing body reused and relevant concepts/argument passages reviewed"
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-BIO-C04-v01/r03/ARGUMENT-TRACE.json",
+      "blob": "02c2d93772dd88afdef6d49d88f0d54220bebb8b",
+      "reading": "Current record/context read"
+    },
+    {
+      "path": "06-disiplinlerarasi/ZS-BIO-C04-v01/r03/OBSERVATION-MAP.json",
+      "blob": "e4d49ffdd9c93f154a4d01ab09440604ba7952a9",
+      "reading": "Current record/context read"
+    }
+  ],
+  "new_primary_sources": [
+    {
+      "id": "S11",
+      "doi": "10.1104/pp.115.3.1241",
+      "url": "https://academic.oup.com/plphys/article-abstract/115/3/1241/6071280",
+      "reading": "Original publisher abstract and indexed kinetics passages.",
+      "limits": "PMC full-body route blocked. No kinetic curve digitisation or experiment replication."
+    },
+    {
+      "id": "S12",
+      "doi": "10.1016/j.cub.2023.10.023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37949064/",
+      "alternate": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/37949064/",
+      "reading": "Original abstract and indexed selected main-text/model/data-availability passages; linked author files separately inspected.",
+      "limits": "Full PDF and supplementary results not exhaustively reviewed. Published likelihood fitting and bootstraps not rerun."
+    },
+    {
+      "id": "S13",
+      "doi": "10.3389/fphys.2020.00611",
+      "url": "https://montevil.org/publications/articles/2020-mm-identity-organism/",
+      "reading": "Author-hosted abstract and selected §§1–3 passages on identity criteria, history and organisation.",
+      "limits": "Not a complete review of all cited identity literature."
+    },
+    {
+      "id": "S14",
+      "doi": "10.1093/bioinformatics/btp358",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19505944/",
+      "reading": "Indexed original abstract; primary opening attempted.",
+      "limits": "Full-paper access failed. Used only as prior art for identifiability/planning, not as the implemented finite criterion."
+    }
+  ],
+  "additional_prior_source": {
+    "id": "S5",
+    "doi": "10.1016/j.jtbi.2015.02.029",
+    "url": "https://montevil.org/publications/articles/2015-mm-organisation-closure-constraints/",
+    "reading": "Abstract and selected introduction/source passages; earlier review inherited."
+  },
+  "processed_data_and_code": {
+    "id": "DATA-01",
+    "repository": "cavargar/chlamycb",
+    "commit": "b0a7e6af02de3bc85286e4bbd171332017a02770",
+    "files": [
+      {
+        "path": "exp_data.xlsx",
+        "blob": "7032245eb56c7b5b5b02ca257dc727e5bd44b7bd",
+        "review": "Complete workbook schema and descriptive audit"
+      },
+      {
+        "path": "fig_exp_data.Rmd",
+        "blob": "a3610ed39d54308fa5c8c4f6615a6ed3c4fbdbcc",
+        "review": "Selected loading/likelihood/model-parameter passages read; R not executed"
+      },
+      {
+        "path": "model_comparisons.Rmd",
+        "blob": "4718cfe4f5f68b37ef4fe22b4ad5b4b6eb34ba14",
+        "review": "Selected loading/likelihood/model-parameter passages read; R not executed"
+      },
+      {
+        "path": "boot_wt_cmp.Rmd",
+        "blob": "1aef118d40cfcf2d40e642e474079e1a053b7154",
+        "review": "Selected loading/likelihood/model-parameter passages read; R not executed"
+      }
+    ],
+    "original_files_redistributed": false,
+    "public_raw_microscopy_landing": "https://data.mendeley.com/datasets/k527rfpyfw/1",
+    "raw_microscopy_downloaded_or_analysed": false,
+    "scope": "The export has less information than the source protocol and original recordings; do not erase that background.",
+    "workbook_repository_license_established": false
+  },
+  "work_performed": {
+    "limited_primary_comparison": true,
+    "processed_workbook_schema_descriptives": true,
+    "conditional_finite_analysis": true,
+    "evaluation_protocol_drafted": true
+  },
+  "not_performed": {
+    "systematic_literature_review": true,
+    "independent_novelty_review": true,
+    "published_model_refit": true,
+    "raw_image_reanalysis": true,
+    "independent_human_or_AI_benchmark": true,
+    "new_biological_experiment": true
+  }
+}

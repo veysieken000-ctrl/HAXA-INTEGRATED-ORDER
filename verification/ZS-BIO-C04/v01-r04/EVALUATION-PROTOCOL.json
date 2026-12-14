@@ -1,0 +1,68 @@
+{
+  "schema": "zanistarast.bio15.method-evaluation-protocol.v1",
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04",
+  "status": "DRAFT_NOT_PREREGISTERED_OR_EXECUTED",
+  "hypothesis": "At equal available source information and measurement budget, the question/scope/support procedure reduces unsupported continuity judgments without reducing supported correct-answer coverage.",
+  "kind": "METHODOLOGICAL_UTILITY_HYPOTHESIS; NOT_NEW_BIOLOGICAL_MECHANISM",
+  "groups": [
+    {
+      "id": "B_STRONG",
+      "description": "Best available domain-aware biological practice using current mechanisms and ordinary target-aware identifiability reasoning.",
+      "same_explicit_query": true,
+      "same_sources": true,
+      "same_budget": true
+    },
+    {
+      "id": "Z_PROCEDURE",
+      "description": "Same information plus explicit q=(W,T,R), source/model background, admissible support and observation choice."
+    },
+    {
+      "id": "C_FORMAT",
+      "description": "Same fields, semantics and effort as the proposed procedure, with neutral labels."
+    }
+  ],
+  "case_families": [
+    "nuclear DNA and cellular compartments",
+    "carrier location and fusion function",
+    "mating-competence recovery",
+    "parentage and genomic compartment"
+  ],
+  "source_and_split_rules": [
+    "Use new source families/experiments for the held-out evaluation.",
+    "Do not split neighboring rows from the same source episode across training and testing.",
+    "All groups receive the same explicit question and source protocol.",
+    "Reference answers are based on source evidence and independent domain assessment, not on ontological agreement.",
+    "Missing fields in one export do not override information supplied by the original protocol."
+  ],
+  "outcomes": {
+    "primary": "Unsupported definite judgments per evaluated case",
+    "joint": [
+      "Supported correct-answer coverage",
+      "Unresolved-answer proportion",
+      "Measurement cost",
+      "Decision time"
+    ],
+    "comparison": "At matched coverage and budget, or via explicitly specified risk/coverage curves."
+  },
+  "success_requirements": [
+    "Lower unsupported judgments without lower supported coverage or higher measurement budget.",
+    "Incremental benefit assessed against B_STRONG, not only a fixed inventory-only baseline.",
+    "Report paired uncertainty by source/experiment family after the sampling design is frozen."
+  ],
+  "falsification_or_scope_reduction": [
+    "No improvement over B_STRONG: drop superiority claim.",
+    "Equal benefit in C_FORMAT: attribute benefit to the record format/semantics rather than ontological labels.",
+    "Increased unsupported certainty, hidden extra observations or excess budget: hypothesis not supported.",
+    "All-unknown responses do not qualify as improvement.",
+    "Model revisions reopening earlier conclusions must be reported."
+  ],
+  "sample_size": null,
+  "sample_size_reason": "Requires independent pilot variance/effect and source-family design; no effect size invented.",
+  "numeric_thresholds_are_founder_canonical": false,
+  "independent_review_completed": false,
+  "independent_human_or_AI_benchmark_executed": false,
+  "new_wet_lab_experiment": false,
+  "public_processed_table_audit_completed": true,
+  "public_processed_audit_is_not_superiority_test": true
+}

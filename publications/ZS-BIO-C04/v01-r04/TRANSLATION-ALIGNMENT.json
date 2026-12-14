@@ -1,0 +1,47 @@
+{
+  "article": "ZS-BIO-C04",
+  "version": "v01-r04-p01",
+  "date": "2026-12-14",
+  "source_commit": "dea4b5318759b9c404bfe22840077404131208a1",
+  "counts": {
+    "en": {
+      "main_sections": 16,
+      "subsections": 21,
+      "display_equations": 9,
+      "tables": 5,
+      "figures": 1,
+      "references": 26,
+      "words": 6334
+    },
+    "ku": {
+      "main_sections": 16,
+      "subsections": 21,
+      "display_equations": 9,
+      "tables": 5,
+      "figures": 1,
+      "references": 26,
+      "words": 6906
+    },
+    "tr": {
+      "main_sections": 16,
+      "subsections": 21,
+      "display_equations": 9,
+      "tables": 5,
+      "figures": 1,
+      "references": 26,
+      "words": 5455
+    }
+  },
+  "source_turkish_unchanged": true,
+  "method": "Complete paragraph-level translation preserving all numbered sections, tables, mathematical relations, source identifiers and declared limits. Equation text labels and figure labels localised. Bibliographic titles retained where already English. Publication-status sentences updated to date the translation preparation; no scientific conclusion altered.",
+  "ai_translation_disclosed": true,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "final_scientific_author_review_complete": false,
+  "separate_translation_doi": false,
+  "available_languages": [
+    "en",
+    "tr",
+    "kmr"
+  ]
+}
