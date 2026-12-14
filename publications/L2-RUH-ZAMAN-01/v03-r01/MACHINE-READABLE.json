@@ -1,0 +1,32 @@
+{
+  "schema": "zanistarast.publication.routing.v1",
+  "article_id": "L2-RUH-ZAMAN-01",
+  "version": "v03-r01",
+  "original_publication_doi": "10.5281/zenodo.25178829",
+  "license": "CC-BY-4.0",
+  "readings": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "fulltext_json": "en.fulltext.json",
+      "markdown": "en.md",
+      "complete": true
+    },
+    {
+      "language": "tr",
+      "html": "tr.html",
+      "fulltext_json": "tr.fulltext.json",
+      "markdown": "tr.md",
+      "complete": true
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "fulltext_json": "ku.fulltext.json",
+      "markdown": "ku.md",
+      "complete": true
+    }
+  ],
+  "publication_metadata": "PUBLICATION.json",
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-RUH-ZAMAN-01/v03-r01/index.html"
+}

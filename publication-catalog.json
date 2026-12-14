@@ -1100,14 +1100,30 @@
       "title_en": "Ruh, Dark Matter, Dark Energy and Time in Quantum Physics",
       "question": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?",
       "route": "makaleler/L2-RUH-ZAMAN-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/L2-RUH-ZAMAN-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/L2-RUH-ZAMAN-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/L2-RUH-ZAMAN-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+      "machine_path": "publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25178829",
+      "doi_state": "RESERVED",
+      "zenodo_state": "draft"
     },
     {
       "key": "ZAMAN-SAPMASI-NUH-01",

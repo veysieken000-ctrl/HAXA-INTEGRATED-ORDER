@@ -1,0 +1,72 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "L2-RUH-ZAMAN-01",
+  "code": "ZS-TIME-57",
+  "execution_order": 19,
+  "version": "v03-r01",
+  "presentation": "p01",
+  "date": "2026-12-14",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "license": "CC-BY-4.0",
+  "publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "doi": "10.5281/zenodo.25178829",
+  "doi_state": "RESERVED",
+  "zenodo_record_id": "25178829",
+  "zenodo_state": "draft",
+  "zenodo_published": false,
+  "zenodo_english_only": true,
+  "separate_translation_doi": false,
+  "prepared_english_files": [
+    {
+      "name": "L2-RUH-ZAMAN-01-EN-v03-r01-p01.pdf",
+      "bytes": 283977,
+      "md5": "1fb13381dd3bf8dbef740ea15408c567",
+      "sha256": "cc9e9f07ee2d7af37734c4c898b00814a5ee9285850046ac46ca29f57c7fef53"
+    },
+    {
+      "name": "L2-RUH-ZAMAN-01-EN-v03-r01-p01.docx",
+      "bytes": 50691,
+      "md5": "c1a4cf148cb7cc17cf3f5510ed33faad",
+      "sha256": "feeea35f9647d3594a8333d86f550bf4b3cb764363ba27e47bab913175eb33d5"
+    },
+    {
+      "name": "L2-RUH-ZAMAN-01-EN-v03-r01-p01.html",
+      "bytes": 91443,
+      "md5": "46c6e883ea1f348fc69e76fa9719905f",
+      "sha256": "c4d948e48019b212c8ed8510b28e532296f9f5070f01b3a2f13025cc9fbf7883"
+    },
+    {
+      "name": "L2-RUH-ZAMAN-01-EN-v03-r01-p01.fulltext.json",
+      "bytes": 106660,
+      "md5": "5eb3d7e3437dcc80bb3cf70c8cb7d86b",
+      "sha256": "f77e91861169e439c08d6370741e6f5c41f860273b05ba3d9458851e87f97000"
+    }
+  ],
+  "zenodo_files_uploaded": 0,
+  "source_revision": "v03-r01",
+  "source_commit": "4fd14e3c0ade2c87e6004ac482f7aaf3be545534",
+  "main_sections": 16,
+  "display_equations": 17,
+  "tables": 4,
+  "references": 30,
+  "conditional_propositions": 2,
+  "native_word_display_equations": 17,
+  "english_pdf_pages": 18,
+  "full_translations_prepared": true,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "scientific_final_author_review_complete": false,
+  "new_empirical_data": false,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-RUH-ZAMAN-01/v03-r01/index.html",
+  "english_download_base": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/",
+  "docx_mirrored_in_this_repository": false,
+  "pdf_mirrored_in_this_repository": false,
+  "zenodo_record_url": "https://zenodo.org/records/25178829",
+  "source_presentation_changes": "Author preprint presentation, public bibliography routing and complete Kurmanji translation; the scientific v03-r01 derivations are preserved."
+}

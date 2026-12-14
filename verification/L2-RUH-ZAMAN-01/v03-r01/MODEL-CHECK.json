@@ -1,0 +1,86 @@
+{
+  "schema": "zanistarast.article19.conditional-model-check.v1",
+  "date": "2026-12-14",
+  "article_id": "L2-RUH-ZAMAN-01",
+  "version": "v03-r01",
+  "all_checks_passed": true,
+  "symbolic_identities": {
+    "density": true,
+    "sound_speed": true,
+    "continuity": true,
+    "early_coefficient_cube": true,
+    "early_log_derivative": true,
+    "acceleration_reduction": true
+  },
+  "symbolic_identity_count": 6,
+  "joint_constraint_grid": {
+    "cases": 5940,
+    "y_values": 33,
+    "r_values": 5,
+    "b_values": 4,
+    "delta_values": 3,
+    "e_values": 3,
+    "outcomes": {
+      "pass_all": 1360,
+      "fail_acceleration": 3114,
+      "fail_sound": 1500,
+      "fail_early": 2736
+    },
+    "failure_counts_can_overlap": true
+  },
+  "illustrative_normalizations": {
+    "Omega_b": 0.05,
+    "Omega_variable_scalar": 0.25,
+    "Omega_reference_radiation": 9e-05,
+    "Omega_constant": 0.69991,
+    "r": 0.3571887814147533,
+    "eta": 0.0001285879613093112,
+    "b": 0.07169493220556929,
+    "delta": 1e-06,
+    "extra_radiation_fraction": 0.01,
+    "e": 1.285879613093112e-06,
+    "early_y_upper": 1.1059200000000816e-16,
+    "sound_y_upper": 2.000006000018e-06,
+    "example_cases": [
+      {
+        "y0": 1e-18,
+        "cs2": 5e-19,
+        "early_to_reference_radiation": 0.0020833333333333337,
+        "normalized_total_active_density": -1.5711162863796775,
+        "pass_three_named_constraints": true
+      },
+      {
+        "y0": 1e-16,
+        "cs2": 4.9999999999999987e-17,
+        "early_to_reference_radiation": 0.009669976736693276,
+        "normalized_total_active_density": -1.5711162863796773,
+        "pass_three_named_constraints": true
+      },
+      {
+        "y0": 1e-08,
+        "cs2": 4.999999925000001e-09,
+        "early_to_reference_radiation": 4.488405600492749,
+        "normalized_total_active_density": -1.5711162837007615,
+        "pass_three_named_constraints": false
+      }
+    ],
+    "observationally_fitted": false
+  },
+  "quantum_clock": {
+    "phases": 17,
+    "coherences": 5,
+    "comparisons": 85,
+    "maximum_probability_error": 2.220446049250313e-16,
+    "maximum_stationarity_error": 0.0,
+    "maximum_marginal_error": 0.0,
+    "invalid_nu_1_1_detected": true,
+    "device_experiment": false
+  },
+  "scope": "Algebraic identities, finite declared cases and matrix calculations. No astronomical likelihood, quantum hardware, proof of ruh from physical data, or novelty/priority verification.",
+  "inherited_v02_seven_scenario_integrations_rerun": false,
+  "limitations": [
+    "The global quadratic law is an assumption; early-limit bounds do not apply to an unspecified completion.",
+    "Three named constraints are not full cosmological viability.",
+    "The finite clock is periodic and requires an external cycle record for unwrapped chronology."
+  ]
+}
