@@ -1,0 +1,39 @@
+{
+  "schema": "zanistarast.machine-index.v2",
+  "article_id": "ZAMAN-SAPMASI-NUH-01",
+  "version": "v04-r01",
+  "doi": null,
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "full_texts": [
+    {
+      "language": "en",
+      "path": "en.html",
+      "markdown": "en.md",
+      "machine_readable": "fulltext-en.json",
+      "translation": false
+    },
+    {
+      "language": "tr",
+      "path": "tr.html",
+      "markdown": "tr.md",
+      "machine_readable": "fulltext-tr.json",
+      "translation": true
+    },
+    {
+      "language": "kmr",
+      "path": "ku.html",
+      "markdown": "ku.md",
+      "machine_readable": "fulltext-ku.json",
+      "translation": true
+    }
+  ],
+  "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html"
+}

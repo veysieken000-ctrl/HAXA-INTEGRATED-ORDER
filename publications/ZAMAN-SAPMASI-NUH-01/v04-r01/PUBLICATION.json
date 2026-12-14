@@ -1,0 +1,91 @@
+{
+  "schema": "zanistarast.publication.v4",
+  "article_id": "ZAMAN-SAPMASI-NUH-01",
+  "code": "ZS-TIME-06",
+  "science_order": 20,
+  "version": "v04-r01",
+  "public_presentation": "p01",
+  "publication_version": "v04-r01-p01",
+  "date": "2026-12-14",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "title": "Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis",
+  "titles": {
+    "en": "Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis",
+    "tr": "Nuh Tufanı, Fiziksel Zaman ve Arkeolojik Kronoloji: Su Örtüsü Hipotezinin Nicel Sınırları",
+    "ku": "Tûfana Nûh, Zemanê Fizîkî û Kronolojiya Arkeolojîk: Sînorên Hejmarî yên Hîpoteza Pêçana Erdê bi Avê"
+  },
+  "original_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "status": "PUBLIC_RELEASE_PREPARED",
+  "licence": "CC-BY-4.0",
+  "doi": null,
+  "zenodo_url": null,
+  "zenodo_state": "draft",
+  "concept_doi": "10.5281/zenodo.24716765",
+  "previous_version_doi": "10.5281/zenodo.24716766",
+  "zenodo_english_only": true,
+  "translation_has_separate_doi": false,
+  "zenodo_files": [
+    {
+      "name": "ZAMAN-SAPMASI-NUH-01-EN-v04-r01-p01.pdf",
+      "bytes": 535430,
+      "sha256": "d96a2615a57b760a12618fb6d9b7b55cffb48bca97421c5327ea8e6bee77113f",
+      "md5": "b7c45a0ff7ecdd097681b162eb4149e5"
+    },
+    {
+      "name": "ZAMAN-SAPMASI-NUH-01-EN-v04-r01-p01.docx",
+      "bytes": 135449,
+      "sha256": "066d19df312e54fc8fd1a2f2f0e625bdad37316c8a1ad0452af62686aeeaee9d",
+      "md5": "02cbc4001d1d0d5367172b1320013e25"
+    },
+    {
+      "name": "ZAMAN-SAPMASI-NUH-01-EN-v04-r01-p01.md",
+      "bytes": 51734,
+      "sha256": "fc24505f1d72caedb0fbb9279f575132d8728059fe0e4481346486b1fee3f698",
+      "md5": "c488850b0233de6487939cc2de60bd3e"
+    },
+    {
+      "name": "ZAMAN-SAPMASI-NUH-01-EN-v04-r01-p01.fulltext.json",
+      "bytes": 157162,
+      "sha256": "64130124e393a73cfb5bf8ec2cb171ea9c100ad01b196d98fe6e2f8e78dd7fca",
+      "md5": "aab35cbdb7cf8001b5b9c8e57ecee22f"
+    }
+  ],
+  "read": [
+    {
+      "language": "en",
+      "path": "en.html",
+      "markdown": "en.md",
+      "machine_readable": "fulltext-en.json",
+      "translation": false
+    },
+    {
+      "language": "tr",
+      "path": "tr.html",
+      "markdown": "tr.md",
+      "machine_readable": "fulltext-tr.json",
+      "translation": true
+    },
+    {
+      "language": "kmr",
+      "path": "ku.html",
+      "markdown": "ku.md",
+      "machine_readable": "fulltext-ku.json",
+      "translation": true
+    }
+  ],
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+  "author_release_approval_recorded": true,
+  "peer_reviewed": false,
+  "final_scientific_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "new_empirical_validation_claimed": false,
+  "scientific_model_status": "Conditional proof and finite transition checks; not empirical identification of an angelic agent."
+}

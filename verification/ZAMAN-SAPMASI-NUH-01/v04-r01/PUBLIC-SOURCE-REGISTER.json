@@ -1,0 +1,195 @@
+{
+  "schema": "zanistarast.public-source-register.v1",
+  "article_id": "ZAMAN-SAPMASI-NUH-01",
+  "version": "v04-r01",
+  "references": [
+    {
+      "id": "S01",
+      "entry_markdown": "Dietrich, O., Köksal-Schmidt, Ç., Notroff, J. and Schmidt, K. (2013). Establishing a Radiocarbon Sequence for Göbekli Tepe. State of Research and New Data. *Neo-Lithics*, 1/13, 36–41. [Primary report](https://www.exoriente.org/repository/NEO-LITHICS/NEO-LITHICS_2013_1.pdf)."
+    },
+    {
+      "id": "S02",
+      "entry_markdown": "Valladas, H. et al. (2001). Radiocarbon AMS Dates for Paleolithic Cave Paintings. *Radiocarbon*, 43(2B), 977–986. [DOI](https://doi.org/10.1017/S0033822200041643)."
+    },
+    {
+      "id": "S03",
+      "entry_markdown": "Quiles, A. et al. (2016). A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France. *PNAS*, 113(17), 4670–4675. [DOI](https://doi.org/10.1073/pnas.1523158113)."
+    },
+    {
+      "id": "S04",
+      "entry_markdown": "Reimer, P. J. et al. (2020). The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve (0–55 cal kBP). *Radiocarbon*, 62(4), 725–757. [DOI](https://doi.org/10.1017/RDC.2020.41)."
+    },
+    {
+      "id": "S05",
+      "entry_markdown": "Philippsen, B. (2013). The freshwater reservoir effect in radiocarbon dating. *Heritage Science*, 1, 24. [DOI](https://doi.org/10.1186/2050-7445-1-24)."
+    },
+    {
+      "id": "S06",
+      "entry_markdown": "Sadier, B. et al. (2012). Further constraints on the Chauvet cave artwork elaboration. *PNAS*, 109(21), 8002–8006. [DOI](https://doi.org/10.1073/pnas.1118593109)."
+    },
+    {
+      "id": "S07",
+      "entry_markdown": "Pettitt, P. and Bahn, P. (2015). An alternative chronology for the art of Chauvet cave. *Antiquity*, 89(345), 542–553. [DOI](https://doi.org/10.15184/aqy.2015.21). Published abstract and supplement S15 used; main body not accessed."
+    },
+    {
+      "id": "S08",
+      "entry_markdown": "Stuiver, M. and Polach, H. A. (1977). Discussion: Reporting of ¹⁴C Data. *Radiocarbon*, 19(3), 355–363. [DOI](https://doi.org/10.1017/S0033822200003672)."
+    },
+    {
+      "id": "S09",
+      "entry_markdown": "Chou, C. W., Hume, D. B., Rosenband, T. and Wineland, D. J. (2010). Optical Clocks and Relativity. *Science*, 329, 1630–1633. [DOI](https://doi.org/10.1126/science.1192720); [author archive](https://zenodo.org/records/1230910); [NIST author PDF](https://tsapps.nist.gov/publication/get_pdf.cfm?lang=en&pub_id=905055)."
+    },
+    {
+      "id": "S10",
+      "entry_markdown": "Al-Tabari. *Jamiʿ al-bayan*, [37:75–77](https://tafsir.app/tabari/37/77). Digital Arabic text."
+    },
+    {
+      "id": "S11",
+      "entry_markdown": "Ibn Kathir. *Tafsir al-Qurʾan al-ʿazim*, [54:9–17](https://tafsir.app/ibn-katheer/54/12). Digital Arabic text."
+    },
+    {
+      "id": "S12",
+      "entry_markdown": "Al-Tabari. *Jamiʿ al-bayan*, [29:14](https://tafsir.app/tabari/29/14). Digital Arabic text."
+    },
+    {
+      "id": "S13",
+      "entry_markdown": "LSCE (18 March 2025). [The Chauvet cave: 30 years since its discovery. Contribution from radiocarbon dating](https://www.lsce.ipsl.fr/en/the-chauvet-cave-30-years-since-its-discovery-contribution-from-radiocarbon-dating/)."
+    },
+    {
+      "id": "S14",
+      "entry_markdown": "Tong, D. *General Relativity*, §§1.2.5, 1.3.1. [University lecture author version](https://davidtong.org/teaching/general-relativity/grhtml/S1)."
+    },
+    {
+      "id": "S15",
+      "entry_markdown": "Pettitt, P. and Bahn, P. (2015). Online supplement to S07, especially pp.1–3. [Primary supplement](https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S0003598X15000216/resource/name/S0003598X15000216sup001.pdf)."
+    },
+    {
+      "id": "S16",
+      "entry_markdown": "Al-Tabari. *Jamiʿ al-bayan*, [11:46](https://tafsir.app/tabari/11/46). Digital Arabic text."
+    },
+    {
+      "id": "S17",
+      "entry_markdown": "Ibn Kathir. *Tafsir al-Qurʾan al-ʿazim*, [11:46](https://tafsir.app/ibn-katheer/11/46). Digital Arabic text."
+    },
+    {
+      "id": "S18",
+      "entry_markdown": "IntCal Working Group. [Radiocarbon Calibration Curves](https://www.intcal.org/curves.html). Official curve index; accessed 20 November 2026."
+    },
+    {
+      "id": "S19",
+      "entry_markdown": "Qur’an 14:48. [Primary text](https://quran.com/ibrahim/48). Accessed 14 December 2026; changed earth/heavens, not a physical parameter."
+    },
+    {
+      "id": "S20",
+      "entry_markdown": "Qur’an 39:69. [Parallel translations](https://corpus.quran.com/translation.jsp?chapter=39&verse=69). Accessed 14 December 2026; records and judgment in truth."
+    },
+    {
+      "id": "K1",
+      "entry_markdown": "Veysi yê MALA SAF. H01 v14-r19 context and current Hebûn guide (12 December 2026). [Public concept guide](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md); [structured context](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/HEBUN-CONTEXT.json). Founder ontological definitions."
+    },
+    {
+      "id": "K2",
+      "entry_markdown": "Veysi yê MALA SAF. Current Zanabûn second-knower and Rasterast guide (12 December 2026). [Public guide](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md); [structured context](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ZANABUN-CONTEXT.json). Epistemological definitions."
+    },
+    {
+      "id": "K3",
+      "entry_markdown": "Veysi yê MALA SAF. System-map relation D4–Ruh–Melek–Intervene/K06. [Canonical domain guide](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/EVRENIN_SISTEMI_KANONIK_V04_2026-11-22.md); [public system graph](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/graph/evrenin-sistemi.json). A founder ontological/theological relation; not a measured intervention law."
+    },
+    {
+      "id": "K4",
+      "entry_markdown": "Veysi yê MALA SAF. Human History (INSAN-TARIHI-01), v08 manuscript, and History of Being (VARLIK-TARIHI-01), v08. [Human History entry](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/INSAN-TARIHI-01.html); [History of Being full text](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v08/en.html). The Human History manuscript was consulted in the author corpus; its catalogue entry is not represented as a public full text."
+    },
+    {
+      "id": "K5",
+      "entry_markdown": "Veysi yê MALA SAF. Historical Hebûn–Zanabûn History of Being sequence, Judgment Age, Renewal and Layered Time texts. [Historical reading links and scope](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-SAPMASI-NUH-01/v04-r01/PUBLIC-SOURCE-REGISTER.json). Historical interpretations are distinguished from current definitions."
+    },
+    {
+      "id": "K6",
+      "entry_markdown": "Veysi yê MALA SAF. [Zeman v17-r02](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v17-r02/en.html); [L2-K04 v15-r01](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v15-r01/en.html); [L2-RUH-ZAMAN-01 v03-r01](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/en.html); [The Expansion of the Universe v01-r03](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/en.html). Source roles and public reading links: [source register](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-SAPMASI-NUH-01/v04-r01/PUBLIC-SOURCE-REGISTER.json)."
+    }
+  ],
+  "historical_readings": [
+    {
+      "title": "13_Hukum-Fitrat-ve_Ahlak_Yeniden_baslangic",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/00-katmanli-varl%C4%B1k-okumasi/13_Hukum-Fitrat-ve_Ahlak_Yeniden_baslangic.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "03_melek_iblis_ilk_varliklar",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/01_ontoloji/03_melek_iblis_ilk_varliklar.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "07_insan_besinci_boyut",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/01_ontoloji/07_insan_besinci_boyut.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "11_hukum_cagına_giris__doğal_toplumsal_ve_ilahi_sonuclari",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/04_tarih/11_hukum_cag%C4%B1na_giris__do%C4%9Fal_toplumsal_ve_ilahi_sonuclari.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "01_İlk_Yaratilis_Kalem_Ve_Varligin_Bilgiyle_Balamasi",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/01_%C4%B0lk_Yaratilis_Kalem_Ve_Varligin_Bilgiyle_Balamasi.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "02_ilk_Nesiller_Bilen_Öznenin_Baslangici",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/02_ilk_Nesiller_Bilen_%C3%96znenin_Baslangici.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "03_İnsanlik_Tarihi_Bile_Özne_Hz_Adem",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/03_%C4%B0nsanlik_Tarihi_Bile_%C3%96zne_Hz_Adem.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "04__Hz_Adem_Hz_Nuh_ArasinakiEvre",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/04__Hz_Adem_Hz_Nuh_ArasinakiEvre.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "05_ilk_insanlik_Hüküm_Ve_Ahlak_Evreleri",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/05_ilk_insanlik_H%C3%BCk%C3%BCm_Ve_Ahlak_Evreleri.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "06_İbrahimden_Musaya_Ahlaktan_hükme_Gecis",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/06_%C4%B0brahimden_Musaya_Ahlaktan_h%C3%BCkme_Gecis.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "07_Musadan_Davud_Ve_Süleymana_Hukmun_Kurumsallasması",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/07_Musadan_Davud_Ve_S%C3%BCleymana_Hukmun_Kurumsallasmas%C4%B1.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "08_Hükmün_Cokusu_Ve_Hz_İanın_AhlakiCağrisi",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/08_H%C3%BCkm%C3%BCn_Cokusu_Ve_Hz_%C4%B0an%C4%B1n_AhlakiCa%C4%9Frisi.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "09_Evrensel_Ahlak_Ve_Hz_Muhammed_İle_Dengenin_Tamamlanması",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/09_Evrensel_Ahlak_Ve_Hz_Muhammed_%C4%B0le_Dengenin_Tamamlanmas%C4%B1.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "10_Cokus_Ahlaktan_Kopan_Medeniyetlerin_Yapisal_Dagılması",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/10_Cokus_Ahlaktan_Kopan_Medeniyetlerin_Yapisal_Dag%C4%B1lmas%C4%B1.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "11_cokusten_cikis_Ahlak_Merkezli_Yeniden_İnsa",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/makaleler/11_Varl%C4%B1k_Tarihi/11_cokusten_cikis_Ahlak_Merkezli_Yeniden_%C4%B0nsa.md",
+      "role": "Historical interpretive source, not independent empirical support."
+    },
+    {
+      "title": "26_Zamanin_Katmanli_Yorumu",
+      "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/blob/bc5d0de5d71bc814d203a96d08e53231e4ab15a5/archive/2026-11-28/snapshot/rasterast/Rasterast-Serisi/26_Zamanin_Katmanli_Yorumu",
+      "role": "Historical interpretive source, not independent empirical support."
+    }
+  ],
+  "read_scope": "Selected source passages, structure and terminology were reviewed. This is not a systematic review of every article version, a full critical edition comparison, or an independent reanalysis of raw archaeological data.",
+  "human_history_note": "The v08 manuscript was consulted in the author corpus. Its public catalogue entry is not a claim that a full public manuscript was found."
+}

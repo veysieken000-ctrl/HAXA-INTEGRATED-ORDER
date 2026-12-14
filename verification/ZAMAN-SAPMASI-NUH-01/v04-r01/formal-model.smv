@@ -1,0 +1,33 @@
+-- Reference example for nuXmv / NuSMV. No external model checker was run.
+-- The Python explorer checks the declared transition graph independently.
+-- e is abstract disruption; the controller's angelic role is a founder premise.
+MODULE main
+VAR
+  e : 0..20;
+  wait : 0..2;
+IVAR
+  d : 0..2;
+ASSIGN
+  init(e) := 3;
+  init(wait) := 2;
+  next(e) := case
+    e = 20 : 20;
+    wait > 0 & e + d >= 20 : 20;
+    wait > 0 : e + d;
+    e + d <= 5 : 0;
+    e + d - 5 >= 20 : 20;
+    TRUE : e + d - 5;
+  esac;
+  next(wait) := case
+    e = 20 : 0;
+    wait > 0 : wait - 1;
+    TRUE : 0;
+  esac;
+DEFINE
+  intervene := wait = 0;
+  restored := e = 0 & wait = 0;
+INVARSPEC e < 20
+CTLSPEC AG AF restored
+CTLSPEC AG (restored -> AX restored)
+-- Expected for this stipulated example: safety, universal eventual restoration,
+-- and persistence. These are model properties, not evidence of an angelic agent.

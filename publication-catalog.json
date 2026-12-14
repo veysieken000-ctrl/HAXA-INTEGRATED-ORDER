@@ -1140,22 +1140,39 @@
       "question": "Su örtüsü hipotezini hangi nicel sınırlar kısıtlar?",
       "route": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v03",
+      "public_version": "v04-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZAMAN-SAPMASI-NUH-01/v03/en.html"
+          "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZAMAN-SAPMASI-NUH-01/v03/ku.html"
+          "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZAMAN-SAPMASI-NUH-01/v03/index.html",
-      "machine_path": "publications/ZAMAN-SAPMASI-NUH-01/v03/MACHINE-READABLE.json",
+      "files_path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+      "machine_path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "site_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "publication_language": "en",
+      "doi": null,
+      "zenodo_url": null,
+      "zenodo_status": "draft",
+      "zenodo_file_count": 0,
+      "scientific_status": "research_preprint",
+      "peer_reviewed": false,
+      "independent_language_review_complete": false
     },
     {
       "key": "A13",

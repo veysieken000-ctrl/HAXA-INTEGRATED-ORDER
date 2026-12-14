@@ -1,0 +1,672 @@
+{
+  "schema": "zanistarast.d4-intervention-check.v1",
+  "date": "2026-12-14",
+  "model": "v04-r01",
+  "claim_status": "CONDITIONAL_MATHEMATICAL_AND_SOFTWARE_RESULTS",
+  "angelic_assignment": "EXPLICIT_FOUNDER_PREMISE_NOT_ESTABLISHED_BY_COMPUTATION",
+  "parameter_cases": 3080,
+  "robust_safe_recovery_cases": 1633,
+  "reachable_states_across_cases": 34898,
+  "disturbance_edges_across_cases": 102946,
+  "exact_worst_time_comparisons": 1633,
+  "criterion_and_graph_agree": true,
+  "common_clock": {
+    "exact_rational_cases": 1000,
+    "passed": true,
+    "scope": "shared parameter and correct coordinate transformation; no claim about all environmental mechanisms"
+  },
+  "shell": {
+    "water_mass_kg": 5.108654942606495e+21,
+    "added_shell_rate": -5.950075688011951e-13,
+    "difference_after_10000_hypothetical_years_seconds": -0.18777010853200596,
+    "redistribution_upper_rate": 9.33199587001353e-16,
+    "uniform_redistribution_rate": 4.670876643683625e-16,
+    "potential_integral_agrees": true,
+    "synthetic_parameters": true
+  },
+  "carbon": {
+    "synthetic_box_cases": 9261,
+    "clean_conventional_age_lower_BP": 28753.63897772068,
+    "clean_conventional_age_upper_BP": 32356.077008176213,
+    "finite_upper_bound_fails_if_modern_fraction_can_approach_measured_fraction": true,
+    "actual_samples_corrected": false
+  },
+  "observational_and_history": {
+    "same_observation_trace_pairs": 2187,
+    "controller_ontology_identified_by_these_traces": false,
+    "history_prefix_preserved": true,
+    "one_time_restoration_without_invariance_can_relapse": true
+  },
+  "examples": {
+    "adequate_response": {
+      "parameters": {
+        "initial": 3,
+        "disturbance_max": 2,
+        "correction": 5,
+        "delay": 2,
+        "failure": 20
+      },
+      "criterion": {
+        "pre_intervention_upper": 7,
+        "positive_correction_margin": 3,
+        "robust_safe_recovery": true,
+        "restoration_bound_steps": 5
+      },
+      "graph": {
+        "safe": true,
+        "all_histories_reach_target": true,
+        "target_invariant": true,
+        "robust_safe_recovery": true,
+        "states": 12,
+        "disturbance_edges": 36
+      },
+      "trace": [
+        {
+          "step": 0,
+          "disruption": 3,
+          "wait": 2,
+          "event": "rupture"
+        },
+        {
+          "step": 1,
+          "disruption": 5,
+          "wait": 1,
+          "disturbance": 2,
+          "event": "wait"
+        },
+        {
+          "step": 2,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "wait"
+        },
+        {
+          "step": 3,
+          "disruption": 4,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 4,
+          "disruption": 1,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 5,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "first_restoration"
+        },
+        {
+          "step": 6,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 7,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 8,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 9,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 10,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 11,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 12,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 13,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 14,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 15,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 16,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 17,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 18,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        }
+      ]
+    },
+    "insufficient_rate": {
+      "parameters": {
+        "initial": 3,
+        "disturbance_max": 2,
+        "correction": 2,
+        "delay": 2,
+        "failure": 20
+      },
+      "criterion": {
+        "pre_intervention_upper": 7,
+        "positive_correction_margin": 0,
+        "robust_safe_recovery": false,
+        "restoration_bound_steps": null
+      },
+      "graph": {
+        "safe": true,
+        "all_histories_reach_target": false,
+        "target_invariant": true,
+        "robust_safe_recovery": false,
+        "states": 12,
+        "disturbance_edges": 36
+      },
+      "trace": [
+        {
+          "step": 0,
+          "disruption": 3,
+          "wait": 2,
+          "event": "rupture"
+        },
+        {
+          "step": 1,
+          "disruption": 5,
+          "wait": 1,
+          "disturbance": 2,
+          "event": "wait"
+        },
+        {
+          "step": 2,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "wait"
+        },
+        {
+          "step": 3,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 4,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 5,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 6,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 7,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 8,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 9,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 10,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 11,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 12,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 13,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 14,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 15,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 16,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 17,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        },
+        {
+          "step": 18,
+          "disruption": 7,
+          "wait": 0,
+          "disturbance": 2,
+          "event": "intervention"
+        }
+      ]
+    },
+    "late_response": {
+      "parameters": {
+        "initial": 3,
+        "disturbance_max": 3,
+        "correction": 6,
+        "delay": 6,
+        "failure": 20
+      },
+      "criterion": {
+        "pre_intervention_upper": 21,
+        "positive_correction_margin": 3,
+        "robust_safe_recovery": false,
+        "restoration_bound_steps": null
+      },
+      "graph": {
+        "safe": false,
+        "all_histories_reach_target": false,
+        "target_invariant": true,
+        "robust_safe_recovery": false,
+        "states": 72,
+        "disturbance_edges": 288
+      },
+      "trace": [
+        {
+          "step": 0,
+          "disruption": 3,
+          "wait": 6,
+          "event": "rupture"
+        },
+        {
+          "step": 1,
+          "disruption": 6,
+          "wait": 5,
+          "disturbance": 3,
+          "event": "wait"
+        },
+        {
+          "step": 2,
+          "disruption": 9,
+          "wait": 4,
+          "disturbance": 3,
+          "event": "wait"
+        },
+        {
+          "step": 3,
+          "disruption": 12,
+          "wait": 3,
+          "disturbance": 3,
+          "event": "wait"
+        },
+        {
+          "step": 4,
+          "disruption": 15,
+          "wait": 2,
+          "disturbance": 3,
+          "event": "wait"
+        },
+        {
+          "step": 5,
+          "disruption": 18,
+          "wait": 1,
+          "disturbance": 3,
+          "event": "wait"
+        },
+        {
+          "step": 6,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 7,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 8,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 9,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 10,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 11,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 12,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 13,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 14,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 15,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 16,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 17,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        },
+        {
+          "step": 18,
+          "disruption": 20,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "critical_failure"
+        }
+      ]
+    },
+    "fast_high_disturbance": {
+      "parameters": {
+        "initial": 4,
+        "disturbance_max": 3,
+        "correction": 7,
+        "delay": 0,
+        "failure": 20
+      },
+      "criterion": {
+        "pre_intervention_upper": 4,
+        "positive_correction_margin": 4,
+        "robust_safe_recovery": true,
+        "restoration_bound_steps": 1
+      },
+      "graph": {
+        "safe": true,
+        "all_histories_reach_target": true,
+        "target_invariant": true,
+        "robust_safe_recovery": true,
+        "states": 2,
+        "disturbance_edges": 8
+      },
+      "trace": [
+        {
+          "step": 0,
+          "disruption": 4,
+          "wait": 0,
+          "event": "rupture"
+        },
+        {
+          "step": 1,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "first_restoration"
+        },
+        {
+          "step": 2,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 3,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 4,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 5,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 6,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 7,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 8,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 9,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 10,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 11,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 12,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 13,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 14,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 15,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 16,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 17,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        },
+        {
+          "step": 18,
+          "disruption": 0,
+          "wait": 0,
+          "disturbance": 3,
+          "event": "intervention"
+        }
+      ]
+    }
+  },
+  "external_model_checker_run": false,
+  "empirical_data_fitted": false
+}
