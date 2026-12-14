@@ -311,27 +311,36 @@
       ],
       "science_order": 2,
       "science_section": 1,
-      "title": "Hebûn Ontolojisi: Ehad’ın kurucu hükmü, yaratılmış varlık ve hükme dönüş",
-      "title_en": "Hebûn Ontology: Ehad's Constitutive Judgment, Created Being and the Return to Judgment",
-      "question": "Ehad’ın kurucu hükmünden bireyleşmeye hangi öncüllerle geçilir?",
+      "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
+      "title_en": "Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness",
+      "question": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
       "route": "makaleler/H01.html",
       "reading_status": "public_full_text",
-      "public_version": "v13",
+      "public_version": "v15-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/H01/v13/en.html"
+          "path": "publications/H01/v15-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/H01/v15-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/H01/v13/ku.html"
+          "path": "publications/H01/v15-r01/ku.html"
         }
       ],
-      "files_path": "publications/H01/v13/index.html",
-      "machine_path": null,
+      "files_path": "publications/H01/v15-r01/index.html",
+      "machine_path": "publications/H01/v15-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "title_ku": "Ontolojiya Hebûnê: Çavkaniya Sazker, Tekîtî û Yekparebûna Qatdar",
+      "doi": "10.5281/zenodo.25207847",
+      "doi_state": "PUBLISHED",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html"
     },
     {
       "key": "H02",

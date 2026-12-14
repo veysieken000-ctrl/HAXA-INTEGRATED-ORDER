@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.ai-discovery.v2",
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-14",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -36,7 +36,9 @@
     "system_map": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/graph/evrenin-sistemi.json",
     "status": "FOUNDER_CONCEPTUAL_CONTEXT",
     "empirical_validation_implied": false,
-    "replaces_final_manuscripts": false
+    "replaces_final_manuscripts": false,
+    "current_full_article": "publications/H01/v15-r01/PUBLICATION.json",
+    "guide_is_historical": true
   },
   "active_entrypoints": [
     "README.md",
@@ -199,7 +201,13 @@
     "publications/A07/v09/fulltext-ku.json",
     "publications/A07/v09/TRANSLATION.json",
     "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
-    "HEBUN-CONTEXT.json"
+    "HEBUN-CONTEXT.json",
+    "publications/H01/v15-r01/PUBLICATION.json",
+    "publications/H01/v15-r01/MACHINE-READABLE.json",
+    "publications/H01/v15-r01/index.html",
+    "publications/H01/v15-r01/en.html",
+    "publications/H01/v15-r01/tr.html",
+    "publications/H01/v15-r01/ku.html"
   ],
   "system_map": {
     "title": "Evrenin sistemi",
@@ -475,6 +483,28 @@
           "Zanabûn epistemology"
         ]
       }
+    },
+    {
+      "article_id": "H01",
+      "version": "v15-r01",
+      "title": "Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness",
+      "doi": "10.5281/zenodo.25207847",
+      "doi_state": "PUBLISHED",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/H01/v15-r01/PUBLICATION.json",
+      "reading_page": "publications/H01/v15-r01/index.html",
+      "original": "publications/H01/v15-r01/en.html",
+      "turkish": "publications/H01/v15-r01/tr.html",
+      "kurmanci": "publications/H01/v15-r01/ku.html",
+      "machine_readable": "publications/H01/v15-r01/MACHINE-READABLE.json",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "licence": "CC-BY-4.0",
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html",
+      "separate_translation_doi": false
     }
   ],
   "synthesis_revision_status": {

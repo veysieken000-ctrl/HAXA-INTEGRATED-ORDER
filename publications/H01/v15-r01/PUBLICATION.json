@@ -1,0 +1,165 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "H01",
+  "scientific_version": "v15-r01",
+  "presentation": "p01",
+  "title": "Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness",
+  "titles": {
+    "en": "Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness",
+    "tr": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
+    "ku": "Ontolojiya Hebûnê: Çavkaniya Sazker, Tekîtî û Yekparebûna Qatdar"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826",
+    "single_human_author": true
+  },
+  "date": "2026-12-14",
+  "doi": "10.5281/zenodo.25207847",
+  "concept_doi": "10.5281/zenodo.24664706",
+  "doi_url": "https://doi.org/10.5281/zenodo.25207847",
+  "zenodo_record_id": "25207847",
+  "zenodo_state": "PUBLISHED",
+  "zenodo_english_only": true,
+  "zenodo_expected_file_count": 4,
+  "license": "CC-BY-4.0",
+  "status": "AUTHOR_PREPRINT",
+  "previous_publication": {
+    "version": "v13",
+    "doi": "10.5281/zenodo.24664707",
+    "preserved": true
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "files": [
+    {
+      "filename": "H01-EN-v15-r01.docx",
+      "bytes": 119500,
+      "sha256": "6bac0b47fd288cf0e32829eb6659217878b7277d1038a261e8e41e0f3b002cdc",
+      "md5": "7eb4649ec00f190a36cabd5d7fee2144",
+      "git_blob": "b33d1a8205548c6e85774f6ae665ee9939aa6206"
+    },
+    {
+      "filename": "H01-EN-v15-r01.fulltext.json",
+      "bytes": 69435,
+      "sha256": "6a3787bc5cc94139f34f65a34887b9b6924046d546d218b2bbda5f98fb27a4b5",
+      "md5": "ec49ea1afa087597e0ae313c60b07f14",
+      "git_blob": "17af70a9028e09086c1677cac4a6388f6be60f2d"
+    },
+    {
+      "filename": "H01-EN-v15-r01.html",
+      "bytes": 186412,
+      "sha256": "88a52c36af7eb7b317fc95ccf609c30fe5807a5330c933184014f4fcc9634796",
+      "md5": "67d807bbee7ecf69745a644fcc69f050",
+      "git_blob": "2cc9e3d0c99db6c56620a4768a3bd6e1d6a79c4c"
+    },
+    {
+      "filename": "H01-EN-v15-r01.md",
+      "bytes": 63803,
+      "sha256": "0ef90932a5d79d19edc4063c53b44039205869381beefe4bcd39370efd0b1b38",
+      "md5": "4069fceb06a4c2a90ac98302f99f1f06",
+      "git_blob": "cc95e88b8362b282087c1a1d4be3961536b2d19a"
+    },
+    {
+      "filename": "H01-EN-v15-r01.pdf",
+      "bytes": 367871,
+      "sha256": "2649e08fa2b6f796841b44bd3c093f9d72cb53c619d3abd52db1e79267544038",
+      "md5": "3a655c43007e4d0351a85976eaa62dea",
+      "git_blob": "c99940e51330b4d1457c097932df870d801c4792"
+    },
+    {
+      "filename": "H01-KU-v15-r01.docx",
+      "bytes": 116555,
+      "sha256": "d75925faa51a99544e1b4e6ba71dfa7e32d22bc3981bff4fb1986312652f670a",
+      "md5": "b99599d60169d48e276bdbbc392ca134",
+      "git_blob": "6818477f51e681eb4a831df96cc27d35b85bf6b3"
+    },
+    {
+      "filename": "H01-KU-v15-r01.fulltext.json",
+      "bytes": 71390,
+      "sha256": "de8593bf2cfdaa3ae711446c8810df6fffbb6dffe1d1710859cbc8da4b761384",
+      "md5": "69f3573f9d445f27d480755de462f7fe",
+      "git_blob": "2b76a42bd38046410a9afd9dcd999a84c4436546"
+    },
+    {
+      "filename": "H01-KU-v15-r01.html",
+      "bytes": 184446,
+      "sha256": "db990ab1e4b0db280e31e922bf228279eb088d9ca276ce64914523a3b2e218a6",
+      "md5": "ba2e9944ff71f8d8c706b85f2ce4b20c",
+      "git_blob": "81030b6917c8d68249f0308acc8671848a17ea5e"
+    },
+    {
+      "filename": "H01-KU-v15-r01.md",
+      "bytes": 65712,
+      "sha256": "ef054357cb52455679b579ec29b4d025450d2d092a4b73601e1727a72da011da",
+      "md5": "75647130105710ab3499f1e2ed4b7870",
+      "git_blob": "37656a2bcf50b68bcdda8e6a77df8db2d41e7c8c"
+    },
+    {
+      "filename": "H01-KU-v15-r01.pdf",
+      "bytes": 371856,
+      "sha256": "396de1b8f4fb9016657b3cf7666d2a25555efbd645a52fb2f0624db4ef449610",
+      "md5": "762e7cb28ea594ee2927d16db49423d8",
+      "git_blob": "fa3ec1efe970591ced099eaafd2f1ad5592c97cc"
+    },
+    {
+      "filename": "H01-TR-v15-r01.docx",
+      "bytes": 119451,
+      "sha256": "14ac591505775100bf7dbfb07ab97dc9dbc9fcfce4cf101d54ef441e891f499d",
+      "md5": "c1be287bd1896459e4abfd97bffa84ea",
+      "git_blob": "97a9b125eb6cbb2ddaeeca8276e0deb4ff5f3fce"
+    },
+    {
+      "filename": "H01-TR-v15-r01.fulltext.json",
+      "bytes": 74725,
+      "sha256": "a09bdaf8dc0c2527bd433e0d828adec8f8f6b14e3bc7b9b96a9723ad68f95510",
+      "md5": "fbd1723607023415435040ebd7166524",
+      "git_blob": "3e5fe0ec62ad68200fd5741c590f0872c921575b"
+    },
+    {
+      "filename": "H01-TR-v15-r01.html",
+      "bytes": 189849,
+      "sha256": "5d07584e6061eee04f78f3459b6860d0d69545cc31d5c699e982572bf80a7678",
+      "md5": "f987920e98bc4430b7e32f6472f0ded7",
+      "git_blob": "c13bdb8e3f80a5adcca8b1d776ebe9fbbe180c90"
+    },
+    {
+      "filename": "H01-TR-v15-r01.md",
+      "bytes": 69065,
+      "sha256": "fbcccc33d3ad0cabbcdf1b0b672477e5f89a7456eed08d1d6cb5fe7381afe2f6",
+      "md5": "b8b7150cba29acb2cffa63df73842328",
+      "git_blob": "051b9c1a7518a16e4801f7ba4132f74e12615f97"
+    },
+    {
+      "filename": "H01-TR-v15-r01.pdf",
+      "bytes": 365870,
+      "sha256": "edc02a5a843fb98f64db859f14142ff47027856172d37b60dc934692dcb969c8",
+      "md5": "a5e44d8cb0b37d27f4e46e43e9216aad",
+      "git_blob": "ccb680ec78f1ab68b269a2af0b13e8c22ce06acc"
+    }
+  ],
+  "counts_each_language": {
+    "main_sections": 8,
+    "proofs": 4,
+    "display_equations": 6,
+    "tables": 2,
+    "figures": 1,
+    "references": 20
+  },
+  "pdf_pages": {
+    "EN": 22,
+    "TR": 21,
+    "KU": 21
+  },
+  "ai_assisted": true,
+  "translation_ai_assisted": true,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "journal_acceptance_claimed": false,
+  "separate_translation_doi": false,
+  "scientific_source_body_preserved": true,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html"
+}

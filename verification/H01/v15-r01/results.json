@@ -1,0 +1,189 @@
+{
+  "schema": "zanistarast.h01.formal-check.v1",
+  "article_id": "H01",
+  "version": "v15-r01",
+  "result": "PASS",
+  "scope": "Finite witnesses supplement the written proofs; no empirical or metaphysical truth is established by enumeration.",
+  "proposition_1": {
+    "models": [
+      {
+        "individuals": 1,
+        "sources": 1,
+        "distinct_essence_references": 1
+      },
+      {
+        "individuals": 2,
+        "sources": 1,
+        "distinct_essence_references": 2
+      },
+      {
+        "individuals": 3,
+        "sources": 1,
+        "distinct_essence_references": 3
+      }
+    ],
+    "result": "PASS"
+  },
+  "proposition_2": {
+    "histories": [
+      {
+        "mapping": {
+          "left": "left_final",
+          "right": "right_final"
+        },
+        "observation": {
+          "initial_occupied": [
+            "left",
+            "right"
+          ],
+          "final_occupied": [
+            "left",
+            "right"
+          ],
+          "initial_edges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "final_edges": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "first_bearer_end": "left_final"
+      },
+      {
+        "mapping": {
+          "left": "right_final",
+          "right": "left_final"
+        },
+        "observation": {
+          "initial_occupied": [
+            "left",
+            "right"
+          ],
+          "final_occupied": [
+            "left",
+            "right"
+          ],
+          "initial_edges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "final_edges": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "first_bearer_end": "right_final"
+      }
+    ],
+    "result": "PASS"
+  },
+  "proposition_3": {
+    "human_layer_to_cosmic_scope": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 5
+    },
+    "injective": false,
+    "image_size": 5,
+    "result": "PASS"
+  },
+  "proposition_4": {
+    "truth_table": [
+      {
+        "choice": false,
+        "capacity": false,
+        "independent_arrangement": false,
+        "delivery": false
+      },
+      {
+        "choice": false,
+        "capacity": false,
+        "independent_arrangement": true,
+        "delivery": true
+      },
+      {
+        "choice": false,
+        "capacity": true,
+        "independent_arrangement": false,
+        "delivery": false
+      },
+      {
+        "choice": false,
+        "capacity": true,
+        "independent_arrangement": true,
+        "delivery": true
+      },
+      {
+        "choice": true,
+        "capacity": false,
+        "independent_arrangement": false,
+        "delivery": false
+      },
+      {
+        "choice": true,
+        "capacity": false,
+        "independent_arrangement": true,
+        "delivery": true
+      },
+      {
+        "choice": true,
+        "capacity": true,
+        "independent_arrangement": false,
+        "delivery": true
+      },
+      {
+        "choice": true,
+        "capacity": true,
+        "independent_arrangement": true,
+        "delivery": true
+      }
+    ],
+    "opposing_choice_witness": [
+      {
+        "choice": false,
+        "capacity": true,
+        "independent_arrangement": true,
+        "delivery": true
+      },
+      {
+        "choice": true,
+        "capacity": true,
+        "independent_arrangement": true,
+        "delivery": true
+      }
+    ],
+    "rights_relation_witness": [
+      {
+        "delivery": true,
+        "old_turn_intention": true,
+        "valid_turn": "morning",
+        "fulfils_current_turn": true
+      },
+      {
+        "delivery": true,
+        "old_turn_intention": true,
+        "valid_turn": "evening",
+        "fulfils_current_turn": false
+      }
+    ],
+    "result": "PASS"
+  },
+  "inherited_results": {
+    "snapshot_argument": "H01 v13 §6.2",
+    "layer_mapping": "ANA-SENTEZ-01 v07-r01 §3.2",
+    "chemical_and_biological_results": "Referenced within their original model scope, not reclassified as new experiments."
+  }
+}

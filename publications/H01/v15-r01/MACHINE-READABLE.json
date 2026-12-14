@@ -1,0 +1,42 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "H01",
+  "version": "v15-r01",
+  "doi": "10.5281/zenodo.25207847",
+  "concept_doi": "10.5281/zenodo.24664706",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "0009-0000-8560-6826",
+    "single_human_author": true
+  },
+  "license": "CC-BY-4.0",
+  "full_texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "H01-EN-v15-r01.md",
+      "full_text_json": "H01-EN-v15-r01.fulltext.json",
+      "pdf": "H01-EN-v15-r01.pdf",
+      "word": "H01-EN-v15-r01.docx"
+    },
+    {
+      "language": "tr",
+      "html": "tr.html",
+      "markdown": "H01-TR-v15-r01.md",
+      "full_text_json": "H01-TR-v15-r01.fulltext.json",
+      "pdf": "H01-TR-v15-r01.pdf",
+      "word": "H01-TR-v15-r01.docx"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "H01-KU-v15-r01.md",
+      "full_text_json": "H01-KU-v15-r01.fulltext.json",
+      "pdf": "H01-KU-v15-r01.pdf",
+      "word": "H01-KU-v15-r01.docx"
+    }
+  ],
+  "scientific_status": "AUTHOR_PREPRINT",
+  "peer_reviewed": false,
+  "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html"
+}

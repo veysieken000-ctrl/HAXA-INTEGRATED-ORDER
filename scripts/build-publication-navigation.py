@@ -107,7 +107,10 @@ def render(root):
         else:
             body+='<p class="catalog-note">Bu sayfa çalışmanın konu dizinindeki kalıcı girişidir. Tam metin yayımlandığında aynı girişten okunacaktır.</p>'
         if r['key']=='H01':
-            body+=f'<p class="catalog-note">Açık tam metin v13 sürümüdür. Daha güncel Hebûn kavram açıklamaları {anchor(p+"docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md","güncel kavram kılavuzunda")} bulunur; bu kılavuz ayrı bir tam metin yayını değildir.</p>'
+            if r.get('doi'):
+                body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p><p>{anchor(r["verification_url"],"Biçimsel modeller ve yeniden üretilebilirlik")}</p>'
+            else:
+                body+=f'<p class="catalog-note">Açık tam metin v13 sürümüdür. Daha güncel Hebûn kavram açıklamaları {anchor(p+"docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md","güncel kavram kılavuzunda")} bulunur; bu kılavuz ayrı bir tam metin yayını değildir.</p>'
         if r['key']=='H02':
             body+=f'<p class="catalog-note">İkinci bilenin güncel tanımı ve bilim–toplum ilişkisi: {anchor(p+"docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md","Zanabûn kavram açıklaması")}.</p>'
         if r['key']=='H03':
@@ -126,7 +129,7 @@ def render(root):
         children=[x['key'] for x in d['topics'] if x.get('parent')==key]
         if children:body+=topic_links(children,p)
         body+='</section>'
-        if key=='hebun':body+=f'<section class="catalog-section"><h2>Hebûn ana makalesi</h2><div class="catalog-actions">{reading_links(byid["H01"],p)}</div><p>{anchor(p+"docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md","Güncel Hebûn kavram kılavuzu")}</p></section>'
+        if key=='hebun':body+=f'<section class="catalog-section"><h2>Hebûn ana makalesi</h2><div class="catalog-actions">{reading_links(byid["H01"],p)}</div><p>{anchor(p+"docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md","Önceki kavram açıklaması · 12 Aralık 2026")}</p></section>'
         if key=='zanabun':body+=f'<section class="catalog-section"><h2>Zanabûn ana makalesi</h2><div class="catalog-actions">{reading_links(byid["H02"],p)}</div><p>{anchor(p+"docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md","İkinci bilen ve bilim–toplum ilişkisi · güncel açıklama")}</p></section>'
         if key in ('rasterast','rasterast-bilim'):
             body+=f'<section class="catalog-section"><h2>Rasterast ana makalesi · H03</h2><div class="catalog-actions">{reading_links(byid["H03"],p)}</div><p>{anchor(AI+"verification/H03/v13-r01/index.html","Tıklanabilir doğrulama kaynakları")}</p></section>'
