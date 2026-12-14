@@ -1,0 +1,264 @@
+{
+  "schema": "zanistarast.a12.argument-trace.v1",
+  "count": 24,
+  "claims": [
+    {
+      "id": "C01",
+      "type": "FOUNDER_PREMISE",
+      "claim_tr": "Duygu özü koruyan kanundur.",
+      "grounds": [
+        "DUY P25,P60,P73",
+        "F17"
+      ],
+      "locator": "2–3",
+      "limit": "Bir olayın her nesne yorumunun doğru olduğu çıkmaz."
+    },
+    {
+      "id": "C02",
+      "type": "CURRENT_FOUNDER_PREMISE",
+      "claim_tr": "Öz değişmez; gelişen katmanlarla gerçekleşmedir.",
+      "grounds": [
+        "HC"
+      ],
+      "locator": "3",
+      "limit": "Özün ölçülmüş fiziksel katsayısı verilmez."
+    },
+    {
+      "id": "C03",
+      "type": "CURRENT_FOUNDER_DEFINITION",
+      "claim_tr": "İkinci bilen sonucun kesinleşmiş doğruluk karşılığıdır.",
+      "grounds": [
+        "ZC"
+      ],
+      "locator": "2",
+      "limit": "İkinci kişi sayısı değildir."
+    },
+    {
+      "id": "C04",
+      "type": "PROPOSED_CONCEPTUAL_BRIDGE",
+      "claim_tr": "Fıtrî duygusal zekâ korunma yönelişinde duygusal bilgiyi işler.",
+      "grounds": [
+        "F14",
+        "EI-C"
+      ],
+      "locator": "4",
+      "limit": "Yeni doğrulanmış psikolojik faktör değildir."
+    },
+    {
+      "id": "C05",
+      "type": "PROPOSED_CONCEPTUAL_BRIDGE",
+      "claim_tr": "İradî mantıksal zekâ verilen işlemleri akıl ve tercihle kullanır.",
+      "grounds": [
+        "F14",
+        "F17"
+      ],
+      "locator": "4",
+      "limit": "Zekâ ile akıl aynı kavram değildir."
+    },
+    {
+      "id": "C06",
+      "type": "PROPOSED_CONCEPTUAL_BRIDGE",
+      "claim_tr": "İki yöneliş dört ilişkide birleşir.",
+      "grounds": [
+        "CONCEPT-BRIDGES.json"
+      ],
+      "locator": "4",
+      "limit": "Ölçülmüş nedensel mimari değildir."
+    },
+    {
+      "id": "C07",
+      "type": "FOUNDER_REPRESENTATION",
+      "claim_tr": "Erkek doğrusal ve dişi dairesel gelişimi bütünlükte temsil eder.",
+      "grounds": [
+        "F14"
+      ],
+      "locator": "5",
+      "limit": "Doğuştan cinsiyet katsayıları türetilmez."
+    },
+    {
+      "id": "C08",
+      "type": "CONCEPTUAL_LIMIT",
+      "claim_tr": "Temsil bireyin bütün yetilerini belirlemez.",
+      "grounds": [
+        "5 argument",
+        "TV",
+        "HY"
+      ],
+      "locator": "5",
+      "limit": "İki cinsiyet arasında hiçbir fark bulunmadığı da ileri sürülmez."
+    },
+    {
+      "id": "C09",
+      "type": "FOUNDER_DIRECTION_AND_INTERPRETATION",
+      "claim_tr": "Doğal kuruluş ve toplumsal yönelim iki açıklama evresidir.",
+      "grounds": [
+        "F14",
+        "LV"
+      ],
+      "locator": "6",
+      "limit": "Sabit yaş veya toplumsal etkisiz başlangıç icat edilmez."
+    },
+    {
+      "id": "C10",
+      "type": "FOUNDER_DIRECTION",
+      "claim_tr": "Toplumsal yönelim doğal yönelimi bozabilir.",
+      "grounds": [
+        "F14"
+      ],
+      "locator": "6",
+      "limit": "Her kültür veya öğrenme bozulma değildir."
+    },
+    {
+      "id": "C11",
+      "type": "CONCEPTUAL_ARGUMENT",
+      "claim_tr": "Korunma görevi her olayda isabet garantisi değildir.",
+      "grounds": [
+        "DUY P69–78",
+        "F17"
+      ],
+      "locator": "8",
+      "limit": "Karşı sonuç korunma diye yeniden adlandırılmaz."
+    },
+    {
+      "id": "C12",
+      "type": "CONCEPTUAL_ARGUMENT",
+      "claim_tr": "Gerçek duygu, yanlış nesne yorumuyla bağdaşır.",
+      "grounds": [
+        "A12v4",
+        "A13"
+      ],
+      "locator": "8",
+      "limit": "Yaşantı veya insan değeri reddedilmez."
+    },
+    {
+      "id": "C13",
+      "type": "LOGICAL_ARGUMENT",
+      "claim_tr": "Geçerli çıkarım yanlış öncülle olaya uygun sonuç vermeyebilir.",
+      "grounds": [
+        "8 counterexample"
+      ],
+      "locator": "8",
+      "limit": "Mantık işlevsiz sayılmaz."
+    },
+    {
+      "id": "C14",
+      "type": "INHERITED_CONDITIONAL_RESULT",
+      "claim_tr": "Hatasız belirleme hedefin gözlem hücrelerinde sabitliğine denktir.",
+      "grounds": [
+        "A12v4 §7"
+      ],
+      "locator": "9 eq1",
+      "limit": "Yeni genel matematik keşfi değildir."
+    },
+    {
+      "id": "C15",
+      "type": "CONDITIONAL_THEOREM",
+      "claim_tr": "Uygun politika her gözlemde ortak uygun eylemin bulunmasına denktir.",
+      "grounds": [
+        "9 Proposition 1",
+        "model.py"
+      ],
+      "locator": "9 eq2–4",
+      "limit": "A(s) normatif gerekçesi ayrıca gerekir."
+    },
+    {
+      "id": "C16",
+      "type": "CONDITIONAL_THEOREM",
+      "claim_tr": "Sorular her minimal çatışmayı ayırıyorsa ve ancak o zaman uygun politika vardır.",
+      "grounds": [
+        "10 Proposition 2",
+        "model.py"
+      ],
+      "locator": "10",
+      "limit": "Sonlu, doğru yanıtlı, durumu değiştirmeyen soru modelidir."
+    },
+    {
+      "id": "C17",
+      "type": "COUNTEREXAMPLE",
+      "claim_tr": "İkili ortaklık üçlü ortak eylem için yeterli değildir.",
+      "grounds": [
+        "triangle example",
+        "model.py"
+      ],
+      "locator": "10",
+      "limit": "Gerçek bir davranış önerisi değildir."
+    },
+    {
+      "id": "C18",
+      "type": "CONDITIONAL_COROLLARY",
+      "claim_tr": "Sabit A(s) altında gözlem ayrıntılandırması eski ortak eylemleri korur.",
+      "grounds": [
+        "10 refinement proof",
+        "model.py"
+      ],
+      "locator": "10",
+      "limit": "A(s) veya durum değişiyorsa yeniden kurulur."
+    },
+    {
+      "id": "C19",
+      "type": "CONDITIONAL_LINEAR_RESULT",
+      "claim_tr": "Belirtilmiş matris sınıfında sıfıra yakınsama bc<(1-a)(1-d) koşuluna denktir.",
+      "grounds": [
+        "11 Proposition 3",
+        "orientation_model.py"
+      ],
+      "locator": "11 eq7–9",
+      "limit": "Standart yardımcı doğrusal sonuç; psikolojik yasa değildir."
+    },
+    {
+      "id": "C20",
+      "type": "CONDITIONAL_COUNTEREXAMPLE",
+      "claim_tr": "Kararlı geri bildirim sabit dış yanlılıkla sıfır olmayan hata sürdürebilir.",
+      "grounds": [
+        "11 eq10",
+        "orientation_model.py"
+      ],
+      "locator": "11",
+      "limit": "Gerçek toplumsal neden tanımlanmadı."
+    },
+    {
+      "id": "C21",
+      "type": "IDENTIFICATION_LIMIT",
+      "claim_tr": "Cinsiyet etiketi bulunmayan denklem cinsiyete özgü katsayı tanımlamaz.",
+      "grounds": [
+        "11 relabeling",
+        "orientation_model.py"
+      ],
+      "locator": "11",
+      "limit": "Kurucu temsil kaldırılmaz; mekanizma kanıtı ayrı kalır."
+    },
+    {
+      "id": "C22",
+      "type": "METHOD_PROPOSAL",
+      "claim_tr": "Yanlış nesne bilgisi, erişim engeli, amaç ve uygulama farklı düzeltmeler ister.",
+      "grounds": [
+        "14 cases",
+        "LV",
+        "RAS"
+      ],
+      "locator": "14",
+      "limit": "Karşılaştırmalı uygulama faydası ölçülmedi."
+    },
+    {
+      "id": "C23",
+      "type": "COMPUTATIONAL_CHECK",
+      "claim_tr": "Politika/çatışma ve parametre hesapları bildirilen sonlu alanlarda uyuşur.",
+      "grounds": [
+        "MODEL-RESULTS.json",
+        "ORIENTATION-RESULTS.json"
+      ],
+      "locator": "15",
+      "limit": "Sayım genel kanıt veya deney yerine geçmez."
+    },
+    {
+      "id": "C24",
+      "type": "RESEARCH_STATUS",
+      "claim_tr": "Ayrı yayın gerekçesi ve son bilimsel/dil incelemesi açıktır.",
+      "grounds": [
+        "../../../publications/A12/v05-r01/PUBLICATION.json"
+      ],
+      "locator": "15–16",
+      "limit": "Bağımsız hakemlik veya son kabul iddia edilmez."
+    }
+  ]
+}

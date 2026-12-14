@@ -1,0 +1,183 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "A12",
+  "source_version": "v05-r01-p01",
+  "source_language": "en",
+  "source_doi": "10.5281/zenodo.25184519",
+  "translation_doi": null,
+  "uploaded_to_zenodo": false,
+  "AI_assisted": true,
+  "independent_language_review_complete": false,
+  "translated_on": "2026-12-14",
+  "scope": "Complete abstract,16 main sections,four tables,ten display equations,one inline equation,declarations and25 reference identifiers.",
+  "equations_exactly_preserved": true,
+  "references_exactly_preserved_in_kurmanji": true,
+  "checks": {
+    "en": {
+      "words": 6498,
+      "main_sections": 16,
+      "display_equations": 10,
+      "inline_math": 1,
+      "reference_ids": [
+        "DUY",
+        "SYN",
+        "HC",
+        "ZC",
+        "F17",
+        "F14",
+        "A12v4",
+        "A13",
+        "A05",
+        "EI-C",
+        "RAS",
+        "LV",
+        "Z17",
+        "K18",
+        "R19",
+        "N20",
+        "AR",
+        "SP",
+        "JA",
+        "GR",
+        "SI",
+        "KL",
+        "EI",
+        "TV",
+        "HY"
+      ],
+      "table_shapes": [
+        {
+          "columns": 3,
+          "data_rows": 6
+        },
+        {
+          "columns": 4,
+          "data_rows": 4
+        },
+        {
+          "columns": 4,
+          "data_rows": 6
+        },
+        {
+          "columns": 4,
+          "data_rows": 5
+        }
+      ],
+      "sha256": "fc59ada25930fc56fc7f76628c53da6e2cdbfdce232c597ac20dada22659edde"
+    },
+    "tr": {
+      "words": 5791,
+      "main_sections": 16,
+      "display_equations": 10,
+      "inline_math": 1,
+      "reference_ids": [
+        "DUY",
+        "SYN",
+        "HC",
+        "ZC",
+        "F17",
+        "F14",
+        "A12v4",
+        "A13",
+        "A05",
+        "EI-C",
+        "RAS",
+        "LV",
+        "Z17",
+        "K18",
+        "R19",
+        "N20",
+        "AR",
+        "SP",
+        "JA",
+        "GR",
+        "SI",
+        "KL",
+        "EI",
+        "TV",
+        "HY"
+      ],
+      "table_shapes": [
+        {
+          "columns": 3,
+          "data_rows": 6
+        },
+        {
+          "columns": 4,
+          "data_rows": 4
+        },
+        {
+          "columns": 4,
+          "data_rows": 6
+        },
+        {
+          "columns": 4,
+          "data_rows": 5
+        }
+      ],
+      "sha256": "6d8669d4f63d1bfae78a024d7087261ef80cd4254c3dffc2b8fbcadb23f6b4db"
+    },
+    "kmr": {
+      "words": 7000,
+      "main_sections": 16,
+      "display_equations": 10,
+      "inline_math": 1,
+      "reference_ids": [
+        "DUY",
+        "SYN",
+        "HC",
+        "ZC",
+        "F17",
+        "F14",
+        "A12v4",
+        "A13",
+        "A05",
+        "EI-C",
+        "RAS",
+        "LV",
+        "Z17",
+        "K18",
+        "R19",
+        "N20",
+        "AR",
+        "SP",
+        "JA",
+        "GR",
+        "SI",
+        "KL",
+        "EI",
+        "TV",
+        "HY"
+      ],
+      "table_shapes": [
+        {
+          "columns": 3,
+          "data_rows": 6
+        },
+        {
+          "columns": 4,
+          "data_rows": 4
+        },
+        {
+          "columns": 4,
+          "data_rows": 6
+        },
+        {
+          "columns": 4,
+          "data_rows": 5
+        }
+      ],
+      "sha256": "ed13a45d1e4be983b082414d9d2e15060e54bda3c4ced6e6859128cf83f2448a"
+    }
+  },
+  "terminology": {
+    "emotion": "hest",
+    "mind": "hiş",
+    "reason": "aqil",
+    "constitutional_affective_intelligence": "zîrekiya hestî ya fıtrî",
+    "volitionally_directed_logical_intelligence": "zîrekiya mantiqî ya bi îradeyê arastekirî",
+    "linear": "xêzî",
+    "circular": "bazneyî"
+  },
+  "limit": "Internal structural/conceptual review is not independent specialist language acceptance; the English publication source remains authoritative."
+}

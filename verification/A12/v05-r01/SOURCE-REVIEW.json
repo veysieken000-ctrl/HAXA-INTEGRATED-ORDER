@@ -1,0 +1,82 @@
+{
+  "schema": "zanistarast.a12.public-sources.v1",
+  "article_id": "A12",
+  "date": "2026-12-14",
+  "original": {
+    "repository": "veysieken000-ctrl/hebun-zanabun",
+    "commit": "3297457ec00995740f9e2c226b3713edd43266ae",
+    "path": "articles/makale-05.md",
+    "git_blob": "004a74f141318e752dfb2bdbaacb55e3ade08969",
+    "nonempty_paragraphs": 99,
+    "full_fixed_copy_read": true,
+    "native_word_equivalence_verified": false
+  },
+  "external_primary_sources": [
+    {
+      "id": "AR",
+      "name": "Aristotle, Rhetoric II.1–2",
+      "url": "https://classics.mit.edu/Aristotle/rhetoric.2.ii.html",
+      "access_level": "PRIMARY_TEXT_SELECTED_PASSAGES",
+      "scope_limit": "Emotion, target, judgment and grounds; not moral infallibility."
+    },
+    {
+      "id": "SP",
+      "name": "Spinoza, Ethics III.6–9 and V.2–3",
+      "url": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm",
+      "access_level": "PRIMARY_TEXT_SELECTED_PASSAGES",
+      "scope_limit": "Preservation and understanding; no identity with created immutable Oz."
+    },
+    {
+      "id": "JA",
+      "name": "James 1884",
+      "url": "https://psychclassics.yorku.ca/James/emotion.htm",
+      "access_level": "PRIMARY_TEXT_SELECTED_PASSAGES",
+      "scope_limit": "Bodily expression and feeling; not a single-pulse classifier."
+    },
+    {
+      "id": "GR",
+      "name": "Gross 1998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+      "access_level": "PRIMARY_ABSTRACT",
+      "scope_limit": "Expression versus experience; no clinical or moral transfer."
+    },
+    {
+      "id": "SI",
+      "name": "Siegel et al 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29389177/",
+      "access_level": "PRIMARY_META_ANALYSIS_ABSTRACT",
+      "scope_limit": "Autonomic variability; PMC full text blocked by verification page."
+    },
+    {
+      "id": "KL",
+      "name": "Kragel and LaBar 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3745776/",
+      "access_level": "INDEXED_PRIMARY_METHOD_AND_RESULTS_PASSAGES",
+      "scope_limit": "Retrieved by primary-paper search; subsequent open encountered verification page. Raw data not rerun."
+    },
+    {
+      "id": "EI",
+      "name": "Mayer et al 2003",
+      "url": "https://scholars.unh.edu/psych_facpub/385/",
+      "access_level": "AUTHOR_UNIVERSITY_REPOSITORY_ABSTRACT",
+      "scope_limit": "Existence of a measurement program only; not validation of new concepts."
+    },
+    {
+      "id": "TV",
+      "name": "Thompson and Voyer 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24400860/",
+      "access_level": "INDEXED_PRIMARY_ABSTRACT",
+      "scope_limit": "Small task-specific average difference; not biological mechanism or individual assignment."
+    },
+    {
+      "id": "HY",
+      "name": "Hyde 2005",
+      "url": "https://www.apa.org/pubs/journals/releases/amp-606581.pdf",
+      "access_level": "PUBLISHER_PRIMARY_TEXT_SELECTED_PAGES_581_582",
+      "scope_limit": "Context and similarities; no blanket absence of differences."
+    }
+  ],
+  "systematic_review": false,
+  "raw_data_reanalyzed": false,
+  "scope": "Public source provenance and actual access levels. Other corpus manuscripts are cited by version and publication status in the full text; private administration and correspondence are not included."
+}

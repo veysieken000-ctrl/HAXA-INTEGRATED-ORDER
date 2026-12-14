@@ -1,0 +1,86 @@
+{
+  "schema": "zanistarast.a12.open-questions.v1",
+  "count": 16,
+  "questions": [
+    {
+      "id": "Q01",
+      "question_tr": "Fıtrî duygusal zekâ için hangi görev, duygu tanımadan ve standart duygusal zekâ puanından ayrı bir ilişkiyi araştırır?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q02",
+      "question_tr": "İradî mantıksal yönelişte işlem başarısı, öncül doğruluğu, amaç ve iradî tercih nasıl ayrı izlenebilir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q03",
+      "question_tr": "İki yönelişin birleşmesi, aynı görevdeki iki bağımsız başarının toplamından hangi karşılaştırmayla ayrılır?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q04",
+      "question_tr": "Erkek–doğrusal ve dişi–dairesel temsilin açıklayıcı katkısı hangi yeni ayrımı sağlar?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q05",
+      "question_tr": "Temsilin doğuştan farklılaşmaya ilişkin güçlü yorumunda hangi gelişim dönemi, dağılım ve karşı örnek önceden belirlenir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q06",
+      "question_tr": "Doğal kuruluş ile toplumsal etkinin ilişkisi, toplumsal etkiden arınmış bir başlangıç varsaymadan nasıl araştırılır?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q07",
+      "question_tr": "Toplumsal destek, doğal imkânın açılması, yanlış öğrenme ve erişim engeli hangi kayıtla ayırt edilir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q08",
+      "question_tr": "Duyguda korunan ilişki ve zaman ufku sonuç görüldükten sonra değiştirilmeden nasıl belirlenir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q09",
+      "question_tr": "Bir gerçek olaydaki A(s) kümeleri hangi bilgi, imkân ve normatif gerekçeyle kurulabilir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q10",
+      "question_tr": "Sorunun yanıtı yanlış, eksik veya sorulması durumu değiştiriyorsa minimal çatışma yöntemi nasıl genişletilir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q11",
+      "question_tr": "Uyarlanan soru dizilerinde maliyet ve gecikme, önceden seçilmiş soru kümesinden nasıl ayrılır?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q12",
+      "question_tr": "Gerçek durum kümesinin dışına çıkıldığını fark ettiren hangi yeni gözlem veya karşı örnek vardır?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q13",
+      "question_tr": "Yöneliş modelindeki iki hata hedefinin bağımsız gerekçesi ve ölçüm köprüsü nedir?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q14",
+      "question_tr": "Kalıcı dış yanlılık, geçici etki ve yanlış model katsayısı hangi zaman verileriyle ayrılır?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q15",
+      "question_tr": "A12 yöntemi aynı bilgi altında daha az yanlış çıkarım ve daha düşük araştırma yükü sağlıyor mu?",
+      "state": "OPEN"
+    },
+    {
+      "id": "Q16",
+      "question_tr": "A13 ve H05 karşısında A12 için ayrı yayın katkısı bağımsız değerlendirmede korunuyor mu?",
+      "state": "OPEN"
+    }
+  ]
+}

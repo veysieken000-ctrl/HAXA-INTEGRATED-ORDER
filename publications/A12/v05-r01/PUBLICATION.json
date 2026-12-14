@@ -1,0 +1,89 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "A12",
+  "code": "ZS-MIND-24",
+  "execution_order": 22,
+  "legacy_number": 24,
+  "version": "v05-r01",
+  "presentation": "p01",
+  "release_version": "v05-r01-p01",
+  "date": "2026-12-14",
+  "title": "Emotion Formation and Measurement",
+  "title_tr": "Duygunun Oluşumu ve Ölçümü",
+  "title_kmr": "Pêkhatin û Pîvandina Hestan",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "license": "CC-BY-4.0",
+  "doi": null,
+  "reserved_doi": "10.5281/zenodo.25184519",
+  "doi_state": "RESERVED",
+  "concept_doi": "10.5281/zenodo.24993820",
+  "previous_version": {
+    "version": "v04-p01",
+    "doi": "10.5281/zenodo.24993821",
+    "record": "24993821"
+  },
+  "zenodo_record_id": "25184519",
+  "zenodo_record_url": "https://zenodo.org/records/25184519",
+  "zenodo_state": "draft",
+  "zenodo_published": false,
+  "zenodo_english_only": true,
+  "publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "english_files": [
+    {
+      "name": "A12-EN-v05-r01-p01.pdf",
+      "bytes": 272217,
+      "md5": "9d2b4eed0403ba6e83a628d0127e51e9",
+      "sha256": "1ca268a635a4af49aff20aad051dcd168157762cc5ad08bdeb5714eed88d2305"
+    },
+    {
+      "name": "A12-EN-v05-r01-p01.docx",
+      "bytes": 33569,
+      "md5": "728ecefb9d064e1b7ec3f998ee8e4816",
+      "sha256": "5e74d4b28bcbfa4811830b56e19a0c4c0ace09ed33b0c9b242e5e39e21ac2728"
+    },
+    {
+      "name": "A12-EN-v05-r01-p01.html",
+      "bytes": 64190,
+      "md5": "d8eeeea48dc91429bee28322cf8bccbf",
+      "sha256": "98d1150156eb95069a955da72b97807cdc0da9cc8de74cb7656d695ccb07a5c9"
+    },
+    {
+      "name": "A12-EN-v05-r01-p01.fulltext.json",
+      "bytes": 49321,
+      "md5": "82dd34d7d348e154a5f017381b9e7edb",
+      "sha256": "f716782e364a44f6e92252fcd849c79ff86f3b6690568a02a669b66250b8aaa2"
+    }
+  ],
+  "zenodo_file_count": 0,
+  "main_sections": 16,
+  "display_equations": 10,
+  "inline_equations": 1,
+  "tables": 4,
+  "references": 25,
+  "conditional_propositions": 3,
+  "english_pdf_pages": 19,
+  "native_word_equations": 11,
+  "native_word_tables": 4,
+  "public_reading_authorized": true,
+  "new_empirical_data": false,
+  "scientific_final_author_review_complete": false,
+  "independent_peer_review_complete": false,
+  "independent_language_review_complete": false,
+  "psychological_effectiveness_demonstrated": false,
+  "innate_sex_difference_confirmed": false,
+  "translation_doi": null,
+  "translations_uploaded_to_zenodo": false,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A12/v05-r01/index.html",
+  "scientific_source_revision": "v05-r01",
+  "presentation_changes": "Version/date/DOI and open-preprint declaration; public reference routing; complete Kurmanji companion. Scientific arguments, assumptions and conclusions retained.",
+  "source_sha256": {
+    "EN": "88a9f2ba9674b79c97a3a66736781ee920751c1fe5471cc952e2a5b6320e970e",
+    "TR": "e863d51d00c947285bd4dca0280a0d138086fa0ba98a7ac8d348c6888b350b76"
+  }
+}

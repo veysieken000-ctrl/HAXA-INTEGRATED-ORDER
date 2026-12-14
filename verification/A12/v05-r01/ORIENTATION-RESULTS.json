@@ -1,0 +1,41 @@
+{
+  "schema": "zanistarast.a12.orientation-model.v1",
+  "scope": "AUXILIARY_TWO_FUNCTION_ERROR_MODEL_NOT_PSYCHOLOGICAL_MEASUREMENT",
+  "parameter_cases": 12100,
+  "strictly_stable": 6961,
+  "unstable": 4861,
+  "boundary_cases": 278,
+  "exact_and_spectral_conditions_agree": true,
+  "rational_trajectory_steps_checked": 30,
+  "stable_example_matrix": [
+    [
+      "2/5",
+      "1/5"
+    ],
+    [
+      "1/5",
+      "2/5"
+    ]
+  ],
+  "stable_example_eigenvalues": [
+    "3/5",
+    "1/5"
+  ],
+  "constant_bias": [
+    "1/10",
+    "1/10"
+  ],
+  "nonzero_fixed_point": [
+    "1/4",
+    "1/4"
+  ],
+  "constant_bias_counterexample_verified": true,
+  "strong_coupling_counterexample_verified": true,
+  "boundary_counterexample_verified": true,
+  "sex_relabelings_with_identical_trajectories": 3,
+  "sex_specific_coefficients_identified": false,
+  "innate_or_social_causes_identified": false,
+  "model_quantifies_essence_or_moral_worth": false,
+  "general_proof_in_manuscript": true,
+  "human_experiment_performed": false
+}

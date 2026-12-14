@@ -1,0 +1,9 @@
+# A12 founder context and proposed interpretation
+
+The 14 December2026 scientific direction adds constitutional affective intelligence and volitionally directed logical intelligence, asks where they meet, represents the male through linear development and the female through circular development within one whole, and distinguishes natural constitution at every birth from social orientation that can distort it. It explicitly asks to use Hebûn ontology, Zanabûn epistemology and Rasterast verification. This is the founder direction, not an experimental finding.
+
+The article proposes the working definitions and four meeting relations in Section4. Its account treats male–linear/female–circular as the founder representation in Section5, examines each person's relation to both functions, and keeps a stronger innate-differentiation claim as a separately testable developmental hypothesis. Section6 does not invent an age without social influence. Sections9–11 state conditional mathematical assumptions. These interpretations are not reported as additional founder quotations, measured psychological factors or proven innate mechanisms.
+
+The current 12 December clarifications distinguish Öz, Tek and Yek, locate development in manifestation rather than immutable essence, and define the second knower as the established truth counterpart rather than another human evaluator. Public guides: [Hebûn](../../../docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md), [Zanabûn/Rasterast](../../../docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md). The 17 November account is accessible in the preceding English [A12 v04](https://doi.org/10.5281/zenodo.24993821), Sections2–3.
+
+The mathematical demonstrations establish results within the stated models. They do not establish empirical truth of founder ontology, individual sex classifications, clinical benefit or superiority over an equally informed alternative. Independent scientific and language review remain open.

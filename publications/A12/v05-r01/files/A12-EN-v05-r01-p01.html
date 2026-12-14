@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Emotion Formation and Measurement</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <style>
+  html{color:#171717;background:#fff}body{max-width:78ch;margin:2.5rem auto;padding:0 1.2rem;font-family:"Times New Roman",Georgia,serif;font-size:18px;line-height:1.5;overflow-wrap:anywhere}h1{font-size:1.8em;line-height:1.15}h2{font-size:1.25em;margin-top:1.6em;line-height:1.25}a{color:#16446c}table{border-collapse:collapse;width:100%;font-size:.91em;margin:1em 0}th,td{padding:.5em;border:1px solid #d9d9d9;text-align:left;vertical-align:top}th{background:#eee}math[display=block]{display:block;max-width:100%;overflow-x:auto;text-align:center;margin:1em 0;font-size:.95em}@media print{body{font-size:11pt;max-width:none;margin:0}h1,h2,h3{break-after:avoid}tr{break-inside:avoid}a{color:inherit}table{font-size:10pt}}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Emotion Formation and Measurement</h1>
+</header>
+<h1 id="emotion-formation-and-measurement">Emotion Formation and Measurement</h1>
+<h2 id="constitutional-affective-intelligence-volitionally-directed-logical-intelligence-and-integrated-orientation">Constitutional affective intelligence, volitionally directed logical intelligence and integrated orientation</h2>
+<p><strong>Veysi yê MALA SAF</strong></p>
+<p>ORCID: 0009-0000-8560-6826</p>
+<p>A12, Zanistarast order 22; open research preprint v05-r01-p01, 14 December 2026</p>
+<p>DOI: https://doi.org/10.5281/zenodo.25184519</p>
+<p>CC BY 4.0 · English publication original</p>
+<h2 id="abstract">Abstract</h2>
+<p>Which relation of being does emotion orient a person to preserve, and which reasons can correct that orientation? Within the Zanistarast synthesis, emotion is considered as the law preserving the self. Current Hebûn clarifications locate preservation in the same person’s manifestation through layers and continuing relations, rather than repair of timeless, immutable essence. Drawing on the original Duygular manuscript and a new founder clarification, this article develops working accounts of constitutional affective intelligence and volitionally directed logical intelligence. Their orientations meet in perception, significance, justification, choice and feedback. The male–linear and female–circular representation is examined as a founder mapping of integrated development; it does not provide an error-free rule inferring individual abilities from sex. Natural constitution renewed with each birth and social orientation that can support or distort it are distinct explanatory phases. Philosophical counterexamples separate genuine feeling from correct object knowledge, valid inference from true premises, and immediate relief from continuing preservation. In a finite model, a necessary and sufficient condition for a commonly warranted action and a conflict condition for sufficient additional questions are proved. An auxiliary feedback model derives a convergence condition and a counterexample involving persistent external bias. These are conditional mathematical findings, not experimental confirmation of innate sex differences, psychological effectiveness or the ontology. The proposed method connects emotion’s formation, knowledge and responsible use within the same person’s wholeness.</p>
+<p><strong>Keywords:</strong> emotion, constitutional affective intelligence, volitionally directed logical intelligence, rational orientation, human layers, Zanistarast, linear development, circular development.</p>
+<h2 id="problem-method-and-contribution">1. Problem, method and contribution</h2>
+<p>A student may become angry when believing that a contribution to shared work has been criticized. Bodily tension, the meaning of the criticism, the relationship the student wishes to preserve, the available response and subsequent learning meet within one episode. Acknowledging the anger does not yet establish that the criticism was unfair. Correct criticism does not justify humiliating the person either. An explanation must follow these different warrants while retaining the person’s integration.</p>
+<p>The research question concerns how feeling and reason meet in a person’s orientation toward preservation and maturation. Hebûn examines this person’s constitution through essence, layers and relations; Zanabûn the truth counterpart of knowledge about the emotional object and outcome; Rasterast the reading, criticism and correction of the grounds [SYN; HC; ZC; RAS]. The account does not begin by imposing materialism or positivism as a necessary ontology. Its founder commitments nevertheless do not replace investigation of an observable relationship.</p>
+<p>The method combines a complete reading of the fixed original manuscript, the preceding A12 analysis, comparison with relevant recent papers, selected primary sources, thought experiments and mathematical models with explicit assumptions. Source selection is purposive, not a systematic review of the entire emotion literature. No new participant data were collected.</p>
+<p>The preceding A12 examined inferences between measurement and experience. This revision additionally explains where two intelligence orientations meet, how natural and social phases relate, and which additional information a warranted decision requires. A13’s general analysis of self, feeling, reason and responsibility supplies a foundation; rephrasing it would not establish a separate contribution. The present contribution is a bounded methodological development through these relations, without a claim of historical priority or demonstrated superiority.</p>
+<h2 id="reading-the-original-source-with-current-concepts">2. Reading the original source with current concepts</h2>
+<p>The fixed Markdown copy of Duygular contains 99 nonempty lines. P numbers here denote their order, not native Word paragraph identifiers. P20–31 concern subject–object relations, preservation and integration; P43–61 feeling, reason and morality; P69–79 natural–artificial orientation and reciprocal influence; P81–87 six emotions and the senses; P92–99 intelligence, preservation and development [DUY]. This copy was read in full. Complete equivalence with different original Word versions was not verified.</p>
+<p>The 17 November clarification specifies natural-order morality through physics–biology–mind and volitional morality through essence–feeling–reason [F17]. The 12 December Hebûn context distinguishes Öz, Tek and Yek and locates development in manifestation through layers rather than essence. The same day’s Zanabûn clarification defines the second knower as the established truth counterpart of a result, rather than the number of human assessors [HC; ZC]. Earlier divergent formulations remain historical sources, rather than current definitions.</p>
+<p>The 14 December direction adds constitutional affective intelligence, volitionally directed logical intelligence, the male–linear and female–circular representation, and natural/social phases [F14]. The operational accounts below are proposed interpretations developed from that direction. They attribute neither an unreported experimental finding nor a fixed numerical threshold to the founder.</p>
+<p>Historical readings that exclude animal learning or assign every man’s and woman’s abilities to one uniform category are not empirically established merely because they occur in the original. Preserving the thought does not require treating every earlier sentence as a current scientific result. The founder’s human-specific scope for the term emotion and research into affect and learning in other animals retain their respective warrants.</p>
+<h2 id="six-layers-of-the-same-person">3. Six layers of the same person</h2>
+<p>Ehad is the uncreated constitutive source. Created Öz is the person’s unique, unrepeatable, timeless and immutable ontological ground. Tek names that one’s singularity; Yek its wholeness through layers and relations [HC]. Given immutable essence, preserving it through emotion cannot mean turning it into a larger, smaller or purer material. Preservation concerns the continuity and right orientation of manifestation belonging to the same essence. This is an interpretation making the founder definition consistent with current concepts.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Human layer</th>
+<th>Role in investigating feeling and reason</th>
+<th>Explanatory limit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H1 Physics</td>
+<td>Body, means, movement and material contact</td>
+<td>One bodily value does not define the entire emotion.</td>
+</tr>
+<tr class="even">
+<td>H2 Biology</td>
+<td>Living functioning, needs, care and bodily feedback</td>
+<td>Difficulty in living functioning is not moral fault.</td>
+</tr>
+<tr class="odd">
+<td>H3 Mind</td>
+<td>Perception, memory, learning, intelligence and knowledge production</td>
+<td>Successful processing guarantees neither true premises nor good purposes.</td>
+</tr>
+<tr class="even">
+<td>H4 Ruh</td>
+<td>Integration and meaning of the same person in founder ontology</td>
+<td>Ruh is not measured as a sensor variable here.</td>
+</tr>
+<tr class="odd">
+<td>H5 Natural-order ahlak</td>
+<td>Operation of given constitution, possibilities, limits and relations</td>
+<td>Physics–biology–mind and mind–knowledge–power are different explanatory groupings.</td>
+</tr>
+<tr class="even">
+<td>H6 Volitional ahlak</td>
+<td>The person’s judgment through knowledge, intention and choice</td>
+<td>Human judgment is not D6 final divine judgment.</td>
+</tr>
+</tbody>
+</table>
+<p>These rows do not name six independent humans or consciousnesses. They concern the same person. Cosmic D1–D6 and research-production L1–L6 do not become this human-layer count. Constitutional affective intelligence and volitionally directed logical intelligence are not two additional cosmic domains.</p>
+<p>Natural constitution and voluntary orientation relate within one life. Fatigue may affect attention; what matters emotionally may help select a question; a warranted choice may change bodily action and the environment. Reciprocity does not imply that every bodily operation awaits a conscious command or that every emotion is voluntarily chosen. Responsibility concerns what the person could actually know and do in that situation.</p>
+<h2 id="two-intelligence-orientations-and-four-meeting-relations">4. Two intelligence orientations and four meeting relations</h2>
+<p><strong>Constitutional affective intelligence</strong>, translating fıtrî duygusal zekâ here, is a proposed name for noticing needs, threats and valued relations, distinguishing affective information and orienting preservation within given bodily, living and mental possibilities. It is not identical with emotion, impulse or the truth of every emotional interpretation. Being constitutional does not exclude learning or development.</p>
+<p><strong>Volitionally directed logical intelligence</strong>, translating iradî mantıksal zekâ, names the use of given intelligence through reason, knowledge and voluntary choice to relate information, examine consistency, compare options and carry reasons into action. Humans do not create their own intelligence or reason. Volitional direction concerns the purpose and responsibility of their use. Akıl retains knowledge production and the task of self-knowledge; logical processing does not exhaust it [F17; EI-C].</p>
+<p><strong>Rational orientation</strong> concerns which question is investigated, which premise is used and which conclusion is treated as sufficient for choice. Emotion can make a need important; reason investigates its object, premises and appropriate response. Reason using false information can also redirect the emotional object. The relation is consequently not a single arrow from feeling to reason.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Meeting relation</th>
+<th>Constitutional affective role</th>
+<th>Volitionally directed logical role</th>
+<th>Joint outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Perception and meaning</td>
+<td>Finding a change important or threatening</td>
+<td>Investigating what happened and alternative explanations</td>
+<td>A question about a particular object</td>
+</tr>
+<tr class="even">
+<td>Preservation and warrant</td>
+<td>Making a valued relation salient</td>
+<td>Distinguishing actual need, possibility and obligation</td>
+<td>An explicitly justified purpose</td>
+</tr>
+<tr class="odd">
+<td>Choice and action</td>
+<td>Preparing approach, avoidance, care or resistance</td>
+<td>Selecting means and proportion through knowledge and intention</td>
+<td>An actionable judgment of the same person</td>
+</tr>
+<tr class="even">
+<td>Consequence and renewal</td>
+<td>Feeling and information arising from the outcome</td>
+<td>Correcting a faulty premise or implementation</td>
+<td>Linear learning joined with circular continuity</td>
+</tr>
+</tbody>
+</table>
+<p>This table is not the factor structure of a psychological test. Counting two terms establishes neither two independently measured abilities nor their existence. Emotional information processing, logical operations and creative inference may occur together in one task. What the task requires, the assistance available and transfer to a new situation need separate investigation [A05; EI].</p>
+<h2 id="malefemale-representation-and-linearcircular-development">5. Male–female representation and linear–circular development</h2>
+<p>In the founder mapping, <strong>the male represents linear development and the female circular development, considered together as a whole</strong> [F14]. The linear direction opens a new understanding or possibility; the circular direction concerns care, renewal, feedback and the reestablishment of continuity. An opened possibility may fail to persist, while an enduring arrangement can become closed to new knowledge. Integration concerns how development and continuity sustain each other within the same relation.</p>
+<p>Transporting the representation into individual explanation requires investigating each person’s relation to both functions. It does not entail that women cannot produce new knowledge or that men lack care, feeling or feedback. Knowing a person’s sex does not supply complete information about how a particular inference was made or whether an emotional object was correctly recognized. Representing a function and classifying someone’s entire capacity are different claims.</p>
+<p>Assigning constitutional affective intelligence exclusively to females and volitionally directed logical intelligence exclusively to males would undermine the proposed integration. In this account, significance directs inquiry, inquiry reexamines the object of significance, choice is enacted and the outcome returns to both orientations. Each person is investigated through their integration in one life. A stronger reading about innate sexual differentiation remains a developmental hypothesis requiring its own specification, rather than a consequence of the calculations below.</p>
+<p>Thompson and Voyer’s meta-analysis reports a small average female advantage in nonverbal emotion-recognition tasks, drawing on 551 effect sizes from 215 samples, with magnitude varying across conditions including task and age [TV, abstract]. That task does not measure the whole of constitutional affective intelligence or linear–circular development here. Hyde’s comparison of selected meta-analyses emphasizes similarities across many psychological variables and dependence on context [HY, pp.581–582]. These findings do not warrant reading an individual’s functions directly from a sex label.</p>
+<p>The mapping’s explanatory value can be investigated through the integration of two developmental directions. The value of a biological-differentiation hypothesis depends on an explicit task, developmental period, distribution, covariates and counterexample conditions. An explanatory representation and empirical confirmation of that hypothesis are different achievements. This distinction keeps the founder thought visible without attributing unperformed research to it.</p>
+<h2 id="natural-constitution-and-social-orientation-as-two-phases">6. Natural constitution and social orientation as two phases</h2>
+<p>The <strong>first phase</strong> names the natural constitution of a new individual through particular bodily, living and mental possibilities with each birth. It supplies a constitutional ground for emotional and rational orientation. This does not attribute an adult’s complete justificatory or responsible agency to a newborn. Having a given possibility is different from having realized every use of it throughout development. The event’s date is not the creation date of timeless essence [HC; LV].</p>
+<p>The <strong>second phase</strong> concerns orientation acquired through language, education, examples, rewards, sanctions, relationships and culture. Social orientation can support natural constitution; it can also distort orientation by misidentifying the object of preservation, obstructing truthful expression or restricting opportunities to learn [F14]. No fixed age boundary for the beginning of social influence is inferred. Early postnatal years are not assumed to be a comparison period free of social relationships.</p>
+<p>Allowing a child to describe fear and punishing its expression may establish different orientations. Concealment alone does not identify which history occurred, however. Language access, context, trust and earlier experience must also be examined. Social distortion is explained through a particular damaged relation involving knowledge, constitutional possibilities or warranted preservation, rather than dislike of an outside group.</p>
+<p>Being natural is not equivalent to being right in every circumstance; being learned is not equivalent to carrying an artificial representation of preservation. Learning to correct false information can develop a constitutional possibility. An intense spontaneous response can target the wrong object. The original natural–artificial distinction is therefore read through how preservation is represented, rather than whether the feeling is genuinely experienced [DUY, P47, P69–78; F17].</p>
+<p>To investigate distortion, targets must be specified in advance: which opportunity to learn, maintain a relation or access a reasonable option is being followed? Redefining every unwanted result as natural distortion would make the account unassessable. Correction may require removing an external obstacle, replacing a false premise, supporting a capacity or repairing an enacted harm. These are different operations [LV].</p>
+<h2 id="emotion-formation-and-six-emotion-families">7. Emotion formation and six emotion families</h2>
+<p>An emotional episode is investigated through bodily condition, perceived object, learning history, valued relation and temporal horizon. These are not independent modules necessarily operating in one fixed sequence. The original outward-to-inward influence concerns an encounter entering the person’s needs and meanings; inward-to-outward influence concerns significance and warranted orientation changing inquiry and action [DUY, P75–79]. This is not one measured biological mechanism for every relation involving ruh.</p>
+<p>The sixfold framework organizes happiness, sadness, fear, anger, surprise and disgust. It excludes neither love, compassion, hope nor tranquility, and is not the single final classification of emotion research. The original unhappiness can name a broader negative orientation than sadness within the sixfold framework. Multiple emotions may occur together.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Emotion</th>
+<th>Question about preservation and orientation</th>
+<th>Distinction for reason to investigate</th>
+<th>Possible correction</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Happiness</td>
+<td>Which congruence or possibility is experienced positively?</td>
+<td>Passing pleasure, actual good and continuity</td>
+<td>Examine the gain’s grounds and subsequent effects.</td>
+</tr>
+<tr class="even">
+<td>Sadness</td>
+<td>Which relation or possibility appears lost?</td>
+<td>Actual loss, interpretation and support needs</td>
+<td>Recognize loss and investigate support or repair.</td>
+</tr>
+<tr class="odd">
+<td>Fear</td>
+<td>Which target is expected to be threatened?</td>
+<td>Existence, timing and feasible precaution</td>
+<td>Correct object knowledge and practical protection.</td>
+</tr>
+<tr class="even">
+<td>Anger</td>
+<td>Which obstruction or violation matters?</td>
+<td>Actual violation, mistaken attribution and proportion</td>
+<td>Distinguish warranted objection from domination.</td>
+</tr>
+<tr class="odd">
+<td>Surprise</td>
+<td>Which expectation failed?</td>
+<td>New finding, missing information and mistaken expectation</td>
+<td>Reopen inquiry.</td>
+</tr>
+<tr class="even">
+<td>Disgust</td>
+<td>Which object appears disruptive or harmful?</td>
+<td>Actual harm and learned association</td>
+<td>Reexamine the object and evidence of harm.</td>
+</tr>
+</tbody>
+</table>
+<p>Happiness opens a positive horizon of continuity. Yet pleasure in a gain obtained by violating another’s right does not justify that gain. Sadness is not simply a failure to suppress: it can coexist with recognizing a valued loss or remaining responsive to injustice. Emotional functioning cannot be exhausted by producing pleasant experience.</p>
+<p>Experiencing fear and the feared object actually existing are different claims. Fear can orient either an appropriate precaution or mistaken avoidance. Likewise, encountering an obstacle does not establish a violation of rights; another person’s legitimate boundary can obstruct one’s desired expansion. Volitionally directed logical orientation seeks better grounds and proportion for the response.</p>
+<p>Surprise can expose a mismatch between explanation and encounter; it does not independently prove an extraordinary cause. In disgust, bodily harm, the moral character of an act and the worth of a person remain distinct. A report of disgust toward a person does not establish that the person is worthless or unclean. Investigating the emotional object need not deny the experienced feeling.</p>
+<h2 id="philosophical-logical-and-rational-solutions">8. Philosophical, logical and rational solutions</h2>
+<p><strong>First, distinguish function from success.</strong> Emotion having a preservation task is compatible with targeting the wrong object in one episode. Function is not a universal proposition guaranteeing every realization’s success. This distinction permits inquiry into false alarms and misleading pleasure without either discarding emotion altogether or renaming harm as preservation.</p>
+<p><strong>Second, acknowledge feeling while correcting the object claim.</strong> “I am afraid” and “I will be harmed” are different propositions. Loss of grounds for the latter does not imply that the former experience never occurred. Correction addresses mistaken attribution rather than devaluing the whole person. A13 provides the general account of this local correction; A12 brings it into formation and the next informative question [A13].</p>
+<p><strong>Third, distinguish valid inference from true premises.</strong> Someone may reason consistently: this remark is a deliberate insult; a deliberate insult warrants objection; therefore I should object. If the first premise is false, validity does not secure an appropriate judgment about the event. Nor does a reason to object justify every means of objection. Rational orientation examines both the factual premise and the normative premise concerning means and proportion.</p>
+<p><strong>Fourth, fix the protected target and temporal horizon.</strong> An immediately relieving lie may later undermine trust, whereas an uncomfortable truthful explanation may enable repair. These examples concern finite worldly outcomes, not a conversion of eternal happiness into a feeling score. Eternal happiness and final accountability remain the founder faith’s horizon, unmeasured by finite calculation [F17; Z17].</p>
+<p><strong>Fifth, distinguish preservation from disregard for others.</strong> The original example of rescuing a plant from drought concerns the relational whole in which a person lives [DUY, P69]. It does not entail that every act of assistance has the same result. In conflicts, continuity takes priority over nonessential additional yield; the encompassing whole and feasible preservation of the smaller whole are considered together [HC]. Domination does not become beautiful morality merely by persisting.</p>
+<p><strong>Sixth, seek commonly warranted possibilities under uncertainty.</strong> Although an emotion’s entire causal history remains unknown, some support or inquiry options may be compatible with all relevant accounts. If one exists, incomplete emotion classification need not suspend every action. If no common option exists, inquiry asks which further information resolves the conflict. The next two sections derive this distinction under explicit finite assumptions.</p>
+<h2 id="from-measurement-to-emotion-knowledge-and-warranted-action">9. From measurement to emotion knowledge and warranted action</h2>
+<p>Measurement requires a target: reported emotion, selected word, bodily indicator, object knowledge and action are different variables. Nonresponse is not zero emotion. A person’s account matters; disagreement with another record first requires examining language, timing and measurement target. No instrument becomes the measure of the whole experience simply because an investigator prefers it.</p>
+<p>The inherited identification result is as follows. Let S be possible states, m an observation and e a target. An error-free decoder g for every state exists exactly when equal observations imply equal targets [A12v4, §7]:</p>
+<p><strong>(1)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>=</mo><mi>g</mi><mo>∘</mo><mi>m</mi><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>⇒</mo><mi>e</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>e</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">e=g\circ m\quad\Longleftrightarrow\quad m(s)=m(t)\Rightarrow e(s)=e(t).</annotation></semantics></math></p>
+<p>Necessity follows because the same g applied to the same input produces one output. Conversely, assigning to each observation the common target of its compatible states suffices. This elementary identification principle is not a new psychological law. Insufficiency of one indicator does not preclude a useful rich pattern. Useful probabilistic prediction is also different from error-free identification everywhere.</p>
+<p>For the new action question, let S be finite and nonempty, and U a finite action set. For each state A(s) is a nonempty set of actions accepted as appropriate under explicit purposes, information, possibilities and normative premises. “Appropriate” means warranted under those model premises, rather than universal moral truth generated by software. States compatible with observation o are:</p>
+<p><strong>(2)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>o</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>s</mi><mo>∈</mo><mi>S</mi><mo>:</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>o</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">C(o)=\{s\in S:m(s)=o\}.</annotation></semantics></math></p>
+<p>Each attained observation has nonempty C(o). Actions appropriate in every compatible state form:</p>
+<p><strong>(3)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>o</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munder><mo>⋂</mo><mrow><mi>s</mi><mo>∈</mo><mi>C</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>o</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></munder><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">J(o)=\bigcap_{s\in C(o)} A(s).</annotation></semantics></math></p>
+<p><strong>Proposition 1.</strong> A policy selecting one action appropriate in every state compatible with each attained observation exists if and only if all the corresponding J(o) are nonempty:</p>
+<p><strong>(4)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∃</mo><mi>π</mi><mspace width="0.222em"></mspace><mo>∀</mo><mi>s</mi><mo>∈</mo><mi>S</mi><mo>:</mo><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><mo>∀</mo><mi>o</mi><mo>∈</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>:</mo><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>o</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≠</mo><mi>⌀</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\exists\pi\ \forall s\in S:\pi(m(s))\in A(s)\quad\Longleftrightarrow\quad\forall o\in m(S):J(o)\ne\varnothing.</annotation></semantics></math></p>
+<p><strong>Proof.</strong> A policy assigns one action to the same observation; that action must belong to A(s) for every compatible state. Conversely, choose one action from each J(o). The finitely many choices provide the required policy. Only modeled states are covered. If the actual state is excluded from S or A(s) is unjustified, the result supplies no guarantee for the actual event.</p>
+<p>Emotions may remain distinct while J(o) is nonempty. Stipulate three states labeled fear, anger and surprise, with appropriate sets {a,b}, {a,c} and {a}. The label cannot be identified, but a is appropriate throughout. This does not automatically recommend a concrete behavior for a real person. It demonstrates the logical difference between completing an action warrant and identifying an emotion label.</p>
+<h2 id="which-additional-question-is-sufficient">10. Which additional question is sufficient?</h2>
+<p>Let a question q produce an answer q(s) in each state. Selected questions Q refine the old observation:</p>
+<p><strong>(5)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>Q</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>q</mi><mo>∈</mo><mi>Q</mi></mrow></msub><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">m_Q(s)=\bigl(m(s),(q(s))_{q\in Q}\bigr).</annotation></semantics></math></p>
+<p>The definition assumes that asking leaves the situation unchanged and that answers are correctly recorded as specified. If the question changes the feeling or relationship, the new situation and A(s) require explanation. An actual interview question need not be a purely informational operation.</p>
+<p>Call a subset T within an old observation cell a <strong>minimal conflict set</strong> when its A(s) intersection is empty but every proper subset has a nonempty intersection. Such a set is a small witness to failure of selecting one common action. In finite S, every empty intersection contains at least one inclusion-minimal such subset.</p>
+<p><strong>Proposition 2.</strong> An appropriate policy based on m_Q exists if and only if every minimal conflict set in an old cell is split by different answers to at least one selected question.</p>
+<p><strong>Proof.</strong> If all states of a conflict set answer every selected question identically, they remain in one new cell whose common action intersection is empty. No policy exists. Conversely, a new cell without a common action contains a minimal conflict set. All its states have the same answers to selected questions, so that conflict set was not split. The contrapositive establishes sufficiency.</p>
+<p>Pairwise comparison is insufficient. Let A1={a,b}, A2={b,c}, A3={a,c}. Every pair shares an action, but all three share none. A question giving one answer in the first two states and another in the third is sufficient here. A question answered identically everywhere increases the records without resolving the conflict. An informative question is therefore one that separates the actual unresolved warrant, rather than simply generating more information.</p>
+<p>For a finite question family and nonnegative costs w(q), the following cost can be minimized subject to every minimal conflict set being split:</p>
+<p><strong>(6)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><mo>min</mo><mi>Q</mi></munder><munder><mo>∑</mo><mrow><mi>q</mi><mo>∈</mo><mi>Q</mi></mrow></munder><mi>w</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\min_{Q}\sum_{q\in Q}w(q).</annotation></semantics></math></p>
+<p>This concerns a preselected finite question set, not every adaptive interview choosing subsequent questions from previous answers. Cost does not reduce rights or human worth to a score; the way information is acquired needs separate justification. The condition applies familiar set and decision principles to this question without claiming a historically new mathematical discovery.</p>
+<p><strong>Refinement result.</strong> With fixed A(s), a new cell C’ contained in an old cell C retains all the old common actions: intersecting fewer sets includes the former intersection. Thus a previously warranted action is not lost merely because correct information narrows the same situation set. Learning a new right, possibility or harm may also correct A(s), however, reopening the fixed-set assumption.</p>
+<h2 id="a-conditional-model-of-two-orientations-and-social-influence">11. A conditional model of two orientations and social influence</h2>
+<p>Consider an auxiliary example relating the first and second phases. Let the two components of x represent error in emotional-object assessment and logical assessment for a stated episode. They are not emotion quantities, intelligence scores or qualities of essence. The correct targets defining error must first be warranted. Let u represent an external influence that may have a social source:</p>
+<p><strong>(7)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>M</mi><msub><mi>x</mi><mi>t</mi></msub><mo>+</mo><msub><mi>u</mi><mi>t</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><mi>M</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>a</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>b</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>c</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>d</mi></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">x_{t+1}=Mx_t+u_t,\qquad M=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}.</annotation></semantics></math></p>
+<p>a and d represent retained error within each assessment; b and c represent error transmitted between them. These are dimensionless illustrative coefficients. The equation is not claimed to have been measured in all humans or either sex. The question is whether reciprocal influence itself implies either correction or distortion.</p>
+<p><strong>Proposition 3.</strong> Under 0≤a,d&lt;1 and b,c≥0, every initial error converges to zero when u=0 if and only if:</p>
+<p><strong>(8)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mi>c</mi><mo>&lt;</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">bc&lt;(1-a)(1-d).</annotation></semantics></math></p>
+<p><strong>Proof.</strong> The eigenvalues of M are:</p>
+<p><strong>(9)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mo>±</mo></msub><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mi>d</mi><mo>±</mo><msqrt><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>b</mi><mi>c</mi></mrow></msqrt></mrow><mn>2</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\lambda_{\pm}=\frac{a+d\pm\sqrt{(a-d)^2+4bc}}{2}.</annotation></semantics></math></p>
+<p>Since the trace a+d is nonnegative, |λ−|≤λ+. The powers tend to zero exactly when λ+&lt;1. Because 2−a−d is positive, squaring the corresponding square-root inequality gives (8). Equality supplies eigenvalue 1 and fails general convergence. If the condition is violated, λ+&gt;1 and some errors grow. This is a standard linear result for the specified matrix class.</p>
+<p>For a=d=2/5 and b=c=1/5, the eigenvalues are 3/5 and 1/5. Starting at (1,−1), error is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1/5)^t(1,-1)</annotation></semantics></math>. In contrast, a=d=3/5 and b=c=1/2 multiply error in direction (1,1) by 11/10 at each step. Mutual influence alone does not guarantee a correct orientation.</p>
+<p>Even stable M need not reach zero error under persistent external influence. For constant u, the equilibrium is:</p>
+<p><strong>(10)</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mo>*</mo></msup><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>I</mi><mo>−</mo><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>u</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">x^*=(I-M)^{-1}u.</annotation></semantics></math></p>
+<p>In the stable example, u=(1/10,1/10) gives x*=(1/4,1/4). The system can sustain that biased equilibrium. This illustrates the conceptual possibility of social distortion: regular feedback does not guarantee true feedback. It proves no claim about the operation of any actual culture. Supportive influence, correct feedback and improvement of conditions need their own investigation.</p>
+<p>Male and female labels are absent from the equation’s coefficients. Relabeling the same parameters and initial condition produces the same trajectory. The equation therefore identifies neither innate sex-specific coefficients nor causes. Such an attribution requires additional measurement and developmental evidence. The difference between representation and mechanism remains explicit in the mathematics.</p>
+<h2 id="time-learning-and-correction-returning-to-the-same-person">12. Time, learning and correction returning to the same person</h2>
+<p>Linear development opens a new warranted distinction or possibility. Circular development sustains it through care and feedback and returns failure to the relevant knowledge. Repetition is not necessarily learning; a mistaken orientation can repeat for a long time. Correction requires examining the information carried around the loop and its relation to enacted outcomes.</p>
+<p>The current Zeman paper distinguishes manifestation through layers from the founder premise concerning continuing ruh [Z17]. A12 uses that distinction for identity and belonging without making ruh a measurement coefficient. L2-K04 shows that equal totals and terminal states can coexist with different histories of uninterrupted service [K18]. The transport here is to avoid inferring continuously appropriate orientation from one successful response; a mixing tank is not an emotional mechanism.</p>
+<p>L2-RUH-ZAMAN requires an additional warrant for identifying an unseen ground with a physical candidate [R19]. The new Noah intervention model exposes assumptions about correction delay, capacity and persistence [N20]. A12 uses these methodological questions, not their physical coefficients as measured emotional parameters. Such a transfer would require additional evidence.</p>
+<p>When an emotional episode is corrected, the earlier experience remains in the same person’s history. New information can revise the former threat interpretation without retrospectively eliminating the fear. Later knowledge cannot be presumed available at the earlier decision. The obligation to know and the possibility of knowing are investigated together [HC]. This temporal distinction matters for both self-knowledge and responsibility.</p>
+<h2 id="comparison-with-nearby-primary-sources">13. Comparison with nearby primary sources</h2>
+<p>Aristotle examines emotion alongside judgment, pleasure/pain, its target and grounds in Rhetoric II.1–2 [AR]. A12 does not discover that relationship. Its additional task joins preservation with the six-layer account and selection of a warranted further question. Producing a rhetorical effect is not identified with reaching a true or just judgment.</p>
+<p>Spinoza considers striving to persist in being in Ethics III.6–9 and understanding an emotion’s cause in V.2–3 [SP]. Preservation and self-knowledge are therefore not historically unexplored. His relation between striving and actual essence is nevertheless not terminologically identical with the created immutable Öz used here. Ehad, volitional morality and final judgment retain their own founder grounds.</p>
+<p>James’s 1884 argument centers feeling bodily changes in emotions with conspicuous bodily expression [JA, pp.188–195]. Reducing it to classification from one pulse value would misrepresent it. A12’s limit on error-free inference from one indicator is not an experimental refutation of his entire account.</p>
+<p>The primary abstract of Gross’s film experiment with 120 participants reports different consequences of reappraisal and expressive suppression: both reduced visible expression, while reappraisal reduced disgust experience and suppression increased sympathetic activation [GR, abstract]. Used only at abstract level here, this finding helps separate reduced expression from changed experience. Clean reason, moral maturation and constitutional orientation were not measured in that experiment.</p>
+<p>The primary abstract of Siegel and colleagues’ meta-analysis of 202 studies emphasizes autonomic variability within emotion categories and difficulties with invariant category fingerprints [SI, abstract]. Kragel and LaBar’s experiment with 20 participants, however, found multivariate bodily patterns classifying specified stimulus categories above chance [KL, Methods and Results]. Their targets and units differ. Taken together, useful bodily information is compatible with rejecting infallible interpretation of every indicator. Their classifiers and raw datasets were not rerun in this revision.</p>
+<p>A psychological measurement program for emotional intelligence exists [EI]. Constitutional affective intelligence proposed here is not simply a renamed score on that instrument; its task and measurement bridge require argument. Average sex differences likewise do not independently identify the natural initial conditions of these two concepts or the cause of social distortion [TV; HY]. These are bounded selected comparisons, rather than a final account of the whole field.</p>
+<h2 id="use-of-the-method-and-assessable-benefit">14. Use of the method and assessable benefit</h2>
+<p>In the shared-work example, the person may say: I became angry when criticized and interpreted the event as unfair. Experience, what was actually said and the unfairness judgment are different targets. If the remark was incompletely conveyed, object knowledge requires correction. If objection is forbidden, a social access barrier requires examination. Merely demanding obedience to valid criticism does not explain integration either: the criticism’s content and treatment of the person need joint assessment.</p>
+<p>The two orientations take concrete roles. Constitutional affective orientation makes valued belonging, work or trust salient. Volitionally directed logical orientation investigates the remark, relevant reasons and appropriate response. The outcome returns to learning and the relation’s continuity. The person’s sex does not remove these questions; both represented functions are investigated in the same person.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Relation to examine</th>
+<th>Warranted next inquiry</th>
+<th>Conclusion not supplied</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fear targets an object found harmless</td>
+<td>Experience and object interpretation</td>
+<td>Investigate object knowledge and prior learning.</td>
+<td>Fear was never experienced.</td>
+</tr>
+<tr class="even">
+<td>Visible response decreases while reported distress remains</td>
+<td>Expression and experience</td>
+<td>Examine timing, reporting and conditions.</td>
+<td>The entire relation has been repaired.</td>
+</tr>
+<tr class="odd">
+<td>The same answer becomes possible with support</td>
+<td>Access and capacity</td>
+<td>Examine assistance and independent transfer.</td>
+<td>Previous failure was voluntary fault.</td>
+</tr>
+<tr class="even">
+<td>Knowledge increases but the same mistaken choice persists</td>
+<td>Knowing and orientation</td>
+<td>Investigate purpose, intention, incentives and control.</td>
+<td>Logical success establishes beautiful morality.</td>
+</tr>
+<tr class="odd">
+<td>Feedback is regular but mistaken object attribution persists</td>
+<td>Loop and truth</td>
+<td>Examine common information sources and ongoing external influence.</td>
+<td>Persistence proves truth.</td>
+</tr>
+</tbody>
+</table>
+<p>The intended benefit is opening mistaken object knowledge, missing access, processing error, inappropriate purpose and implementation difficulty to different corrections. The method seeks to avoid classifying a person through one response, making support depend on an incomplete label, or gathering information unrelated to a decision. These benefits have not been measured in a comparative application.</p>
+<p>A subsequent study could compare assessments supplied with the same information: which method makes fewer unwarranted object attributions, which question actually changes the warranted decision, what burden it imposes and how accurately the outcome is corrected. Generalization across people and tasks requires separate tests, preserving accessible language and response conditions. Testing natural/social phase claims requires specifying developmental periods, learning histories and alternative biological/environmental explanations in advance. This article has not conducted such a participant study.</p>
+<h2 id="contribution-computational-checks-and-open-limits">15. Contribution, computational checks and open limits</h2>
+<p>The original manuscript supplies preservation, law, reciprocal influence and continuity. Current Hebûn distinguishes immutable essence from developing manifestation. Zanabûn distinguishes assent counts from truth counterpart. A13 examines transitions among feeling, knowledge, action and responsibility concerning the same person. A12’s present development joins the two intelligence orientations and two phases on that foundation with the sufficiency of a further question for decision. Independent assessment of the rationale for separate publication remains open.</p>
+<p>All 72 registry records were considered: 65 selected available bodies underwent term and structural screening and relevant-passage comparison, while seven candidates were examined at topic/question level. The selected bodies’ 3,001,009 bytes were verified against Git identities. This is not a claim to have reread every line of all 65 texts or every historical version. The original 99 nonempty paragraphs, A12 EN-v04, the central synthesis’s arguments and maps, and current conceptual clarifications received more detailed reading. Full-text, selected-passage and abstract access are recorded separately.</p>
+<p>For three states and three actions, the new action model uses 343 assignments of nonempty appropriate-action sets. It checks 2,744 baseline policies, 21,952 single-question policy/conflict comparisons, and 87,808 question subsets across 21,952 two-question cost problems. Direct policy search and the conflict condition agree throughout. Three-way intersection, omitted actual state and questions changing the situation were checked as counterexamples. These are different sets of checks, not counts to combine into one success rate.</p>
+<p>The orientation model checks 12,100 rational parameter cases: 6,961 stable, 4,861 unstable and 278 boundary cases. The exact inequality agrees with an independent eigenvalue calculation. Nonzero equilibrium under persistent external bias, strong mutual amplification and sex relabeling were checked. Enumeration does not replace general proof; it verifies the program on its stated cases.</p>
+<p>These models do not explain all human emotion formation. Actual warrants for A(s), an appropriate situation set, effects of inquiry and observable counterparts of both orientations remain application requirements. The stronger innate-operation claim associated with the male–female mapping was not independently experimentally confirmed here. Separating natural and social phases cannot be accomplished by simply presuming an initial period free of social influence. Sex, intense emotion, disability and task failure are not scores of human worth or final judgment.</p>
+<h2 id="conclusion">16. Conclusion</h2>
+<p>Within Zanistarast, emotion’s preservation orientation can be explained together with reason’s task of self-knowledge and justification. Six layers of the same person provide the constitutive account. Constitutional affective intelligence concerns significance and preservation; volitionally directed logical intelligence concerns using given processing possibilities through purpose, reason and choice. Their meeting relations are perception, warrant, action and feedback.</p>
+<p>The male–linear and female–circular representation joins developmental directions without independently determining an individual’s entire abilities from sex. Natural constitution is realized in each individual; social orientation can support or distort the development and use of its possibilities. Establishing such distortion requires reasons about a specific relation, knowledge and outcome.</p>
+<p>A commonly warranted action may exist before an emotion label is settled. When it does not, inquiry seeks a question splitting the minimal conflict that keeps the decision open. In the reciprocal relation of two orientations, regular feedback is likewise insufficient: incoming false information can sustain stable error. Hebûn’s constitution, Zanabûn’s truth counterpart and Rasterast’s correction functions therefore operate together.</p>
+<h2 id="declarations">Declarations</h2>
+<p>This is conceptual research and mathematical analysis under explicit assumptions. Synthetic states are not participant records. No new human or animal experiment, clinical application, raw-data reanalysis or independent peer review was performed. ChatGPT/Codex assisted source retrieval, conceptual development, derivation, code, bilingual drafting and internal review; the assistance was not limited to language editing. Veysi yê MALA SAF is the sole human author. Final scientific author review of this exact revision and independent language/contribution review remain open. This open preprint is released at the author’s explicit request. Publication authorization does not establish completed scientific author review, independent peer review or empirical validation. The author is responsible for the published work. No external funding is declared; the author is the founder of the framework examined here. The author’s own material is available under CC BY 4.0; cited third-party works retain their own rights.</p>
+<h2 id="references">References</h2>
+<p>[DUY] Veysi yê MALA SAF. <em>Duygular</em>. Original founder manuscript, fixed copy: https://github.com/veysieken000-ctrl/hebun-zanabun/blob/3297457ec00995740f9e2c226b3713edd43266ae/articles/makale-05.md. P1–99 denotes nonempty-line ordering in that copy.</p>
+<p>[SYN] Veysi yê MALA SAF. 2026. <em>The Zanistarast Synthesis: An Essence-Centred Account of Being, Knowledge and Human Practice</em>. ANA-SENTEZ-01 v06-r07. https://doi.org/10.5281/zenodo.25076369.</p>
+<p>[HC] Veysi yê MALA SAF. 2026. <em>Hebûn ontology: current founder context and H01 v14-r19</em>. Author working manuscript and conceptual clarifications, 12 December. Public current-context guide: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md.</p>
+<p>[ZC] Veysi yê MALA SAF. 2026. <em>Zanabûn: the second knower and Rasterast’s science–society relation</em>. Founder clarification and current context, 12 December. https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md.</p>
+<p>[F17] Veysi yê MALA SAF. 2026. <em>A12: essence, reason, two moral systems and continuity</em>. Founder clarification, 17 November; reproduced and interpreted in the preceding A12 v04, Sections 2–3, https://doi.org/10.5281/zenodo.24993821.</p>
+<p>[F14] Veysi yê MALA SAF. 2026. Direct founder directions concerning A12 redevelopment, constitutional affective intelligence, volitionally directed logical intelligence, linear–circular representation and natural/social phases, 14 December. The scientific direction and its proposed interpretation are distinguished in Section 2 and the public founder-context note accompanying this version.</p>
+<p>[A12v4] Veysi yê MALA SAF. 2026. <em>Emotion Formation and Measurement</em>. A12 v04. https://doi.org/10.5281/zenodo.24993821. This DOI identifies the preceding version, not v05-r01.</p>
+<p>[A13] Veysi yê MALA SAF. 2026. <em>Self, Feeling, Reason and Ethics in an Integrated Human Being</em>. A13 v05; examined scientific source EN-v04. https://doi.org/10.5281/zenodo.24886025.</p>
+<p>[A05] Veysi yê MALA SAF. 2026. <em>From Task Success to Capacity: Warrants for Interpreting Knowledge Production</em>. A05 v04, working manuscript.</p>
+<p>[EI-C] Veysi yê MALA SAF. 2026. <em>Emotional, Logical and Constitutional Intelligence: Comparison with Psychology</em>. H05 Supplement 05, 22 October; historical research supplement.</p>
+<p>[RAS] Veysi yê MALA SAF. 2026. <em>Rasterast in Science and Society: Verification, Truth and Responsible Correction</em>. H03 v13-r01, working manuscript.</p>
+<p>[LV] Veysi yê MALA SAF. 2026. <em>Development and Maturation in Being: Zelal–Delal, Obstruction and Repair</em>. L2-VARLIK v08-r02, working manuscript.</p>
+<p>[Z17] Veysi yê MALA SAF. 2026. <em>Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment</em>. v17-r02-p01. https://doi.org/10.5281/zenodo.25176905.</p>
+<p>[K18] Veysi yê MALA SAF. 2026. <em>Time, Entropy and Maturation: Sustaining Constitution with Finite Resources</em>. v15-r01. https://doi.org/10.5281/zenodo.25177269.</p>
+<p>[R19] Veysi yê MALA SAF. 2026. <em>Ruh, Dark Matter, Dark Energy and Time in Quantum Physics</em>. v03-r01-p01. https://doi.org/10.5281/zenodo.25178829.</p>
+<p>[N20] Veysi yê MALA SAF. 2026. <em>Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis</em>. v04-r01, working manuscript with D4 intervention and renewed-order development.</p>
+<p>[AR] Aristotle. <em>Rhetoric</em>, II.1–2. Translated by W. Rhys Roberts. https://classics.mit.edu/Aristotle/rhetoric.2.ii.html.</p>
+<p>[SP] Spinoza, B. 1677. <em>Ethics</em>, III.6–9, V.2–3. Translated by R. H. M. Elwes. https://www.gutenberg.org/files/3800/3800-h/3800-h.htm.</p>
+<p>[JA] James, W. 1884. “What Is an Emotion?” <em>Mind</em> 9: 188–205. https://psychclassics.yorku.ca/James/emotion.htm.</p>
+<p>[GR] Gross, J. J. 1998. “Antecedent- and Response-Focused Emotion Regulation: Divergent Consequences for Experience, Expression, and Physiology.” <em>Journal of Personality and Social Psychology</em> 74(1): 224–237. https://doi.org/10.1037/0022-3514.74.1.224. Primary abstract used: https://pubmed.ncbi.nlm.nih.gov/9457784/.</p>
+<p>[SI] Siegel, E. H., et al. 2018. “Emotion Fingerprints or Emotion Populations? A Meta-Analytic Investigation of Autonomic Features of Emotion Categories.” <em>Psychological Bulletin</em> 144(4): 343–393. https://doi.org/10.1037/bul0000128. Primary abstract used: https://pubmed.ncbi.nlm.nih.gov/29389177/.</p>
+<p>[KL] Kragel, P. A., and K. S. LaBar. 2013. “Multivariate Pattern Classification Reveals Autonomic and Experiential Representations of Discrete Emotions.” <em>Emotion</em> 13(4): 681–690. https://doi.org/10.1037/a0031820. Indexed primary Methods and Results passages: https://pmc.ncbi.nlm.nih.gov/articles/PMC3745776/.</p>
+<p>[EI] Mayer, J. D., P. Salovey, D. R. Caruso, and G. Sitarenios. 2003. “Measuring Emotional Intelligence with the MSCEIT V2.0.” <em>Emotion</em> 3(1): 97–105. https://doi.org/10.1037/1528-3542.3.1.97.</p>
+<p>[TV] Thompson, A. E., and D. Voyer. 2014. “Sex Differences in the Ability to Recognise Non-Verbal Displays of Emotion: A Meta-Analysis.” <em>Cognition and Emotion</em> 28(7): 1164–1195. https://doi.org/10.1080/02699931.2013.875889. Primary abstract: https://pubmed.ncbi.nlm.nih.gov/24400860/.</p>
+<p>[HY] Hyde, J. S. 2005. “The Gender Similarities Hypothesis.” <em>American Psychologist</em> 60(6): 581–592. https://doi.org/10.1037/0003-066X.60.6.581. Publisher text: https://www.apa.org/pubs/journals/releases/amp-606581.pdf.</p>
+</body>
+</html>

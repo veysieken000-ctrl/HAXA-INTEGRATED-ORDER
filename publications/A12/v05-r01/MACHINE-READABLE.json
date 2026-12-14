@@ -1,0 +1,64 @@
+{
+  "schema": "zanistarast.machine-readable.v1",
+  "article_id": "A12",
+  "version": "v05-r01-p01",
+  "source_doi": "10.5281/zenodo.25184519",
+  "doi_state": "RESERVED",
+  "publication": "PUBLICATION.json",
+  "readings": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "fulltext_json": "fulltext-en.json",
+      "markdown": "A12-EN-v05-r01-p01.md",
+      "translation": false
+    },
+    {
+      "language": "tr",
+      "html": "tr.html",
+      "fulltext_json": "fulltext-tr.json",
+      "markdown": "A12-TR-v05-r01-p01.md",
+      "translation": true
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "fulltext_json": "fulltext-ku.json",
+      "markdown": "A12-KU-v05-r01-p01.md",
+      "translation": true
+    }
+  ],
+  "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A12/v05-r01/index.html",
+  "translation_doi": null,
+  "main_sections": 16,
+  "display_equations": 10,
+  "inline_equations": 1,
+  "tables": 4,
+  "reference_ids": [
+    "DUY",
+    "SYN",
+    "HC",
+    "ZC",
+    "F17",
+    "F14",
+    "A12v4",
+    "A13",
+    "A05",
+    "EI-C",
+    "RAS",
+    "LV",
+    "Z17",
+    "K18",
+    "R19",
+    "N20",
+    "AR",
+    "SP",
+    "JA",
+    "GR",
+    "SI",
+    "KL",
+    "EI",
+    "TV",
+    "HY"
+  ]
+}

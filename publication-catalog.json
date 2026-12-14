@@ -1220,27 +1220,40 @@
       "related_topics": [],
       "science_order": 22,
       "science_section": 5,
-      "title": "Duygunun oluşumu ve ölçümü",
+      "title": "Duygunun Oluşumu ve Ölçümü",
       "title_en": "Emotion Formation and Measurement",
-      "question": "Duygunun oluşumu ile ölçümü nasıl ayrılır?",
+      "question": "Fıtrî duygusal ve iradî mantıksal yöneliş nasıl birleşir; karar için hangi ek soru yeterlidir?",
       "route": "makaleler/A12.html",
       "reading_status": "public_full_text",
-      "public_version": "v04",
+      "public_version": "v05-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A12/v04/en.html"
+          "path": "publications/A12/v05-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A12/v05-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A12/v04/ku.html"
+          "path": "publications/A12/v05-r01/ku.html"
         }
       ],
-      "files_path": "publications/A12/v04/index.html",
-      "machine_path": "publications/A12/v04/MACHINE-READABLE.json",
+      "files_path": "publications/A12/v05-r01/index.html",
+      "machine_path": "publications/A12/v05-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
+      ],
+      "doi": null,
+      "zenodo_status": "draft",
+      "publication_history": [
+        {
+          "version": "v04",
+          "doi": "10.5281/zenodo.24993821",
+          "files_path": "publications/A12/v04/index.html"
+        }
       ]
     },
     {

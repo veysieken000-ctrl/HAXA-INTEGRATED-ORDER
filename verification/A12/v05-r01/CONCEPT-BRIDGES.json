@@ -1,0 +1,68 @@
+{
+  "schema": "zanistarast.a12.concept-bridges.v1",
+  "founder_source": "FOUNDER-CONTEXT.md",
+  "rows": [
+    {
+      "topic": "Öz ve korunma",
+      "current_bridge": "Öz zamansız/değişmez; korunma aynı kişinin katmanlarla gerçekleşmesi ve devamlılığıdır.",
+      "source": "DUY P25/P73; HC",
+      "sections": "2–3"
+    },
+    {
+      "topic": "İki zekâ yönelişi",
+      "current_bridge": "Fıtrî duygusal ve iradî mantıksal zekâ; akıl ile işlem kapasitesi özdeş değildir.",
+      "source": "F14; EI-C; F17",
+      "sections": "4"
+    },
+    {
+      "topic": "Birleşim yerleri",
+      "current_bridge": "Algı/anlam, korunma/gerekçe, tercih/fiil, sonuç/yenileme.",
+      "source": "F14 direction; assistant-developed bridge",
+      "sections": "4"
+    },
+    {
+      "topic": "Erkek–dişi temsili",
+      "current_bridge": "Doğrusal/dairesel temsil bütünde; bireyin bütün yetileri cinsiyetten çıkarılmaz.",
+      "source": "F14; DUY P94–95; TV/HY comparison",
+      "sections": "5"
+    },
+    {
+      "topic": "Doğal/toplumsal evre",
+      "current_bridge": "Doğumla verilen kuruluş ve onu destekleyen/bozabilen toplumsal yönelim; sabit yaş sınırı üretilmez.",
+      "source": "F14; LV",
+      "sections": "6"
+    },
+    {
+      "topic": "Altı duygu",
+      "current_bridge": "Yaşantı, nesne, korunma hedefi ve uygun karşılığı birlikte inceleme.",
+      "source": "DUY P81–87; F17",
+      "sections": "7–8"
+    },
+    {
+      "topic": "İkinci bilen",
+      "current_bridge": "İkinci insan veya hakem sayısı yerine sonucun doğruluk karşılığı.",
+      "source": "ZC 2026-12-12",
+      "sections": "1–2,16"
+    },
+    {
+      "topic": "Ölçümden karara",
+      "current_bridge": "Etiket belirlenmeden ortak gerekçeli eylem; minimal çatışmayı ayıran soru.",
+      "source": "A12v4 identification; new conditional propositions",
+      "sections": "9–10"
+    },
+    {
+      "topic": "Toplumsal etki ve döngü",
+      "current_bridge": "Kararlı geri bildirim kalıcı dış yanlılıkla sıfır olmayan hatayı sürdürebilir.",
+      "source": "H05 historical coupling; new explicit error model",
+      "sections": "11"
+    },
+    {
+      "topic": "Yeni makalelerin aktarımı",
+      "current_bridge": "Kimlik, kesintisiz devamlılık ve müdahale koşulları; fiziksel katsayıları duyguya atamama.",
+      "source": "Z17; K18; R19; N20; LV",
+      "sections": "12"
+    }
+  ],
+  "canonical_H01_H02_H03_and_protected_A13_changed": false,
+  "sex_mapping_empirically_verified": false
+}
