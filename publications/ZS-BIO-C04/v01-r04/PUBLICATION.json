@@ -7,11 +7,11 @@
   "author": "Veysi yê MALA SAF",
   "orcid": "https://orcid.org/0009-0000-8560-6826",
   "license": "CC-BY-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.25174857",
   "reserved_doi": "10.5281/zenodo.25174857",
-  "doi_state": "RESERVED_NOT_REGISTERED",
+  "doi_state": "REGISTERED",
   "zenodo_record_id": "25174857",
-  "zenodo_state": "draft",
+  "zenodo_state": "published",
   "zenodo_english_only": true,
   "zenodo_files": [
     {
@@ -62,5 +62,9 @@
   "conditional_strong_baseline_ties": 4,
   "evaluation_protocol_executed": false,
   "journal_submission_allowed": false,
-  "prior_public_version_preserved": "v01-r01"
+  "prior_public_version_preserved": "v01-r01",
+  "zenodo_url": "https://zenodo.org/records/25174857",
+  "zenodo_published_date": "2026-12-14",
+  "all_four_public_md5_match": true,
+  "explicit_publication_approval_received": true
 }
