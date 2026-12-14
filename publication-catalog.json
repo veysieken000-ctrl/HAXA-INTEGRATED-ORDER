@@ -1048,18 +1048,42 @@
       "related_topics": [],
       "science_order": 18,
       "science_section": 4,
-      "title": "Zaman, entropi ve olgunlaşma: açık akışlı karşı model",
-      "title_en": "Time, Entropy and Maturation: An Open-Flow Countermodel",
-      "question": "Açık akış entropi ve olgunlaşma çıkarımını nasıl sınırlar?",
+      "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
+      "title_en": "Time, Entropy and Maturation: Sustaining Constitution with Finite Resources",
+      "question": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?",
       "route": "makaleler/L2-K04.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v15-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/L2-K04/v15-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/L2-K04/v15-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/L2-K04/v15-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/L2-K04/v15-r01/index.html",
+      "machine_path": "publications/L2-K04/v15-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "publication_language": "en",
+      "presentation": "p01",
+      "scientific_status": "AUTHOR_PREPRINT_WITH_CONDITIONAL_MATHEMATICAL_RESULTS",
+      "scientific_final_author_review_complete": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "conditional_theorem_count": 1,
+      "doi": "10.5281/zenodo.25177269",
+      "zenodo_state": "published",
+      "publication_date": "2026-12-14",
+      "zenodo_record_url": "https://zenodo.org/records/25177269"
     },
     {
       "key": "L2-RUH-ZAMAN-01",

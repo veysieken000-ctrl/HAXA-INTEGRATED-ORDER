@@ -1,0 +1,92 @@
+{
+  "schema": "zanistarast.translation-alignment.v1",
+  "article_id": "L2-K04",
+  "version": "v15-r01",
+  "kurmanji_translation": "t01",
+  "complete_texts": {
+    "en": {
+      "main_sections": 14,
+      "display_equations": 12,
+      "tables": 4,
+      "figures": 1,
+      "reference_ids": [
+        "H01",
+        "SYN",
+        "ZC",
+        "H03",
+        "F8",
+        "F14",
+        "Z17",
+        "LV",
+        "ID",
+        "CHEM",
+        "BIO",
+        "EXP",
+        "A03",
+        "A13",
+        "L2-K04-v14",
+        "T1",
+        "T2",
+        "T3",
+        "V1"
+      ]
+    },
+    "tr": {
+      "main_sections": 14,
+      "display_equations": 12,
+      "tables": 4,
+      "figures": 1,
+      "reference_ids": [
+        "H01",
+        "SYN",
+        "ZC",
+        "H03",
+        "F8",
+        "F14",
+        "Z17",
+        "LV",
+        "ID",
+        "CHEM",
+        "BIO",
+        "EXP",
+        "A03",
+        "A13",
+        "L2-K04-v14",
+        "T1",
+        "T2",
+        "T3",
+        "V1"
+      ]
+    },
+    "ku": {
+      "main_sections": 14,
+      "display_equations": 12,
+      "tables": 4,
+      "figures": 1,
+      "reference_ids": [
+        "H01",
+        "SYN",
+        "ZC",
+        "H03",
+        "F8",
+        "F14",
+        "Z17",
+        "LV",
+        "ID",
+        "CHEM",
+        "BIO",
+        "EXP",
+        "A03",
+        "A13",
+        "L2-K04-v14",
+        "T1",
+        "T2",
+        "T3",
+        "V1"
+      ]
+    }
+  },
+  "display_equations_identical": true,
+  "translation_assistance": "AI-assisted full translation, reviewed internally for source/structure/numerical alignment.",
+  "independent_language_review_complete": false
+}

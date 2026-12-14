@@ -1,0 +1,145 @@
+{
+  "schema": "zanistarast.l2-k04.model-check.v1",
+  "version": "v15-r01",
+  "date": "2026-12-14",
+  "empirical_data_used": false,
+  "physical": {
+    "states": 72,
+    "max_energy_residual_W": 9.094947017729282e-13,
+    "max_entropy_residual_W_per_K": 1.5765166949677223e-14,
+    "stationary_generation_W_per_K": 0.4171017517338325
+  },
+  "exact_control_grid": {
+    "unique_discrete_schedules": 1093,
+    "parameter_comparisons": 3591,
+    "feasible": 1083,
+    "infeasible": 2508,
+    "scope": "Exact unit-slot surrogate with integral dose thresholds; the continuous proof is in the manuscript."
+  },
+  "continuous": {
+    "cases": 1296,
+    "assumption": "No heat loss, fixed feed fractions, instantaneous controls, all stock immediately accessible."
+  },
+  "schedule_counterexample": {
+    "A": {
+      "intervals_s": [
+        [
+          0.0,
+          60.0
+        ],
+        [
+          100.0,
+          160.0
+        ]
+      ],
+      "active_seconds": 120.0,
+      "longest_seconds": 60.0,
+      "throughput_kg": 24.0,
+      "total_generation_J_per_K": 50.052210208059904,
+      "final_old_material_fraction": 0.09071795328941251
+    },
+    "B": {
+      "intervals_s": [
+        [
+          0.0,
+          40.0
+        ],
+        [
+          60.0,
+          100.0
+        ],
+        [
+          120.0,
+          160.0
+        ]
+      ],
+      "active_seconds": 120.0,
+      "longest_seconds": 40.0,
+      "throughput_kg": 24.0,
+      "total_generation_J_per_K": 50.052210208059904,
+      "final_old_material_fraction": 0.09071795328941251
+    },
+    "horizon_s": 160,
+    "requested_uninterrupted_service_s": 50,
+    "initial_and_all_time_temperature_K": 310.0,
+    "A_qualifies": true,
+    "B_qualifies": false
+  },
+  "illustrative_cases": {
+    "parameters": {
+      "mass": 10.0,
+      "error": 20.0,
+      "tolerance": 1.0,
+      "qmin": 0.1,
+      "qmax": 0.2,
+      "hold": 30.0
+    },
+    "required_preparation_dose_kg": 29.957322735539908,
+    "required_total_dose_kg": 32.957322735539904,
+    "earliest_completion_s": 179.78661367769953,
+    "cases": [
+      {
+        "case": "A",
+        "budget_kg": 40.0,
+        "horizon_s": 200.0,
+        "thermal_target_reachable": true,
+        "supported_service": true
+      },
+      {
+        "case": "B",
+        "budget_kg": 32.0,
+        "horizon_s": 200.0,
+        "thermal_target_reachable": true,
+        "supported_service": false
+      },
+      {
+        "case": "C",
+        "budget_kg": 40.0,
+        "horizon_s": 170.0,
+        "thermal_target_reachable": true,
+        "supported_service": false
+      }
+    ]
+  },
+  "robust": {
+    "parameter_corners_and_midpoints": 9,
+    "preparation_dose_upper_kg": 31.96748559609594,
+    "sufficient_total_budget_kg": 34.96748559609594,
+    "earliest_guaranteed_completion_s": 189.8374279804797,
+    "claim": "Sufficiency only for the declared bounds; not a fitted confidence interval."
+  },
+  "exergy": {
+    "budget_floor_comparisons": 1200,
+    "examples": [
+      {
+        "t_s": 0.0,
+        "reserve_J": 12000.0,
+        "loss_W": 120.0
+      },
+      {
+        "t_s": 100.0,
+        "reserve_J": 4414.553294057308,
+        "loss_W": 44.14553294057308
+      },
+      {
+        "t_s": 500.0,
+        "reserve_J": 80.8553639890256,
+        "loss_W": 0.8085536398902561
+      },
+      {
+        "t_s": 1000.0,
+        "reserve_J": 0.5447991571498183,
+        "loss_W": 0.005447991571498182
+      }
+    ],
+    "uniform_floor_example": {
+      "budget_J": 12000.0,
+      "minimum_loss_W": 120.0,
+      "maximum_active_s": 100.0
+    },
+    "no_floor_counterexample": "Positive exponential loss is integrable; reserve stays positive at every finite time.",
+    "proof_status": "General conclusions use the written integration argument, not the finite grid."
+  },
+  "no_independent_peer_review": true,
+  "no_empirical_superiority_claim": true
+}

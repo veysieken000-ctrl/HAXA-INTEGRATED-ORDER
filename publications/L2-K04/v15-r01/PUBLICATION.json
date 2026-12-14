@@ -1,0 +1,105 @@
+{
+  "schema": "zanistarast.publication.v1",
+  "article_id": "L2-K04",
+  "code": "ZS-TIME-54",
+  "execution_order": 18,
+  "version": "v15-r01",
+  "presentation": "p01",
+  "date": "2026-12-14",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "https://orcid.org/0009-0000-8560-6826",
+  "license": "CC-BY-4.0",
+  "publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "doi": "10.5281/zenodo.25177269",
+  "doi_state": "REGISTERED",
+  "zenodo_record_id": "25177269",
+  "zenodo_state": "published",
+  "zenodo_english_only": true,
+  "prepared_english_files": [
+    {
+      "name": "L2-K04-EN-v15-r01.pdf",
+      "bytes": 363343,
+      "md5": "6c35f0b303a4801b63fdc765b3080cd6",
+      "sha256": "1f50f37341868be247e6f209f46a0b437ca6bf9a3961f29caacfdc026771cce6"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.docx",
+      "bytes": 103010,
+      "md5": "4118c69a27b5685f537365f6a74ee7b1",
+      "sha256": "d488c1bcafb80574030bc25f3d7c67c876f16095acb036a36f2cd7bde6b73dfd"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.html",
+      "bytes": 174138,
+      "md5": "9852baafd3fd7d971dab28722551fcac",
+      "sha256": "0402810033793f074ade42f487cb98816c53864969332820d1b34d7ff0f50c07"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.fulltext.json",
+      "bytes": 73313,
+      "md5": "d42058a9ed084503a1d142ead57ed91f",
+      "sha256": "389bfcf48fb5ba6c9ef05483204429c4e0ebd99f5c4b0d222f4a167d1b780bb7"
+    }
+  ],
+  "zenodo_files_uploaded": 4,
+  "source_commit": "d63558dbbb9511bde24d031a0dda17e182f40ea8",
+  "source_revision": "v15-r01",
+  "full_translations_prepared": true,
+  "main_sections": 14,
+  "display_equations": 12,
+  "tables": 4,
+  "figures": 1,
+  "conditional_theorem_count": 1,
+  "additional_proposition_count": 2,
+  "new_empirical_data": false,
+  "method_superiority_established": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "scientific_final_author_review_complete": false,
+  "public_reading_authorized": true,
+  "separate_translation_doi": false,
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v15-r01/index.html",
+  "english_pdf_pages": 13,
+  "turkish_pdf_pages": 12,
+  "native_word_display_equations": 12,
+  "source_presentation_changes": "Public reading navigation and source links plus complete Kurmanji translation; scientific derivations and original Word/PDF/HTML bytes preserved.",
+  "english_download_base": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/",
+  "docx_mirrored_in_this_repository": false,
+  "pdf_mirrored_in_this_repository": false,
+  "zenodo_record_url": "https://zenodo.org/records/25177269",
+  "zenodo_published": true,
+  "zenodo_file_count": 4,
+  "published_english_files": [
+    {
+      "name": "L2-K04-EN-v15-r01.pdf",
+      "bytes": 363343,
+      "md5": "6c35f0b303a4801b63fdc765b3080cd6",
+      "sha256": "1f50f37341868be247e6f209f46a0b437ca6bf9a3961f29caacfdc026771cce6"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.docx",
+      "bytes": 103010,
+      "md5": "4118c69a27b5685f537365f6a74ee7b1",
+      "sha256": "d488c1bcafb80574030bc25f3d7c67c876f16095acb036a36f2cd7bde6b73dfd"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.html",
+      "bytes": 174138,
+      "md5": "9852baafd3fd7d971dab28722551fcac",
+      "sha256": "0402810033793f074ade42f487cb98816c53864969332820d1b34d7ff0f50c07"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.fulltext.json",
+      "bytes": 73313,
+      "md5": "d42058a9ed084503a1d142ead57ed91f",
+      "sha256": "389bfcf48fb5ba6c9ef05483204429c4e0ebd99f5c4b0d222f4a167d1b780bb7"
+    }
+  ],
+  "all_four_public_record_md5_match": true,
+  "doi_resolver_verified": true
+}

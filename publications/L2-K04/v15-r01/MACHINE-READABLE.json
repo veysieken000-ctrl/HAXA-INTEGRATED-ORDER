@@ -1,0 +1,37 @@
+{
+  "schema": "zanistarast.reading-index.v1",
+  "article_id": "L2-K04",
+  "version": "v15-r01",
+  "title": "Time, Entropy and Maturation: Sustaining Constitution with Finite Resources",
+  "author": "Veysi yê MALA SAF",
+  "license": "CC-BY-4.0",
+  "doi": "10.5281/zenodo.25177269",
+  "zenodo_state": "published",
+  "full_texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "source/L2-K04-EN-v15-r01-p01.md",
+      "json": "fulltext-en.json",
+      "complete": true
+    },
+    {
+      "language": "tr",
+      "html": "tr.html",
+      "markdown": "source/L2-K04-TR-v15-r01-p01.md",
+      "json": "fulltext-tr.json",
+      "complete": true
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "source/L2-K04-KU-v15-r01-p01.md",
+      "json": "fulltext-ku.json",
+      "complete": true
+    }
+  ],
+  "publication": "PUBLICATION.json",
+  "verification": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v15-r01/index.html",
+  "zenodo_record": "https://zenodo.org/records/25177269",
+  "separate_translation_doi": false
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "zanistarast.l2-k04.evaluation-proposal.v1",
+  "status": "PROPOSED_NOT_RUN_NOT_PREREGISTERED",
+  "hypothesis": "Explicitly specifying unit, target, resource horizon and uninterrupted operation reduces inadequately supported continuity judgments.",
+  "comparators": [
+    "Proposed constitution/continuity question sequence",
+    "Equally informed strong thermodynamics/control analysis"
+  ],
+  "information_equity": "Both arms receive identical equations, data, stock/access assumptions, event records and time budget.",
+  "cases": [
+    "Equal endpoints with interrupted or continuous service",
+    "Reachable target but insufficient holding stock",
+    "Adequate stock but insufficient completion time",
+    "Delayed access violating simple budget sufficiency",
+    "Heat loss violating pause invariance",
+    "Missing critical event records"
+  ],
+  "scoring": [
+    "Correctly identifies supported conclusion",
+    "Identifies the necessary missing premise or observation",
+    "Avoids claiming individual identity or moral merit from physical totals",
+    "Time and effort recorded separately"
+  ],
+  "blinding": "Assessors receive anonymized responses without method labels; correctness criteria are fixed before evaluation.",
+  "success_boundary": "An improvement on prespecified decisions in tested cases; no inference to a universally superior scientific method.",
+  "failure_boundary": "Equal or worse performance, or improvement attributable only to unequal information, does not support superiority.",
+  "no_new_experiment_claim": true
+}
