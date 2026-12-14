@@ -299,5 +299,12 @@
     "public_rule_mirrors_exclude_private_receipts_and_correspondence": true
   },
   "public_document": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/RASTERAST-MAKALE-DOGRULAMA-FILTRESI.md",
-  "public_machine_record": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/RASTERAST-ARTICLE-POLICY.json"
+  "public_machine_record": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/RASTERAST-ARTICLE-POLICY.json",
+  "author_profile": {
+    "profile_id": "VEYSI-YE-MALA-SAF",
+    "profile_version": "1.0.0",
+    "read_before_manuscript_work": true,
+    "document": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/YAZAR-PROFILI.md",
+    "machine_record": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/YAZAR-PROFILI.json"
+  }
 }

@@ -4,6 +4,8 @@ Sürüm 1.0.0 · Yürürlük: 14 Aralık 2026 · Kurucu ve tek yazar: Veysi yê 
 
 Bu kural, yazarın açık talimatıyla mevcut 72 makaleye ve sonraki makalelerin hazırlanması, düzenlenmesi, çevrilmesi ve yayın dosyalarının eşitlenmesine uygulanır. Projeyle çalışan her sohbet, işe başlamadan kök AGENTS.md ve RASTERAST-ARTICLE-POLICY.json üzerinden bu kuralı okur. Aşağıdaki makale uygulaması, Hebûn ontolojisi ve Zanabûn epistemolojisine dayanan Rasterast’ın kabul edilmiş beş işlevini korur. Yerel değerlendirme filtresi Nirxandin içinde çalışır.
 
+**Birlikte okunacak yazar profili:** [Veysi yê MALA SAF — tam profil](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/YAZAR-PROFILI.md) · [Profil kaydı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/YAZAR-PROFILI.json). Yazarın bilimsel sesi, erdemleri, insanın bütünlüğüne yaklaşımı ve Newroza Kawa’yı kurma amacı bu profil üzerinden korunur.
+
 ## Bağlayıcı çalışma ilkesi
 
 Makale, Veysi yê MALA SAF’ın tek yazarlı, özgün, iddialı ve gerekçeli bilimsel çalışması olarak hazırlanır. Kavram, yöntem ve sonuç doğrudan açıklanır. Akıl, mantık, tutarlılık, matematik, kaynak ve araştırma türüne uygun dayanak birlikte değerlendirilir. İnsanın bütünlüğü, adalet, sorumluluk ve kurumsal sonuçlar ilgili araştırma sorusunda gözetilir. Bu çalışma ölçütleri makaleye övgü, profil veya süreç notu olarak eklenmez.

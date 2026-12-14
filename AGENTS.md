@@ -1,3 +1,7 @@
+## Shared author profile · 14 December 2026
+
+Read the [complete author profile](docs/YAZAR-PROFILI.md) and [machine-readable profile](YAZAR-PROFILI.json) together with the Rasterast article rule before manuscript work. Preserve Veysi yê MALA SAF’s sole authorship, original Zanistarast method, confident and reasoned scientific voice, virtues, integrity, justice, expertise, respect for the whole person, and aim of establishing Newroza Kawa civilization. Use this declared working identity to guide writing and review; do not insert the profile as praise, a manifesto or a workflow paragraph in manuscripts. Do not invent credentials or completed research.
+
 ## Mandatory shared article rule — Rasterast v1.0.0 · 14 December 2026
 
 Before any manuscript preparation, editing, translation or publication sync, read [RASTERAST-ARTICLE-POLICY.json](RASTERAST-ARTICLE-POLICY.json) and the [complete author-adopted rule](docs/RASTERAST-MAKALE-DOGRULAMA-FILTRESI.md). Apply the same rule used in the private Corpus. The sole human author is **Veysi yê MALA SAF**. Preserve the science and founder concepts; write in a direct, confident, reasoned scientific voice. Keep chat dates, editing instructions and cross-conversation work logs out of manuscript prose, while retaining relevant scholarly dates and truthful, concise disclosures.
