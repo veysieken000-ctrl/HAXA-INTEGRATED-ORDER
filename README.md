@@ -1,5 +1,3 @@
-**Mandatory article work rule: [Rasterast article filter v1.0.0](docs/RASTERAST-MAKALE-DOGRULAMA-FILTRESI.md).** Every project chat reads [the shared entry](RASTERAST-ARTICLE-POLICY.json) before preparing, editing, translating or synchronizing a manuscript. Sole author: Veysi yê MALA SAF. Review scope, manuscript identity and grounds must be recorded.
-
 ## Konuya göre 71 çalışma
 
 [35 Zanistarast](zanistarast.html) · [36 Newroza Kawa](newroza-kawa.html) · [Hebûn](hebun.html) · [Zanabûn](zanabun.html) · [Rasterast](ontology-rasterast.html) · [Tüm makale girişleri](makaleler.html)

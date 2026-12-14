@@ -1,5 +1,3 @@
-**Mandatory manuscript rule:** Before article work, read [the author-adopted Rasterast rule v1.0.0](docs/RASTERAST-MAKALE-DOGRULAMA-FILTRESI.md) and [machine record](RASTERAST-ARTICLE-POLICY.json). Preserve the science, single-author voice and relevant dates; assess applicable criteria against exact sources and keep review records separate from the manuscript.
-
 # Contributing to Zanistarast AI Native Model
 
 Thank you for your interest in contributing.
