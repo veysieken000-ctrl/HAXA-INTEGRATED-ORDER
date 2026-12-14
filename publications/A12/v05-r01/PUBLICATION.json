@@ -14,9 +14,9 @@
   "author": "Veysi yê MALA SAF",
   "orcid": "https://orcid.org/0009-0000-8560-6826",
   "license": "CC-BY-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.25184519",
   "reserved_doi": "10.5281/zenodo.25184519",
-  "doi_state": "RESERVED",
+  "doi_state": "REGISTERED",
   "concept_doi": "10.5281/zenodo.24993820",
   "previous_version": {
     "version": "v04-p01",
@@ -25,8 +25,8 @@
   },
   "zenodo_record_id": "25184519",
   "zenodo_record_url": "https://zenodo.org/records/25184519",
-  "zenodo_state": "draft",
-  "zenodo_published": false,
+  "zenodo_state": "published",
+  "zenodo_published": true,
   "zenodo_english_only": true,
   "publication_language": "en",
   "languages": [
@@ -60,9 +60,9 @@
       "sha256": "f716782e364a44f6e92252fcd849c79ff86f3b6690568a02a669b66250b8aaa2"
     }
   ],
-  "zenodo_file_count": 0,
-  "zenodo_files_uploaded": 0,
-  "zenodo_publication_pending": true,
+  "zenodo_file_count": 2,
+  "zenodo_files_uploaded": 2,
+  "zenodo_publication_pending": false,
   "main_sections": 16,
   "display_equations": 10,
   "inline_equations": 1,
@@ -87,5 +87,33 @@
   "source_sha256": {
     "EN": "88a9f2ba9674b79c97a3a66736781ee920751c1fe5471cc952e2a5b6320e970e",
     "TR": "e863d51d00c947285bd4dca0280a0d138086fa0ba98a7ac8d348c6888b350b76"
-  }
+  },
+  "zenodo_publication_date": "2026-12-14",
+  "doi_resolver_verified": true,
+  "published_english_files": [
+    {
+      "name": "a0127bb0-6123-41e6-91b6-29c48bc2d967",
+      "source_name": "A12-EN-v05-r01-p01.pdf",
+      "format": "PDF",
+      "bytes": 272217,
+      "md5": "9d2b4eed0403ba6e83a628d0127e51e9",
+      "sha256": "1ca268a635a4af49aff20aad051dcd168157762cc5ad08bdeb5714eed88d2305",
+      "download_url": "https://zenodo.org/records/25184519/files/a0127bb0-6123-41e6-91b6-29c48bc2d967?download=1",
+      "public_record_md5_verified": true
+    },
+    {
+      "name": "75b89d1a-a712-447d-b158-de0ff189b5e1",
+      "source_name": "A12-EN-v05-r01-p01.docx",
+      "format": "DOCX",
+      "bytes": 33569,
+      "md5": "728ecefb9d064e1b7ec3f998ee8e4816",
+      "sha256": "5e74d4b28bcbfa4811830b56e19a0c4c0ace09ed33b0c9b242e5e39e21ac2728",
+      "download_url": "https://zenodo.org/records/25184519/files/75b89d1a-a712-447d-b158-de0ff189b5e1?download=1",
+      "public_record_md5_verified": true
+    }
+  ],
+  "english_files_scope": "Four complete source-named formats available on this website; only PDF and DOCX are deposited at Zenodo.",
+  "zenodo_filename_mapping_disclosed_in_description": true,
+  "zenodo_html_json_uploaded": false,
+  "all_deposited_md5_match": true
 }

@@ -3,7 +3,7 @@
   "article_id": "A12",
   "version": "v05-r01-p01",
   "source_doi": "10.5281/zenodo.25184519",
-  "doi_state": "RESERVED",
+  "doi_state": "REGISTERED",
   "publication": "PUBLICATION.json",
   "readings": [
     {
@@ -60,5 +60,29 @@
     "EI",
     "TV",
     "HY"
+  ],
+  "zenodo_state": "published",
+  "zenodo_file_count": 2,
+  "zenodo_files": [
+    {
+      "name": "a0127bb0-6123-41e6-91b6-29c48bc2d967",
+      "source_name": "A12-EN-v05-r01-p01.pdf",
+      "format": "PDF",
+      "bytes": 272217,
+      "md5": "9d2b4eed0403ba6e83a628d0127e51e9",
+      "sha256": "1ca268a635a4af49aff20aad051dcd168157762cc5ad08bdeb5714eed88d2305",
+      "download_url": "https://zenodo.org/records/25184519/files/a0127bb0-6123-41e6-91b6-29c48bc2d967?download=1",
+      "public_record_md5_verified": true
+    },
+    {
+      "name": "75b89d1a-a712-447d-b158-de0ff189b5e1",
+      "source_name": "A12-EN-v05-r01-p01.docx",
+      "format": "DOCX",
+      "bytes": 33569,
+      "md5": "728ecefb9d064e1b7ec3f998ee8e4816",
+      "sha256": "5e74d4b28bcbfa4811830b56e19a0c4c0ace09ed33b0c9b242e5e39e21ac2728",
+      "download_url": "https://zenodo.org/records/25184519/files/75b89d1a-a712-447d-b158-de0ff189b5e1?download=1",
+      "public_record_md5_verified": true
+    }
   ]
 }
