@@ -10,10 +10,10 @@
   "orcid": "https://orcid.org/0009-0000-8560-6826",
   "license": "CC-BY-4.0",
   "doi": null,
-  "reserved_doi": null,
-  "doi_state": "NOT_ASSIGNED",
-  "zenodo_record_id": null,
-  "zenodo_state": "not_published",
+  "reserved_doi": "10.5281/zenodo.25176905",
+  "doi_state": "RESERVED",
+  "zenodo_record_id": "25176905",
+  "zenodo_state": "draft",
   "zenodo_english_only": true,
   "prepared_english_files": [
     {
@@ -36,9 +36,9 @@
     },
     {
       "name": "ZAMAN-01-EN-v17-r02-p01.fulltext.json",
-      "bytes": 68923,
-      "md5": "cf44615b4ad8b7b70459ba85e1ccb091",
-      "sha256": "d74536c52b243a0c7e391331eb1a5942ec03b1aa46af074cbbec5fe39eada0bf"
+      "bytes": 69016,
+      "md5": "ba542b8a1b8f1640c399be8679abbe65",
+      "sha256": "df4f463c1ca5cd7330b630a25f39eedd3c59984443d0c85f48882fdaed1ff57a"
     }
   ],
   "zenodo_files_uploaded": 0,
@@ -72,5 +72,7 @@
   "source_presentation_changes": "Version/date presentation, public reference routing, complete Kurmanji companion, mathematical line wrapping; scientific conclusions and stated premises preserved.",
   "english_pdf_pages": 13,
   "native_word_display_equations": 18,
-  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html"
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html",
+  "zenodo_draft_url": "https://zenodo.org/uploads/25176905",
+  "explicit_new_doi_publication_approval_received": true
 }
