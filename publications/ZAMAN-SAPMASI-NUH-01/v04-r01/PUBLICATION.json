@@ -23,11 +23,11 @@
     "tr",
     "kmr"
   ],
-  "status": "PUBLIC_RELEASE_PREPARED",
+  "status": "WEB_RELEASED_ZENODO_DRAFT_PENDING",
   "licence": "CC-BY-4.0",
   "doi": null,
   "zenodo_url": null,
-  "zenodo_state": "draft",
+  "zenodo_state": "draft_save_pending",
   "concept_doi": "10.5281/zenodo.24716765",
   "previous_version_doi": "10.5281/zenodo.24716766",
   "zenodo_english_only": true,
@@ -44,12 +44,6 @@
       "bytes": 135449,
       "sha256": "066d19df312e54fc8fd1a2f2f0e625bdad37316c8a1ad0452af62686aeeaee9d",
       "md5": "02cbc4001d1d0d5367172b1320013e25"
-    },
-    {
-      "name": "ZAMAN-SAPMASI-NUH-01-EN-v04-r01-p01.md",
-      "bytes": 51734,
-      "sha256": "fc24505f1d72caedb0fbb9279f575132d8728059fe0e4481346486b1fee3f698",
-      "md5": "c488850b0233de6487939cc2de60bd3e"
     },
     {
       "name": "ZAMAN-SAPMASI-NUH-01-EN-v04-r01-p01.fulltext.json",
@@ -87,5 +81,7 @@
   "final_scientific_author_review_complete": false,
   "independent_language_review_complete": false,
   "new_empirical_validation_claimed": false,
-  "scientific_model_status": "Conditional proof and finite transition checks; not empirical identification of an angelic agent."
+  "scientific_model_status": "Conditional proof and finite transition checks; not empirical identification of an angelic agent.",
+  "zenodo_uploaded_file_count": 3,
+  "doi_registered": false
 }

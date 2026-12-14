@@ -1168,11 +1168,12 @@
       "publication_language": "en",
       "doi": null,
       "zenodo_url": null,
-      "zenodo_status": "draft",
+      "zenodo_status": "draft_save_pending",
       "zenodo_file_count": 0,
       "scientific_status": "research_preprint",
       "peer_reviewed": false,
-      "independent_language_review_complete": false
+      "independent_language_review_complete": false,
+      "zenodo_uploaded_file_count": 3
     },
     {
       "key": "A13",
