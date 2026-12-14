@@ -10,4 +10,4 @@ Four conditional models connect D4 compatible explanation, critical-layer dissol
 
 [Sources, model code and proof scope](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html).
 
-Zenodo publication is pending. No Zeman DOI has been assigned or registered. Independent language/peer review and final scientific author review remain open.
+Zenodo draft 25176905 contains four complete English files with verified checksums. DOI 10.5281/zenodo.25176905 is reserved; the record has not yet been published and the DOI is not registered. Independent language/peer review and final scientific author review remain open.

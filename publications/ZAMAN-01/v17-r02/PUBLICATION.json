@@ -41,7 +41,7 @@
       "sha256": "df4f463c1ca5cd7330b630a25f39eedd3c59984443d0c85f48882fdaed1ff57a"
     }
   ],
-  "zenodo_files_uploaded": 0,
+  "zenodo_files_uploaded": 4,
   "word_download_source": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.docx",
   "docx_mirrored_in_this_repository": false,
   "languages": [
@@ -74,5 +74,7 @@
   "native_word_display_equations": 18,
   "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html",
   "zenodo_draft_url": "https://zenodo.org/uploads/25176905",
-  "explicit_new_doi_publication_approval_received": true
+  "explicit_new_doi_publication_approval_received": true,
+  "zenodo_draft_saved": true,
+  "zenodo_uploaded_checksums_verified": 4
 }
