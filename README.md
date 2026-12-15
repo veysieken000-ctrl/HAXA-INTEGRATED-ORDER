@@ -164,19 +164,14 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 ## Güncel yayınlar
 
-**H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
-Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
-Yazar ön baskısı.
+**H02 v13-r01 — Zanabûn** [açık İngilizce ön baskı](https://zenodo.org/records/25213436).
+Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.25213436](https://doi.org/10.5281/zenodo.25213436) · **CC BY 4.0**.
 
-- [Kurmancî tam çeviri t01](publications/H02/v12/ku.html) · [Cj · Kurmancî](publications/H02/v12/source-cj-ku.html)
-- [Makine tarafından okunabilir tam metin JSON](publications/H02/v12/MACHINE-READABLE.json) · [JSON-LD](publications/H02/v12/scholarly-article.jsonld)
+- [English tam metin](publications/H02/v13-r01/en.html) · [Türkçe tam metin](publications/H02/v13-r01/tr.html) · [Kurmancî tam metin](publications/H02/v13-r01/ku.html)
+- [PDF, Word, HTML, Markdown ve tam metin JSON](publications/H02/v13-r01/index.html) · [Makine kaydı](publications/H02/v13-r01/MACHINE-READABLE.json)
+- [Önceki v12 arşivi](publications/H02/v12/index.html) ve DOI geçmişi korunur.
 
-Kurmancî çeviri AI yardımıyla hazırlandı; son insan çeviri kabulü kaydedilmedi.
-
-- [Özgün İngilizce tam metin](publications/H02/v12/H02-Zanabun-Epistemology-v12.md) · [HTML](publications/H02/v12/en.html)
-- [Türkçe kurucu ek Cj](publications/H02/v12/H02-Source-Cj-supplement.md) · [HTML](publications/H02/v12/source-cj-tr.html)
-- [Özgün PDF · 48 sayfa](publications/H02/v12/H02-Zanabun-Epistemology-v12-Preprint.pdf) · [Yayın ve atıf kaydı](publications/H02/v12/README.md)
-- [Araştırmacı okuma vitrini](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v12/)
+Kurmancî çeviri v13-r01-ku-t01, AI desteğiyle hazırlandı; bağımsız dil incelemesi açıktır. Çeviriye ayrı DOI yoktur.
 
 **H01 v13 — Hebûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24664707).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24664707](https://doi.org/10.5281/zenodo.24664707) · **CC BY 4.0**.

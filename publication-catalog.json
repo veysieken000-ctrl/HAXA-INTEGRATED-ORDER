@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-15",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 72,
@@ -354,27 +354,35 @@
       ],
       "science_order": 3,
       "science_section": 1,
-      "title": "Zanabûn Epistemolojisi: varlık, bilme, gerekçeli kabul ve sorumlu bilgi",
-      "title_en": "Zanabûn Epistemology: Being, Knowing, Reasoned Assent and Responsible Knowledge",
+      "title": "Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi",
+      "title_en": "Zanabûn Epistemology: Being, Knowing, Truth Counterparts and Responsible Knowledge",
       "question": "Bilme hangi koşullarda sorumlu kabule dönüşür?",
       "route": "makaleler/H02.html",
       "reading_status": "public_full_text",
-      "public_version": "v12",
+      "public_version": "v13-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/H02/v12/en.html"
+          "path": "publications/H02/v13-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/H02/v13-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/H02/v12/ku.html"
+          "path": "publications/H02/v13-r01/ku.html"
         }
       ],
-      "files_path": "publications/H02/v12/index.html",
-      "machine_path": "publications/H02/v12/MACHINE-READABLE.json",
+      "files_path": "publications/H02/v13-r01/index.html",
+      "machine_path": "publications/H02/v13-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "title_ku": "Epîstemolojiya Zanabûnê: Hebûn, Zanîn, Berambera Rastiyê û Zanîna Berpirsiyar",
+      "doi": "10.5281/zenodo.25213436",
+      "doi_state": "PUBLISHED",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "H03",

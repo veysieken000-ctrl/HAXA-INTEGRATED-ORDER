@@ -1,0 +1,2639 @@
+{
+  "schema": "zanistarast.full-text.v1",
+  "article_id": "H02",
+  "version": "v13-r01",
+  "language": "tr",
+  "title": "Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "0009-0000-8560-6826",
+  "doi": null,
+  "prior_public_version_doi": "10.5281/zenodo.24668652",
+  "scientific_author_acceptance": false,
+  "full_text_markdown": "# Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi\n\nVeysi yê MALA SAF  \nORCID: https://orcid.org/0009-0000-8560-6826\n\n## Öz\n\nZanabûn, bilgiyi bilenin belirli bilinene yönelmesi ve ortaya çıkan sonucun doğruluk karşılığı üzerinden açıklar. Hebûn ontolojisine dayanarak varlığı, erişimi, anlamı, çıkarımı, düzeltmeyi ve sorumlu kullanımı birbirine bağlar. İkinci bilen, bu doğruluk karşılığının kesinleşmesini ve bu nedenle kabulünü anlatır. Bu ilişki matematiksel ispat, gözlem, kaynak eleştirisi ve savın türüne uygun argümanla araştırılır. Doğruluk, gerekçeli kabul ve kesinleştirmenin dayanakları arasındaki ayrım her geçişi açıklaştırır. Sonlu alternatif modelinde kanıt, elde kalan durumlar boş olmadığında ve önermenin doğruluğunda birleştiğinde önermeyi kesinleştirir. Bir ispat, mevcut kanıtın tamamen belirlediği onayı tekrarlamanın bu alternatifleri değiştirmediğini gösterir; başka bir ispat ek gözlemin modelde önermeyi kesinleştirmesi için gerekli ve yeterli koşulu türetir. Ortak yanlılık ve tepki karşıtlığı hesapları uzlaşmayı, belirlenebilirliği ve tahmin duyarlılığını ayırır. Algı, uygulama becerisi, tanıklık, öğrenme, duygu ve ahlaki hüküm aynı nesneye duyarlı ayrımlar üzerinden incelenir. Seçilmiş birincil felsefe metinleriyle karşılaştırma, açıklamanın katkısını belirler: sonucun varlıkla ilişkisini, bu ilişkinin nasıl gerekçelendirildiğini ve bilginin sonuçları araştırmayı yeniden açabilen eyleme nasıl katıldığını birlikte açıklamak.\n\n**Anahtar kelimeler:** Zanabûn; epistemoloji; doğruluk karşılığı; ikinci bilen; gerekçelendirme; kanıt bağımlılığı; sorumlu bilgi\n\n## 1. Bilgi, nesnesi ve doğruluk karşılığı\n\nBilgi, belirli bir betimleme altında varlığı, olayı veya ilişkiyi konu eder. Bilen, bu bilinene yönelir ve bir sonuca ulaşır. Zanabûn, sonucun nesnesi hakkında söylediği gerçeğe nasıl karşılık geldiğini, bu karşılığın nasıl kesinleştiğini ve bilginin nasıl kullanıldığını inceler. Temel ilişki bileni, bilineni, sonucu ve sonucun doğruluk karşılığını birleştirir [SYN, §5; HEB, §6.9].\n\nİkinci bilen, sonucun kesinleşmiş doğruluk karşılığını ve bu nedenle kabulünü anlatır. Tam kesinleşmiş durumda sonuç, ilgili sınama ve koşullarda geçerlidir; kesinleşmiş bilgi niteliği taşır. İnsanlar bu ilişkiyi ispat, gözlem, yorum ve eleştiriyle araştırır. Epistemolojik ilişki sonucun gerçeğe bağını, araştırma faaliyetleri ise bu bağın hangi gerekçeyle bilindiğini konu eder.\n\nBu açıklama üç soruyu belirginleştirir. Önermeyi doğru yapan nedir? Bilenin kabulünü hangi gerekçe destekler? Sonucu belirtilen kapsamda kesinleşmiş saymayı ne gerekçelendirir? Eyleme ilişkin soru ise bundan ne yapılması gerektiğini araştırır. Doğru bir ifade yetersiz gerekçeyle kabul edilebilir, özenle desteklenmiş bir yargı sonradan düzeltme gerektirebilir ve bir olgunun bilgisi adaletsizce kullanılabilir. Her geçiş kendi açıklamasını gerektirir.\n\nSorun, birden çok bildirimin uyuşmasında belirginleşir. İki okuyucu aynı bağlantısı kesilmiş termometreye bakıp gösterilen değeri kabul edebilir. Uyuşmaları ortak inancı belirler. Gösterilen değerin odanın şimdiki sıcaklığına ilişkin olup olmadığı, edinim sürecine ve nesne bağına bağlıdır. Buna karşılık tek bir yetkin hesap, açık tanımlardan aritmetik sonucu kesinleştirebilir. Araştırmanın katkısı, açığa çıkardığı ilişkiye ve dışlayabildiği hataya bağlıdır.\n\nZanabûn bu soruları daha geniş Zanistarast sentezinde bağlar. Hebûn kurucu kaynağı, bireysel varlığı ve bütünlüğü; Zanabûn bilmeyi ve doğruluk karşılığını; Rasterast bilim ve toplumda okuma, izleme, eleştiri, değerlendirme ve düzeltmeyi açıklar [SYN, §§2–6; RAS, §§1, 3]. Bu makalenin katkısı, bu faaliyetleri anlamlı kılan epistemolojik geçişlerdir. §§7–9 ilgili alternatifleri ve ek kanıtı biçimsel olarak çözümler; §§10–11 aktarımı, öğrenmeyi ve sorumlu eylemi açıklar.\n\n## 2. Yöntem ve argümanın kuruluşu\n\nYöntem, kavramsal çözümlemeyi, birincil felsefe metinleriyle karşılaştırmayı, karşı örnekleri ve koşullu matematiği birleştirir. Kavramsal çözümleme nesneyi temsilinden, önermenin doğruluğunu kabul gerekçesinden, olgusal bilgiyi ise kullanımına yön veren hükümden ayırır. Karşı örnekler nesne bağı, kapsam koşulu veya ilgili alternatif değiştiğinde sonucun nasıl etkilendiğini inceler.\n\nOntolojik öncüller Hebûn’a aittir: Ehad yaratılmamış kurucu kaynaktır; yaratılmış varlıklar kendilerine özgü Öz ve katmanlarla, ilişkilerle gerçekleşir [HEB, §§2–4]. Epistemolojik argüman, belirli konumdaki bilenin böyle bir varlık hakkında belirli sonuca nasıl ulaştığını açıklar. Matematiksel ispatlar açıkça tanımlanmış durum kümeleri ve gözlem modelleri içindeki sonuçları türetir. Önermelerin kapsamı, bu öncüllerle belirlenir.\n\nSonlu model, edinilen kanıtla hangi durumların bağdaştığını ve bunların bir önerme hakkındaki ayrılığının giderilip giderilemeyeceğini sorar. Ölçüm modelleri hedef niceliği ortak kaymadan ayırır; belirtilmiş hata varsayımları altında belirsizliği türetir. Sayısal vakalar kurulmuş örneklerdir. Yayımlanmış ampirik araştırmalar kendi görevleri, örneklemleri ve ölçütleri kapsamında tartışılır.\n\n§12’de doğruluk, gerekçelendirme, tümevarım, yetkinlik, araştırma ve epistemik adalet sorularını inceleyen metinler seçilir. Her metin kendi sorusuna göre değerlendirilir. Karşılaştırmanın kapsamı belirtilen pasajlardır. Argüman, sentezin kendi kavram ilişkilerinden bu karşılaştırmalara ilerler; böylece ortak mantıksal veya kanıtsal sorun yanında ontolojik öncül farkı da görünür kalır.\n\n## 3. Ontolojik zemin ve epistemolojik ilişkiler\n\n### 3.1 Ehad, bireysel varlık ve bilmenin imkânı\n\nEhad, yaratılmış Öz ve katmanların yaratılmamış kurucu kaynağıdır. Her yaratılmış varlığın kendine özgü Öz’ü vardır; bu Öz Ehad’ın parçası değildir ve kurucu kaynaktan bağımsız değildir. Öz, bireyin zamansız ve değişmez ontolojik temelini belirtir. Bilgi, yeti ve koşullardaki değişim katmanlarla ve ilişkilerle gerçekleşmeye aittir [HEB, §§2–4].\n\nÖz, Tek ve Yek ontolojik temeli, tekilliği ve bütünleşmiş varlığı ayırır. Bilineni belirlemek, savın hangi birey, ilişki, ölçek ve ölçüt hakkında olduğunu açıklamayı gerektirir. Ayırt edilemeyen iki ölçüm farklı varlıklara ait olabilir; değişmiş ölçüm aynı varlığı başka zamanda konu edebilir. Nesnenin kimliğiyle bir niteliğin sabit kalması farklı gerekçeler ister [HEB, §§3.5–3.9].\n\nNesne belirli gözlemcinin erişimi olmadan da var olabilir. Bir temsil ise deneyim veya simgesel yapı olarak var olurken ileri sürülen dış karşılığı bulunmayabilir. Hayal edilmiş yıldızla astronomik yıldızın varlık biçimleri ve bunlar hakkındaki savların dayanakları farklıdır. “İncelenen bu gruptaki hiçbir örnek F özelliğini taşımıyor” gibi olumsuz önerme, sınırları belirtilmiş grubu ve incelemeyi konu eder. Desteği bu kapsamla ve incelemenin F’yi belirleme imkânıyla ilişkilidir.\n\nVarlık, cümle kurmadan da ayırt edici düzen taşıyabilir. Molekül yapısı, biyolojik tepki ve dilsel önerme, enformasyon ile bilginin farklı açıklamalarına katılır. Zanabûn bunları belirli nesne hakkında belirtilmiş soruyla bağlar. Ortaya çıkan önermenin anlamı ve gerekçesi, ileri sürüldüğü düzeyde açıklanır.\n\n### 3.2 İkinci bilen ve sonucun kesinleşmesi\n\nEpistemolojik ikinci bilen, sonucun kesinleşmiş doğruluk karşılığıdır. Kesinleşme, sonucu yöneldiği nesne ve koşullar hakkında yerleştiren dayanakları konu eder. Bu ilişki araştırmayı savı doğru yapan gerçeğe ve o gerçeğe ulaşmanın yollarına yöneltir [SYN, §5; HEB, §6.9].\n\nDoğal sayı aritmetiğinde $2\\times2=2+2=4$ sonucu, tanımlanan işlemler ve sayı yapısından çıkar. Hesabın yapıldığı yerin adını değiştirmek bu sonucu değiştirmez. İfadeyi fiziksel nesnelere uygulamak, sayılan birim ve onun devamlılığı hakkında ek koşullar getirir. Dört damla birleşip tek görünür damla olabilir; molekül saymakla damla saymak farklı birimleri ve önermeleri konu eder.\n\nFiziksel araştırmada kütleçekim öngörüsü, modellenen sisteme, niceliklere ve geçerlilik alanına bağlıdır. Kütle veya uzaklığın değişmesi sayısal sonucu değiştirirken belirtilen ilişki kendi alanında geçerli kalabilir. Matematiksel türetim ve fiziksel sınama, sonucu nesnesine uygun gerekçelerle kesinleştirir. §8, sonlu karşılaştırma modelinin neyi kesinleştirebildiğini ve uygulamada hangi kapsama ve edinim öncüllerinin desteklenmesi gerektiğini açıklar.\n\nDoğrulukla onun epistemik kesinleştirilmesi ayrı kalır. Tarski’nin semantik açıklaması, cümlelerin doğruluğunu ele alırken her ampirik cümlenin gerekçelendirilme koşullarını vermez [Tarski, 1944, §18]. Zanabûn, bilenin sonucun doğruluk karşılığına nasıl ulaştığını araştırır. Doğruluk koşulunu belirtmek, bu epistemolojik görevi açık bırakır.\n\nBaşka Yek’in oluşması ontolojik ilişkiye, bir önermenin araştırılması epistemolojik ilişkiye aittir. Benzer biçimde Ehad’ın kurucu bilmesiyle yaratılmış insanın konumuna bağlı erişimi farklı açıklama görevleri taşır. “İkinci” sözü incelenen ilişki üzerinden anlamlandırılır. Araştırmacı, tanık, eleştirmen ve hakem, ilgisi gerçek katkısıyla değerlendirilen insan faaliyetlerini adlandırır.\n\n### 3.3 Araştırmanın yönü ve ayrı açıklama dizileri\n\nHebûn’un tümdengelim yönü kurucu hükümden Öz’e, katmanlara, bütünlüğe ve ilişkilere ilerler. Tümevarım yönü gözlemlenebilir varlık ve izlerden kuruluşa ve düzene yönelir. Yönler aynı varlığın araştırılmasında buluşur; ek öncüller gözlemi önerilen açıklamaya bağlar [HEB, §6]. Bu sıralama, araştırma yöntemidir.\n\nAltı kozmik boyut D1–D6, insan katmanları H1–H6 ve araştırma üretim düzeyleri L1–L6 ayrı sayımlardır. H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak ve H6 iradî ahlaktır. H5 ile H6, D5 içindeki iki ahlak yönüyle ilişkilidir. İnsanın iradî hükmü H6 ile nihai ilahî hüküm D6 farklı görevler taşır [HEB, §4]. Bu ayrımlar, epistemik sonucun daha geniş varlık açıklamasına bağlanırken hangi alanda kaldığını görünür tutar.\n\nFıtrî kuruluş, verilmiş imkânları ve bunların bütünleşmesini konu eder. Zihin, bilgi ve güç işleyiş ilişkilerini; fizik, biyoloji ve zihin bütünleşmesi ise bu kuruluşun başka yönünü açıklar. İradî ahlak Öz, duygu ve aklı insanın verilmiş iradesini kullanmasında birleştirir. Aynı insan daha iyi bilgi edinip kötü tercih yapabilir. Epistemik ve ahlaki gelişim bu nedenle ilişkili, fakat ayrı yargılar gerektirir.\n\nAraştırmada merkez belirtilmiş odak, alan ise soruyla ilgili ilişkiler bütünüdür. Erişim araçlarla, hafızayla ve tanıklıkla genişleyebilir. Şimdiki görünürlüğün sınırı erişim ve çıkarım sorusuna dönüşür. Hedef, koşulları ve alanı genişletmenin gerekçesi belirlenebilir kalmalıdır.\n\n## 4. Tanımlar ve bilgi biçimleri\n\n### 4.1 Karşılaşmadan ifade edilmiş iddiaya\n\nAşağıdaki ayrımlar, argümanda kullanılan kavramların görevlerini belirler.\n\n**Tablo 1. Kavramlar ve epistemik görevleri**\n\n| Terim | Bu açıklamadaki tanımı | Tek başına kanıtlamadığı |\n| --- | --- | --- |\n| Bilen, B | İlgili erişimi, yorumu veya değerlendirmeyi yapabilen özne; türü ve imkânı belirtilir | Her şeyi bilme, yanılmazlık veya her alanda eşit yetkinlik |\n| Nesne veya bilinen, N | Belirtilmiş betimleme ve alanda araştırmanın yöneldiği şey | Onun her betimlemesinin doğru olduğu |\n| Ontolojik bilgi | Varlığa atfedilen ayırt edici düzen veya imkân | Bilinçli inanç veya gerekçeli iddia |\n| Sinyal ve veri | Erişilebilir fark ve onun belirli işlemle kaydedilmiş ya da kodlanmış gerçekleşmesi | Doğru yorum veya yeterli örneklem |\n| Temsil | Öznenin algısal, hatırlanmış, hayalî veya simgesel sunumu | Temsil edilen dış nesnenin varlığı |\n| Anlam | Araştırmada kullanım, gönderim ve bağlamla belirlenen içerik | Anlamlı cümlenin doğruluğu |\n| Önerme, p | İçeriği, kapsamı ve koşulları belirtilmiş, değerlendirilebilir iddia | Kabul, doğruluk veya ahlaki onay |\n| İnanç | Öznenin önermeyi doğru sayması | Yeterli gerekçesi olduğu |\n| Onay | Belirlenebilir kabul kararı; gerekçeli onay dayanağını kaydeder | Doğruluk üretme veya hatayı kaldırma |\n| Doğruluk | Önermenin belirli içerik ve alanında söylediği gibi olması | Gözlemcinin bunu bildiği |\n| Gerekçelendirme | Kabulü destekleyen ve mevcut ilgili itirazlara dayanabilen gerekçeler ile yetkin çıkarım | Yanılmazlık |\n| Güven derecesi | Eminlik düzeyi veya ayrıca tanımlanmış sayısal puan | Kalibre edilmiş doğruluk olasılığı |\n| Düzeltme | İçeriğin, gerekçenin veya kapsamın kanıtla ve izlenebilir nedenle değiştirilmesi | Önceki tarihsel kaydın silinmesi |\n\nDoğru olmayı gerektiren anlamıyla “bilgi”, doğruluğu ve uygun epistemik bağı birlikte ister. “Bilgi kabulü” araştırmada verilen düzeltilebilir statüdür; koşulları §8’de belirtilir. Ayrım içeriklidir. Topluluk geçmişte yanlış önermeyi makul gerekçeyle kabul etmiş olabilir. Tarihsel kabul kaydı kalırken yanlış önerme güncel yetkisini kaybedebilir.\n\nDoğruluk insanların fiilen onayladığı şey diye tanımlanmaz. Olgusal önermede belirtilen nesne ve koşullar iddiayı neyin doğru yapacağını belirler. Biçimsel önermede yapı ve yorum doğruluk koşulunu belirler. Normatif ve teolojik önermeler de kendi içeriklerini ve gerekçelerini ister; onlara “doğru” etiketi vermek gerekçelendirmeyi çözmez.\n\n### 4.2 Önerme bilgisi, tanışıklık ve uygulama becerisi\n\nÖnerme bilgisi p’nin öyle olduğunu bilmek, tanışıklık doğrudan deneyim ilişkisi, uygulama bilgisi ise uygun koşullarda bir etkinliği yapabilmektir. Bu biçimler etkileşir. İnsan bir sesi akustik yapısını açıklamadan tanıyabilir, yüzme tekniğini anlatırken yüzemeyebilir veya bütün kuralları ifade etmeden alışık olduğu işi yapabilir.\n\nDoğruluk karşılığı, ileri sürülen bilgi biçimi üzerinden araştırılır. İnsanın ağrı deneyimi, bu deneyimin bildirimi ve ağrının önerilen nedeni farklı erişim koşulları taşır. Bildirim kişinin ne yaşadığına ilişkin savı destekleyebilir; nedensel tanı ek gerekçe gerektirir. Dış gözlemcinin deneyimi paylaşamaması, bildirimin veya tanının doğruluğunu tek başına belirlemez.\n\nUygulama becerisi performansa duyarlı kanıt ister. Öğretmenin öğrencinin tekrarına verdiği onay o performansı konu eder. Yeni soruya aktarım, hazır yanıt olmadan kullanım ve ilişkinin açıklanması, anlamaya ilişkin farklı savları destekleyebilir. Buna karşılık teknik sözlü açıklamadaki güçlük, gösterilmiş beceriyle birlikte bulunabilir. Uygun işlemi, bilgi iddiasının içeriği belirler [A05, §§3–6].\n\n### 4.3 Kesinleşmiş bilgi, geçici kabul ve gerekçeli kuşku\n\nKesinleşmiş bilgi, önermenin belirtilmiş nesnesi ve koşulları içinde kesinleşmiş doğruluk karşılığı taşır. Araştırma bu kesinleşmeyi neyin gerekçelendirdiğini açıklar. Matematiksel sonuç belirtilen tanımlardan geçerli ispatla kesinleştirilebilir. Ampirik yargı gözlemlere, modelin geçerlilik alanına ve incelemenin ele alabildiği alternatiflere bağlıdır. Önermenin kapsamı bilinen şeyin parçası olarak kalır.\n\nGeçici kabul, gerekçenin desteklediği, fakat kesinleşmesinin ilgili bir yanı açık kalan sonucu konu eder. Çalışma açıklaması belirtilen kapsamda kullanılabilir; daha iyi gerekçelendirilmiş alternatifle düzeltilebilir. Bir dönem boyunca daha iyi açıklama bulunmaması, yapılan gerçek karşılaştırma ve araştırma üzerinden değerlendirmeye katılır. Bu durumdan evrensel süre veya sayısal olasılık eşiği çıkmaz.\n\nGerekçeli kuşku eksik öncülü, uyuşmayan gözlemi veya çözülmemiş alternatifi belirler. Kesinleşme için neyin gerektiğini açığa çıkarabilir. Belirtilmemiş şüphe, tek başına nesneyi ve tartışılan çıkarımı belirlemez. Araştırmanın gerektirdiği açık zihin, yanıtsız soruyu arzudan, korkudan veya alışkanlığa dönüşmüş güvensizlikten ayırır; hangi gerekçenin soruya yanıt vereceğini açıklar.\n\nEhad’a atfedilen sınırsız bilmeyle yaratılmış bilenin konumuna bağlı erişimi farklı görevler taşır. İnsan araştırmasında kanıtın ve yorumun sınırları belirli sonucun açıklamasına katılır. Kesinleşmiş bir birim dönüşümü, kaynak ölçümün hedeflenen nesneye ait olup olmadığı konusundaki belirsizlikle birlikte bulunabilir.\n\n## 5. Bilen, bilinen ve ortak düzlem\n\n### 5.1 Nesneye yönelen erişim ve aracılı gözlem\n\nOrtak düzlem, aynı içeriği uyumlu koşullarda değerlendirmek için gereken ortak gönderimdir. Bilim insanının, aygıtın ve atomun aynı tür varlık olmasını gerektirmez. İşlemin amaçlanan nesneye ve özelliğe ilişkin olmasını ister. Mikroskop görüntüsü, edinim, ölçek ve yorum bu bağı desteklediğinde yapı hakkında gerekçe sağlayabilir. İlgisiz çizim üzerinde uzlaşmak bunu sağlamaz.\n\nBöylece düzlemin üç şartı ayrılır. Gönderim, hangi nesne, olay, sürüm veya evrenin tartışıldığını belirler. Erişim, ulaşılmaz geçmişe ilişkin tanıklık dahil, nesnenin eldeki kanıtı nasıl etkileyebildiğini belirtir. Değerlendirme, önermeyi ve kanıt ölçütünü belirler. Birden çok araştırmacının savı karşılaştırıldığında bu içeriklerin aynı olup olmadığı da incelenir. İki kişi “oran yükseldi” diye anlaşırken biri ham sayıyı diğeri oranı kastedebilir; sözel uzlaşma henüz ortak önerme kurmamıştır.\n\nAracılık erişimi genişletir ama varsayım ekler. Aygıtın, arşivin, çevirinin veya modelin hedefle bağı belirtilmelidir. Doğrudan görmemek bilgiyi imkânsız kılmaz; dolaylı erişim de onu kendiliğinden güvenilir yapmaz. Model gözlenmemiş süreci yeniden kurabilir; çıkarım gözlenebilir kısıtlar ve benzer izleri üretebilecek alternatiflerin açıklamasını ister.\n\nTekrarlanan işlemlerde nesne kimliği önemlidir. İlk ölçüm ısınmış çubuğa, ikincisi soğumuş çubuğa aitse fark değişen hedeften kaynaklanabilir. İsmi tekrarlamak ilgili durumun sürekliliğini kanıtlamaz. Hebûn’un birey, ilişki ve zamansal süreklilik ayrımları bu nedenle Zanabûn epistemolojisine gözlemin yerine değil araştırmanın koşulları olarak girer. \n\n### 5.2 Akıl, zekâ, duygu ve dikkat\n\nZekâ, eldeki bilgiyi yanıt veya eylemde kullanır; akıl bilgiden bilgi üretir. Akıl kavram kurmayı, öncülleri ilişkilendirmeyi, itirazları değerlendirmeyi ve sonucu değiştirmeyi içerir. Başarılı yanıt bir yetiyi gösterebilirken açıklayıcı dayanağının belirlenmesi açık kalabilir. Mantıksal düzenleme de yanlış öncülü geçerli çıkarımla koruyabilir [SYN, §7].\n\nDuygu dikkati, aciliyeti ve değeri yönlendirir. Epistemik görevi önermeye bağlıdır: duygu bildirilen deneyim, araştırma nedeni veya dış durum hakkındaki ileri sürülen kanıt olabilir. Korku, insanın korktuğu savını destekler; tehlikenin varlığı ve niteliği o nesneye uygun gerekçe ister. Duygu ve akıl kaygıyı belirlemede, dayanaklarını incelemede, eylemi seçmede ve sonuçlarını yorumlamada buluşabilir [EMO, §§4, 8–9].\n\nAçık zihin soruyu, dayanağı, arzuyu ve sonucu ayırır. Önceki bilgi ilgili öncülleri sağlayabilir; yeni kanıt bunların konumunu değiştirebilir. Önceki savı düzeltmeyle birlikte belirlenebilir tutmak, anlayışın kesintisiz araştırmayla nasıl geliştiğini açıklar.\n\n### 5.3 İddianın sınırı ve araştırma alanı\n\nİddianın sınırı niceleyicisini, zamanını, yerini ve ilgili koşullarını belirler. “B partisindeki gözlenen bütün örnekler t zamanında S standardını karşıladı” önermesinden “gelecekte bütün partiler S’yi karşılayacak” çıkmaz. Bilgi alanı yeni gözlem ve gerekçeli çıkarımlarla genişlerken her kabul edilmiş önerme kendi sınırını korur. Erişilebilir bilginin artması anlayışın kendiliğinden derinleşmesi değildir.\n\nMerkez ve alan ayrımı, bileni bu sınırı belirtmeye yöneltir. Yürüyüş örneğinde kişi ve yol gerçek, yürüyüş gerçekleşmiş olay, görünen çevre gözlem alanı olabilir. Görüş ötesindeki güzergâh bilgisi harita ve güvenilir tanıklıkla desteklenebilir. Harita yine aynı güzergâha ve güncel koşullara ilişkin olmalıdır. Görünürlük sınırı yolun sonu veya varlığın evrensel sınırı değildir.\n\nBağlam görünürdeki karşıtlığı da belirler. Önerme ile değili aynı anlamda, alanda ve koşullarda birlikte doğru olamaz; “kapı şimdi açık” ile “kapı dün kapalıydı” bağdaşır. İkili ilişki, terimlerin nasıl farklılaştığını ve etkileştiğini belirtmeyi gerektirir. Sentez belirlenebilir içerik ve her çıkarım geçişi için gerekçe ister.\n\n## 6. Kaynaklar ve çıkarım biçimleri\n\n### 6.1 Algı, hafıza, tanıklık ve çıkarım\n\nAlgı dünyadaki ve öznenin kendi deneyimindeki farklara belirli konumdan erişim sağlar. Katkısı dikkate, koşullara ve yoruma bağlıdır. Hafıza temsili veya kaydı zaman içinde taşır; canlı görünmesi ilk olayın doğruluğunu tek başına onaylamaz. Tanıklık başka bilenin erişimini iletişimle kullanılabilir kılar. Gerekçesi yetkinliğe, fırsata, dürüstlüğe ve ilgili çürütücü itirazların bulunmamasına bağlı olabilir. Bu yollar sıkça birleşir: hatırlanan ölçüm belgede bildirilir, sonraki araştırmacı belgeyi yorumlar.\n\nTümdengelim doğru öncüllerden geçerli biçimle doğruluğu korur. Geçerlilikle öncüllerin doğruluğu ayrı yüklerdir. Tümevarım gözlenmiş örnekleri aşar; seçim, kararlılık ve kapsam açıklaması ister. Abdüksiyon eldeki kanıta açıklama önerir; gücü alternatiflerle karşılaştırmaya ve onları ayıracak sınamalara bağlıdır. Analoji belirtilen bakımlardan önerilen ilişkiyi taşır; varsayım kurdurur ama alanları sınırsız özdeşleştirmez.\n\nBu ayrım, bilgiden bilgi üretimini incelenebilir yapar. Argüman nereden başladığını, hangi ilişkiyi uyguladığını ve hangi yeni kabule vardığını kaydeder. Önceki birkaç ifade yan yana kondu diye sonuç daha geniş ampirik kapsam kazanmaz. Benzer biçimde “yapılmalı” sonucunun çıkarılması, yalnız gözlenen düzenliliği değil açık normatif öncülü ister. Düzenli birliktelik belirli koşullarda tahmini gerekçelendirebilirken nedensel açıklama açık kalabilir.\n\nDeğerlendirme bu nedenle gerçek çıkarım geçişini belirlemelidir. Yeni gözlem eklenmese de tümdengelim adımını kontrol etmek yararlıdır. Hesap kusursuz olsa da örneklemin temsilini denetlemek yararlıdır. Bütün olgusal girdiler doğru olsa da normatif öncülü değerlendirmek gerekir. Bütün bu işlemlere ayrım yapmadan “doğrulama” demek Zanabûn epistemolojisinin görünür kılmak istediği katkıyı gizler.\n\n### 6.2 İddiaya uygun gerekçe ölçütleri\n\nTek işlem her iddia türüne uygun gerekçe vermez. Ortak şart açık içerik, ilgili dayanak ve uygun itiraza yanıt verebilirliktir.\n\n**Tablo 2. İddia türüne uygun dayanaklar**\n\n| İddia türü | Uygun gerekçe ve değerlendirme | Geçersiz kestirme |\n| --- | --- | --- |\n| Biçimsel veya matematiksel | Tanım, öncül, geçerli ispat ve yorumun kontrolü | Sayısal örneği evrensel ispat saymak |\n| Ampirik | Hedefle bağlı gözlem, uygun tasarım, belirsizlik ve ilgili alternatiflerin sınanması | Uzlaşmayı veya kalibre edilmemiş puanı doğruluk saymak |\n| Tarihsel | Kaynak kimliği, tarih, köken, bağlamsal yorum ve rakip yeniden kuruluşlar | Kopyaları bağımsız tanık saymak |\n| Kavramsal | Açık kullanım, ayrım, tutarlılık, açıklayıcı görev ve karşı örnek | Ayrıma isim vermenin uygulanabilirliğini kanıtladığını sanmak |\n| Normatif | Belirtilmiş değer veya ödev, ilgili olgu, gerekçe ve itirazların değerlendirilmesi | Yaygınlıktan tek başına yükümlülük çıkarmak |\n| Teolojik veya metafizik | Açık öncül, yorum dayanağı ve felsefi argüman | Öncülü deneyle kanıtlanmış mekanizma diye bildirmek |\n\nKarma iddialar parçalarının yüklerini taşır. “Bu politika erişimi artıracak ve uygulanmalıdır” önermesi öngörüyü, değer yargısını ve uygulama koşullarını birleştirir. Değer kabulü de öngörü modeli de tek başına önermenin tamamını çözmez.\n\nAçıklama farklı gerekçelere izin verirken onları birbirinin yerine koymaz. Teolojik önerme fiziksel ölçüm olmadan anlamlı ve felsefi olarak gerekçelendirilmiş olabilir. Ölçüm, teolojik sistemin tamamını kararlaştırmadan yorumu sınırlayabilir. İleri sürülen fiziksel mekanizma, teolojik amaçtan doğsa da ilgili fiziksel kanıta karşı sorumludur. Böylece kurucu kabul görünür kalır ve ilgisiz olgusal iddiaları itirazdan koruyan zırha dönüşmez.\n\n### 6.3 Fıtrî imkân, merkez–çevre etkisi ve insanın hükmü\n\nAraştırma nesnesini ve ilgili imkânları belirler; gözlem ve izlerden sınırlı açıklama geliştirir; desteklenmiş kuralla sonuç çıkarır ve merkez–çevre etkilerini inceler. Olgusal sonuç daha sonra amaç ve sorumluluk hakkındaki ek öncüllerle insanın iradî hükmüne katılır [HEB, §6; SYN, §7].\n\nMerkez, odaktaki gözlemci, kaynak, kurum veya karar olabilir. Çevre, o hedefle ilgili koşulları ve etkileşimleri içerir. Sınıf içi yargı, öğrencinin yanıtı kadar göreve, öğretime ve yanıtlama fırsatına da bağlıdır. Olay anlatısı tanığın erişimine ve içinde bulunduğu koşullara bağlıdır. Merkezi belirtmek bu nedenle soruyu belirtmenin parçasıdır.\n\nAynı araştırma, bağlamın bildirimi nasıl etkilediğini ve kullanımın başkalarını nasıl etkilediğini sorabilir. Ölçülmemiş etki, ölçüm veya gerekçeli nitel değerlendirme sorusu olarak kalır. Farklı birimlerdeki göstergeler birleştirilmeden önce dönüşüm açıklanmalıdır.\n\nDoğrusal gelişim belirtilen yetideki değişimi, dairesel gelişim geri beslemeyi ve yenilenen ilişkileri konu eder. Bir kurumun çıktısındaki artış başka yerde erişim kaybıyla birlikte bulunabilir. Bu ilişkiler epistemolojiye belirlenebilir imkânlar, bağımlılıklar ve sonuçlarla katılır. Ahlaki değerlendirmeleri ilgili değer öncüllerini gerektirir.\n\n## 7. Değerlendirme, bağımlılık ve anlaşmazlık\n\n### 7.1 Ek araştırmanın katkısı\n\n$B\\to N\\to p$, bilenin belirli bilinene yönelmesini ve ortaya çıkan önermeyi göstersin. Oklar araştırmanın görevlerini belirtir. Edinilen kanıt ve çıkarım p’ye geçişi destekler; doğruluk karşılığı sonucun belirtilen koşullarda nesnesine karşılık gelip gelmediğini konu eder. Araştırma göndermeyi denetleyebilir, çıkarımı inceleyebilir, ilgili kanıt edinebilir veya eksik koşulu belirleyebilir.\n\nEk katkı, olası hatayla ilişkisi içinde açıklanmalıdır. Birim dönüşümünü yeniden hesaplamak aritmetik hatayı giderebilirken yanlış kalibrasyonu devralabilir. Yeni aygıt edinim sorununu giderebilirken ortak referans standardını koruyabilir. Başka okuyucu aynı denetlenmemiş kaynağı tekrarlayabilir. Epistemik kazanım, neyin ayırt edilebilir olduğuna bağlıdır [A06, §§2–4; ENF, §3].\n\nKişinin kimliği erişim, yetkinlik, çıkar çatışması veya kaynak bağımlılığı bakımından ilgili olabilir. Kanıta katkısı bu ilişki üzerinden belirlenir. Bir araştırmacı farklı yararlı işlemler yapabilir. Birden çok araştırmacı ayrı uzmanlık ve eleştiri getirebilir. “Bağımsız inceleme” ifadesini kullanan araştırma, ileri sürdüğü bağımsızlığın dayanağını göstermelidir.\n\nKabul, desteklenen sonucu ve gerekçesini belirtir. Ret, başarısız adımı veya karşı kanıtı konumlandırır. Açık değerlendirme çözülmemiş soruyu belirler. Bu yargılar bir argümanı etkilerken aynı sonucun başka argümanları geçerliliğini koruyabilir. §8, ek işlemin ilgili alternatifleri nasıl değiştirebildiğini biçimselleştirir.\n\n### 7.2 Tanıklık, uzmanlık ve anlaşmazlık\n\nTanıklık yoluyla öğrenmek başka insanın erişimine ve iletişimine dayanır. İlgili uzmanlık, gözlem imkânı, geçmiş başarı, açık sınırlar ve önemli çürütücü nedenin bulunmaması bu güveni destekleyebilir. Gereken denetim, önermenin içeriğine ve incelenen itiraza bağlıdır.\n\nAraştırmacılar anlaşamadığında önce aynı önermeyi, hedefi ve koşulları ele alıp almadıklarını belirler. Ayrılık farklı gözlemlerden, tartışmalı çıkarımdan, uyuşmayan tanımlardan, farklı değerlerden veya kanıta erişimden doğabilir. Birim anlaşmazlığı ilgili dönüşümle giderilebilir. Bir eylemin istenirliğine ilişkin ayrılık, amaç ve etkilere dair ek gerekçe ister.\n\nÇözülmemiş itiraz savı daraltmayı, yargıyı askıya almayı veya sonucu koşullu kurmayı destekleyebilir. Azınlık itirazı, diğer bildirimler oybirliğinde olsa da ortak hatayı açığa çıkarabilir. Sağlam yanıt verilmiş itiraz, tekrarlandığı için ek güç kazanmaz. Kabul de ret de gerekçeleriyle değerlendirilir.\n\nEşit olmayan erişim görünür kalmalıdır. Sınırlı erişimli belge, yetkin okuyucunun kapsamı belirtilmiş bildirimini destekleyebilir; dışarıdaki araştırmacılar her yanı doğrudan inceleyemeyebilir. Erişim sınırını açıklamak, okuyucunun tanıklığın neyi desteklediğini değerlendirmesini sağlar.\n\n### 7.3 Tek başına bilen ve sonlu araştırma\n\nTek başına çalışan insan önerme ispatlayabilir, bir durumu algılayabilir veya uygulama becerisi öğrenebilir. Bilgisi sonuç, nesne ve uygun gerekçe arasındaki ilişki üzerinden değerlendirilir. Başkalarının sonraki incelemesi yararlı denetim ekleyebilir veya hatayı gösterebilir. Bu katkı araştırma faaliyetidir.\n\nSonlu araştırma, uygun dayanakları ilgili alternatifleri çözdüğünde sınırlı soruyu kesinleştirebilir. Tümdengelim sonucunda geçerli ispat, belirtilen öncüllerle sonuç arasındaki ilişkiyi açıklar. Ampirik soruda araştırmacı edinimi, kapsamayı ve gözlem modelini desteklemelidir. Bu görevler sonucun ulaşabildiği alanı belirler.\n\nGeriye gidiş itirazı, her gerekçenin nasıl yeni bir güvence alacağını sorar. Zanabûn’un açıklaması gerekliliği ileri sürülen ilişkide konumlandırır: gerekçe nesneye temas etmeli, ilgili itirazı yanıtlamalıdır. Döngüsel onay nesne bağı eklemez. Gerçek karşı örnek veya başarısız öncül kanıtı sonucu yeniden açabilir; incelenmemiş varsayımsal imkânın ise ilgisi değerlendirilir.\n\n## 8. Gerekçeli kabul, kesinleşmiş doğruluk ve ilgili alternatifler\n\n### 8.1 Kabulün ve kesinleşmenin dayanakları\n\np’nin bağlamı c; nesnesini, niteliğini, alanını, zamanını ve ilgili koşullarını içersin. Araştırmacının kabulü E kanıtına ve çıkarım yoluna dayanır. Gerekçelendirme bu dayanakları o önermeye bağlar. Kesinleşme, p hakkındaki ilgili ayrılığın nasıl çözüldüğünü ayrıca açıklamayı gerektirir.\n\nBirbirine bağlı dört ilişki bu görevi taşır. Gönderme, hedeflenen nesneyi ve içeriği belirler. Dayanak ve çıkarım, eldeki kanıtı veya öncülü sonuca bağlar. Karşılaştırma, önemli bir yanlış alternatifin aynı gerekçeyi üretip üretemeyeceğini inceler. Kapsam, hangi koşulların sonucu desteklediğini ve hangi değişimin yeniden araştırma gerektirdiğini açıklar. Kaynak bağımlılığı ve itirazlar bu ilişkilerin içinde değerlendirilir.\n\nKabul yargısı eldeki kanıtla iyi gerekçelendirilmişken sonraki kanıt atlanmış sorunu gösterebilir. Doğruluk önermenin nesnesini, gerekçeli kabul ise araştırmacının dayanaklarını konu eder. İkinci bilen kesinleşmiş doğruluk karşılığını adlandırır. Bu ilişkileri ayırmak, bilgiyi ve yanlış kabulü kendi gerekçeleriyle açıklamayı sağlar.\n\nİlgisiz göstergelerin toplamı, eksik nesne bağının veya yanıtsız belirleyici itirazın yerini tutamaz. Uygulama değerlendirme puanı kullanıyorsa girdiler ve yorum ayrıca gerekçelendirilir. Aşağıdaki sonlu model, açık öncüller altında kesin karşılaştırma ölçütü verir; ispat o modeli konu eder, uygulama ise öncüllerine bağlıdır.\n\n### 8.2 Doğru olmayı gerektiren bilgi ve rastlantı sorunu\n\nBurada “B, p’yi biliyor” ifadesi p’nin doğru olmasını gerektirir. Önerilen bireysel şart; p’ye inanç, p’nin doğruluğu ve ilgili alternatifler karşısında yalnız rastlantıyla başarılı olmayan, nesneyle bağlı yetkin dayanaktır. Dayanak mevcut önemli çürütücü itirazlara dayanmalı, kapsamı iddiayla eşleşmelidir. §8.1’deki gerekçeli kabul, araştırmanın erişebildiği dayanakları konu eder; doğru olmayı gerektiren bilgi iddiası, ayrıca p’nin gerçek doğruluğunu ve nesnesine uygun bağını gerektirir.\n\nGettier’nin ikinci örneği sorunu gösterir: çıkarım gerekçeli ve doğru olabilirken doğruluğu inanılan dayanakla ilişkisiz rastlantı sağlayabilir. Aynı dayanağı onaylayan ikinci kişi eklemek rastlantıyı tek başına gidermez. Bu nedenle makale açık karşılaştırma sorusu ekler: Aynı işleyen gerekçeler, p’nin yanlış olduğu ilgili durumda da bu kararı destekler miydi? Yetkinliğin görevi §12’de karşılaştırılan süreç ve erdem açıklamalarından yararlanır; onlarla özdeşleştirilmez. (Gettier, 1963, Örnek II.)\n\nÖzgün düşünce örneğinde iki okuyucu ekranda R odasının 20°C olduğunu görsün. Aslında bağlantı kesiktir ve ekran dünkü değeri gösterir. R tesadüfen şimdi de 20°C’dir. Önerme doğrudur ve iki okuyucu inanır; fakat ekranın güncel nesne bağı kopmuştur. Uzlaşmaları bağı onarmaz. Etkin sensörün kimliğini ve güncel veri edinimini kontrol etmek belirli hatayı sınayabilir. Yalnız ekranın yazı biçimini kontrol etmek sınayamaz.\n\nBu içerikli şarttır: başarılı karar, ilgisiz doğruluk rastlantısına değil nesne bağı sağlamken bilmenin ilgili kullanımına dayanmalıdır. Her mümkün epistemik şans sorununu çözen evrensel indirgeme değildir. Sonraki altbölüm, önerinin neyi dışladığını ve biçimselleştirmenin neyi varsaydığını açık eden kesin fakat sınırlı sınamayı verir.\n\n### 8.3 Sonlu karşılaştırma modeli ve üç önerme\n\n$W_c$, c bağlamında ele alınan durumların boş olmayan sonlu kümesi olsun. Her durum p’ye $v_p(w)\\in\\{0,1\\}$ doğruluk değerini versin. $e$ gözlem haritası her duruma olası kanıtını atasın. Gerçekte edinilmiş E kanıtıyla bağdaşan durumları şöyle tanımlayalım:\n\n$$\nS_E=\\{w\\in W_c:e(w)=E\\}. \\qquad (1)\n$$\n\nModelin üç temel sonucu vardır. Boş $S_E$, modelle E arasındaki tutarsızlığı gösterir. İki doğruluk değerini de taşıyan boş olmayan $S_E$, p’yi açık bırakır. Her durumunun değeri 1 olan boş olmayan $S_E$, p’yi bu modele göre olumlu kesinleştirir. Bütün değerleri sıfır olan küme ise olumsuz kesinleştirir.\n\n**Önerme 1. Kanıtsal eşdeğerlik.** $S_E$ içindeki iki durum p hakkında ayrılıyorsa, yalnız E’nin belirlediği hiçbir yargı p’yi ikisinde de doğru belirleyemez.\n\n**İspat.** İki durum aynı E girdisini verir. Deterministik yargı bu nedenle ikisinde de aynı yanıtı üretir. Doğruluk değerleri farklı olduğu için bu yanıt en az birinde yanlıştır. Yalnız E’yi kullanan rastlantısal yanıt da ikisinde birden doğruluğu garanti edemez. Önerme ispatlanır.\n\nHedefin 120 mm, kaymanın sıfır olduğu $w_1$ ile hedefin 116 mm, kaymanın +4 mm olduğu $w_2$ durumlarını düşünelim. İkisi de 120 mm ölçümünü verir. “Hedef 120 mm’dir” önermesi bağdaşan durumlarda farklıdır. Birim dönüşümü bu belirsizliği korur.\n\n**Önerme 2. Tekrarlanan onay.** Sonlu sayıda ek onayın yalnız E’nin ve sabit talimatların fonksiyonları olduğunu, duruma duyarlı başka girdi taşımadığını varsayalım. Bu onayları eklemek $S_E$’yi değiştirmez.\n\n**İspat.** Her $w\\in S_E$ için E aynıdır; dolayısıyla ek fonksiyonların her biri aynı değeri alır. $S_E$’nin hiçbir üyesi dışlanmaz. E ile zaten bağdaşmayan durumlar E tarafından dışlanmış kalır. Böylece onayların eklenmesinden sonraki bağdaşan küme $S_E$’ye eşittir. Sonuç, belirtilen bilgi öncülü altında bir veya çok sayıda onaylayan için geçerlidir. Onaylayan, değeri bu durumları ayırabilen kanıt eklediğinde bu öncül değişir.\n\nEk gözlemin desteklenmiş haritası h, gerçek sonucu z olsun. Geriye kalan küme:\n\n$$\nS_{E,z}=S_E\\cap\\{w:h(w)=z\\}. \\qquad (2)\n$$\n\n**Önerme 3. Kesinleştirmeye yeterli gözlem.** Erişilebilir her z sonucunun p’nin doğruluk değerini kesinleştirmesi için gerekli ve yeterli koşul, $S_E$ içinde doğruluk değerleri farklı olan her durum çiftinin farklı h-değerleri vermesidir.\n\n**İspat.** Doğru durumla yanlış durum aynı h-değerini veriyorsa ilgili boş olmayan $S_{E,z}$ ikisini de içerir ve p açık kalır. Tersine bu tür bütün çiftlerin h-değerleri farklıysa boş olmayan hiçbir $S_{E,z}$ iki doğruluk değerini birlikte içeremez. Her erişilebilir sonuç p’yi olumlu veya olumsuz kesinleştirir. Belirli gerçek sonuç için yalnız kendi boş olmayan kümesinin tek değerli olması gerekir. İki yön ve garanti edilmiş kesinleşmeyle sonuca bağlı kesinleşme ayrımı ispatlanır.\n\nBu önermeler ek araştırmanın ilgili katkısını belirler. Gereken fark, hedeflenen ayrım hakkındaki kanıt farkıdır. Birkaç işlem tek tek karışık küme bırakırken birlikte durumları ayırabilir. Teorem bunların birleşik gözlem haritasına uygulanır.\n\nUygulamada gerçek durumun $W_c$ içinde bulunması, kanıtın doğru edinilmesi ve e ile h’nin ilgili işlemleri açıklaması gerekir. Bağlantısı kesilmiş algılayıcı durumu atlanırsa görünürdeki tek değerlilik incelenen hatayı gizleyebilir. Sabit bildirim, §8.2’deki yetkin nesne bağı olmadan rastlantıyla doğru da çıkabilir. Kapsama ve yetkinlik, esaslı öncüller olarak kalır. Sonlu kesinleşme belirtilen önermeyi destekler; temsil edilmeyen zamanlara veya sistemlere genişletmek ek gerekçe ister.\n\n### 8.4 Karar, uygulamanın ağırlığı ve gerçekleştirim\n\nKabul önermenin güncel gerekçesiyle ilgilidir. Ona dayanarak eylemek belirsizliğin, sonuçların, alternatiflerin ve sorumluluğun değerlendirilmesini ekler. Hata maliyeti farklıysa aynı olgusal güven farklı eylemi gerekçelendirebilir. Önlem almak dayanak önermeyi doğru yapmaz; eylemi ertelemek yanlış yapmaz. Kayıt epistemik statüyle belirsizlik altındaki uygulama kararını ayırmalıdır.\n\nÖrneğin tarihsel yeniden kuruluş, belirsizliği açıklanarak öğretimde geçici kullanılabilir. Suçlamaya dayanan zorlayıcı kurumsal karar ek usul ve normatif gerekçe ister. Sayısal değerlendirme puanı bu farkı tek başına çözmez. Geçerliği gösterilmemiş eşik, ahlaki yargıyı görünürdeki kesinliğin arkasına gizleyebilir.\n\nGerçekleştirim, türü belirtilmiş $\\mathcal{Z}(K,D)=(K^{\\prime},q)$ işlecini kullanıyorsa K′ değiştirilmiş bilgi durumu, q ayrıca tanımlanmış değerlendirme puanıdır. Eşik sıralı ikiliye değil q’ya uygulanır. Aralığı, girdileri, birleştirme yöntemi ve yorumu açıklanmalıdır. Uygun referansa karşı kalibrasyon desteklenmedikçe q, K′’nün doğruluk olasılığı değildir. Tür doğruluğu bir biçimsel hatayı önlerken kanıtsal yeterliliği açık bırakır.\n\nRasterast, bilimde gerekçeyi inceleme ve toplumda uygulamanın sonuçlarını değerlendirme ilişkisini kurar. Bir hata bulunduğunda hangi öncülün, yorumun veya kararın değişmesi gerektiği ilgili dayanakla belirlenir [RAS, §§1, 3]. \n\n## 9. Analitik sonuçlar: Uzlaşma, ortak hata ve belirlenebilirlik\n\nAşağıdaki ölçüm modelleri epistemik ayrımları açık varsayımlar altında örnekler. Çubuk ölçümleri kurulmuş vakalardır.\n\n$i$ değerlendiricisinin sayısal bildirimi $X_i=\\theta+b+\\varepsilon_i$ olsun. Hedef $\\theta$ ve ortak toplamsal yanlılık $b$ sabittir. Bildirim sayısı $n$ pozitif tam sayıdır. Her özel hatanın ortalaması sıfır, sonlu varyansı aynı $\\sigma^2$; ikili çapraz kovaryansları sıfırdır. Hataların istatistiksel bağımsızlığı kovaryans şartını sağlar. Varyans türetiminde kullanılan şart sıfır kovaryanstır. Bildirim, hedef, yanlılık ve hata standart sapması aynı birimdedir. Ortalama karesel hata bu birimin karesindedir.\n\nOrtak yanlılık model niceliğidir. Onu tahmin etmek için gözlemci uygun referans, kalibrasyon kanıtı veya başka gerekçeli yola ihtiyaç duyar. “İkinci değerlendirici” araştırmadaki görevi anlatır. Model şartları fiilen üretilen hataların bağımlılığıyla ilgilidir.\n\n§9.4’ün tasarım sorusunda $X_i=\\theta+a_i b+\\varepsilon_i$ olsun. Ortak kayma $b$ ve sabit hedef $\\theta$ bilinmez; $X_i$ ile aynı birimdedir. Tepki katsayıları $a_i$ bilinen boyutsuz sayılardır. Hatasız gözlemde $\\varepsilon_i=0$ alınır. Tahmin duyarlılığı hesabı, kovaryansı belirtilmiş sıfır ortalamalı hatalara izin verir. Aynı hedef ve ortak kayma yapısal öncüllerdir. Uygulama iki işlem boyunca hedefin kimliğini ve kararlılığını göstermeli, ileri sürülen katsayıları ölçüm işleminin kanıtıyla desteklemelidir. \n\n### 9.1 Ortalama almak ortak yanlılığı ortadan kaldırmaz\n\nBildirimlerin ve özel hataların aritmetik ortalamaları $\\bar{X}$ ve $\\bar{\\varepsilon}$ olsun. O zaman $\\bar{X}-\\theta=b+\\bar{\\varepsilon}$ olur. Özel hataların ortalaması sıfır olduğundan $2b\\bar{\\varepsilon}$ çapraz teriminin beklenen değeri sıfırdır. Kalan varyans terimi özel hata ortalamasının varyansından gelir.\n\n$$\n\\operatorname{Var}(\\bar{\\varepsilon})\n= \\frac{n\\sigma^2+2\\sum_{i<j}\\operatorname{Cov}(\\varepsilon_i,\\varepsilon_j)}{n^2}.\n$$\n\nÇapraz kovaryanslar sıfırken $\\operatorname{Var}(\\bar{X})=\\sigma^2/n$ olur. Dolayısıyla\n\n$$\n\\operatorname{E}[\\bar{X}]=\\theta+b,\\qquad\n\\operatorname{MSE}(\\bar{X})=\\operatorname{E}[(\\bar{X}-\\theta)^2]=b^2+\\frac{\\sigma^2}{n}.\n$$\n\nSabit $b$ ve $\\sigma^2$ için $n$’nin artması, pozitif olduğu durumda özel varyans katkısını küçültür. Ortak yanlılık kalır ve ortalama karesel hata $b^2$’ye yaklaşır. Rastlantısal ortak bozucu veya ilişkili artıklar kendi kovaryans ve varyans terimlerini gerektirir. Cebir belirli tahminci için koşullu sonuç ispatlar. Uygulanabilirliği bildirimlerin nasıl üretildiğine bağlıdır.\n\n### 9.2 Uzlaşma ve birlikte hata\n\nKurulmuş düşünce örneğinde hedef sıfırken dört bildirimin hepsi beştir. Ortalamaları beş, iç yayılımları sıfır, mutlak hataları beştir. Örnek oybirliğinin doğruluk için yeterli olduğunu çürütür. Bildirimler arasındaki düşük yayılım onların uzlaşmasını betimler; uygun referanstan büyük farkla birlikte bulunabilir. \n\nMarjinal olasılıkları $p_1,p_2$ olan iki hata olayı $E_1,E_2$ için istatistiksel bağımsızlık, birlikte hata olasılığını $p_1p_2$ yapar. Yalnız marjinal olasılıklar kesişime alt ve üst sınır verir.\n\n$$\n\\max(0,p_1+p_2-1)\\leq \\Pr(E_1\\cap E_2)\\leq \\min(p_1,p_2).\n$$\n\nÜst sınır kesişimin her olayın içinde olmasından çıkar. Alt sınır birleşimin olasılığının en fazla bir ve kesişimin negatif olmamasından çıkar. Birlikte hata iki farklı yanlış sonucu içerebilir. İkisinin aynı yanlış önermeyi kabul etmesi olayında önerme, değerlendirme sonuçları ve bağımlılık ayrıca tanımlanmalıdır.\n\n### 9.3 İkinci değerlendirmenin eklediği bilgi\n\nKurulmuş örnekte çubuğun uzunluğu 120 mm bildirilir. Çubuk, ölçüm etkileşimi, kayıt ve iddia ayrıdır. İkinci değerlendirme uçları, ölçüm koşullarını, ileri sürülen duyarlılığı ve sınayabildiği hatayı belirtir. Kanıtsal katkısı gerçek işleme bağlıdır.\n\nTablo 3 üç işlemi, hata hedeflerini ve kalabilecek bağımlılıkları ayırır.\n\n**Tablo 3. Ek işlemler ve kalan bağımlılıklar**\n\n| İkinci işlem | Sınayabildiği hata | Kalabilecek bağımlılık |\n| --- | --- | --- |\n| Kayıtlı sayılardan yeniden hesaplama | Aritmetik veya belirtilmiş birim dönüşümü | Ölçüm ve kalibrasyonu |\n| Aynı çubuk görüntüsünü yeniden okuma | Görüntüde görülebilen uç veya ölçek yorumu | Görüntü bozulması, ölçek başlangıcı veya ilk ölçüm düzeni |\n| Aynı uçları ayrıca denetlenmiş aygıtla ölçme | Kontrollerin ayırabildiği ölçüde ilk edinime veya aygıta bağlı hata | Ortak referans standardı, uç kuralı veya çevre varsayımı |\n\nYeni işlem ilk sonuçla uyuşsa da yararlı olabilir. Uzlaşmanın ne eklediğini değerlendirilen iddia belirler. Köken kaydı p’yi, kapsamını, girdi sürümünü ve edinimini, yöntemi ve çıkarımı, ilgili ortak bağımlılıkları, itirazı, kararı ve sürümlü düzeltmeyi belirtmelidir. Bu örnekte bulunan birim hatası iddianın düzeltilmesini ve önceki kaydın değişiklik nedeniyle korunmasını gerektirir. Kayıt belirli kapsamda sonlu kararı destekleyebilir. Başka değerlendirici, geçerliği öncül ve çıkarıma bağlı tümdengelim adımını kontrol edebilir.\n\n### 9.4 Hedefi ortak kaymadan ayırmak\n\nİki tepki katsayısı aynı sıfır dışı $a$ değerine eşitse hatasız gözlem yalnız $\\theta+ab$’yi verir. Her $d$ değişimi için $(\\theta+d,b-d/a)$ çifti aynı gözlemleri üretir. Aynı katsayıyla yeni okumalar belirsizliği korur. İki katsayı da sıfırsa hatasız modelde okuma doğrudan $\\theta$’yı verir, $b$ serbest kalır. $a_1\\ne a_2$ ise denklemler çıkarılıp iki nicelik çözülür. Aynı formüller hata varken tahmincileri tanımlar.\n\n$$\n\\hat{\\theta}=\\frac{a_1 X_2-a_2 X_1}{a_1-a_2},\\qquad\n\\hat{b}=\\frac{X_1-X_2}{a_1-a_2}.\n$$\n\n**Tablo 4. Kurulmuş gözlem düzenleri ve hatasız modelde belirlenebilirlik**\n\n| Kurulmuş işlem | Katsayı ve okumalar | Hatasız modelin belirlediği |\n| --- | --- | --- |\n| Aynı kayma tepkisiyle edinimi tekrarlama | $a=(1,1)$, $X=(120,120)$ mm | Hem $(\\theta,b)=(120,0)$ hem $(116,4)$ mm uyar |\n| Aynı kaymaya bilinen ters tepki veren ikinci işlem | $a=(1,-1)$, $X=(124,116)$ mm | $\\theta=120$ mm ve $b=4$ mm |\n| İlişkisiz serbest $b_1,b_2$ kaymalarıyla iki okuma | $X=(124,116)$ mm ve $X_i=\\theta+b_i$ | Uygun kayma çiftiyle her hedef uyar |\n\nBelirlenebilirlikle tahmin duyarlılığının koşulları ayrıdır. Artık varyansları $\\sigma_1^2,\\sigma_2^2$ ve kovaryans $c$ için hedef tahmininin varyansı\n\n$$\n\\operatorname{Var}(\\hat{\\theta})\n=\\frac{a_1^2\\sigma_2^2+a_2^2\\sigma_1^2-2a_1a_2c}{(a_1-a_2)^2}\n$$\n\nolur. Eşit $\\sigma^2$ varyanslı bağımsız hatalarda $(1,-1)$ katsayıları $\\sigma^2/2$; $(1,1.1)$ katsayıları $221\\sigma^2$ verir. Hesap, ortak sıfır dışı tepkiye yakın küçük ayrılığın duyarlılık maliyetini gösterir. Fiilî işlemlerin belirsizliğine ilişkin kanıtın önemini de açıklar.\n\nTers tepki vakası belirtilen modelde ortak hatayı ele alır. Hedef değişiyor ve iki kayma da sıfırsa aynı ölçümler 124 mm ile 116 mm hedefleriyle de bağdaşır. Uygulama, duyarlılık değişimiyle birlikte nesnenin, uç noktaların ve koşulların karşılaştırılabilirliğini göstermelidir. Cebir, parametreleri yalnız desteklenmiş gözlem düzeninde belirler.\n\n## 10. Dil, toplumsal hafıza ve öğrenme\n\n### 10.1 Anlam, niyet ve sorumlu tanıklık\n\nAnlamlı iddianın söyleyeni, içeriği ve kullanım koşulları vardır. Sözcüğü sözcüğüne doğruluk yanıltıcı ima ile birlikte bulunabilir. “İncelenen bütün örnekler geçti” ifadesi yalnız elverişli tek örnek incelendiğini gizleyerek doğru olabilir. Değerlendirme hem gerçekten desteklenen önermeyi hem dinleyicide oluşturulan daha geniş sonucu kontrol etmelidir. İkincisini düzeltmek birincisini reddetmeyi gerektirmeyebilir.\n\nNiyet sorumluluk bakımından önemlidir; ama çıkarımla yüklenen niyet de gerekçe isteyen iddiadır. Hata kendiliğinden aldatma diye adlandırılmamalıdır. Doğru sonuç bilerek yanıltıcı sunulabilir; içten konuşan kişi yanlış bildirim aktarabilir. Ayrım hem dinleyiciyi hem tanığı desteksiz ahlaki suçlamadan korur.\n\nÇeviri ek değerlendirme işi doğurur. Hedef terim görev değiştiriyorsa benzer sözcük yetmez. Türkçede “doğruluk”un olgusal doğruluk ve kişisel dürüstlük anlamlarıyla kaynaklardaki geniş “bilgi” kullanımları açık bağlam ister. Makale dürüst kişinin sözünü tanım gereği doğru yapmak yerine bunları ayırır. Aynı ilke modelin sayısal güveniyle kişinin eminlik duygusu için de geçerlidir.\n\n### 10.2 Aktarım, ortak girdiler ve sürümlü hafıza\n\nHızlı iletişim değerlendirmeye kalan süreyi azaltabilir; önerme sırf hızlı yayıldığı için yanlış olmaz. Aynı bildirimi çoğaltan on site, bildirilen gözlem bakımından o kaynağa bağlıdır. Aktarımın doğruluğuyla içerik doğruluğu ayrılmalıdır: Shannon’ın iletişim kuramı kanal ve kodlama niceliklerini ele alır; anlamsal soruyu açıkça kapsam dışında tutar. Başarılı iletim yanlışlığı sadakatle aktarabilir. (Shannon, 1948, Giriş.)\n\nNational Academies aynı girdilerle hesaplamalı yeniden üretimi, yeni edinilmiş verilerle tekrardan ayırır. Bu işlemler farklı hataları sınayabilir. Lorenz ve arkadaşlarının tahmin deneyi, toplumsal etkinin ortak doğruluğu aynı ölçüde iyileştirmeden çeşitliliği azaltıp güveni artırabildiğini gösterir. İkisi de uzlaşmanın her zaman kötü olduğunu kanıtlamaz. Bertran ve arkadaşlarının çoklu AI analist araştırması ortak veri kümelerinin analizleri arasındaki çeşitliliği belgeler; ayrı üretilmiş raporlar kendiliğinden bağımsız kanıt sayılmamalıdır. (National Academies, 2019, bölüm 3; Lorenz vd., 2011; Bertran vd., 2026.)\n\nHafıza hem korumayı hem güncel yetkiyi gerektirir. Düzeltilmiş kayıt eski iddiayı, gerekçesini, bulunan hatayı ve yerine geçen sürümü içerir. Arama ve öğretim, eski iddianın yanında düzeltmeyi göstermelidir; bilinen yanlış arşivde kaldığı için güncel yapılmamalıdır. Tarihi silmek görüşün neden değiştiğini; statüsüz bütün sürümleri tutmak hangi görüşün savunulduğunu gizler.\n\nAynı geç çeviriden kopyalanmış üç tarih anlatısı düşünelim. Üç aktarım örneği vardır; ilk olayın üç bağımsız gözlemi yoktur. Tarihli çağdaş belge farklı kaynak ekleyebilir; yine yazarlığı, olayla bağı ve yorumu değerlendirilir. Uygun sonuç daha dar tarih aralığı veya açık yeniden kuruluş olabilir. Örnek, tarihsel kanıtın aynı hata dağılımına sahip olduğunu sanmadan bağımlılık sorusunu laboratuvarın ötesine taşır.\n\n### 10.3 Eğitim ve bilgi üreten kurumlar\n\nEğitim aktarımı, öğrenenin bilgiden bilgi üretme imkânıyla birleştirir. Doğru çözümü kopyalayan öğrenci enformasyon almıştır. Çıkarımı anlayıp anlamadığı o iddiaya uygun kontrol ister: adımı açıklamak, ilişkiyi yeni duruma uygulamak veya çekici alternatifin neden işlemediğini göstermek. Görev yardım ve erişim koşullarını hesaba katmalıdır; yapma fırsatının yokluğu yetersizlik kanıtlamaz.\n\nKurulmuş örnekte öğrenci gösterilen yanıtı izleyip 120 mm’yi 12 cm’ye doğru çevirsin. Öğretmenin onayı yazılı dönüşümü kontrol eder. Yanıtın gösterilmediği yeni görev ve birim ilişkisinin açıklanması bağımsız anlamaya ilişkin olabilir. İkisi de tek başına genel zekâ düzeyini belirlemez. Değerlendirmenin nesnesi belirli öğrenme iddiasıdır.\n\nKurumlar bilme fırsatlarını dağıtır. Arşive, dile, aygıta ve zamana erişim hangi iddiaların incelenebileceğini etkiler. Gerekçeli bilgi açıklaması bu yüzden erişilebilir gerekçe, itiraz kanalı ve gerekçesiz dışlamanın düzeltilmesini gerektirir. Kurumun onay verebilmesi etkilenen herkesin dinlendiği kanıtı sayılmamalıdır.\n\nAI sistemleri kaynak bulmaya, çeviriye, hesaba ve karşılaştırmaya yardım edebilir. Aynı kaynağı alan ikinci model aynı açığı üretebilir; akıcı yanıt bağımsız doğrulanmış tanık değildir. Yararlı AI kontrolü girdisini ve işlemini belirtir; önemli çıktıları sorumlu insan değerlendirir. Mimari, üretilmiş metin sayısına göre değil gerçek epistemik katkıya göre görev verir.\n\n## 11. Doğruluk, ahlaki yöneliş ve sorumlu kullanım\n\n### 11.1 Fıtrî işleyiş, iradî ahlak ve üç yargı\n\nFıtrî kuruluş, insanın verilmiş imkânlarını ve bunların bütünleşmesini içerir. Fiziksel, biyolojik ve zihinsel örgütlenme insanın kuruluşunu; zihin, bilgi ve güç ise işleyişte neyin kavrandığını, neyin bilindiğini ve neyin yapılabildiğini açıklar. İradî ahlak Öz, duygu ve aklı insanın tercih ve eyleminde birleştirir [HEB, §4; SYN, §7]. Bu bütünleşme bilgiyi sorumluluğa bağlar; eylemin amaç ve etkilerinin ahlaki değerlendirmesini de gerektirir.\n\nÜç yargı ayrı kalmalıdır. **Doğruluk**, önermenin içeriğini ve nesnesini konu eder. **Dürüstlük**, konuşanın inandığı ve açıkladığı şeyle ilişkisini konu eder. **İyi kullanım**, açık ahlaki kabuller altında amaç, araç ve etkileri konu eder. İçten yapılan birim dönüşümü yanlış olabilir. Yönlendirmek isteyen kişi doğru sayı verebilir. Toplumsal sorunun doğru teşhisi zararlı politikada kullanılabilir. Her vaka farklı ilişkiyi belirler.\n\nSevgi, merhamet ve özen, dikkati başka insanın ihtiyacına yöneltebilir; daha sabırlı dinlemeyi ve zararlı hatanın düzeltilmesini sağlayabilir. Epistemik katkıları neyi erişilebilir kıldıkları ve ortaya çıkan savın nasıl gerekçelendirildiği üzerinden incelenir. İçten duygu, nesnesi hakkındaki yanlış yargıyla birlikte bulunabilir [EMO, §§4, 8–9].\n\nBu ayrım eleştirinin neyin başarısız olduğunu belirtmesini sağlar. Argümanın geçersizliğini göstermek, çıkarımını çözümlemeyi gerektirir. Doğru sonucun zararlı kullanımını eleştirmek eylem hakkında gerekçe ister. İnsanın bilgisi, niyeti, tercihi, aracı ve sonuçları gerçek olay üzerinden ilişkilidir [HEB, §6].\n\n### 11.2 Bilgiden eyleme ve yeniden değerlendirmeye\n\nBilmeden eyleme geçiş ek öncül ister. Organizmanın nasıl yaşadığını doğru betimlemek toplumsal hiyerarşiyi tek başına buyurmaz. Sonucun öngörülebilmesi zorlamaya yetki vermez. Hak, adalet, özen, rıza ve sorumluluk kabulleri eylemin olgusal koşullarıyla birlikte belirtilip incelenmelidir. Varlığı ve gelişimini koruma yönelişi etik yön verir; belirli yolun meşruluğu gerçek haklar, koşullar ve sonuçlar hakkında argüman ister [HEB, §§4, 6].\n\nKurulmuş tahsis örneğinde kayıt bir ilçenin daha çok randevu aldığını doğru bildirsin. Erişimin adil olup olmadığı ayrıca ihtiyaca, uygunluğa, mevcut kapasiteye, gerçekleşen hizmete ve dağıtım gerekçesine bağlıdır. Doğru sayı adaletsizliği görünür kılabilir; paydası ve bağlamı verilmediğinde gizleyebilir. Sayının doğruluğu kullanım eleştirisiyle ortadan kalkmaz.\n\nSonuçlar bilgiyi de eylemi de yeniden açabilir. Başarısız müdahale yanlış öngörüyü, uygulama hatasını veya öngörülen etkiye rağmen etik açıdan kabul edilemez yolu gösterebilir. Alternatifler ayrı incelenmelidir. Uygulama başarısı da her öncülü kanıtlamaz: eylem fark edilmemiş nedenle başarılı olabilir.\n\nGeri besleme böylece açıktır. Nesneye yönelen araştırma gerekçeli iddia üretir; iradeli muhakeme onu amaç ve ödevle ilişkilendirir; eylem sonuç doğurur; yeni kanıt değerlendirme ve düzeltmeye götürür. Hiçbir adım sonrakini kendiliğinden onaylamaz. Daha geniş Zanistarast sentezine, ilerideki Rabûn, Mabûn ve Newroza Kawa uygulamalarına epistemolojik katkı budur. Bu uygulamaların kendi kurumsal ve ampirik yükleri devam eder.\n\n## 12. Seçilmiş epistemoloji yaklaşımlarıyla karşılaştırma\n\n### 12.1 Karşılaştırılabilir sorular ve birincil metinler\n\nKarşılaştırma her seçilmiş metnin neyi açıkladığını, Zanabûn’un o soruyu nereye yerleştirdiğini ve önerilen genişletmenin ne eklediğini sorar. Bilimin sınırına ilişkin metin, tam ahlaki insan kuramı sunmadığı için kusurlu sayılamaz. Epistemik adalet kuramı etiğe kayıtsız gösterilemez. Satırlar her geleneğin bütün biçimlerini değil belirtilen okumaları konu eder.\n\n**Tablo 5. Seçilmiş birincil karşılaştırmalar ve ele aldıkları sorular**\n\n| Yaklaşım ve incelenen metin | Gerçek epistemik odağı | Zanabûn’un belirttiği bağ ve fark |\n| --- | --- | --- |\n| Semantik doğruluk, Tarski (1944), §18 | Doğruluk tanımı ile ampirik cümleyi ileri sürmenin gerekçesi farklı soruları konu eder | Sonucun doğruluk karşılığını onu kesinleştiren araştırmaya bağlar; doğrulukla erişim ayrımını korur |\n| Gerekçelendirilmiş doğru inanç ve Gettier (1963), Örnek I–II | Doğruluk, inanç ve gerekçe epistemik rastlantıyı dışlamadan birleşebilir | Doğruluk ve gerekçeyi onaydan ayırır; §8’de nesne bağını ve ilgili alternatif sınamasını ekler |\n| Akli temel, Descartes (1641), Düşünceler II ve IV | Kuşku, akli dayanak ve yeterince anlaşılmış içeriği aşan onayı sınırlama; teolojik zemin de vardır | Onayı sınırlamada ortaklık; hataya duyarlı değerlendirmeyi, kanıt bağımlılığını ve sorumlu kullanımı açıklaştırma |\n| Deneyim ve çıkarım, Hume (1748), §§IV–V | Fikir ilişkileri ile olgu ayrımı; deneyim, alışkanlık ve tümevarımsal beklenti | Tümevarımın kaynağını, kapsamını ve gözlenmiş vakalardan genel sonuca geçişin dayanağını açıklar |\n| Bilmenin koşulları, Kant (1781/1787), Giriş ve Transendental Mantık | Bilgi deneyimle başlar ama tümü ondan türemez; duyarlık ve anlama yetisinin görevleri ayrıdır | Ortak düzlem gönderimi, erişimi ve değerlendirilebilirliği belirler; Kant’ın transendental türetiminin yerine sunulmaz |\n| Temel ve bağdaşım, BonJour (1978), başlangıç argümanı | Gerekçe gerilemesi temel ampirik inançları sorgular; temelci ve bütüncül seçenekleri ayırır | Nesneye bağlı gerekçe ve sonlu, düzeltilebilir kapanış verir; yalnız bağdaşım kabul kuralı değildir |\n| Süreç güvenilirliği, Goldman (1979), §§II–III | Gerekçelendirme güvenilir inanç üreten süreçlere, girdi inançlarına ve ek koşullara bağlanır | İkinci işlemin neyi kontrol ettiğini kamusal kayda bağlar; ilgili süreç güvenilirliği önemli ortak dayanaktır |\n| Erdem epistemolojisi, Sosa (tarihsiz), §§1–3 ve 8–13 | İsabetli inanç yetkinlik sayesinde doğrudur; hayvansal ve düşünümsel bilgi ayrılır | Nesneye bağlı yetkinlik ister ve değerlendirme kaydı verir; yetkinliği belgeye indirgemez |\n| Pragmatik araştırma, Peirce (1877/1878), seçilmiş bölümler | Araştırma, alışkanlık ve açıklık, sınırlı grubun güncel fikrinden bağımsız gerçekliğe karşı sorumludur | Düzeltilebilir araştırmayı paylaşır; kaynağa özgü teolojik zemin ve nesneye bağlı araştırmayı ve açık karşılaştırma koşullarını bağlar |\n| Eleştirel bilim yöntemi, Popper (1959/2002), §6 | Yanlışlanabilirlik bütün anlamlı söylemin değil ampirik bilimin sınır ölçütüdür | İddia türüne uygun sınama uygular; her anlamlı iddiayı deneyle yanlışlanabilir ilan etmez |\n| Toplumsal araştırma, Mayo-Wilson, Zollman ve Danks (2011), Öz | Biçimsel öğrenme modellerinde bireysel ve ortak yakınsamayı destekleyen koşullar ayrışabilir | Kişiler arası görevle gerçek kanıt bağımlılığını ayırır; yalnız uzlaşmayı ölçüt yapmaz |\n| Epistemik adalet, Fricker (2007), Giriş | Önyargı tanığın inanılırlığını zedeleyebilir; eşitsiz yorum kaynakları anlamayı engelleyebilir | Değerlendirme mimarisinde adil erişim, itiraz kanalı ve bağlama duyarlı dinleme ister |\n\nKarşılaştırmalar ortak kaynakları da farkları da gösterir. Yalnız teolojik zemin benzersiz icat değildir; Descartes satırı bunu engeller. Toplumsal değerlendirme, yetkinlik ve bilme etiğinin de güçlü öncelleri vardır. Burada önerilen katkı, bunların Zanabûn’daki belirli düzenlenişidir: ontolojik muhataplıkla epistemik değerlendirmenin ayrılması ve ikinci işleme belirli hatayı sınama yükü verilmesi bu düzenin parçalarıdır.\n\n### 12.2 Açıklamanın belirli katkısı\n\nZanabûn ontolojik nesneyi, bilenin yönelimini, ortaya çıkan önermeyi ve kesinleşmiş doğruluk karşılığını bağlar. Doğrulukla gerekçeli kabul ayrımı, araştırmacının epistemik konumunu açıklaştırır. Sonlu önermeler, tekrarlanan bilginin neyi değiştirmediğini ve belirtilen sonucu kesinleştirmek için ek gözlemin neyi ayırması gerektiğini belirler. Yanlılık modelleri uzlaşma, belirlenebilirlik ve tahmin duyarlılığı için sayısal sonuçları verir.\n\nBu sonuçlar epistemolojiyle kullanımları arasında belirli ilişki kurar. Aktarım içeriği koruyabilirken yanlış kaynak yanlış kalır. Doğru performans kapasite savını açık bırakabilir. Gerçek duygu dikkati yöneltebilirken nesnesine ilişkin yargı ek gerekçe ister. Eylem doğru sonucu kullanabilirken amacı veya aracı ahlaki eleştiri gerektirir. Her genişletme, ilk savın nesnesini ve gerekçelendirme yükünü korur.\n\nAçıklama, Hebûn’un nesne kimliğinden [HEB], Rasterast’ta kanıtla düzeltme işleyişinin ayrımından [RAS], görev ve kapasite ayrımlarından [A05], hataya duyarlı ek denetimden [A06], aktarım çözümlemesinden [ENF] ve duygu–akıl ilişkisinden [EMO] yararlanır. Katkısı, bunları doğruluk karşılığı üzerinden epistemolojik olarak bağlamaktır. Sonlu eşdeğerlik ve belirlenebilirlik argümanları temel koşullu sonuçlardır; buradaki katkı açıklanan görevleri ve uygulamalarıdır.\n\n### 12.3 Birincil karşılaştırmalar ve açıklama sınırları\n\nTarski’nin doğruluk tanımıyla gerekçeli ileri sürme ayrımı, semantik sorunu epistemolojik sorunun yanında konumlandırır [1944, §18]. Gettier’in vakalarıyla Sosa’nın yetkinlik açıklaması, doğru yargıyı dayanağından bağımsız olarak bilgi saymanın güçlüklerini gösterir. Goldman’ın süreç açıklaması inancın oluşumunu esaslı kılar. BonJour’un geriye gidiş argümanı bu gerekçelerin temellendirilmesini zorlar. Bu çalışma nesne bağı, ilgili alternatifler ve belirtilmiş kapsam üzerinden yanıt verir; bu yanıtlar belirli vakalara ilişkin eleştiriye açıktır.\n\nPeirce araştırmayı güncel kanaati aşan gerçekliğe bağlar. Hume gözlenmiş vakalardan beklentilere geçişi inceler. Kant duyusallıkla anlama yetisinin katkılarını ayırır. Descartes onayın sınırlanmasını ve akli dayanakları merkezî kılar. Bu yaklaşımlar araştırmanın farklı görevlerini aydınlatır. Öncülleri ve amaçları karşılaştırmada kendi anlamlarını korur.\n\nFricker’in tanıklık ve yorumlama adaletsizliği açıklaması, insanın epistemik katkısının nasıl engellenebildiğini gösterir. Adil dinleme ve erişim, insanlara davranış kadar araştırmanın ne keşfedebildiğini de etkiler. Mayo-Wilson ve arkadaşları, biçimsel öğrenme modellerinde bireyle grubun epistemik ölçütlerinin ayrılabildiğini gösterir. Bu karşılaştırmalar, gerçek yetkinliğin, kanıtın ve toplumsal koşulların açıklanmasını gerektirir.\n\nKarşılaştırmalı etkililik için eşleştirilmiş görev, uygun sonuç ölçütü, alternatiflerin adil uygulanması ve sonuç kanıtı gerekir. Buradaki kavramsal ilişkilerle koşullu ispatlar belirtilen sonuçları kurar. Belirli araştırma veya kurum ortamındaki uygulama başarısı başka bir sorudur.\n\n## 13. İtirazlar ve argümanın kapsamı\n\n### 13.1 Doğruluk karşılığı nasıl bilinebilir?\n\nDoğruluk karşılığını tanımlamak, araştırmacının onu belirleyemediği durumda yetersiz kalabilir. Zanabûn bu itirazı erişimi, çıkarımı ve kesinleşmeyi esaslı görevler olarak kurarak ele alır. Kanıtın neyi konu ettiği, hangi alternatifleri ayırabildiği ve ilgili modelin veya argümanın neden uygulandığı açıklanmalıdır. Sonlu ölçüt bu soruya koşullu yanıt verir; uygulama edinim ve kapsama öncüllerini desteklemelidir.\n\nBu yanıt başka insanların görevini de konumlandırır. Uzmanlıkları, erişimleri ve eleştirileri belirleyici kanıt sağlayabilir. Tek başına araştırmacının geçerli ispatı da sonucu kesinleştirebilir. Kapalı onay döngüsü, yalnız dolaşım yoluyla yeni kanıt getirmez. Sonuç nesneye duyarlı dayanakları üzerinden değerlendirilir.\n\n### 13.2 Sonlu sınamalar sınırsız savı kesinleştirebilir mi?\n\nSonlu gözlem topluluğu, gerekçelendirilmiş model veya çıkarım ilkesi üzerinden genel önermeyi destekleyebilir. Genişletme o ilkeyi ve koşullarını gerektirir. Sonlu elde kalan kümedeki tek değerlilik, kendi başına yalnız o kümedeki tek değerliliği kurar. Atlanmış sorun veya desteklenmemiş genelleme, sonlu ispatı geçerli bırakırken önerilen uygulamayı başarısız kılabilir.\n\nMatematiksel kesinliğin kendi yapısı vardır. İspat, tanımlı alan üzerinde geçerli argümanla evrensel ifadeyi kurabilir. Fiziksel sınama gerçek sistemleri ve bunların betimlemesinin erişimini konu eder. Önerilen ampirik yasa, ilgili koşulları, belirsizliği ve alternatiflerle ilişkisini açıklamalıdır. İkinci bilen ilişkisi araştırmayı uygun alanda sonucun kesinleşmesine yöneltir.\n\nGeçici kabulün de buna karşılık gelen epistemik görevi vardır. Belirli alternatif veya kapsama sorusu açıkken sonuç, bir dönem erişilebilir en iyi desteklenmiş açıklama olabilir. Konumu bu gerçek dayanaklarla açıklanır. Kabulün süresi tek başına evrensel güvence vermez.\n\n### 13.3 Ontolojik zemin her olgusal savı kesinleştirir mi?\n\nHebûn, varlığın ve bilmenin mümkün olduğu kurucu kaynakla ilişkileri açıklar. Zanabûn, böyle bir varlık hakkındaki belirli sonuca hangi gerekçeyle ulaşıldığını araştırır. Fiziksel mekanizma fiziksel dayanak, tarihsel atıf kaynak çözümlemesi, eyleme yön veren yükümlülük ise ahlaki öncül ve ilgili olgu ister. Bu görevler temeli gerçek savın içeriğine bağlar.\n\nOkuyucu ontolojik temeli tartışırken belirtilen koşullu ispatları değerlendirebilir. Anlaşmazlık, tartışılan öncülü veya çıkarımı belirlemelidir. Benzer biçimde temeli kabul etmek, belirli gözlem, yorum veya eylemin araştırılmasına kendi esaslı işini bırakır.\n\n### 13.4 Öneriyi genişletmenin koşulları\n\nSonlu model ele alınan durumlara ve gözlem haritalarına bağlıdır. Eşit olmayan veya ilişkili hatalar, değişen hedef ve doğrulanmamış duyarlılıklar kendi ölçüm modelini gerektirir. Görev ve öğrenme örnekleri, performans hakkındaki belirtilmiş savları konu eder. Kapasite ölçeğine veya psikolojik kurama genişletme, daha güçlü sava uygun kanıt ister.\n\nFelsefi karşılaştırmalar seçilmiş birincil pasajları konu eder. Tarihsel öncelik, eksiksiz kapsam veya üstün başarı savı daha geniş araştırma gerektirir. Burada kurulan sonuç, gerekçe ve koşulları ilgili bölümlerde belirtilen bağlantılı kavramsal açıklama ve koşullu matematiksel argümandır.\n\n## 14. Sonuç\n\nZanabûn bilgiyi, bilenin belirli bilinene yönelmesi ve ortaya çıkan sonucun doğruluk karşılığı üzerinden açıklar. İkinci bilen bu karşılığın kesinleşmesini ve bu nedenle kabulünü anlatır. Açıklama varlığı, kanıtı, çıkarımı ve kesinleşmeyi bağlarken sorumlu kullanımın ayrı gerekçelerini belirler.\n\nSonlu model, doğruluk değerleri karşıt durumların paylaştığı kanıtın önermeyi açık bıraktığını ispatlar. Tamamen bu kanıtın belirlediği onaylar aynı alternatif kümesini korur. Ek gözlem, bağdaşan kümedeki karşıt değerli her çifti ayırdığı durumda ve ancak bu durumda, erişilebilir her sonuç için doğruluk değerini kesinleştirir. Ortak yanlılık ve tepki karşıtlığı modelleri de belirtilen varsayımlar altında uzlaşmayı, belirlenebilirliği ve tahmin duyarlılığını ayırır.\n\nBu ayrımlar tanıklığa, öğrenmeye, duyguya ve eyleme taşınır. Aktarılan sav kaynağı ve nesnesiyle gerekçelendirilir. Başarılı performans, incelenen görevin kapsamında savı destekler. Olgusal doğruluk, dürüst tanıklık ve iyi kullanım ayrı yargılar ve bağlantılı sonuçlar taşır. Uygulama hatayı gösterdiğinde araştırma etkilenen öncüle, yoruma veya eyleme döner. Bu ilişki, Zanabûn’un daha geniş Zanistarast sentezindeki epistemolojik yerini kurar.\n\n## Yapay zekâ desteği\n\nChatGPT/Codex literatür erişimi, kavramsal düzenleme, Türkçe ve İngilizce yazım, çeviri, biçimsel türetim ve hesap denetimlerinde yardımcı araç olarak kullanıldı. Sayısal vakalar belirtilen varsayımlar altında kurulmuş modellerdir.\n\n## Kaynakça\n\nBertran, M., Fogliato, R., & Wu, Z. S. (2026). Many AI analysts, one dataset: Navigating the agentic data science multiverse. *Proceedings of the National Academy of Sciences*, 123(29), e2606495123. [https://doi.org/10.1073/pnas.2606495123](https://doi.org/10.1073/pnas.2606495123) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13393493/)\n\nBonJour, L. (1978). Can empirical knowledge have a foundation? *American Philosophical Quarterly*, 15(1), 1–13. [Text, opening regress argument](https://joelvelasco.net/teaching/4330/bonjour78-canempiricalknowledge.pdf)\n\nDescartes, R. (1641). *Meditations on First Philosophy*. Jonathan Bennett translation, *Early Modern Texts*. [Meditations II and IV; translation edition as supplied online](https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf)\n\nFricker, M. (2007). *Epistemic Injustice: Power and the Ethics of Knowing*. Oxford University Press. [author-hosted Introduction, pp. 1–8](https://www.mirandafricker.com/uploads/1/3/6/2/136236203/introduction.pdf) · [Introduction DOI](https://doi.org/10.1093/acprof:oso/9780198237907.003.0001)\n\nGettier, E. L. (1963). Is justified true belief knowledge? *Analysis*, 23(6), 121–123. [https://doi.org/10.1093/analys/23.6.121](https://doi.org/10.1093/analys/23.6.121) · [transcription, Cases I–II](https://staticweb.hum.uu.nl/susanne.k.langer/gettier.html)\n\nGoldman, A. I. (1979). What is justified belief? In G. S. Pappas (Ed.), *Justification and Knowledge* (pp. 1–23). D. Reidel. [Text, §§II–III](https://home.csulb.edu/~cwallis/382/readings/382/what_is_justified_belief.pdf)\n\nHume, D. (1748). *An Enquiry Concerning Human Understanding*. Later 1777 text in the Selby-Bigge edition. [§§IV–V, Project Gutenberg edition](https://www.gutenberg.org/files/9662/9662-h/9662-h.htm)\n\nKant, I. (1781/1787). *Critique of Pure Reason*. J. M. D. Meiklejohn translation. [Introduction I and Transcendental Logic, Introduction I; B1–2 and A51/B75](https://www.gutenberg.org/files/4280/4280-h/4280-h.htm)\n\nLorenz, J., Rauhut, H., Schweitzer, F., & Helbing, D. (2011). How social influence can undermine the wisdom of crowd effect. *Proceedings of the National Academy of Sciences*, 108(22), 9020–9025. [https://doi.org/10.1073/pnas.1008636108](https://doi.org/10.1073/pnas.1008636108)\n\nMayo-Wilson, C., Zollman, K. J. S., & Danks, D. (2011). The Independence Thesis: When individual and social epistemology diverge. *Philosophy of Science*, 78(4), 653–677. [https://doi.org/10.1086/661777](https://doi.org/10.1086/661777) · [author-hosted article, Abstract](https://www.kevinzollman.com/uploads/5/0/3/6/50361245/independencethesis.pdf)\n\nNational Academies of Sciences, Engineering, and Medicine. (2019). *Reproducibility and Replicability in Science*. National Academies Press. [https://doi.org/10.17226/25303](https://doi.org/10.17226/25303) · [Chapter 3, pp. 45–46](https://www.nationalacademies.org/read/25303/chapter/6)\n\nPeirce, C. S. (1877). The fixation of belief. *Popular Science Monthly*, 12, 1–15. [Text, §§III, V–VI](https://www.peirce.org/writings/p107.html)\n\nPeirce, C. S. (1878). How to make our ideas clear. *Popular Science Monthly*, 12, 286–302. [Text, §§I and IV](https://www.peirce.org/writings/p119.html)\n\nPopper, K. R. (1959/2002). *The Logic of Scientific Discovery*. Routledge Classics. [publisher preview, chapter I, §6, pp. 17–20](https://api.pageplace.de/preview/DT0400.9781134470020_A24552895/preview-9781134470020_A24552895.pdf)\n\nShannon, C. E. (1948). A mathematical theory of communication. *Bell System Technical Journal*, 27(3), 379–423. [https://doi.org/10.1002/j.1538-7305.1948.tb01338.x](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) · [combined reprint, Introduction, pp. 1–2](https://marco-dalai.unibs.it/teach/IT/shannon_1948.pdf)\n\nSosa, E. (n.d.). *A Virtue Epistemology*. Four-page author lecture handout, University of Oxford. [§§1–3 and 8–13](https://media.philosophy.ox.ac.uk/assets/pdf_file/0018/909/A_VIRTUE_EPISTEMOLOGY.pdf).\n\nTarski, A. (1944). The semantic conception of truth and the foundations of semantics. *Philosophy and Phenomenological Research*, 4(3), 341–376. https://doi.org/10.2307/2102968 · [Full text](https://inters.org/files/tarski1944.pdf)\n\n[SYN] Veysi yê MALA SAF. (2026). *Zanistarast Sentezi / The Zanistarast Synthesis*. ANA-SENTEZ-01 v07-r01. https://doi.org/10.5281/zenodo.25201252\n\n[HEB] Veysi yê MALA SAF. (2026). *Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük / Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness*. H01 v15-r01. https://doi.org/10.5281/zenodo.25207847\n\n[RAS] Veysi yê MALA SAF. (2026). *Rasterast in Science and Society: Verification, Truth and Responsible Correction*. H03 v13-r01. [Full text](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/en.html)\n\n[A05] Veysi yê MALA SAF. (2026). *From Task Success to Capacity: Warrants for Interpreting Knowledge Production*. A05 v04. Araştırma makalesi.\n\n[A06] Veysi yê MALA SAF. (2026). *A Second Knower and a Specified Error: What Another Assessment Adds*. A06 v10. Araştırma makalesi.\n\n[ENF] Veysi yê MALA SAF. (2026). *Approving a Claim and Its Transmission Path: Source, Record and Code Errors*. L2-ENF v07. Araştırma makalesi.\n\n[EMO] Veysi yê MALA SAF. (2026). *Emotion Formation and Measurement*. A12 v05-r01. https://doi.org/10.5281/zenodo.25184519\n",
+  "full_text_plain": "Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi\n\nVeysi yê MALA SAF\nORCID: https://orcid.org/0009-0000-8560-6826\n\nÖz\n\nZanabûn, bilgiyi bilenin belirli bilinene yönelmesi ve ortaya çıkan sonucun doğruluk karşılığı üzerinden açıklar. Hebûn ontolojisine dayanarak varlığı, erişimi, anlamı, çıkarımı, düzeltmeyi ve sorumlu kullanımı birbirine bağlar. İkinci bilen, bu doğruluk karşılığının kesinleşmesini ve bu nedenle kabulünü anlatır. Bu ilişki matematiksel ispat, gözlem, kaynak eleştirisi ve savın türüne uygun argümanla araştırılır. Doğruluk, gerekçeli kabul ve kesinleştirmenin dayanakları arasındaki ayrım her geçişi açıklaştırır. Sonlu alternatif modelinde kanıt, elde kalan durumlar boş olmadığında ve önermenin doğruluğunda birleştiğinde önermeyi kesinleştirir. Bir ispat, mevcut kanıtın tamamen belirlediği onayı tekrarlamanın bu alternatifleri değiştirmediğini gösterir; başka bir ispat ek gözlemin modelde önermeyi kesinleştirmesi için gerekli ve yeterli koşulu türetir. Ortak yanlılık ve tepki karşıtlığı hesapları uzlaşmayı, belirlenebilirliği ve tahmin duyarlılığını ayırır. Algı, uygulama becerisi, tanıklık, öğrenme, duygu ve ahlaki hüküm aynı nesneye duyarlı ayrımlar üzerinden incelenir. Seçilmiş birincil felsefe metinleriyle karşılaştırma, açıklamanın katkısını belirler: sonucun varlıkla ilişkisini, bu ilişkinin nasıl gerekçelendirildiğini ve bilginin sonuçları araştırmayı yeniden açabilen eyleme nasıl katıldığını birlikte açıklamak.\n\nAnahtar kelimeler: Zanabûn; epistemoloji; doğruluk karşılığı; ikinci bilen; gerekçelendirme; kanıt bağımlılığı; sorumlu bilgi\n\n1. Bilgi, nesnesi ve doğruluk karşılığı\n\nBilgi, belirli bir betimleme altında varlığı, olayı veya ilişkiyi konu eder. Bilen, bu bilinene yönelir ve bir sonuca ulaşır. Zanabûn, sonucun nesnesi hakkında söylediği gerçeğe nasıl karşılık geldiğini, bu karşılığın nasıl kesinleştiğini ve bilginin nasıl kullanıldığını inceler. Temel ilişki bileni, bilineni, sonucu ve sonucun doğruluk karşılığını birleştirir [SYN, §5; HEB, §6.9].\n\nİkinci bilen, sonucun kesinleşmiş doğruluk karşılığını ve bu nedenle kabulünü anlatır. Tam kesinleşmiş durumda sonuç, ilgili sınama ve koşullarda geçerlidir; kesinleşmiş bilgi niteliği taşır. İnsanlar bu ilişkiyi ispat, gözlem, yorum ve eleştiriyle araştırır. Epistemolojik ilişki sonucun gerçeğe bağını, araştırma faaliyetleri ise bu bağın hangi gerekçeyle bilindiğini konu eder.\n\nBu açıklama üç soruyu belirginleştirir. Önermeyi doğru yapan nedir? Bilenin kabulünü hangi gerekçe destekler? Sonucu belirtilen kapsamda kesinleşmiş saymayı ne gerekçelendirir? Eyleme ilişkin soru ise bundan ne yapılması gerektiğini araştırır. Doğru bir ifade yetersiz gerekçeyle kabul edilebilir, özenle desteklenmiş bir yargı sonradan düzeltme gerektirebilir ve bir olgunun bilgisi adaletsizce kullanılabilir. Her geçiş kendi açıklamasını gerektirir.\n\nSorun, birden çok bildirimin uyuşmasında belirginleşir. İki okuyucu aynı bağlantısı kesilmiş termometreye bakıp gösterilen değeri kabul edebilir. Uyuşmaları ortak inancı belirler. Gösterilen değerin odanın şimdiki sıcaklığına ilişkin olup olmadığı, edinim sürecine ve nesne bağına bağlıdır. Buna karşılık tek bir yetkin hesap, açık tanımlardan aritmetik sonucu kesinleştirebilir. Araştırmanın katkısı, açığa çıkardığı ilişkiye ve dışlayabildiği hataya bağlıdır.\n\nZanabûn bu soruları daha geniş Zanistarast sentezinde bağlar. Hebûn kurucu kaynağı, bireysel varlığı ve bütünlüğü; Zanabûn bilmeyi ve doğruluk karşılığını; Rasterast bilim ve toplumda okuma, izleme, eleştiri, değerlendirme ve düzeltmeyi açıklar [SYN, §§2–6; RAS, §§1, 3]. Bu makalenin katkısı, bu faaliyetleri anlamlı kılan epistemolojik geçişlerdir. §§7–9 ilgili alternatifleri ve ek kanıtı biçimsel olarak çözümler; §§10–11 aktarımı, öğrenmeyi ve sorumlu eylemi açıklar.\n\n2. Yöntem ve argümanın kuruluşu\n\nYöntem, kavramsal çözümlemeyi, birincil felsefe metinleriyle karşılaştırmayı, karşı örnekleri ve koşullu matematiği birleştirir. Kavramsal çözümleme nesneyi temsilinden, önermenin doğruluğunu kabul gerekçesinden, olgusal bilgiyi ise kullanımına yön veren hükümden ayırır. Karşı örnekler nesne bağı, kapsam koşulu veya ilgili alternatif değiştiğinde sonucun nasıl etkilendiğini inceler.\n\nOntolojik öncüller Hebûn’a aittir: Ehad yaratılmamış kurucu kaynaktır; yaratılmış varlıklar kendilerine özgü Öz ve katmanlarla, ilişkilerle gerçekleşir [HEB, §§2–4]. Epistemolojik argüman, belirli konumdaki bilenin böyle bir varlık hakkında belirli sonuca nasıl ulaştığını açıklar. Matematiksel ispatlar açıkça tanımlanmış durum kümeleri ve gözlem modelleri içindeki sonuçları türetir. Önermelerin kapsamı, bu öncüllerle belirlenir.\n\nSonlu model, edinilen kanıtla hangi durumların bağdaştığını ve bunların bir önerme hakkındaki ayrılığının giderilip giderilemeyeceğini sorar. Ölçüm modelleri hedef niceliği ortak kaymadan ayırır; belirtilmiş hata varsayımları altında belirsizliği türetir. Sayısal vakalar kurulmuş örneklerdir. Yayımlanmış ampirik araştırmalar kendi görevleri, örneklemleri ve ölçütleri kapsamında tartışılır.\n\n§12’de doğruluk, gerekçelendirme, tümevarım, yetkinlik, araştırma ve epistemik adalet sorularını inceleyen metinler seçilir. Her metin kendi sorusuna göre değerlendirilir. Karşılaştırmanın kapsamı belirtilen pasajlardır. Argüman, sentezin kendi kavram ilişkilerinden bu karşılaştırmalara ilerler; böylece ortak mantıksal veya kanıtsal sorun yanında ontolojik öncül farkı da görünür kalır.\n\n3. Ontolojik zemin ve epistemolojik ilişkiler\n\n3.1 Ehad, bireysel varlık ve bilmenin imkânı\n\nEhad, yaratılmış Öz ve katmanların yaratılmamış kurucu kaynağıdır. Her yaratılmış varlığın kendine özgü Öz’ü vardır; bu Öz Ehad’ın parçası değildir ve kurucu kaynaktan bağımsız değildir. Öz, bireyin zamansız ve değişmez ontolojik temelini belirtir. Bilgi, yeti ve koşullardaki değişim katmanlarla ve ilişkilerle gerçekleşmeye aittir [HEB, §§2–4].\n\nÖz, Tek ve Yek ontolojik temeli, tekilliği ve bütünleşmiş varlığı ayırır. Bilineni belirlemek, savın hangi birey, ilişki, ölçek ve ölçüt hakkında olduğunu açıklamayı gerektirir. Ayırt edilemeyen iki ölçüm farklı varlıklara ait olabilir; değişmiş ölçüm aynı varlığı başka zamanda konu edebilir. Nesnenin kimliğiyle bir niteliğin sabit kalması farklı gerekçeler ister [HEB, §§3.5–3.9].\n\nNesne belirli gözlemcinin erişimi olmadan da var olabilir. Bir temsil ise deneyim veya simgesel yapı olarak var olurken ileri sürülen dış karşılığı bulunmayabilir. Hayal edilmiş yıldızla astronomik yıldızın varlık biçimleri ve bunlar hakkındaki savların dayanakları farklıdır. “İncelenen bu gruptaki hiçbir örnek F özelliğini taşımıyor” gibi olumsuz önerme, sınırları belirtilmiş grubu ve incelemeyi konu eder. Desteği bu kapsamla ve incelemenin F’yi belirleme imkânıyla ilişkilidir.\n\nVarlık, cümle kurmadan da ayırt edici düzen taşıyabilir. Molekül yapısı, biyolojik tepki ve dilsel önerme, enformasyon ile bilginin farklı açıklamalarına katılır. Zanabûn bunları belirli nesne hakkında belirtilmiş soruyla bağlar. Ortaya çıkan önermenin anlamı ve gerekçesi, ileri sürüldüğü düzeyde açıklanır.\n\n3.2 İkinci bilen ve sonucun kesinleşmesi\n\nEpistemolojik ikinci bilen, sonucun kesinleşmiş doğruluk karşılığıdır. Kesinleşme, sonucu yöneldiği nesne ve koşullar hakkında yerleştiren dayanakları konu eder. Bu ilişki araştırmayı savı doğru yapan gerçeğe ve o gerçeğe ulaşmanın yollarına yöneltir [SYN, §5; HEB, §6.9].\n\nDoğal sayı aritmetiğinde 2\\times2=2+2=4 sonucu, tanımlanan işlemler ve sayı yapısından çıkar. Hesabın yapıldığı yerin adını değiştirmek bu sonucu değiştirmez. İfadeyi fiziksel nesnelere uygulamak, sayılan birim ve onun devamlılığı hakkında ek koşullar getirir. Dört damla birleşip tek görünür damla olabilir; molekül saymakla damla saymak farklı birimleri ve önermeleri konu eder.\n\nFiziksel araştırmada kütleçekim öngörüsü, modellenen sisteme, niceliklere ve geçerlilik alanına bağlıdır. Kütle veya uzaklığın değişmesi sayısal sonucu değiştirirken belirtilen ilişki kendi alanında geçerli kalabilir. Matematiksel türetim ve fiziksel sınama, sonucu nesnesine uygun gerekçelerle kesinleştirir. §8, sonlu karşılaştırma modelinin neyi kesinleştirebildiğini ve uygulamada hangi kapsama ve edinim öncüllerinin desteklenmesi gerektiğini açıklar.\n\nDoğrulukla onun epistemik kesinleştirilmesi ayrı kalır. Tarski’nin semantik açıklaması, cümlelerin doğruluğunu ele alırken her ampirik cümlenin gerekçelendirilme koşullarını vermez [Tarski, 1944, §18]. Zanabûn, bilenin sonucun doğruluk karşılığına nasıl ulaştığını araştırır. Doğruluk koşulunu belirtmek, bu epistemolojik görevi açık bırakır.\n\nBaşka Yek’in oluşması ontolojik ilişkiye, bir önermenin araştırılması epistemolojik ilişkiye aittir. Benzer biçimde Ehad’ın kurucu bilmesiyle yaratılmış insanın konumuna bağlı erişimi farklı açıklama görevleri taşır. “İkinci” sözü incelenen ilişki üzerinden anlamlandırılır. Araştırmacı, tanık, eleştirmen ve hakem, ilgisi gerçek katkısıyla değerlendirilen insan faaliyetlerini adlandırır.\n\n3.3 Araştırmanın yönü ve ayrı açıklama dizileri\n\nHebûn’un tümdengelim yönü kurucu hükümden Öz’e, katmanlara, bütünlüğe ve ilişkilere ilerler. Tümevarım yönü gözlemlenebilir varlık ve izlerden kuruluşa ve düzene yönelir. Yönler aynı varlığın araştırılmasında buluşur; ek öncüller gözlemi önerilen açıklamaya bağlar [HEB, §6]. Bu sıralama, araştırma yöntemidir.\n\nAltı kozmik boyut D1–D6, insan katmanları H1–H6 ve araştırma üretim düzeyleri L1–L6 ayrı sayımlardır. H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak ve H6 iradî ahlaktır. H5 ile H6, D5 içindeki iki ahlak yönüyle ilişkilidir. İnsanın iradî hükmü H6 ile nihai ilahî hüküm D6 farklı görevler taşır [HEB, §4]. Bu ayrımlar, epistemik sonucun daha geniş varlık açıklamasına bağlanırken hangi alanda kaldığını görünür tutar.\n\nFıtrî kuruluş, verilmiş imkânları ve bunların bütünleşmesini konu eder. Zihin, bilgi ve güç işleyiş ilişkilerini; fizik, biyoloji ve zihin bütünleşmesi ise bu kuruluşun başka yönünü açıklar. İradî ahlak Öz, duygu ve aklı insanın verilmiş iradesini kullanmasında birleştirir. Aynı insan daha iyi bilgi edinip kötü tercih yapabilir. Epistemik ve ahlaki gelişim bu nedenle ilişkili, fakat ayrı yargılar gerektirir.\n\nAraştırmada merkez belirtilmiş odak, alan ise soruyla ilgili ilişkiler bütünüdür. Erişim araçlarla, hafızayla ve tanıklıkla genişleyebilir. Şimdiki görünürlüğün sınırı erişim ve çıkarım sorusuna dönüşür. Hedef, koşulları ve alanı genişletmenin gerekçesi belirlenebilir kalmalıdır.\n\n4. Tanımlar ve bilgi biçimleri\n\n4.1 Karşılaşmadan ifade edilmiş iddiaya\n\nAşağıdaki ayrımlar, argümanda kullanılan kavramların görevlerini belirler.\n\nTablo 1. Kavramlar ve epistemik görevleri\n\n  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n  Terim                   Bu açıklamadaki tanımı                                                                     Tek başına kanıtlamadığı\n  ----------------------- ------------------------------------------------------------------------------------------ ------------------------------------------------------------\n  Bilen, B                İlgili erişimi, yorumu veya değerlendirmeyi yapabilen özne; türü ve imkânı belirtilir      Her şeyi bilme, yanılmazlık veya her alanda eşit yetkinlik\n\n  Nesne veya bilinen, N   Belirtilmiş betimleme ve alanda araştırmanın yöneldiği şey                                 Onun her betimlemesinin doğru olduğu\n\n  Ontolojik bilgi         Varlığa atfedilen ayırt edici düzen veya imkân                                             Bilinçli inanç veya gerekçeli iddia\n\n  Sinyal ve veri          Erişilebilir fark ve onun belirli işlemle kaydedilmiş ya da kodlanmış gerçekleşmesi        Doğru yorum veya yeterli örneklem\n\n  Temsil                  Öznenin algısal, hatırlanmış, hayalî veya simgesel sunumu                                  Temsil edilen dış nesnenin varlığı\n\n  Anlam                   Araştırmada kullanım, gönderim ve bağlamla belirlenen içerik                               Anlamlı cümlenin doğruluğu\n\n  Önerme, p               İçeriği, kapsamı ve koşulları belirtilmiş, değerlendirilebilir iddia                       Kabul, doğruluk veya ahlaki onay\n\n  İnanç                   Öznenin önermeyi doğru sayması                                                             Yeterli gerekçesi olduğu\n\n  Onay                    Belirlenebilir kabul kararı; gerekçeli onay dayanağını kaydeder                            Doğruluk üretme veya hatayı kaldırma\n\n  Doğruluk                Önermenin belirli içerik ve alanında söylediği gibi olması                                 Gözlemcinin bunu bildiği\n\n  Gerekçelendirme         Kabulü destekleyen ve mevcut ilgili itirazlara dayanabilen gerekçeler ile yetkin çıkarım   Yanılmazlık\n\n  Güven derecesi          Eminlik düzeyi veya ayrıca tanımlanmış sayısal puan                                        Kalibre edilmiş doğruluk olasılığı\n\n  Düzeltme                İçeriğin, gerekçenin veya kapsamın kanıtla ve izlenebilir nedenle değiştirilmesi           Önceki tarihsel kaydın silinmesi\n  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\nDoğru olmayı gerektiren anlamıyla “bilgi”, doğruluğu ve uygun epistemik bağı birlikte ister. “Bilgi kabulü” araştırmada verilen düzeltilebilir statüdür; koşulları §8’de belirtilir. Ayrım içeriklidir. Topluluk geçmişte yanlış önermeyi makul gerekçeyle kabul etmiş olabilir. Tarihsel kabul kaydı kalırken yanlış önerme güncel yetkisini kaybedebilir.\n\nDoğruluk insanların fiilen onayladığı şey diye tanımlanmaz. Olgusal önermede belirtilen nesne ve koşullar iddiayı neyin doğru yapacağını belirler. Biçimsel önermede yapı ve yorum doğruluk koşulunu belirler. Normatif ve teolojik önermeler de kendi içeriklerini ve gerekçelerini ister; onlara “doğru” etiketi vermek gerekçelendirmeyi çözmez.\n\n4.2 Önerme bilgisi, tanışıklık ve uygulama becerisi\n\nÖnerme bilgisi p’nin öyle olduğunu bilmek, tanışıklık doğrudan deneyim ilişkisi, uygulama bilgisi ise uygun koşullarda bir etkinliği yapabilmektir. Bu biçimler etkileşir. İnsan bir sesi akustik yapısını açıklamadan tanıyabilir, yüzme tekniğini anlatırken yüzemeyebilir veya bütün kuralları ifade etmeden alışık olduğu işi yapabilir.\n\nDoğruluk karşılığı, ileri sürülen bilgi biçimi üzerinden araştırılır. İnsanın ağrı deneyimi, bu deneyimin bildirimi ve ağrının önerilen nedeni farklı erişim koşulları taşır. Bildirim kişinin ne yaşadığına ilişkin savı destekleyebilir; nedensel tanı ek gerekçe gerektirir. Dış gözlemcinin deneyimi paylaşamaması, bildirimin veya tanının doğruluğunu tek başına belirlemez.\n\nUygulama becerisi performansa duyarlı kanıt ister. Öğretmenin öğrencinin tekrarına verdiği onay o performansı konu eder. Yeni soruya aktarım, hazır yanıt olmadan kullanım ve ilişkinin açıklanması, anlamaya ilişkin farklı savları destekleyebilir. Buna karşılık teknik sözlü açıklamadaki güçlük, gösterilmiş beceriyle birlikte bulunabilir. Uygun işlemi, bilgi iddiasının içeriği belirler [A05, §§3–6].\n\n4.3 Kesinleşmiş bilgi, geçici kabul ve gerekçeli kuşku\n\nKesinleşmiş bilgi, önermenin belirtilmiş nesnesi ve koşulları içinde kesinleşmiş doğruluk karşılığı taşır. Araştırma bu kesinleşmeyi neyin gerekçelendirdiğini açıklar. Matematiksel sonuç belirtilen tanımlardan geçerli ispatla kesinleştirilebilir. Ampirik yargı gözlemlere, modelin geçerlilik alanına ve incelemenin ele alabildiği alternatiflere bağlıdır. Önermenin kapsamı bilinen şeyin parçası olarak kalır.\n\nGeçici kabul, gerekçenin desteklediği, fakat kesinleşmesinin ilgili bir yanı açık kalan sonucu konu eder. Çalışma açıklaması belirtilen kapsamda kullanılabilir; daha iyi gerekçelendirilmiş alternatifle düzeltilebilir. Bir dönem boyunca daha iyi açıklama bulunmaması, yapılan gerçek karşılaştırma ve araştırma üzerinden değerlendirmeye katılır. Bu durumdan evrensel süre veya sayısal olasılık eşiği çıkmaz.\n\nGerekçeli kuşku eksik öncülü, uyuşmayan gözlemi veya çözülmemiş alternatifi belirler. Kesinleşme için neyin gerektiğini açığa çıkarabilir. Belirtilmemiş şüphe, tek başına nesneyi ve tartışılan çıkarımı belirlemez. Araştırmanın gerektirdiği açık zihin, yanıtsız soruyu arzudan, korkudan veya alışkanlığa dönüşmüş güvensizlikten ayırır; hangi gerekçenin soruya yanıt vereceğini açıklar.\n\nEhad’a atfedilen sınırsız bilmeyle yaratılmış bilenin konumuna bağlı erişimi farklı görevler taşır. İnsan araştırmasında kanıtın ve yorumun sınırları belirli sonucun açıklamasına katılır. Kesinleşmiş bir birim dönüşümü, kaynak ölçümün hedeflenen nesneye ait olup olmadığı konusundaki belirsizlikle birlikte bulunabilir.\n\n5. Bilen, bilinen ve ortak düzlem\n\n5.1 Nesneye yönelen erişim ve aracılı gözlem\n\nOrtak düzlem, aynı içeriği uyumlu koşullarda değerlendirmek için gereken ortak gönderimdir. Bilim insanının, aygıtın ve atomun aynı tür varlık olmasını gerektirmez. İşlemin amaçlanan nesneye ve özelliğe ilişkin olmasını ister. Mikroskop görüntüsü, edinim, ölçek ve yorum bu bağı desteklediğinde yapı hakkında gerekçe sağlayabilir. İlgisiz çizim üzerinde uzlaşmak bunu sağlamaz.\n\nBöylece düzlemin üç şartı ayrılır. Gönderim, hangi nesne, olay, sürüm veya evrenin tartışıldığını belirler. Erişim, ulaşılmaz geçmişe ilişkin tanıklık dahil, nesnenin eldeki kanıtı nasıl etkileyebildiğini belirtir. Değerlendirme, önermeyi ve kanıt ölçütünü belirler. Birden çok araştırmacının savı karşılaştırıldığında bu içeriklerin aynı olup olmadığı da incelenir. İki kişi “oran yükseldi” diye anlaşırken biri ham sayıyı diğeri oranı kastedebilir; sözel uzlaşma henüz ortak önerme kurmamıştır.\n\nAracılık erişimi genişletir ama varsayım ekler. Aygıtın, arşivin, çevirinin veya modelin hedefle bağı belirtilmelidir. Doğrudan görmemek bilgiyi imkânsız kılmaz; dolaylı erişim de onu kendiliğinden güvenilir yapmaz. Model gözlenmemiş süreci yeniden kurabilir; çıkarım gözlenebilir kısıtlar ve benzer izleri üretebilecek alternatiflerin açıklamasını ister.\n\nTekrarlanan işlemlerde nesne kimliği önemlidir. İlk ölçüm ısınmış çubuğa, ikincisi soğumuş çubuğa aitse fark değişen hedeften kaynaklanabilir. İsmi tekrarlamak ilgili durumun sürekliliğini kanıtlamaz. Hebûn’un birey, ilişki ve zamansal süreklilik ayrımları bu nedenle Zanabûn epistemolojisine gözlemin yerine değil araştırmanın koşulları olarak girer.\n\n5.2 Akıl, zekâ, duygu ve dikkat\n\nZekâ, eldeki bilgiyi yanıt veya eylemde kullanır; akıl bilgiden bilgi üretir. Akıl kavram kurmayı, öncülleri ilişkilendirmeyi, itirazları değerlendirmeyi ve sonucu değiştirmeyi içerir. Başarılı yanıt bir yetiyi gösterebilirken açıklayıcı dayanağının belirlenmesi açık kalabilir. Mantıksal düzenleme de yanlış öncülü geçerli çıkarımla koruyabilir [SYN, §7].\n\nDuygu dikkati, aciliyeti ve değeri yönlendirir. Epistemik görevi önermeye bağlıdır: duygu bildirilen deneyim, araştırma nedeni veya dış durum hakkındaki ileri sürülen kanıt olabilir. Korku, insanın korktuğu savını destekler; tehlikenin varlığı ve niteliği o nesneye uygun gerekçe ister. Duygu ve akıl kaygıyı belirlemede, dayanaklarını incelemede, eylemi seçmede ve sonuçlarını yorumlamada buluşabilir [EMO, §§4, 8–9].\n\nAçık zihin soruyu, dayanağı, arzuyu ve sonucu ayırır. Önceki bilgi ilgili öncülleri sağlayabilir; yeni kanıt bunların konumunu değiştirebilir. Önceki savı düzeltmeyle birlikte belirlenebilir tutmak, anlayışın kesintisiz araştırmayla nasıl geliştiğini açıklar.\n\n5.3 İddianın sınırı ve araştırma alanı\n\nİddianın sınırı niceleyicisini, zamanını, yerini ve ilgili koşullarını belirler. “B partisindeki gözlenen bütün örnekler t zamanında S standardını karşıladı” önermesinden “gelecekte bütün partiler S’yi karşılayacak” çıkmaz. Bilgi alanı yeni gözlem ve gerekçeli çıkarımlarla genişlerken her kabul edilmiş önerme kendi sınırını korur. Erişilebilir bilginin artması anlayışın kendiliğinden derinleşmesi değildir.\n\nMerkez ve alan ayrımı, bileni bu sınırı belirtmeye yöneltir. Yürüyüş örneğinde kişi ve yol gerçek, yürüyüş gerçekleşmiş olay, görünen çevre gözlem alanı olabilir. Görüş ötesindeki güzergâh bilgisi harita ve güvenilir tanıklıkla desteklenebilir. Harita yine aynı güzergâha ve güncel koşullara ilişkin olmalıdır. Görünürlük sınırı yolun sonu veya varlığın evrensel sınırı değildir.\n\nBağlam görünürdeki karşıtlığı da belirler. Önerme ile değili aynı anlamda, alanda ve koşullarda birlikte doğru olamaz; “kapı şimdi açık” ile “kapı dün kapalıydı” bağdaşır. İkili ilişki, terimlerin nasıl farklılaştığını ve etkileştiğini belirtmeyi gerektirir. Sentez belirlenebilir içerik ve her çıkarım geçişi için gerekçe ister.\n\n6. Kaynaklar ve çıkarım biçimleri\n\n6.1 Algı, hafıza, tanıklık ve çıkarım\n\nAlgı dünyadaki ve öznenin kendi deneyimindeki farklara belirli konumdan erişim sağlar. Katkısı dikkate, koşullara ve yoruma bağlıdır. Hafıza temsili veya kaydı zaman içinde taşır; canlı görünmesi ilk olayın doğruluğunu tek başına onaylamaz. Tanıklık başka bilenin erişimini iletişimle kullanılabilir kılar. Gerekçesi yetkinliğe, fırsata, dürüstlüğe ve ilgili çürütücü itirazların bulunmamasına bağlı olabilir. Bu yollar sıkça birleşir: hatırlanan ölçüm belgede bildirilir, sonraki araştırmacı belgeyi yorumlar.\n\nTümdengelim doğru öncüllerden geçerli biçimle doğruluğu korur. Geçerlilikle öncüllerin doğruluğu ayrı yüklerdir. Tümevarım gözlenmiş örnekleri aşar; seçim, kararlılık ve kapsam açıklaması ister. Abdüksiyon eldeki kanıta açıklama önerir; gücü alternatiflerle karşılaştırmaya ve onları ayıracak sınamalara bağlıdır. Analoji belirtilen bakımlardan önerilen ilişkiyi taşır; varsayım kurdurur ama alanları sınırsız özdeşleştirmez.\n\nBu ayrım, bilgiden bilgi üretimini incelenebilir yapar. Argüman nereden başladığını, hangi ilişkiyi uyguladığını ve hangi yeni kabule vardığını kaydeder. Önceki birkaç ifade yan yana kondu diye sonuç daha geniş ampirik kapsam kazanmaz. Benzer biçimde “yapılmalı” sonucunun çıkarılması, yalnız gözlenen düzenliliği değil açık normatif öncülü ister. Düzenli birliktelik belirli koşullarda tahmini gerekçelendirebilirken nedensel açıklama açık kalabilir.\n\nDeğerlendirme bu nedenle gerçek çıkarım geçişini belirlemelidir. Yeni gözlem eklenmese de tümdengelim adımını kontrol etmek yararlıdır. Hesap kusursuz olsa da örneklemin temsilini denetlemek yararlıdır. Bütün olgusal girdiler doğru olsa da normatif öncülü değerlendirmek gerekir. Bütün bu işlemlere ayrım yapmadan “doğrulama” demek Zanabûn epistemolojisinin görünür kılmak istediği katkıyı gizler.\n\n6.2 İddiaya uygun gerekçe ölçütleri\n\nTek işlem her iddia türüne uygun gerekçe vermez. Ortak şart açık içerik, ilgili dayanak ve uygun itiraza yanıt verebilirliktir.\n\nTablo 2. İddia türüne uygun dayanaklar\n\n  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n  İddia türü                   Uygun gerekçe ve değerlendirme                                                         Geçersiz kestirme\n  ---------------------------- -------------------------------------------------------------------------------------- ---------------------------------------------------------------\n  Biçimsel veya matematiksel   Tanım, öncül, geçerli ispat ve yorumun kontrolü                                        Sayısal örneği evrensel ispat saymak\n\n  Ampirik                      Hedefle bağlı gözlem, uygun tasarım, belirsizlik ve ilgili alternatiflerin sınanması   Uzlaşmayı veya kalibre edilmemiş puanı doğruluk saymak\n\n  Tarihsel                     Kaynak kimliği, tarih, köken, bağlamsal yorum ve rakip yeniden kuruluşlar              Kopyaları bağımsız tanık saymak\n\n  Kavramsal                    Açık kullanım, ayrım, tutarlılık, açıklayıcı görev ve karşı örnek                      Ayrıma isim vermenin uygulanabilirliğini kanıtladığını sanmak\n\n  Normatif                     Belirtilmiş değer veya ödev, ilgili olgu, gerekçe ve itirazların değerlendirilmesi     Yaygınlıktan tek başına yükümlülük çıkarmak\n\n  Teolojik veya metafizik      Açık öncül, yorum dayanağı ve felsefi argüman                                          Öncülü deneyle kanıtlanmış mekanizma diye bildirmek\n  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\nKarma iddialar parçalarının yüklerini taşır. “Bu politika erişimi artıracak ve uygulanmalıdır” önermesi öngörüyü, değer yargısını ve uygulama koşullarını birleştirir. Değer kabulü de öngörü modeli de tek başına önermenin tamamını çözmez.\n\nAçıklama farklı gerekçelere izin verirken onları birbirinin yerine koymaz. Teolojik önerme fiziksel ölçüm olmadan anlamlı ve felsefi olarak gerekçelendirilmiş olabilir. Ölçüm, teolojik sistemin tamamını kararlaştırmadan yorumu sınırlayabilir. İleri sürülen fiziksel mekanizma, teolojik amaçtan doğsa da ilgili fiziksel kanıta karşı sorumludur. Böylece kurucu kabul görünür kalır ve ilgisiz olgusal iddiaları itirazdan koruyan zırha dönüşmez.\n\n6.3 Fıtrî imkân, merkez–çevre etkisi ve insanın hükmü\n\nAraştırma nesnesini ve ilgili imkânları belirler; gözlem ve izlerden sınırlı açıklama geliştirir; desteklenmiş kuralla sonuç çıkarır ve merkez–çevre etkilerini inceler. Olgusal sonuç daha sonra amaç ve sorumluluk hakkındaki ek öncüllerle insanın iradî hükmüne katılır [HEB, §6; SYN, §7].\n\nMerkez, odaktaki gözlemci, kaynak, kurum veya karar olabilir. Çevre, o hedefle ilgili koşulları ve etkileşimleri içerir. Sınıf içi yargı, öğrencinin yanıtı kadar göreve, öğretime ve yanıtlama fırsatına da bağlıdır. Olay anlatısı tanığın erişimine ve içinde bulunduğu koşullara bağlıdır. Merkezi belirtmek bu nedenle soruyu belirtmenin parçasıdır.\n\nAynı araştırma, bağlamın bildirimi nasıl etkilediğini ve kullanımın başkalarını nasıl etkilediğini sorabilir. Ölçülmemiş etki, ölçüm veya gerekçeli nitel değerlendirme sorusu olarak kalır. Farklı birimlerdeki göstergeler birleştirilmeden önce dönüşüm açıklanmalıdır.\n\nDoğrusal gelişim belirtilen yetideki değişimi, dairesel gelişim geri beslemeyi ve yenilenen ilişkileri konu eder. Bir kurumun çıktısındaki artış başka yerde erişim kaybıyla birlikte bulunabilir. Bu ilişkiler epistemolojiye belirlenebilir imkânlar, bağımlılıklar ve sonuçlarla katılır. Ahlaki değerlendirmeleri ilgili değer öncüllerini gerektirir.\n\n7. Değerlendirme, bağımlılık ve anlaşmazlık\n\n7.1 Ek araştırmanın katkısı\n\nB\\to N\\to p, bilenin belirli bilinene yönelmesini ve ortaya çıkan önermeyi göstersin. Oklar araştırmanın görevlerini belirtir. Edinilen kanıt ve çıkarım p’ye geçişi destekler; doğruluk karşılığı sonucun belirtilen koşullarda nesnesine karşılık gelip gelmediğini konu eder. Araştırma göndermeyi denetleyebilir, çıkarımı inceleyebilir, ilgili kanıt edinebilir veya eksik koşulu belirleyebilir.\n\nEk katkı, olası hatayla ilişkisi içinde açıklanmalıdır. Birim dönüşümünü yeniden hesaplamak aritmetik hatayı giderebilirken yanlış kalibrasyonu devralabilir. Yeni aygıt edinim sorununu giderebilirken ortak referans standardını koruyabilir. Başka okuyucu aynı denetlenmemiş kaynağı tekrarlayabilir. Epistemik kazanım, neyin ayırt edilebilir olduğuna bağlıdır [A06, §§2–4; ENF, §3].\n\nKişinin kimliği erişim, yetkinlik, çıkar çatışması veya kaynak bağımlılığı bakımından ilgili olabilir. Kanıta katkısı bu ilişki üzerinden belirlenir. Bir araştırmacı farklı yararlı işlemler yapabilir. Birden çok araştırmacı ayrı uzmanlık ve eleştiri getirebilir. “Bağımsız inceleme” ifadesini kullanan araştırma, ileri sürdüğü bağımsızlığın dayanağını göstermelidir.\n\nKabul, desteklenen sonucu ve gerekçesini belirtir. Ret, başarısız adımı veya karşı kanıtı konumlandırır. Açık değerlendirme çözülmemiş soruyu belirler. Bu yargılar bir argümanı etkilerken aynı sonucun başka argümanları geçerliliğini koruyabilir. §8, ek işlemin ilgili alternatifleri nasıl değiştirebildiğini biçimselleştirir.\n\n7.2 Tanıklık, uzmanlık ve anlaşmazlık\n\nTanıklık yoluyla öğrenmek başka insanın erişimine ve iletişimine dayanır. İlgili uzmanlık, gözlem imkânı, geçmiş başarı, açık sınırlar ve önemli çürütücü nedenin bulunmaması bu güveni destekleyebilir. Gereken denetim, önermenin içeriğine ve incelenen itiraza bağlıdır.\n\nAraştırmacılar anlaşamadığında önce aynı önermeyi, hedefi ve koşulları ele alıp almadıklarını belirler. Ayrılık farklı gözlemlerden, tartışmalı çıkarımdan, uyuşmayan tanımlardan, farklı değerlerden veya kanıta erişimden doğabilir. Birim anlaşmazlığı ilgili dönüşümle giderilebilir. Bir eylemin istenirliğine ilişkin ayrılık, amaç ve etkilere dair ek gerekçe ister.\n\nÇözülmemiş itiraz savı daraltmayı, yargıyı askıya almayı veya sonucu koşullu kurmayı destekleyebilir. Azınlık itirazı, diğer bildirimler oybirliğinde olsa da ortak hatayı açığa çıkarabilir. Sağlam yanıt verilmiş itiraz, tekrarlandığı için ek güç kazanmaz. Kabul de ret de gerekçeleriyle değerlendirilir.\n\nEşit olmayan erişim görünür kalmalıdır. Sınırlı erişimli belge, yetkin okuyucunun kapsamı belirtilmiş bildirimini destekleyebilir; dışarıdaki araştırmacılar her yanı doğrudan inceleyemeyebilir. Erişim sınırını açıklamak, okuyucunun tanıklığın neyi desteklediğini değerlendirmesini sağlar.\n\n7.3 Tek başına bilen ve sonlu araştırma\n\nTek başına çalışan insan önerme ispatlayabilir, bir durumu algılayabilir veya uygulama becerisi öğrenebilir. Bilgisi sonuç, nesne ve uygun gerekçe arasındaki ilişki üzerinden değerlendirilir. Başkalarının sonraki incelemesi yararlı denetim ekleyebilir veya hatayı gösterebilir. Bu katkı araştırma faaliyetidir.\n\nSonlu araştırma, uygun dayanakları ilgili alternatifleri çözdüğünde sınırlı soruyu kesinleştirebilir. Tümdengelim sonucunda geçerli ispat, belirtilen öncüllerle sonuç arasındaki ilişkiyi açıklar. Ampirik soruda araştırmacı edinimi, kapsamayı ve gözlem modelini desteklemelidir. Bu görevler sonucun ulaşabildiği alanı belirler.\n\nGeriye gidiş itirazı, her gerekçenin nasıl yeni bir güvence alacağını sorar. Zanabûn’un açıklaması gerekliliği ileri sürülen ilişkide konumlandırır: gerekçe nesneye temas etmeli, ilgili itirazı yanıtlamalıdır. Döngüsel onay nesne bağı eklemez. Gerçek karşı örnek veya başarısız öncül kanıtı sonucu yeniden açabilir; incelenmemiş varsayımsal imkânın ise ilgisi değerlendirilir.\n\n8. Gerekçeli kabul, kesinleşmiş doğruluk ve ilgili alternatifler\n\n8.1 Kabulün ve kesinleşmenin dayanakları\n\np’nin bağlamı c; nesnesini, niteliğini, alanını, zamanını ve ilgili koşullarını içersin. Araştırmacının kabulü E kanıtına ve çıkarım yoluna dayanır. Gerekçelendirme bu dayanakları o önermeye bağlar. Kesinleşme, p hakkındaki ilgili ayrılığın nasıl çözüldüğünü ayrıca açıklamayı gerektirir.\n\nBirbirine bağlı dört ilişki bu görevi taşır. Gönderme, hedeflenen nesneyi ve içeriği belirler. Dayanak ve çıkarım, eldeki kanıtı veya öncülü sonuca bağlar. Karşılaştırma, önemli bir yanlış alternatifin aynı gerekçeyi üretip üretemeyeceğini inceler. Kapsam, hangi koşulların sonucu desteklediğini ve hangi değişimin yeniden araştırma gerektirdiğini açıklar. Kaynak bağımlılığı ve itirazlar bu ilişkilerin içinde değerlendirilir.\n\nKabul yargısı eldeki kanıtla iyi gerekçelendirilmişken sonraki kanıt atlanmış sorunu gösterebilir. Doğruluk önermenin nesnesini, gerekçeli kabul ise araştırmacının dayanaklarını konu eder. İkinci bilen kesinleşmiş doğruluk karşılığını adlandırır. Bu ilişkileri ayırmak, bilgiyi ve yanlış kabulü kendi gerekçeleriyle açıklamayı sağlar.\n\nİlgisiz göstergelerin toplamı, eksik nesne bağının veya yanıtsız belirleyici itirazın yerini tutamaz. Uygulama değerlendirme puanı kullanıyorsa girdiler ve yorum ayrıca gerekçelendirilir. Aşağıdaki sonlu model, açık öncüller altında kesin karşılaştırma ölçütü verir; ispat o modeli konu eder, uygulama ise öncüllerine bağlıdır.\n\n8.2 Doğru olmayı gerektiren bilgi ve rastlantı sorunu\n\nBurada “B, p’yi biliyor” ifadesi p’nin doğru olmasını gerektirir. Önerilen bireysel şart; p’ye inanç, p’nin doğruluğu ve ilgili alternatifler karşısında yalnız rastlantıyla başarılı olmayan, nesneyle bağlı yetkin dayanaktır. Dayanak mevcut önemli çürütücü itirazlara dayanmalı, kapsamı iddiayla eşleşmelidir. §8.1’deki gerekçeli kabul, araştırmanın erişebildiği dayanakları konu eder; doğru olmayı gerektiren bilgi iddiası, ayrıca p’nin gerçek doğruluğunu ve nesnesine uygun bağını gerektirir.\n\nGettier’nin ikinci örneği sorunu gösterir: çıkarım gerekçeli ve doğru olabilirken doğruluğu inanılan dayanakla ilişkisiz rastlantı sağlayabilir. Aynı dayanağı onaylayan ikinci kişi eklemek rastlantıyı tek başına gidermez. Bu nedenle makale açık karşılaştırma sorusu ekler: Aynı işleyen gerekçeler, p’nin yanlış olduğu ilgili durumda da bu kararı destekler miydi? Yetkinliğin görevi §12’de karşılaştırılan süreç ve erdem açıklamalarından yararlanır; onlarla özdeşleştirilmez. (Gettier, 1963, Örnek II.)\n\nÖzgün düşünce örneğinde iki okuyucu ekranda R odasının 20°C olduğunu görsün. Aslında bağlantı kesiktir ve ekran dünkü değeri gösterir. R tesadüfen şimdi de 20°C’dir. Önerme doğrudur ve iki okuyucu inanır; fakat ekranın güncel nesne bağı kopmuştur. Uzlaşmaları bağı onarmaz. Etkin sensörün kimliğini ve güncel veri edinimini kontrol etmek belirli hatayı sınayabilir. Yalnız ekranın yazı biçimini kontrol etmek sınayamaz.\n\nBu içerikli şarttır: başarılı karar, ilgisiz doğruluk rastlantısına değil nesne bağı sağlamken bilmenin ilgili kullanımına dayanmalıdır. Her mümkün epistemik şans sorununu çözen evrensel indirgeme değildir. Sonraki altbölüm, önerinin neyi dışladığını ve biçimselleştirmenin neyi varsaydığını açık eden kesin fakat sınırlı sınamayı verir.\n\n8.3 Sonlu karşılaştırma modeli ve üç önerme\n\nW_c, c bağlamında ele alınan durumların boş olmayan sonlu kümesi olsun. Her durum p’ye v_p(w)\\in\\{0,1\\} doğruluk değerini versin. e gözlem haritası her duruma olası kanıtını atasın. Gerçekte edinilmiş E kanıtıyla bağdaşan durumları şöyle tanımlayalım:\n\nS_E=\\{w\\in W_c:e(w)=E\\}. \\qquad (1)\n\nModelin üç temel sonucu vardır. Boş S_E, modelle E arasındaki tutarsızlığı gösterir. İki doğruluk değerini de taşıyan boş olmayan S_E, p’yi açık bırakır. Her durumunun değeri 1 olan boş olmayan S_E, p’yi bu modele göre olumlu kesinleştirir. Bütün değerleri sıfır olan küme ise olumsuz kesinleştirir.\n\nÖnerme 1. Kanıtsal eşdeğerlik. S_E içindeki iki durum p hakkında ayrılıyorsa, yalnız E’nin belirlediği hiçbir yargı p’yi ikisinde de doğru belirleyemez.\n\nİspat. İki durum aynı E girdisini verir. Deterministik yargı bu nedenle ikisinde de aynı yanıtı üretir. Doğruluk değerleri farklı olduğu için bu yanıt en az birinde yanlıştır. Yalnız E’yi kullanan rastlantısal yanıt da ikisinde birden doğruluğu garanti edemez. Önerme ispatlanır.\n\nHedefin 120 mm, kaymanın sıfır olduğu w_1 ile hedefin 116 mm, kaymanın +4 mm olduğu w_2 durumlarını düşünelim. İkisi de 120 mm ölçümünü verir. “Hedef 120 mm’dir” önermesi bağdaşan durumlarda farklıdır. Birim dönüşümü bu belirsizliği korur.\n\nÖnerme 2. Tekrarlanan onay. Sonlu sayıda ek onayın yalnız E’nin ve sabit talimatların fonksiyonları olduğunu, duruma duyarlı başka girdi taşımadığını varsayalım. Bu onayları eklemek S_E’yi değiştirmez.\n\nİspat. Her w\\in S_E için E aynıdır; dolayısıyla ek fonksiyonların her biri aynı değeri alır. S_E’nin hiçbir üyesi dışlanmaz. E ile zaten bağdaşmayan durumlar E tarafından dışlanmış kalır. Böylece onayların eklenmesinden sonraki bağdaşan küme S_E’ye eşittir. Sonuç, belirtilen bilgi öncülü altında bir veya çok sayıda onaylayan için geçerlidir. Onaylayan, değeri bu durumları ayırabilen kanıt eklediğinde bu öncül değişir.\n\nEk gözlemin desteklenmiş haritası h, gerçek sonucu z olsun. Geriye kalan küme:\n\nS_{E,z}=S_E\\cap\\{w:h(w)=z\\}. \\qquad (2)\n\nÖnerme 3. Kesinleştirmeye yeterli gözlem. Erişilebilir her z sonucunun p’nin doğruluk değerini kesinleştirmesi için gerekli ve yeterli koşul, S_E içinde doğruluk değerleri farklı olan her durum çiftinin farklı h-değerleri vermesidir.\n\nİspat. Doğru durumla yanlış durum aynı h-değerini veriyorsa ilgili boş olmayan S_{E,z} ikisini de içerir ve p açık kalır. Tersine bu tür bütün çiftlerin h-değerleri farklıysa boş olmayan hiçbir S_{E,z} iki doğruluk değerini birlikte içeremez. Her erişilebilir sonuç p’yi olumlu veya olumsuz kesinleştirir. Belirli gerçek sonuç için yalnız kendi boş olmayan kümesinin tek değerli olması gerekir. İki yön ve garanti edilmiş kesinleşmeyle sonuca bağlı kesinleşme ayrımı ispatlanır.\n\nBu önermeler ek araştırmanın ilgili katkısını belirler. Gereken fark, hedeflenen ayrım hakkındaki kanıt farkıdır. Birkaç işlem tek tek karışık küme bırakırken birlikte durumları ayırabilir. Teorem bunların birleşik gözlem haritasına uygulanır.\n\nUygulamada gerçek durumun W_c içinde bulunması, kanıtın doğru edinilmesi ve e ile h’nin ilgili işlemleri açıklaması gerekir. Bağlantısı kesilmiş algılayıcı durumu atlanırsa görünürdeki tek değerlilik incelenen hatayı gizleyebilir. Sabit bildirim, §8.2’deki yetkin nesne bağı olmadan rastlantıyla doğru da çıkabilir. Kapsama ve yetkinlik, esaslı öncüller olarak kalır. Sonlu kesinleşme belirtilen önermeyi destekler; temsil edilmeyen zamanlara veya sistemlere genişletmek ek gerekçe ister.\n\n8.4 Karar, uygulamanın ağırlığı ve gerçekleştirim\n\nKabul önermenin güncel gerekçesiyle ilgilidir. Ona dayanarak eylemek belirsizliğin, sonuçların, alternatiflerin ve sorumluluğun değerlendirilmesini ekler. Hata maliyeti farklıysa aynı olgusal güven farklı eylemi gerekçelendirebilir. Önlem almak dayanak önermeyi doğru yapmaz; eylemi ertelemek yanlış yapmaz. Kayıt epistemik statüyle belirsizlik altındaki uygulama kararını ayırmalıdır.\n\nÖrneğin tarihsel yeniden kuruluş, belirsizliği açıklanarak öğretimde geçici kullanılabilir. Suçlamaya dayanan zorlayıcı kurumsal karar ek usul ve normatif gerekçe ister. Sayısal değerlendirme puanı bu farkı tek başına çözmez. Geçerliği gösterilmemiş eşik, ahlaki yargıyı görünürdeki kesinliğin arkasına gizleyebilir.\n\nGerçekleştirim, türü belirtilmiş \\mathcal{Z}(K,D)=(K^{\\prime},q) işlecini kullanıyorsa K′ değiştirilmiş bilgi durumu, q ayrıca tanımlanmış değerlendirme puanıdır. Eşik sıralı ikiliye değil q’ya uygulanır. Aralığı, girdileri, birleştirme yöntemi ve yorumu açıklanmalıdır. Uygun referansa karşı kalibrasyon desteklenmedikçe q, K′’nün doğruluk olasılığı değildir. Tür doğruluğu bir biçimsel hatayı önlerken kanıtsal yeterliliği açık bırakır.\n\nRasterast, bilimde gerekçeyi inceleme ve toplumda uygulamanın sonuçlarını değerlendirme ilişkisini kurar. Bir hata bulunduğunda hangi öncülün, yorumun veya kararın değişmesi gerektiği ilgili dayanakla belirlenir [RAS, §§1, 3].\n\n9. Analitik sonuçlar: Uzlaşma, ortak hata ve belirlenebilirlik\n\nAşağıdaki ölçüm modelleri epistemik ayrımları açık varsayımlar altında örnekler. Çubuk ölçümleri kurulmuş vakalardır.\n\ni değerlendiricisinin sayısal bildirimi X_i=\\theta+b+\\varepsilon_i olsun. Hedef \\theta ve ortak toplamsal yanlılık b sabittir. Bildirim sayısı n pozitif tam sayıdır. Her özel hatanın ortalaması sıfır, sonlu varyansı aynı \\sigma^2; ikili çapraz kovaryansları sıfırdır. Hataların istatistiksel bağımsızlığı kovaryans şartını sağlar. Varyans türetiminde kullanılan şart sıfır kovaryanstır. Bildirim, hedef, yanlılık ve hata standart sapması aynı birimdedir. Ortalama karesel hata bu birimin karesindedir.\n\nOrtak yanlılık model niceliğidir. Onu tahmin etmek için gözlemci uygun referans, kalibrasyon kanıtı veya başka gerekçeli yola ihtiyaç duyar. “İkinci değerlendirici” araştırmadaki görevi anlatır. Model şartları fiilen üretilen hataların bağımlılığıyla ilgilidir.\n\n§9.4’ün tasarım sorusunda X_i=\\theta+a_i b+\\varepsilon_i olsun. Ortak kayma b ve sabit hedef \\theta bilinmez; X_i ile aynı birimdedir. Tepki katsayıları a_i bilinen boyutsuz sayılardır. Hatasız gözlemde \\varepsilon_i=0 alınır. Tahmin duyarlılığı hesabı, kovaryansı belirtilmiş sıfır ortalamalı hatalara izin verir. Aynı hedef ve ortak kayma yapısal öncüllerdir. Uygulama iki işlem boyunca hedefin kimliğini ve kararlılığını göstermeli, ileri sürülen katsayıları ölçüm işleminin kanıtıyla desteklemelidir.\n\n9.1 Ortalama almak ortak yanlılığı ortadan kaldırmaz\n\nBildirimlerin ve özel hataların aritmetik ortalamaları \\bar{X} ve \\bar{\\varepsilon} olsun. O zaman \\bar{X}-\\theta=b+\\bar{\\varepsilon} olur. Özel hataların ortalaması sıfır olduğundan 2b\\bar{\\varepsilon} çapraz teriminin beklenen değeri sıfırdır. Kalan varyans terimi özel hata ortalamasının varyansından gelir.\n\n\\operatorname{Var}(\\bar{\\varepsilon})\n= \\frac{n\\sigma^2+2\\sum_{i<j}\\operatorname{Cov}(\\varepsilon_i,\\varepsilon_j)}{n^2}.\n\nÇapraz kovaryanslar sıfırken \\operatorname{Var}(\\bar{X})=\\sigma^2/n olur. Dolayısıyla\n\n\\operatorname{E}[\\bar{X}]=\\theta+b,\\qquad\n\\operatorname{MSE}(\\bar{X})=\\operatorname{E}[(\\bar{X}-\\theta)^2]=b^2+\\frac{\\sigma^2}{n}.\n\nSabit b ve \\sigma^2 için n’nin artması, pozitif olduğu durumda özel varyans katkısını küçültür. Ortak yanlılık kalır ve ortalama karesel hata b^2’ye yaklaşır. Rastlantısal ortak bozucu veya ilişkili artıklar kendi kovaryans ve varyans terimlerini gerektirir. Cebir belirli tahminci için koşullu sonuç ispatlar. Uygulanabilirliği bildirimlerin nasıl üretildiğine bağlıdır.\n\n9.2 Uzlaşma ve birlikte hata\n\nKurulmuş düşünce örneğinde hedef sıfırken dört bildirimin hepsi beştir. Ortalamaları beş, iç yayılımları sıfır, mutlak hataları beştir. Örnek oybirliğinin doğruluk için yeterli olduğunu çürütür. Bildirimler arasındaki düşük yayılım onların uzlaşmasını betimler; uygun referanstan büyük farkla birlikte bulunabilir.\n\nMarjinal olasılıkları p_1,p_2 olan iki hata olayı E_1,E_2 için istatistiksel bağımsızlık, birlikte hata olasılığını p_1p_2 yapar. Yalnız marjinal olasılıklar kesişime alt ve üst sınır verir.\n\n\\max(0,p_1+p_2-1)\\leq \\Pr(E_1\\cap E_2)\\leq \\min(p_1,p_2).\n\nÜst sınır kesişimin her olayın içinde olmasından çıkar. Alt sınır birleşimin olasılığının en fazla bir ve kesişimin negatif olmamasından çıkar. Birlikte hata iki farklı yanlış sonucu içerebilir. İkisinin aynı yanlış önermeyi kabul etmesi olayında önerme, değerlendirme sonuçları ve bağımlılık ayrıca tanımlanmalıdır.\n\n9.3 İkinci değerlendirmenin eklediği bilgi\n\nKurulmuş örnekte çubuğun uzunluğu 120 mm bildirilir. Çubuk, ölçüm etkileşimi, kayıt ve iddia ayrıdır. İkinci değerlendirme uçları, ölçüm koşullarını, ileri sürülen duyarlılığı ve sınayabildiği hatayı belirtir. Kanıtsal katkısı gerçek işleme bağlıdır.\n\nTablo 3 üç işlemi, hata hedeflerini ve kalabilecek bağımlılıkları ayırır.\n\nTablo 3. Ek işlemler ve kalan bağımlılıklar\n\n  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n  İkinci işlem                                   Sınayabildiği hata                                                    Kalabilecek bağımlılık\n  ---------------------------------------------- --------------------------------------------------------------------- -----------------------------------------------------------\n  Kayıtlı sayılardan yeniden hesaplama           Aritmetik veya belirtilmiş birim dönüşümü                             Ölçüm ve kalibrasyonu\n\n  Aynı çubuk görüntüsünü yeniden okuma           Görüntüde görülebilen uç veya ölçek yorumu                            Görüntü bozulması, ölçek başlangıcı veya ilk ölçüm düzeni\n\n  Aynı uçları ayrıca denetlenmiş aygıtla ölçme   Kontrollerin ayırabildiği ölçüde ilk edinime veya aygıta bağlı hata   Ortak referans standardı, uç kuralı veya çevre varsayımı\n  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\nYeni işlem ilk sonuçla uyuşsa da yararlı olabilir. Uzlaşmanın ne eklediğini değerlendirilen iddia belirler. Köken kaydı p’yi, kapsamını, girdi sürümünü ve edinimini, yöntemi ve çıkarımı, ilgili ortak bağımlılıkları, itirazı, kararı ve sürümlü düzeltmeyi belirtmelidir. Bu örnekte bulunan birim hatası iddianın düzeltilmesini ve önceki kaydın değişiklik nedeniyle korunmasını gerektirir. Kayıt belirli kapsamda sonlu kararı destekleyebilir. Başka değerlendirici, geçerliği öncül ve çıkarıma bağlı tümdengelim adımını kontrol edebilir.\n\n9.4 Hedefi ortak kaymadan ayırmak\n\nİki tepki katsayısı aynı sıfır dışı a değerine eşitse hatasız gözlem yalnız \\theta+ab’yi verir. Her d değişimi için (\\theta+d,b-d/a) çifti aynı gözlemleri üretir. Aynı katsayıyla yeni okumalar belirsizliği korur. İki katsayı da sıfırsa hatasız modelde okuma doğrudan \\theta’yı verir, b serbest kalır. a_1\\ne a_2 ise denklemler çıkarılıp iki nicelik çözülür. Aynı formüller hata varken tahmincileri tanımlar.\n\n\\hat{\\theta}=\\frac{a_1 X_2-a_2 X_1}{a_1-a_2},\\qquad\n\\hat{b}=\\frac{X_1-X_2}{a_1-a_2}.\n\nTablo 4. Kurulmuş gözlem düzenleri ve hatasız modelde belirlenebilirlik\n\n  ------------------------------------------------------------------------------------------------------------------------------------\n  Kurulmuş işlem                                       Katsayı ve okumalar                Hatasız modelin belirlediği\n  ---------------------------------------------------- ---------------------------------- --------------------------------------------\n  Aynı kayma tepkisiyle edinimi tekrarlama             a=(1,1), X=(120,120) mm            Hem (\\theta,b)=(120,0) hem (116,4) mm uyar\n\n  Aynı kaymaya bilinen ters tepki veren ikinci işlem   a=(1,-1), X=(124,116) mm           \\theta=120 mm ve b=4 mm\n\n  İlişkisiz serbest b_1,b_2 kaymalarıyla iki okuma     X=(124,116) mm ve X_i=\\theta+b_i   Uygun kayma çiftiyle her hedef uyar\n  ------------------------------------------------------------------------------------------------------------------------------------\n\nBelirlenebilirlikle tahmin duyarlılığının koşulları ayrıdır. Artık varyansları \\sigma_1^2,\\sigma_2^2 ve kovaryans c için hedef tahmininin varyansı\n\n\\operatorname{Var}(\\hat{\\theta})\n=\\frac{a_1^2\\sigma_2^2+a_2^2\\sigma_1^2-2a_1a_2c}{(a_1-a_2)^2}\n\nolur. Eşit \\sigma^2 varyanslı bağımsız hatalarda (1,-1) katsayıları \\sigma^2/2; (1,1.1) katsayıları 221\\sigma^2 verir. Hesap, ortak sıfır dışı tepkiye yakın küçük ayrılığın duyarlılık maliyetini gösterir. Fiilî işlemlerin belirsizliğine ilişkin kanıtın önemini de açıklar.\n\nTers tepki vakası belirtilen modelde ortak hatayı ele alır. Hedef değişiyor ve iki kayma da sıfırsa aynı ölçümler 124 mm ile 116 mm hedefleriyle de bağdaşır. Uygulama, duyarlılık değişimiyle birlikte nesnenin, uç noktaların ve koşulların karşılaştırılabilirliğini göstermelidir. Cebir, parametreleri yalnız desteklenmiş gözlem düzeninde belirler.\n\n10. Dil, toplumsal hafıza ve öğrenme\n\n10.1 Anlam, niyet ve sorumlu tanıklık\n\nAnlamlı iddianın söyleyeni, içeriği ve kullanım koşulları vardır. Sözcüğü sözcüğüne doğruluk yanıltıcı ima ile birlikte bulunabilir. “İncelenen bütün örnekler geçti” ifadesi yalnız elverişli tek örnek incelendiğini gizleyerek doğru olabilir. Değerlendirme hem gerçekten desteklenen önermeyi hem dinleyicide oluşturulan daha geniş sonucu kontrol etmelidir. İkincisini düzeltmek birincisini reddetmeyi gerektirmeyebilir.\n\nNiyet sorumluluk bakımından önemlidir; ama çıkarımla yüklenen niyet de gerekçe isteyen iddiadır. Hata kendiliğinden aldatma diye adlandırılmamalıdır. Doğru sonuç bilerek yanıltıcı sunulabilir; içten konuşan kişi yanlış bildirim aktarabilir. Ayrım hem dinleyiciyi hem tanığı desteksiz ahlaki suçlamadan korur.\n\nÇeviri ek değerlendirme işi doğurur. Hedef terim görev değiştiriyorsa benzer sözcük yetmez. Türkçede “doğruluk”un olgusal doğruluk ve kişisel dürüstlük anlamlarıyla kaynaklardaki geniş “bilgi” kullanımları açık bağlam ister. Makale dürüst kişinin sözünü tanım gereği doğru yapmak yerine bunları ayırır. Aynı ilke modelin sayısal güveniyle kişinin eminlik duygusu için de geçerlidir.\n\n10.2 Aktarım, ortak girdiler ve sürümlü hafıza\n\nHızlı iletişim değerlendirmeye kalan süreyi azaltabilir; önerme sırf hızlı yayıldığı için yanlış olmaz. Aynı bildirimi çoğaltan on site, bildirilen gözlem bakımından o kaynağa bağlıdır. Aktarımın doğruluğuyla içerik doğruluğu ayrılmalıdır: Shannon’ın iletişim kuramı kanal ve kodlama niceliklerini ele alır; anlamsal soruyu açıkça kapsam dışında tutar. Başarılı iletim yanlışlığı sadakatle aktarabilir. (Shannon, 1948, Giriş.)\n\nNational Academies aynı girdilerle hesaplamalı yeniden üretimi, yeni edinilmiş verilerle tekrardan ayırır. Bu işlemler farklı hataları sınayabilir. Lorenz ve arkadaşlarının tahmin deneyi, toplumsal etkinin ortak doğruluğu aynı ölçüde iyileştirmeden çeşitliliği azaltıp güveni artırabildiğini gösterir. İkisi de uzlaşmanın her zaman kötü olduğunu kanıtlamaz. Bertran ve arkadaşlarının çoklu AI analist araştırması ortak veri kümelerinin analizleri arasındaki çeşitliliği belgeler; ayrı üretilmiş raporlar kendiliğinden bağımsız kanıt sayılmamalıdır. (National Academies, 2019, bölüm 3; Lorenz vd., 2011; Bertran vd., 2026.)\n\nHafıza hem korumayı hem güncel yetkiyi gerektirir. Düzeltilmiş kayıt eski iddiayı, gerekçesini, bulunan hatayı ve yerine geçen sürümü içerir. Arama ve öğretim, eski iddianın yanında düzeltmeyi göstermelidir; bilinen yanlış arşivde kaldığı için güncel yapılmamalıdır. Tarihi silmek görüşün neden değiştiğini; statüsüz bütün sürümleri tutmak hangi görüşün savunulduğunu gizler.\n\nAynı geç çeviriden kopyalanmış üç tarih anlatısı düşünelim. Üç aktarım örneği vardır; ilk olayın üç bağımsız gözlemi yoktur. Tarihli çağdaş belge farklı kaynak ekleyebilir; yine yazarlığı, olayla bağı ve yorumu değerlendirilir. Uygun sonuç daha dar tarih aralığı veya açık yeniden kuruluş olabilir. Örnek, tarihsel kanıtın aynı hata dağılımına sahip olduğunu sanmadan bağımlılık sorusunu laboratuvarın ötesine taşır.\n\n10.3 Eğitim ve bilgi üreten kurumlar\n\nEğitim aktarımı, öğrenenin bilgiden bilgi üretme imkânıyla birleştirir. Doğru çözümü kopyalayan öğrenci enformasyon almıştır. Çıkarımı anlayıp anlamadığı o iddiaya uygun kontrol ister: adımı açıklamak, ilişkiyi yeni duruma uygulamak veya çekici alternatifin neden işlemediğini göstermek. Görev yardım ve erişim koşullarını hesaba katmalıdır; yapma fırsatının yokluğu yetersizlik kanıtlamaz.\n\nKurulmuş örnekte öğrenci gösterilen yanıtı izleyip 120 mm’yi 12 cm’ye doğru çevirsin. Öğretmenin onayı yazılı dönüşümü kontrol eder. Yanıtın gösterilmediği yeni görev ve birim ilişkisinin açıklanması bağımsız anlamaya ilişkin olabilir. İkisi de tek başına genel zekâ düzeyini belirlemez. Değerlendirmenin nesnesi belirli öğrenme iddiasıdır.\n\nKurumlar bilme fırsatlarını dağıtır. Arşive, dile, aygıta ve zamana erişim hangi iddiaların incelenebileceğini etkiler. Gerekçeli bilgi açıklaması bu yüzden erişilebilir gerekçe, itiraz kanalı ve gerekçesiz dışlamanın düzeltilmesini gerektirir. Kurumun onay verebilmesi etkilenen herkesin dinlendiği kanıtı sayılmamalıdır.\n\nAI sistemleri kaynak bulmaya, çeviriye, hesaba ve karşılaştırmaya yardım edebilir. Aynı kaynağı alan ikinci model aynı açığı üretebilir; akıcı yanıt bağımsız doğrulanmış tanık değildir. Yararlı AI kontrolü girdisini ve işlemini belirtir; önemli çıktıları sorumlu insan değerlendirir. Mimari, üretilmiş metin sayısına göre değil gerçek epistemik katkıya göre görev verir.\n\n11. Doğruluk, ahlaki yöneliş ve sorumlu kullanım\n\n11.1 Fıtrî işleyiş, iradî ahlak ve üç yargı\n\nFıtrî kuruluş, insanın verilmiş imkânlarını ve bunların bütünleşmesini içerir. Fiziksel, biyolojik ve zihinsel örgütlenme insanın kuruluşunu; zihin, bilgi ve güç ise işleyişte neyin kavrandığını, neyin bilindiğini ve neyin yapılabildiğini açıklar. İradî ahlak Öz, duygu ve aklı insanın tercih ve eyleminde birleştirir [HEB, §4; SYN, §7]. Bu bütünleşme bilgiyi sorumluluğa bağlar; eylemin amaç ve etkilerinin ahlaki değerlendirmesini de gerektirir.\n\nÜç yargı ayrı kalmalıdır. Doğruluk, önermenin içeriğini ve nesnesini konu eder. Dürüstlük, konuşanın inandığı ve açıkladığı şeyle ilişkisini konu eder. İyi kullanım, açık ahlaki kabuller altında amaç, araç ve etkileri konu eder. İçten yapılan birim dönüşümü yanlış olabilir. Yönlendirmek isteyen kişi doğru sayı verebilir. Toplumsal sorunun doğru teşhisi zararlı politikada kullanılabilir. Her vaka farklı ilişkiyi belirler.\n\nSevgi, merhamet ve özen, dikkati başka insanın ihtiyacına yöneltebilir; daha sabırlı dinlemeyi ve zararlı hatanın düzeltilmesini sağlayabilir. Epistemik katkıları neyi erişilebilir kıldıkları ve ortaya çıkan savın nasıl gerekçelendirildiği üzerinden incelenir. İçten duygu, nesnesi hakkındaki yanlış yargıyla birlikte bulunabilir [EMO, §§4, 8–9].\n\nBu ayrım eleştirinin neyin başarısız olduğunu belirtmesini sağlar. Argümanın geçersizliğini göstermek, çıkarımını çözümlemeyi gerektirir. Doğru sonucun zararlı kullanımını eleştirmek eylem hakkında gerekçe ister. İnsanın bilgisi, niyeti, tercihi, aracı ve sonuçları gerçek olay üzerinden ilişkilidir [HEB, §6].\n\n11.2 Bilgiden eyleme ve yeniden değerlendirmeye\n\nBilmeden eyleme geçiş ek öncül ister. Organizmanın nasıl yaşadığını doğru betimlemek toplumsal hiyerarşiyi tek başına buyurmaz. Sonucun öngörülebilmesi zorlamaya yetki vermez. Hak, adalet, özen, rıza ve sorumluluk kabulleri eylemin olgusal koşullarıyla birlikte belirtilip incelenmelidir. Varlığı ve gelişimini koruma yönelişi etik yön verir; belirli yolun meşruluğu gerçek haklar, koşullar ve sonuçlar hakkında argüman ister [HEB, §§4, 6].\n\nKurulmuş tahsis örneğinde kayıt bir ilçenin daha çok randevu aldığını doğru bildirsin. Erişimin adil olup olmadığı ayrıca ihtiyaca, uygunluğa, mevcut kapasiteye, gerçekleşen hizmete ve dağıtım gerekçesine bağlıdır. Doğru sayı adaletsizliği görünür kılabilir; paydası ve bağlamı verilmediğinde gizleyebilir. Sayının doğruluğu kullanım eleştirisiyle ortadan kalkmaz.\n\nSonuçlar bilgiyi de eylemi de yeniden açabilir. Başarısız müdahale yanlış öngörüyü, uygulama hatasını veya öngörülen etkiye rağmen etik açıdan kabul edilemez yolu gösterebilir. Alternatifler ayrı incelenmelidir. Uygulama başarısı da her öncülü kanıtlamaz: eylem fark edilmemiş nedenle başarılı olabilir.\n\nGeri besleme böylece açıktır. Nesneye yönelen araştırma gerekçeli iddia üretir; iradeli muhakeme onu amaç ve ödevle ilişkilendirir; eylem sonuç doğurur; yeni kanıt değerlendirme ve düzeltmeye götürür. Hiçbir adım sonrakini kendiliğinden onaylamaz. Daha geniş Zanistarast sentezine, ilerideki Rabûn, Mabûn ve Newroza Kawa uygulamalarına epistemolojik katkı budur. Bu uygulamaların kendi kurumsal ve ampirik yükleri devam eder.\n\n12. Seçilmiş epistemoloji yaklaşımlarıyla karşılaştırma\n\n12.1 Karşılaştırılabilir sorular ve birincil metinler\n\nKarşılaştırma her seçilmiş metnin neyi açıkladığını, Zanabûn’un o soruyu nereye yerleştirdiğini ve önerilen genişletmenin ne eklediğini sorar. Bilimin sınırına ilişkin metin, tam ahlaki insan kuramı sunmadığı için kusurlu sayılamaz. Epistemik adalet kuramı etiğe kayıtsız gösterilemez. Satırlar her geleneğin bütün biçimlerini değil belirtilen okumaları konu eder.\n\nTablo 5. Seçilmiş birincil karşılaştırmalar ve ele aldıkları sorular\n\n  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n  Yaklaşım ve incelenen metin                                           Gerçek epistemik odağı                                                                                   Zanabûn’un belirttiği bağ ve fark\n  --------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------\n  Semantik doğruluk, Tarski (1944), §18                                 Doğruluk tanımı ile ampirik cümleyi ileri sürmenin gerekçesi farklı soruları konu eder                   Sonucun doğruluk karşılığını onu kesinleştiren araştırmaya bağlar; doğrulukla erişim ayrımını korur\n\n  Gerekçelendirilmiş doğru inanç ve Gettier (1963), Örnek I–II          Doğruluk, inanç ve gerekçe epistemik rastlantıyı dışlamadan birleşebilir                                 Doğruluk ve gerekçeyi onaydan ayırır; §8’de nesne bağını ve ilgili alternatif sınamasını ekler\n\n  Akli temel, Descartes (1641), Düşünceler II ve IV                     Kuşku, akli dayanak ve yeterince anlaşılmış içeriği aşan onayı sınırlama; teolojik zemin de vardır       Onayı sınırlamada ortaklık; hataya duyarlı değerlendirmeyi, kanıt bağımlılığını ve sorumlu kullanımı açıklaştırma\n\n  Deneyim ve çıkarım, Hume (1748), §§IV–V                               Fikir ilişkileri ile olgu ayrımı; deneyim, alışkanlık ve tümevarımsal beklenti                           Tümevarımın kaynağını, kapsamını ve gözlenmiş vakalardan genel sonuca geçişin dayanağını açıklar\n\n  Bilmenin koşulları, Kant (1781/1787), Giriş ve Transendental Mantık   Bilgi deneyimle başlar ama tümü ondan türemez; duyarlık ve anlama yetisinin görevleri ayrıdır            Ortak düzlem gönderimi, erişimi ve değerlendirilebilirliği belirler; Kant’ın transendental türetiminin yerine sunulmaz\n\n  Temel ve bağdaşım, BonJour (1978), başlangıç argümanı                 Gerekçe gerilemesi temel ampirik inançları sorgular; temelci ve bütüncül seçenekleri ayırır              Nesneye bağlı gerekçe ve sonlu, düzeltilebilir kapanış verir; yalnız bağdaşım kabul kuralı değildir\n\n  Süreç güvenilirliği, Goldman (1979), §§II–III                         Gerekçelendirme güvenilir inanç üreten süreçlere, girdi inançlarına ve ek koşullara bağlanır             İkinci işlemin neyi kontrol ettiğini kamusal kayda bağlar; ilgili süreç güvenilirliği önemli ortak dayanaktır\n\n  Erdem epistemolojisi, Sosa (tarihsiz), §§1–3 ve 8–13                  İsabetli inanç yetkinlik sayesinde doğrudur; hayvansal ve düşünümsel bilgi ayrılır                       Nesneye bağlı yetkinlik ister ve değerlendirme kaydı verir; yetkinliği belgeye indirgemez\n\n  Pragmatik araştırma, Peirce (1877/1878), seçilmiş bölümler            Araştırma, alışkanlık ve açıklık, sınırlı grubun güncel fikrinden bağımsız gerçekliğe karşı sorumludur   Düzeltilebilir araştırmayı paylaşır; kaynağa özgü teolojik zemin ve nesneye bağlı araştırmayı ve açık karşılaştırma koşullarını bağlar\n\n  Eleştirel bilim yöntemi, Popper (1959/2002), §6                       Yanlışlanabilirlik bütün anlamlı söylemin değil ampirik bilimin sınır ölçütüdür                          İddia türüne uygun sınama uygular; her anlamlı iddiayı deneyle yanlışlanabilir ilan etmez\n\n  Toplumsal araştırma, Mayo-Wilson, Zollman ve Danks (2011), Öz         Biçimsel öğrenme modellerinde bireysel ve ortak yakınsamayı destekleyen koşullar ayrışabilir             Kişiler arası görevle gerçek kanıt bağımlılığını ayırır; yalnız uzlaşmayı ölçüt yapmaz\n\n  Epistemik adalet, Fricker (2007), Giriş                               Önyargı tanığın inanılırlığını zedeleyebilir; eşitsiz yorum kaynakları anlamayı engelleyebilir           Değerlendirme mimarisinde adil erişim, itiraz kanalı ve bağlama duyarlı dinleme ister\n  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\nKarşılaştırmalar ortak kaynakları da farkları da gösterir. Yalnız teolojik zemin benzersiz icat değildir; Descartes satırı bunu engeller. Toplumsal değerlendirme, yetkinlik ve bilme etiğinin de güçlü öncelleri vardır. Burada önerilen katkı, bunların Zanabûn’daki belirli düzenlenişidir: ontolojik muhataplıkla epistemik değerlendirmenin ayrılması ve ikinci işleme belirli hatayı sınama yükü verilmesi bu düzenin parçalarıdır.\n\n12.2 Açıklamanın belirli katkısı\n\nZanabûn ontolojik nesneyi, bilenin yönelimini, ortaya çıkan önermeyi ve kesinleşmiş doğruluk karşılığını bağlar. Doğrulukla gerekçeli kabul ayrımı, araştırmacının epistemik konumunu açıklaştırır. Sonlu önermeler, tekrarlanan bilginin neyi değiştirmediğini ve belirtilen sonucu kesinleştirmek için ek gözlemin neyi ayırması gerektiğini belirler. Yanlılık modelleri uzlaşma, belirlenebilirlik ve tahmin duyarlılığı için sayısal sonuçları verir.\n\nBu sonuçlar epistemolojiyle kullanımları arasında belirli ilişki kurar. Aktarım içeriği koruyabilirken yanlış kaynak yanlış kalır. Doğru performans kapasite savını açık bırakabilir. Gerçek duygu dikkati yöneltebilirken nesnesine ilişkin yargı ek gerekçe ister. Eylem doğru sonucu kullanabilirken amacı veya aracı ahlaki eleştiri gerektirir. Her genişletme, ilk savın nesnesini ve gerekçelendirme yükünü korur.\n\nAçıklama, Hebûn’un nesne kimliğinden [HEB], Rasterast’ta kanıtla düzeltme işleyişinin ayrımından [RAS], görev ve kapasite ayrımlarından [A05], hataya duyarlı ek denetimden [A06], aktarım çözümlemesinden [ENF] ve duygu–akıl ilişkisinden [EMO] yararlanır. Katkısı, bunları doğruluk karşılığı üzerinden epistemolojik olarak bağlamaktır. Sonlu eşdeğerlik ve belirlenebilirlik argümanları temel koşullu sonuçlardır; buradaki katkı açıklanan görevleri ve uygulamalarıdır.\n\n12.3 Birincil karşılaştırmalar ve açıklama sınırları\n\nTarski’nin doğruluk tanımıyla gerekçeli ileri sürme ayrımı, semantik sorunu epistemolojik sorunun yanında konumlandırır [1944, §18]. Gettier’in vakalarıyla Sosa’nın yetkinlik açıklaması, doğru yargıyı dayanağından bağımsız olarak bilgi saymanın güçlüklerini gösterir. Goldman’ın süreç açıklaması inancın oluşumunu esaslı kılar. BonJour’un geriye gidiş argümanı bu gerekçelerin temellendirilmesini zorlar. Bu çalışma nesne bağı, ilgili alternatifler ve belirtilmiş kapsam üzerinden yanıt verir; bu yanıtlar belirli vakalara ilişkin eleştiriye açıktır.\n\nPeirce araştırmayı güncel kanaati aşan gerçekliğe bağlar. Hume gözlenmiş vakalardan beklentilere geçişi inceler. Kant duyusallıkla anlama yetisinin katkılarını ayırır. Descartes onayın sınırlanmasını ve akli dayanakları merkezî kılar. Bu yaklaşımlar araştırmanın farklı görevlerini aydınlatır. Öncülleri ve amaçları karşılaştırmada kendi anlamlarını korur.\n\nFricker’in tanıklık ve yorumlama adaletsizliği açıklaması, insanın epistemik katkısının nasıl engellenebildiğini gösterir. Adil dinleme ve erişim, insanlara davranış kadar araştırmanın ne keşfedebildiğini de etkiler. Mayo-Wilson ve arkadaşları, biçimsel öğrenme modellerinde bireyle grubun epistemik ölçütlerinin ayrılabildiğini gösterir. Bu karşılaştırmalar, gerçek yetkinliğin, kanıtın ve toplumsal koşulların açıklanmasını gerektirir.\n\nKarşılaştırmalı etkililik için eşleştirilmiş görev, uygun sonuç ölçütü, alternatiflerin adil uygulanması ve sonuç kanıtı gerekir. Buradaki kavramsal ilişkilerle koşullu ispatlar belirtilen sonuçları kurar. Belirli araştırma veya kurum ortamındaki uygulama başarısı başka bir sorudur.\n\n13. İtirazlar ve argümanın kapsamı\n\n13.1 Doğruluk karşılığı nasıl bilinebilir?\n\nDoğruluk karşılığını tanımlamak, araştırmacının onu belirleyemediği durumda yetersiz kalabilir. Zanabûn bu itirazı erişimi, çıkarımı ve kesinleşmeyi esaslı görevler olarak kurarak ele alır. Kanıtın neyi konu ettiği, hangi alternatifleri ayırabildiği ve ilgili modelin veya argümanın neden uygulandığı açıklanmalıdır. Sonlu ölçüt bu soruya koşullu yanıt verir; uygulama edinim ve kapsama öncüllerini desteklemelidir.\n\nBu yanıt başka insanların görevini de konumlandırır. Uzmanlıkları, erişimleri ve eleştirileri belirleyici kanıt sağlayabilir. Tek başına araştırmacının geçerli ispatı da sonucu kesinleştirebilir. Kapalı onay döngüsü, yalnız dolaşım yoluyla yeni kanıt getirmez. Sonuç nesneye duyarlı dayanakları üzerinden değerlendirilir.\n\n13.2 Sonlu sınamalar sınırsız savı kesinleştirebilir mi?\n\nSonlu gözlem topluluğu, gerekçelendirilmiş model veya çıkarım ilkesi üzerinden genel önermeyi destekleyebilir. Genişletme o ilkeyi ve koşullarını gerektirir. Sonlu elde kalan kümedeki tek değerlilik, kendi başına yalnız o kümedeki tek değerliliği kurar. Atlanmış sorun veya desteklenmemiş genelleme, sonlu ispatı geçerli bırakırken önerilen uygulamayı başarısız kılabilir.\n\nMatematiksel kesinliğin kendi yapısı vardır. İspat, tanımlı alan üzerinde geçerli argümanla evrensel ifadeyi kurabilir. Fiziksel sınama gerçek sistemleri ve bunların betimlemesinin erişimini konu eder. Önerilen ampirik yasa, ilgili koşulları, belirsizliği ve alternatiflerle ilişkisini açıklamalıdır. İkinci bilen ilişkisi araştırmayı uygun alanda sonucun kesinleşmesine yöneltir.\n\nGeçici kabulün de buna karşılık gelen epistemik görevi vardır. Belirli alternatif veya kapsama sorusu açıkken sonuç, bir dönem erişilebilir en iyi desteklenmiş açıklama olabilir. Konumu bu gerçek dayanaklarla açıklanır. Kabulün süresi tek başına evrensel güvence vermez.\n\n13.3 Ontolojik zemin her olgusal savı kesinleştirir mi?\n\nHebûn, varlığın ve bilmenin mümkün olduğu kurucu kaynakla ilişkileri açıklar. Zanabûn, böyle bir varlık hakkındaki belirli sonuca hangi gerekçeyle ulaşıldığını araştırır. Fiziksel mekanizma fiziksel dayanak, tarihsel atıf kaynak çözümlemesi, eyleme yön veren yükümlülük ise ahlaki öncül ve ilgili olgu ister. Bu görevler temeli gerçek savın içeriğine bağlar.\n\nOkuyucu ontolojik temeli tartışırken belirtilen koşullu ispatları değerlendirebilir. Anlaşmazlık, tartışılan öncülü veya çıkarımı belirlemelidir. Benzer biçimde temeli kabul etmek, belirli gözlem, yorum veya eylemin araştırılmasına kendi esaslı işini bırakır.\n\n13.4 Öneriyi genişletmenin koşulları\n\nSonlu model ele alınan durumlara ve gözlem haritalarına bağlıdır. Eşit olmayan veya ilişkili hatalar, değişen hedef ve doğrulanmamış duyarlılıklar kendi ölçüm modelini gerektirir. Görev ve öğrenme örnekleri, performans hakkındaki belirtilmiş savları konu eder. Kapasite ölçeğine veya psikolojik kurama genişletme, daha güçlü sava uygun kanıt ister.\n\nFelsefi karşılaştırmalar seçilmiş birincil pasajları konu eder. Tarihsel öncelik, eksiksiz kapsam veya üstün başarı savı daha geniş araştırma gerektirir. Burada kurulan sonuç, gerekçe ve koşulları ilgili bölümlerde belirtilen bağlantılı kavramsal açıklama ve koşullu matematiksel argümandır.\n\n14. Sonuç\n\nZanabûn bilgiyi, bilenin belirli bilinene yönelmesi ve ortaya çıkan sonucun doğruluk karşılığı üzerinden açıklar. İkinci bilen bu karşılığın kesinleşmesini ve bu nedenle kabulünü anlatır. Açıklama varlığı, kanıtı, çıkarımı ve kesinleşmeyi bağlarken sorumlu kullanımın ayrı gerekçelerini belirler.\n\nSonlu model, doğruluk değerleri karşıt durumların paylaştığı kanıtın önermeyi açık bıraktığını ispatlar. Tamamen bu kanıtın belirlediği onaylar aynı alternatif kümesini korur. Ek gözlem, bağdaşan kümedeki karşıt değerli her çifti ayırdığı durumda ve ancak bu durumda, erişilebilir her sonuç için doğruluk değerini kesinleştirir. Ortak yanlılık ve tepki karşıtlığı modelleri de belirtilen varsayımlar altında uzlaşmayı, belirlenebilirliği ve tahmin duyarlılığını ayırır.\n\nBu ayrımlar tanıklığa, öğrenmeye, duyguya ve eyleme taşınır. Aktarılan sav kaynağı ve nesnesiyle gerekçelendirilir. Başarılı performans, incelenen görevin kapsamında savı destekler. Olgusal doğruluk, dürüst tanıklık ve iyi kullanım ayrı yargılar ve bağlantılı sonuçlar taşır. Uygulama hatayı gösterdiğinde araştırma etkilenen öncüle, yoruma veya eyleme döner. Bu ilişki, Zanabûn’un daha geniş Zanistarast sentezindeki epistemolojik yerini kurar.\n\nYapay zekâ desteği\n\nChatGPT/Codex literatür erişimi, kavramsal düzenleme, Türkçe ve İngilizce yazım, çeviri, biçimsel türetim ve hesap denetimlerinde yardımcı araç olarak kullanıldı. Sayısal vakalar belirtilen varsayımlar altında kurulmuş modellerdir.\n\nKaynakça\n\nBertran, M., Fogliato, R., & Wu, Z. S. (2026). Many AI analysts, one dataset: Navigating the agentic data science multiverse. Proceedings of the National Academy of Sciences, 123(29), e2606495123. https://doi.org/10.1073/pnas.2606495123 · Full text\n\nBonJour, L. (1978). Can empirical knowledge have a foundation? American Philosophical Quarterly, 15(1), 1–13. Text, opening regress argument\n\nDescartes, R. (1641). Meditations on First Philosophy. Jonathan Bennett translation, Early Modern Texts. Meditations II and IV; translation edition as supplied online\n\nFricker, M. (2007). Epistemic Injustice: Power and the Ethics of Knowing. Oxford University Press. author-hosted Introduction, pp. 1–8 · Introduction DOI\n\nGettier, E. L. (1963). Is justified true belief knowledge? Analysis, 23(6), 121–123. https://doi.org/10.1093/analys/23.6.121 · transcription, Cases I–II\n\nGoldman, A. I. (1979). What is justified belief? In G. S. Pappas (Ed.), Justification and Knowledge (pp. 1–23). D. Reidel. Text, §§II–III\n\nHume, D. (1748). An Enquiry Concerning Human Understanding. Later 1777 text in the Selby-Bigge edition. §§IV–V, Project Gutenberg edition\n\nKant, I. (1781/1787). Critique of Pure Reason. J. M. D. Meiklejohn translation. Introduction I and Transcendental Logic, Introduction I; B1–2 and A51/B75\n\nLorenz, J., Rauhut, H., Schweitzer, F., & Helbing, D. (2011). How social influence can undermine the wisdom of crowd effect. Proceedings of the National Academy of Sciences, 108(22), 9020–9025. https://doi.org/10.1073/pnas.1008636108\n\nMayo-Wilson, C., Zollman, K. J. S., & Danks, D. (2011). The Independence Thesis: When individual and social epistemology diverge. Philosophy of Science, 78(4), 653–677. https://doi.org/10.1086/661777 · author-hosted article, Abstract\n\nNational Academies of Sciences, Engineering, and Medicine. (2019). Reproducibility and Replicability in Science. National Academies Press. https://doi.org/10.17226/25303 · Chapter 3, pp. 45–46\n\nPeirce, C. S. (1877). The fixation of belief. Popular Science Monthly, 12, 1–15. Text, §§III, V–VI\n\nPeirce, C. S. (1878). How to make our ideas clear. Popular Science Monthly, 12, 286–302. Text, §§I and IV\n\nPopper, K. R. (1959/2002). The Logic of Scientific Discovery. Routledge Classics. publisher preview, chapter I, §6, pp. 17–20\n\nShannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x · combined reprint, Introduction, pp. 1–2\n\nSosa, E. (n.d.). A Virtue Epistemology. Four-page author lecture handout, University of Oxford. §§1–3 and 8–13.\n\nTarski, A. (1944). The semantic conception of truth and the foundations of semantics. Philosophy and Phenomenological Research, 4(3), 341–376. https://doi.org/10.2307/2102968 · Full text\n\n[SYN] Veysi yê MALA SAF. (2026). Zanistarast Sentezi / The Zanistarast Synthesis. ANA-SENTEZ-01 v07-r01. https://doi.org/10.5281/zenodo.25201252\n\n[HEB] Veysi yê MALA SAF. (2026). Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük / Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness. H01 v15-r01. https://doi.org/10.5281/zenodo.25207847\n\n[RAS] Veysi yê MALA SAF. (2026). Rasterast in Science and Society: Verification, Truth and Responsible Correction. H03 v13-r01. Full text\n\n[A05] Veysi yê MALA SAF. (2026). From Task Success to Capacity: Warrants for Interpreting Knowledge Production. A05 v04. Araştırma makalesi.\n\n[A06] Veysi yê MALA SAF. (2026). A Second Knower and a Specified Error: What Another Assessment Adds. A06 v10. Araştırma makalesi.\n\n[ENF] Veysi yê MALA SAF. (2026). Approving a Claim and Its Transmission Path: Source, Record and Code Errors. L2-ENF v07. Araştırma makalesi.\n\n[EMO] Veysi yê MALA SAF. (2026). Emotion Formation and Measurement. A12 v05-r01. https://doi.org/10.5281/zenodo.25184519\n",
+  "markdown_sha256": "98e229ff3d6a3d4492b65739ec4c6a811e5687fe37d5f48a097374a1eb5650e9",
+  "headings": [
+    {
+      "level": 1,
+      "id": "zanabûn-epistemolojisi-varlık-bilme-doğruluk-karşılığı-ve-sorumlu-bilgi",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "Zanabûn"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Epistemolojisi:"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Varlık,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Bilme,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Doğruluk"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Karşılığı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Sorumlu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Bilgi"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "öz",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "Öz"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "bilgi-nesnesi-ve-doğruluk-karşılığı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "1."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Bilgi,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "nesnesi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "doğruluk"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "karşılığı"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "yöntem-ve-argümanın-kuruluşu",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "2."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Yöntem"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "argümanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kuruluşu"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "ontolojik-zemin-ve-epistemolojik-ilişkiler",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "3."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Ontolojik"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "zemin"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "epistemolojik"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ilişkiler"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "ehad-bireysel-varlık-ve-bilmenin-imkânı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "3.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Ehad,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bireysel"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "varlık"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilmenin"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "imkânı"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "ikinci-bilen-ve-sonucun-kesinleşmesi",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "3.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "İkinci"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilen"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sonucun"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kesinleşmesi"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "araştırmanın-yönü-ve-ayrı-açıklama-dizileri",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "3.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Araştırmanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yönü"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ayrı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "açıklama"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "dizileri"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "tanımlar-ve-bilgi-biçimleri",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "4."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Tanımlar"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilgi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "biçimleri"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "karşılaşmadan-ifade-edilmiş-iddiaya",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "4.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Karşılaşmadan"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ifade"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "edilmiş"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "iddiaya"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "önerme-bilgisi-tanışıklık-ve-uygulama-becerisi",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "4.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Önerme"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilgisi,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "tanışıklık"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "uygulama"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "becerisi"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "kesinleşmiş-bilgi-geçici-kabul-ve-gerekçeli-kuşku",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "4.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Kesinleşmiş"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilgi,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "geçici"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kabul"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "gerekçeli"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kuşku"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "bilen-bilinen-ve-ortak-düzlem",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "5."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Bilen,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilinen"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ortak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "düzlem"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "nesneye-yönelen-erişim-ve-aracılı-gözlem",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "5.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Nesneye"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yönelen"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "erişim"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "aracılı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "gözlem"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "akıl-zekâ-duygu-ve-dikkat",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "5.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Akıl,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "zekâ,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "duygu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "dikkat"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "iddianın-sınırı-ve-araştırma-alanı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "5.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "İddianın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sınırı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "araştırma"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "alanı"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "kaynaklar-ve-çıkarım-biçimleri",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "6."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Kaynaklar"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "çıkarım"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "biçimleri"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "algı-hafıza-tanıklık-ve-çıkarım",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "6.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Algı,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "hafıza,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "tanıklık"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "çıkarım"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "iddiaya-uygun-gerekçe-ölçütleri",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "6.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "İddiaya"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "uygun"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "gerekçe"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ölçütleri"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "fıtrî-imkân-merkezçevre-etkisi-ve-insanın-hükmü",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "6.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Fıtrî"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "imkân,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "merkez–çevre"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "etkisi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "insanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "hükmü"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "değerlendirme-bağımlılık-ve-anlaşmazlık",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "7."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Değerlendirme,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bağımlılık"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "anlaşmazlık"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "ek-araştırmanın-katkısı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "7.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Ek"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "araştırmanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "katkısı"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "tanıklık-uzmanlık-ve-anlaşmazlık",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "7.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Tanıklık,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "uzmanlık"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "anlaşmazlık"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "tek-başına-bilen-ve-sonlu-araştırma",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "7.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Tek"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "başına"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilen"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sonlu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "araştırma"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "gerekçeli-kabul-kesinleşmiş-doğruluk-ve-ilgili-alternatifler",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "8."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Gerekçeli"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kabul,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kesinleşmiş"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "doğruluk"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ilgili"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "alternatifler"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "kabulün-ve-kesinleşmenin-dayanakları",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "8.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Kabulün"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kesinleşmenin"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "dayanakları"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "doğru-olmayı-gerektiren-bilgi-ve-rastlantı-sorunu",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "8.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Doğru"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "olmayı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "gerektiren"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilgi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "rastlantı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sorunu"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "sonlu-karşılaştırma-modeli-ve-üç-önerme",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "8.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Sonlu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "karşılaştırma"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "modeli"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "üç"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "önerme"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "karar-uygulamanın-ağırlığı-ve-gerçekleştirim",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "8.4"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Karar,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "uygulamanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ağırlığı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "gerçekleştirim"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "analitik-sonuçlar-uzlaşma-ortak-hata-ve-belirlenebilirlik",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "9."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Analitik"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sonuçlar:"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Uzlaşma,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ortak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "hata"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "belirlenebilirlik"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "ortalama-almak-ortak-yanlılığı-ortadan-kaldırmaz",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "9.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Ortalama"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "almak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ortak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yanlılığı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ortadan"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kaldırmaz"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "uzlaşma-ve-birlikte-hata",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "9.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Uzlaşma"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "birlikte"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "hata"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "ikinci-değerlendirmenin-eklediği-bilgi",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "9.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "İkinci"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "değerlendirmenin"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "eklediği"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilgi"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "hedefi-ortak-kaymadan-ayırmak",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "9.4"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Hedefi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ortak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kaymadan"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ayırmak"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "dil-toplumsal-hafıza-ve-öğrenme",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "10."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Dil,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "toplumsal"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "hafıza"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "öğrenme"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "anlam-niyet-ve-sorumlu-tanıklık",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "10.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Anlam,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "niyet"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sorumlu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "tanıklık"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "aktarım-ortak-girdiler-ve-sürümlü-hafıza",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "10.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Aktarım,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ortak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "girdiler"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sürümlü"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "hafıza"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "eğitim-ve-bilgi-üreten-kurumlar",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "10.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Eğitim"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilgi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "üreten"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kurumlar"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "doğruluk-ahlaki-yöneliş-ve-sorumlu-kullanım",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "11."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Doğruluk,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ahlaki"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yöneliş"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sorumlu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kullanım"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "fıtrî-işleyiş-iradî-ahlak-ve-üç-yargı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "11.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Fıtrî"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "işleyiş,"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "iradî"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ahlak"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "üç"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yargı"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "bilgiden-eyleme-ve-yeniden-değerlendirmeye",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "11.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Bilgiden"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "eyleme"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yeniden"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "değerlendirmeye"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "seçilmiş-epistemoloji-yaklaşımlarıyla-karşılaştırma",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "12."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Seçilmiş"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "epistemoloji"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "yaklaşımlarıyla"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "karşılaştırma"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "karşılaştırılabilir-sorular-ve-birincil-metinler",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "12.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Karşılaştırılabilir"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sorular"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "birincil"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "metinler"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "açıklamanın-belirli-katkısı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "12.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Açıklamanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "belirli"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "katkısı"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "birincil-karşılaştırmalar-ve-açıklama-sınırları",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "12.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Birincil"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "karşılaştırmalar"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "açıklama"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sınırları"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "itirazlar-ve-argümanın-kapsamı",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "13."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "İtirazlar"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "ve"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "argümanın"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kapsamı"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "doğruluk-karşılığı-nasıl-bilinebilir",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "13.1"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Doğruluk"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "karşılığı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "nasıl"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "bilinebilir?"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "sonlu-sınamalar-sınırsız-savı-kesinleştirebilir-mi",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "13.2"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Sonlu"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sınamalar"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "sınırsız"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "savı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kesinleştirebilir"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "mi?"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "ontolojik-zemin-her-olgusal-savı-kesinleştirir-mi",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "13.3"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Ontolojik"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "zemin"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "her"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "olgusal"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "savı"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "kesinleştirir"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "mi?"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "id": "öneriyi-genişletmenin-koşulları",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "13.4"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Öneriyi"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "genişletmenin"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "koşulları"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "sonuç",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "14."
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "Sonuç"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "yapay-zekâ-desteği",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "Yapay"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "zekâ"
+        },
+        {
+          "t": "Space"
+        },
+        {
+          "t": "Str",
+          "c": "desteği"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "id": "kaynakça",
+      "pandoc_inlines": [
+        {
+          "t": "Str",
+          "c": "Kaynakça"
+        }
+      ]
+    }
+  ],
+  "mathematics": [
+    {
+      "kind": "InlineMath",
+      "latex": "2\\times2=2+2=4"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "B\\to N\\to p"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "W_c"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "v_p(w)\\in\\{0,1\\}"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "e"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\nS_E=\\{w\\in W_c:e(w)=E\\}. \\qquad (1)\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "w_1"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "w_2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "w\\in S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\nS_{E,z}=S_E\\cap\\{w:h(w)=z\\}. \\qquad (2)\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_E"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_{E,z}"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "S_{E,z}"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "W_c"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\mathcal{Z}(K,D)=(K^{\\prime},q)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "i"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X_i=\\theta+b+\\varepsilon_i"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\theta"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\sigma^2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X_i=\\theta+a_i b+\\varepsilon_i"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\theta"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X_i"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "a_i"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\varepsilon_i=0"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\bar{X}"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\bar{\\varepsilon}"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\bar{X}-\\theta=b+\\bar{\\varepsilon}"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "2b\\bar{\\varepsilon}"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\n\\operatorname{Var}(\\bar{\\varepsilon})\n= \\frac{n\\sigma^2+2\\sum_{i<j}\\operatorname{Cov}(\\varepsilon_i,\\varepsilon_j)}{n^2}.\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\operatorname{Var}(\\bar{X})=\\sigma^2/n"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\n\\operatorname{E}[\\bar{X}]=\\theta+b,\\qquad\n\\operatorname{MSE}(\\bar{X})=\\operatorname{E}[(\\bar{X}-\\theta)^2]=b^2+\\frac{\\sigma^2}{n}.\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\sigma^2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b^2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "p_1,p_2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "E_1,E_2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "p_1p_2"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\n\\max(0,p_1+p_2-1)\\leq \\Pr(E_1\\cap E_2)\\leq \\min(p_1,p_2).\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "a"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\theta+ab"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "d"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "(\\theta+d,b-d/a)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\theta"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "a_1\\ne a_2"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\n\\hat{\\theta}=\\frac{a_1 X_2-a_2 X_1}{a_1-a_2},\\qquad\n\\hat{b}=\\frac{X_1-X_2}{a_1-a_2}.\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "a=(1,1)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X=(120,120)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "(\\theta,b)=(120,0)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "(116,4)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "a=(1,-1)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X=(124,116)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\theta=120"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b=4"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "b_1,b_2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X=(124,116)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "X_i=\\theta+b_i"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\sigma_1^2,\\sigma_2^2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "c"
+    },
+    {
+      "kind": "DisplayMath",
+      "latex": "\n\\operatorname{Var}(\\hat{\\theta})\n=\\frac{a_1^2\\sigma_2^2+a_2^2\\sigma_1^2-2a_1a_2c}{(a_1-a_2)^2}\n"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\sigma^2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "(1,-1)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "\\sigma^2/2"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "(1,1.1)"
+    },
+    {
+      "kind": "InlineMath",
+      "latex": "221\\sigma^2"
+    }
+  ],
+  "table_count": 5
+}

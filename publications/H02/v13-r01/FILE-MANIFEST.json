@@ -1,0 +1,155 @@
+{
+  "schema": "zanistarast.site-file-manifest.v1",
+  "article_id": "H02",
+  "scientific_version": "v13-r01",
+  "source_publication_doi": "10.5281/zenodo.25213436",
+  "manuscripts": [
+    {
+      "file": "H02-EN-v13-r01.pdf",
+      "language": "en",
+      "format": "PDF",
+      "bytes": 382552,
+      "sha256": "bdc77bdf8cb31bcaa8c39ea8f310e29c1f81b7376a057d4833d40434f006acc7",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-EN-v13-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.pdf?download=1"
+    },
+    {
+      "file": "H02-EN-v13-r01.docx",
+      "language": "en",
+      "format": "DOCX",
+      "bytes": 47529,
+      "sha256": "e6224ef03f0f1f8084a61596e5f3146ace45cc6bc0c467f0f6d40062b9aa8b92",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-EN-v13-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.docx?download=1"
+    },
+    {
+      "file": "H02-EN-v13-r01.html",
+      "language": "en",
+      "format": "HTML",
+      "bytes": 107774,
+      "sha256": "ce61074a3c429a23ab472d999f6a5d500f69394916cf7e9a653f4187bd16ee0b",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-EN-v13-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.html?download=1"
+    },
+    {
+      "file": "H02-EN-v13-r01.md",
+      "language": "en",
+      "format": "MD",
+      "bytes": 77398,
+      "sha256": "c08afd9474af5021f2a02b4c71dd02b940591c76c95c82b44fc1b0c0eaec2ce7",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-EN-v13-r01.md"
+    },
+    {
+      "file": "H02-EN-v13-r01.fulltext.json",
+      "language": "en",
+      "format": "JSON_FULLTEXT",
+      "bytes": 209597,
+      "sha256": "7ebdbd55e663f1aa34f1e677ec0b3c9fbdcab7ebd13c90e355369bee4585feb4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-EN-v13-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.fulltext.json?download=1"
+    },
+    {
+      "file": "H02-KU-v13-r01-t01.pdf",
+      "language": "kmr",
+      "format": "PDF",
+      "bytes": 378825,
+      "sha256": "be389f403cc35261c96aff27c402cf83536a7b70ea1c46ca405845ac9a1003f2",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-KU-v13-r01-t01.pdf"
+    },
+    {
+      "file": "H02-KU-v13-r01-t01.docx",
+      "language": "kmr",
+      "format": "DOCX",
+      "bytes": 47134,
+      "sha256": "c1d58e1081aa8ba26b28697e19b7e9b6a70cfcac8cabb6f7ca6f612631d9688c",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-KU-v13-r01-t01.docx"
+    },
+    {
+      "file": "H02-KU-v13-r01-t01.html",
+      "language": "kmr",
+      "format": "HTML",
+      "bytes": 114502,
+      "sha256": "64ce3177f8ec97051972c7b56cd8ab619f549de43a607a91dea91ec6018698ee",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-KU-v13-r01-t01.html"
+    },
+    {
+      "file": "H02-KU-v13-r01-t01.md",
+      "language": "kmr",
+      "format": "MD",
+      "bytes": 83079,
+      "sha256": "c4f6b2e68dcde87d5666480bfbc4646e4ea16b3f7081eb4c079092f286dd0ecd",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-KU-v13-r01-t01.md"
+    },
+    {
+      "file": "H02-KU-v13-r01-t01.fulltext.json",
+      "language": "kmr",
+      "format": "JSON_FULLTEXT",
+      "bytes": 175916,
+      "sha256": "0f80a23d27b8e64514b4827e2a2f08e1ff127b3cc9967e1ae483fae2723d4480",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-KU-v13-r01-t01.fulltext.json"
+    },
+    {
+      "file": "H02-TR-v13-r01.docx",
+      "language": "tr",
+      "format": "DOCX",
+      "bytes": 46590,
+      "sha256": "dd7928b812c4d5772d48b9efc09380f26cbef3ad996bc5c9b7edf8914ace7872",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-TR-v13-r01.docx"
+    },
+    {
+      "file": "H02-TR-v13-r01.fulltext.json",
+      "language": "tr",
+      "format": "JSON_FULLTEXT",
+      "bytes": 200323,
+      "sha256": "8927b4a727f68ee57b70a669e3296e9e947b15494ffc837326f499ff303ef1cc",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-TR-v13-r01.fulltext.json"
+    },
+    {
+      "file": "H02-TR-v13-r01.html",
+      "language": "tr",
+      "format": "HTML",
+      "bytes": 104717,
+      "sha256": "4e9f47cf74c9cf51aa15afbff3590509c0a085d26a56a3fc9e59ed1e910d4122",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-TR-v13-r01.html"
+    },
+    {
+      "file": "H02-TR-v13-r01.md",
+      "language": "tr",
+      "format": "MD",
+      "bytes": 75889,
+      "sha256": "98e229ff3d6a3d4492b65739ec4c6a811e5687fe37d5f48a097374a1eb5650e9",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-TR-v13-r01.md"
+    },
+    {
+      "file": "H02-TR-v13-r01.pdf",
+      "language": "tr",
+      "format": "PDF",
+      "bytes": 376840,
+      "sha256": "3fbbb00d7c97a85b380b4a663c1f1eba104946c95e90a9308e15b989213d9898",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/H02-TR-v13-r01.pdf"
+    }
+  ],
+  "readings": [
+    {
+      "file": "en.html",
+      "language": "en",
+      "bytes": 109116,
+      "sha256": "65c472bfc1aab2ab7b20eb13ae1942d79877fe038249d539b7b67844ad678316",
+      "scientific_body_sha256": "2e165fc150009c98d8234eec3d471ac83d109454c5b8445c5c5be6a294d52abc"
+    },
+    {
+      "file": "tr.html",
+      "language": "tr",
+      "bytes": 107327,
+      "sha256": "1d3836701361222cdb19249f1b28b61ea8ae6ef7a2759a0fcc3942a3d60c50f9",
+      "scientific_body_sha256": "b04602af46af87f1beb065a0ca13d9a4a97e81425966df27b71ee9c12a56c0bc"
+    },
+    {
+      "file": "ku.html",
+      "language": "kmr",
+      "bytes": 114749,
+      "sha256": "fe389901aba072e3a9ff2c717c702a56082beed94b9e869dce83b282fa3e4f77",
+      "scientific_body_sha256": "e4eb99e735772db3ddf74c12e0ec99431ef4fb1fc7c1d30e2f9487df6f58692d"
+    }
+  ]
+}

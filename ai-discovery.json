@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.ai-discovery.v2",
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-15",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -505,6 +505,26 @@
       "licence": "CC-BY-4.0",
       "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html",
       "separate_translation_doi": false
+    },
+    {
+      "article_id": "H02",
+      "version": "v13-r01",
+      "doi": "10.5281/zenodo.25213436",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/H02/v13-r01/PUBLICATION.json",
+      "reading_page": "publications/H02/v13-r01/index.html",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "kurmanci_translation": "v13-r01-ku-t01; AI assisted; independent language review open",
+      "machine_readable": "publications/H02/v13-r01/MACHINE-READABLE.json",
+      "previous_version": {
+        "version": "v12",
+        "doi": "10.5281/zenodo.24668652",
+        "record": "publications/H02/v12/PUBLICATION.json"
+      }
     }
   ],
   "synthesis_revision_status": {

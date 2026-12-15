@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Epîstemolojiya Zanabûnê: Hebûn, Zanîn, Berambera Rastiyê û Zanîna Berpirsiyar",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "version": "v13-r01",
+  "inLanguage": "kmr",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H02/v13-r01/ku.html",
+  "isBasedOn": "https://doi.org/10.5281/zenodo.25213436",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Source publication DOI",
+    "value": "10.5281/zenodo.25213436"
+  },
+  "translationOfWork": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25213436",
+    "inLanguage": "en"
+  }
+}

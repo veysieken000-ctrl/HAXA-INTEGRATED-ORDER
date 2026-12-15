@@ -112,6 +112,8 @@ def render(root):
             else:
                 body+=f'<p class="catalog-note">Açık tam metin v13 sürümüdür. Daha güncel Hebûn kavram açıklamaları {anchor(p+"docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md","güncel kavram kılavuzunda")} bulunur; bu kılavuz ayrı bir tam metin yayını değildir.</p>'
         if r['key']=='H02':
+            if r.get('doi'):
+                body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p>'
             body+=f'<p class="catalog-note">İkinci bilenin güncel tanımı ve bilim–toplum ilişkisi: {anchor(p+"docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md","Zanabûn kavram açıklaması")}.</p>'
         if r['key']=='H03':
             body+=f'<p>Doğrulama kaynakları: {anchor(AI+"verification/H03/v13-r01/index.html","Kaynaklar, örnekler ve doğrulama dosyaları")}. Bu dosyalar AI-native model deposunda tutulur.</p>'
