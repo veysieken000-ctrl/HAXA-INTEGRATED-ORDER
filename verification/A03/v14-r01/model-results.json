@@ -1,0 +1,349 @@
+{
+  "schema": "zanistarast.a03.models.v2",
+  "article_id": "A03",
+  "version": "v14-r01",
+  "checks": {
+    "factorization": {
+      "finite_function_pairs": 256,
+      "scope": "four-model binary codomains",
+      "theorem_proof_in_manuscript": true,
+      "probabilities_inferred": false
+    },
+    "kepler": {
+      "cases": [
+        {
+          "u": 1,
+          "energy": "-3/4",
+          "angular_momentum": "1/2",
+          "turning_polynomial_roots": [
+            "1/3",
+            "1"
+          ],
+          "positive_roots": [
+            "1/3",
+            "1"
+          ]
+        },
+        {
+          "u": 3,
+          "energy": "5/4",
+          "angular_momentum": "3/2",
+          "turning_polynomial_roots": [
+            "1",
+            "-9/5"
+          ],
+          "positive_roots": [
+            "1"
+          ]
+        }
+      ],
+      "orbit_integration": false,
+      "classification_ground": "analytical ideal Kepler argument, not a numerical sample"
+    },
+    "reporting": {
+      "shared_error_absolute_errors": [
+        0,
+        5
+      ],
+      "distinct_sensitivity_solution": [
+        120,
+        4
+      ],
+      "same_received_label_execution_states": [
+        true,
+        false
+      ],
+      "field_error_frequency_estimated": false
+    },
+    "remit_and_transmission": {
+      "remit_boolean_cases": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "delivery_patterns": [
+        {
+          "delivered": [
+            false,
+            false,
+            false
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            false,
+            false,
+            true
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            false,
+            true,
+            false
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            false,
+            true,
+            true
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            true,
+            false,
+            false
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            true,
+            false,
+            true
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            true,
+            true,
+            false
+          ],
+          "full_receipt_by_round_one": false
+        },
+        {
+          "delivered": [
+            true,
+            true,
+            true
+          ],
+          "full_receipt_by_round_one": true
+        }
+      ],
+      "failed_delivery_changes_a_positive_case_premise": true
+    },
+    "graph": {
+      "vertices": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "unordered_pairs": 15,
+      "degree": [
+        3,
+        4,
+        3,
+        3,
+        2,
+        1
+      ],
+      "distance_sums": [
+        7,
+        6,
+        8,
+        7,
+        9,
+        11
+      ],
+      "closeness": [
+        "5/7",
+        "5/6",
+        "5/8",
+        "5/7",
+        "5/9",
+        "5/11"
+      ],
+      "unnormalized_betweenness": [
+        "4",
+        "7/2",
+        "1/2",
+        "1",
+        "0",
+        "0"
+      ],
+      "all_graph_enumeration_or_minimality_claim": false
+    },
+    "identity": {
+      "cross_time_assignments": 6,
+      "original_at_centre_at_second_time": 2,
+      "same_endpoints_do_not_determine_continuous_central_occupancy": true
+    },
+    "closure_and_timing": {
+      "closure": [
+        "e"
+      ],
+      "closure_after_added_replenishment_edge": [],
+      "timely_start_interval": [
+        "2",
+        "3"
+      ],
+      "late_information_has_feasible_start": false,
+      "reachable_implies_actual_resumption": false
+    },
+    "choice_preserving_transfer": {
+      "configured_models": 122880,
+      "candidate_rules_examined": 1000872,
+      "successful_choice_preserving_models": 14520,
+      "mismatches": 0,
+      "source_histories": 2,
+      "target_histories": 3,
+      "source_choices": [
+        1,
+        2
+      ],
+      "candidate_target_starts": [
+        0,
+        1,
+        2
+      ],
+      "release_times": [
+        0,
+        1,
+        2
+      ],
+      "target_intervals": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "all_nonempty_observation_classes_only": true,
+      "real_time_result_ground": "Analytical proof, not extrapolation from this grid."
+    },
+    "sufficient_bridge": {
+      "configured_sufficient_bridge_cases": 2560,
+      "all_successful": true,
+      "source_intervals": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "source_release": 1,
+      "target_release_no_later_than_source": true,
+      "scope": "Finite witnesses of the sufficient bridge, no general synthesis algorithm."
+    },
+    "five_transfer_cases": {
+      "table_rows": [
+        {
+          "case": "A",
+          "preserves_source_choice": false,
+          "some_target_rule_works": true,
+          "witness_by_observation": [
+            4
+          ]
+        },
+        {
+          "case": "B",
+          "preserves_source_choice": true,
+          "some_target_rule_works": true,
+          "witness_by_observation": [
+            2,
+            4
+          ]
+        },
+        {
+          "case": "C",
+          "preserves_source_choice": false,
+          "some_target_rule_works": true,
+          "witness_by_observation": [
+            3,
+            4
+          ]
+        },
+        {
+          "case": "D",
+          "preserves_source_choice": false,
+          "some_target_rule_works": false,
+          "witness_by_observation": []
+        },
+        {
+          "case": "E",
+          "preserves_source_choice": true,
+          "some_target_rule_works": true,
+          "witness_by_observation": [
+            2,
+            4
+          ]
+        }
+      ],
+      "narrowing_can_preserve_chosen_starts": true,
+      "merged_observation_can_preserve_constant_source_action": true
+    }
+  },
+  "passed_groups": 10,
+  "verified": true,
+  "new_empirical_observations": 0,
+  "probabilities_assigned": false,
+  "independent_peer_review_claimed": false
+}

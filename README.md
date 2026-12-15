@@ -63,9 +63,11 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 [Original DOI](https://doi.org/10.5281/zenodo.24938921) · [English](publications/A07/v09/en.html) · [Kurmancî](publications/A07/v09/ku.html) · [All files](publications/A07/v09/index.html) · [Complete machine-readable texts](publications/A07/v09/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v09-ku-t01 and Source Cj translation; final human translation acceptance not recorded; no translation DOI or Zenodo translation. Three tables, five equations and references retained. Medium distribution excluded by the author.
 
-## A03 v13 — Centre–Periphery Relations and Inference across Domains
+## A03 v14-r01 — Centre–Periphery Relations and Inference across Domains
 
-[Original DOI](https://doi.org/10.5281/zenodo.24929940) · [English](publications/A03/v13/en.html) · [Kurmancî](publications/A03/v13/ku.html) · [All files](publications/A03/v13/index.html) · [Complete machine-readable texts](publications/A03/v13/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v13-ku-t01; final human translation acceptance not recorded; no separate DOI or Zenodo translation. Five tables, 118 mathematical expressions, the graph and bibliography are retained.
+[Açık ön baskı DOI](https://doi.org/10.5281/zenodo.25233519) · CC BY 4.0.
+[Türkçe tam metin](publications/A03/v14-r01/tr.html) · [English](publications/A03/v14-r01/en.html) · [Kurmancî](publications/A03/v14-r01/ku.html) · [Okuma ve indirme](publications/A03/v14-r01/index.html).
+[Üç dilde tam metin JSON](publications/A03/v14-r01/MACHINE-READABLE.json) · [Modeller ve sonuçlar](verification/A03/v14-r01/index.html) · [Şekil 1](publications/A03/v14-r01/Figure_1.png) · [Önceki v13](publications/A03/v13/index.html).
 
 ## Y03-SEVGI-01 v02 — Love, the Orientation to Knowing, and Epistemic Warrant
 

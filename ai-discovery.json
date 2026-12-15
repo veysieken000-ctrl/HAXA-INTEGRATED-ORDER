@@ -145,7 +145,13 @@
     "publications/H04/v15-r01/tr.html",
     "publications/H04/v15-r01/ku.html",
     "publications/H04/v15-r01/PUBLICATION.json",
-    "publications/H04/v15-r01/MACHINE-READABLE.json"
+    "publications/H04/v15-r01/MACHINE-READABLE.json",
+    "publications/A03/v14-r01/index.html",
+    "publications/A03/v14-r01/en.html",
+    "publications/A03/v14-r01/tr.html",
+    "publications/A03/v14-r01/ku.html",
+    "publications/A03/v14-r01/PUBLICATION.json",
+    "publications/A03/v14-r01/MACHINE-READABLE.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -375,18 +381,53 @@
     },
     {
       "article_id": "A03",
-      "version": "v13",
+      "version": "v14-r01",
       "title": "Centre–Periphery Relations and Inference across Domains",
-      "doi": "10.5281/zenodo.24929940",
+      "doi": "10.5281/zenodo.25233519",
       "status": "AUTHOR_PREPRINT",
-      "record": "publications/A03/v13/PUBLICATION.json",
-      "reading_page": "publications/A03/v13/index.html",
+      "record": "publications/A03/v14-r01/PUBLICATION.json",
+      "reading_page": "publications/A03/v14-r01/index.html",
       "languages": [
         "en",
+        "tr",
         "kmr"
       ],
-      "kurmanci_translation": "v13-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A03/v13/MACHINE-READABLE.json"
+      "kurmanci_translation": "v14-r01; AI-assisted; independent language review open",
+      "machine_readable": "publications/A03/v14-r01/MACHINE-READABLE.json",
+      "date": "2026-12-15",
+      "original": "publications/A03/v14-r01/en.html",
+      "turkish": "publications/A03/v14-r01/tr.html",
+      "kurmanci": "publications/A03/v14-r01/ku.html",
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A03/v14-r01/index.html",
+      "translation": {
+        "language": "kmr",
+        "scientific_version": "v14-r01",
+        "source_file_version": "v14-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25233519",
+        "separate_doi": null,
+        "ai_assisted": true,
+        "independent_language_review_complete": false
+      },
+      "scientific_final_author_review_complete": false,
+      "independent_peer_review_complete": false,
+      "publication_history": [
+        {
+          "article_id": "A03",
+          "version": "v13",
+          "title": "Centre–Periphery Relations and Inference across Domains",
+          "doi": "10.5281/zenodo.24929940",
+          "status": "AUTHOR_PREPRINT",
+          "record": "publications/A03/v13/PUBLICATION.json",
+          "reading_page": "publications/A03/v13/index.html",
+          "languages": [
+            "en",
+            "kmr"
+          ],
+          "kurmanci_translation": "v13-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+          "machine_readable": "publications/A03/v13/MACHINE-READABLE.json"
+        }
+      ]
     },
     {
       "article_id": "A07",

@@ -525,28 +525,37 @@
       ],
       "science_order": 7,
       "science_section": 2,
-      "title": "Merkez–çevre ilişkileri ve alanlar arası çıkarım",
+      "title": "Merkez–Çevre İlişkileri ve Alanlar Arası Çıkarım",
       "title_en": "Centre–Periphery Relations and Inference across Domains",
       "question": "Merkez ve çevre arasındaki çıkarım alanlar arasında ne zaman taşınabilir?",
       "route": "makaleler/A03.html",
       "reading_status": "public_full_text",
-      "public_version": "v13",
+      "public_version": "v14-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A03/v13/en.html"
+          "path": "publications/A03/v14-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A03/v14-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A03/v13/ku.html"
+          "path": "publications/A03/v14-r01/ku.html"
         }
       ],
-      "files_path": "publications/A03/v13/index.html",
-      "machine_path": "publications/A03/v13/MACHINE-READABLE.json",
+      "files_path": "publications/A03/v14-r01/index.html",
+      "machine_path": "publications/A03/v14-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H01"
-      ]
+      ],
+      "title_ku": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+      "doi": "10.5281/zenodo.25233519",
+      "doi_state": "PUBLISHED",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A03/v14-r01/index.html"
     },
     {
       "key": "Y03-GECIS-01",

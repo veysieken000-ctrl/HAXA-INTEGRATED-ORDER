@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Merkez–Çevre İlişkileri ve Alanlar Arası Çıkarım",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "version": "v14-r01",
+  "inLanguage": "tr",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A03/v14-r01/tr.html",
+  "isBasedOn": "https://doi.org/10.5281/zenodo.25233519",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Source publication DOI",
+    "value": "10.5281/zenodo.25233519"
+  },
+  "translationOfWork": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25233519",
+    "inLanguage": "en"
+  }
+}
