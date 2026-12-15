@@ -588,8 +588,13 @@
       "scientific_version": "v15-r01",
       "queue_key": "H04@v15-r01",
       "checked": false,
-      "status": "PENDING_RESEARCH_SITE_UPDATE",
-      "claim": null,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "H04-v15-r01-site-2026-12-15",
+        "claimed_on": "2026-12-15",
+        "timezone": "Europe/Istanbul"
+      },
       "completion_evidence": null,
       "history": [
         {
@@ -613,6 +618,12 @@
             "Yayımlanmış sürüm DOI’si, kayıt bağlantısı ve dosya–sürüm eşleşmesi."
           ],
           "showcase_commit": "16ad10169cdfeb75bd974d566c07170f766946bb"
+        },
+        {
+          "event": "RESEARCH_SITE_UPDATE_STARTED",
+          "date": "2026-12-15",
+          "scientific_version": "v15-r01",
+          "source_showcase_commit": "16ad10169cdfeb75bd974d566c07170f766946bb"
         }
       ],
       "handoff_state": "AWAITING_COMPLETION",
@@ -3499,7 +3510,7 @@
   ],
   "next_queue_key": "H04@v15-r01",
   "next_item": "H04@v15-r01",
-  "next_ready_queue_key": "H04@v15-r01",
+  "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
@@ -3519,9 +3530,14 @@
       "title": "Six-plus-Tek: From Possibility to Responsibility",
       "scientific_version": "v15-r01",
       "checked": false,
-      "status": "PENDING_RESEARCH_SITE_UPDATE",
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
       "owner_role": "RESEARCH_SITE_CONVERSATION",
-      "claim": null,
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "H04-v15-r01-site-2026-12-15",
+        "claimed_on": "2026-12-15",
+        "timezone": "Europe/Istanbul"
+      },
       "published_version_doi": "10.5281/zenodo.25229369",
       "zenodo_record_url": "https://zenodo.org/records/25229369",
       "doi_bearing_publication_language": "en",
