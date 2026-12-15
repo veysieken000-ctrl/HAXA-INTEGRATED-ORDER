@@ -1,0 +1,92 @@
+{
+  "schema": "zanistarast.h03.finite-models.v1",
+  "article_id": "H03",
+  "scientific_version": "v14-r01",
+  "result": "PASS",
+  "scope": "Finite constructed models under the manuscript premises; no empirical or metaphysical truth certification.",
+  "support_model": {
+    "configurations": 32766,
+    "ground_counts": [
+      1,
+      2,
+      3
+    ],
+    "reference_semantics": "DNF satisfying assignments on the full Boolean universe",
+    "duplicate_route_checks": 32493,
+    "one_world_refinement_checks": 130276,
+    "incompatible_conjunction_bounds": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "alternative_routes_bounds": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "bound_order": [
+      "L0",
+      "L_star",
+      "U_star",
+      "U0"
+    ],
+    "empty_admissible_set_rejected": true
+  },
+  "diagnosis_model": {
+    "observation_target_pairs": 6561,
+    "reference_semantics": "Exhaustive search for a function from observations to diagnoses",
+    "irrigation_fixture": [
+      {
+        "history": "premise_failure",
+        "F": 0,
+        "N": 1,
+        "X": 1,
+        "toy_outcome": 0
+      },
+      {
+        "history": "criterion_failure",
+        "F": 1,
+        "N": 0,
+        "X": 1,
+        "toy_outcome": 0
+      },
+      {
+        "history": "execution_failure",
+        "F": 1,
+        "N": 1,
+        "X": 0,
+        "toy_outcome": 0
+      },
+      {
+        "history": "all_three_conditions_met",
+        "F": 1,
+        "N": 1,
+        "X": 1,
+        "toy_outcome": 1
+      }
+    ],
+    "failed_outcome_possible_diagnoses": [
+      "premise_failure",
+      "criterion_failure",
+      "execution_failure"
+    ]
+  },
+  "inherited_examples": {
+    "calibration_cases_before": [
+      "A",
+      "B",
+      "C"
+    ],
+    "calibration_cases_after": [
+      "A",
+      "B",
+      "C"
+    ],
+    "common_route_for_A_and_C": false,
+    "equal_reports_error": 5,
+    "private_error_patterns": 8,
+    "average_private_error_variance": "1/3"
+  }
+}

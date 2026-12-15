@@ -6,9 +6,10 @@ Yerleşim [kalıcı kurala](docs/YAYIN-YERLESIM-KURALI.md) ve [tek kataloğa](pu
 
 ## Rasterast, bilim ve toplum
 
-H03 v13-r01: [Türkçe tam metin](publications/H03/v13-r01/tr.html), [English](publications/H03/v13-r01/en.html), [Kurmancî](publications/H03/v13-r01/ku.html).
-Bilimde kök/doğrulama filtresi, toplumda gövde/yaklaşım; temel Hebûn ontolojisi ile Zanabûn epistemolojisidir. İkinci bilen kesinleşmiş doğruluk karşılığıdır.
-[Doğrulama kaynakları](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html) yalnız AI-native model deposundadır. Yeni sürüm yazar tarafından onaylandı; v12 DOI’si önceki metni tanımlar.
+H03 v14-r01: [Türkçe tam metin](publications/H03/v14-r01/tr.html), [English](publications/H03/v14-r01/en.html), [Kurmancî](publications/H03/v14-r01/ku.html).
+Bilimde doğrulama filtresi, toplumda yaklaşım; temel Hebûn ontolojisi ile Zanabûn epistemolojisidir.
+İngilizce ön baskı DOI: [10.5281/zenodo.25215323](https://doi.org/10.5281/zenodo.25215323) · CC BY 4.0.
+[Modeller ve sonuçlar](verification/H03/v14-r01/index.html) · [Dosyalar ve atıf](publications/H03/v14-r01/index.html) · [Önceki v13-r01](publications/H03/v13-r01/index.html).
 
 ## Güncel Hebûn ontolojisi · 12 Aralık 2026
 

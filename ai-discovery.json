@@ -138,8 +138,8 @@
     "publications/A12/v04/research-materials-ku.html",
     "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
     "HEBUN-CONTEXT.json",
-    "publications/H03/v13-r01/index.html",
-    "publications/H03/v13-r01/MACHINE-READABLE.json"
+    "publications/H03/v14-r01/index.html",
+    "publications/H03/v14-r01/MACHINE-READABLE.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -434,7 +434,7 @@
     },
     {
       "article_id": "H03",
-      "version": "v13-r01",
+      "version": "v14-r01",
       "title": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
       "title_tr": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
       "title_ku": "Rasterast di Zanist û Civakê de: Piştrastkirin, Rastî û Sererastkirina Berpirsiyar",
@@ -442,37 +442,40 @@
         "name": "Veysi yê MALA SAF",
         "orcid": "https://orcid.org/0009-0000-8560-6826"
       },
-      "status": "AUTHOR_APPROVED_REVISION",
-      "date": "2026-12-12",
+      "status": "AUTHOR_PREPRINT",
+      "date": "2026-12-15",
       "languages": [
         "en",
         "tr",
         "kmr"
       ],
-      "doi": null,
+      "doi": "10.5281/zenodo.25215323",
       "previous_version": {
         "version": "v12",
         "doi": "10.5281/zenodo.24687782",
         "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/index.html"
       },
-      "reading_page": "publications/H03/v13-r01/index.html",
-      "original": "publications/H03/v13-r01/en.html",
-      "turkish": "publications/H03/v13-r01/tr.html",
-      "kurmanci": "publications/H03/v13-r01/ku.html",
-      "machine_readable": "publications/H03/v13-r01/MACHINE-READABLE.json",
-      "record": "publications/H03/v13-r01/PUBLICATION.json",
+      "reading_page": "publications/H03/v14-r01/index.html",
+      "original": "publications/H03/v14-r01/en.html",
+      "turkish": "publications/H03/v14-r01/tr.html",
+      "kurmanci": "publications/H03/v14-r01/ku.html",
+      "machine_readable": "publications/H03/v14-r01/MACHINE-READABLE.json",
+      "record": "publications/H03/v14-r01/PUBLICATION.json",
       "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html",
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v14-r01/index.html",
       "licence": "CC-BY-4.0",
       "ai_assistance": "Substantive conceptual drafting and revision, source retrieval and comparison, translation, illustrative examples, executable checks and publication formatting.",
-      "founder_final_manuscript_approved": true,
+      "founder_final_manuscript_approved": false,
       "journal_submission_made_for_this_version": false,
       "translation": {
-        "version": "v13-r01-ku-t01",
+        "language": "kmr",
+        "scientific_version": "v14-r01",
+        "source_file_version": "v14-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25215323",
+        "separate_doi": null,
         "ai_assisted": true,
-        "author_release_approval_recorded": true,
-        "independent_linguistic_review_claimed": false,
-        "separate_doi": null
+        "independent_language_review_complete": false
       },
       "concepts": {
         "second_knower": "established truth counterpart, not a second human",
@@ -482,7 +485,17 @@
           "Hebûn ontology",
           "Zanabûn epistemology"
         ]
-      }
+      },
+      "publication_history": [
+        {
+          "version": "v13-r01",
+          "doi": null,
+          "reading_page": "publications/H03/v13-r01/index.html",
+          "record": "publications/H03/v13-r01/PUBLICATION.json",
+          "founder_final_manuscript_approved": true
+        }
+      ],
+      "scientific_final_author_review_complete": false
     },
     {
       "article_id": "H01",
