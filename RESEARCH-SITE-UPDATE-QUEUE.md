@@ -18,7 +18,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
 5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25134445) · `LIVE_PUBLICATION_VERIFIED`
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
-7. [ ] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `PENDING_RESEARCH_SITE_UPDATE`
+7. [ ] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `IN_PROGRESS_RESEARCH_SITE_UPDATE`
 8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v02 · `AWAITING_SHOWCASE_HANDOFF`
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v08-r02 · [DOI](https://doi.org/10.5281/zenodo.25136380) · `LIVE_PUBLICATION_VERIFIED`

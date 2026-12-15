@@ -673,8 +673,13 @@
       "scientific_version": "v14-r01",
       "queue_key": "A03@v14-r01",
       "checked": false,
-      "status": "PENDING_RESEARCH_SITE_UPDATE",
-      "claim": null,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "A03-v14-r01-site-2026-12-15",
+        "claimed_on": "2026-12-15",
+        "timezone": "Europe/Istanbul"
+      },
       "completion_evidence": null,
       "history": [
         {
@@ -684,6 +689,12 @@
           "previous_queue_key": "A03@v13",
           "resolved_missing_inputs": [],
           "showcase_commit": "a0accf830249ba5e5e2640951b51100d04dd8562"
+        },
+        {
+          "event": "RESEARCH_SITE_UPDATE_STARTED",
+          "date": "2026-12-15",
+          "scientific_version": "v14-r01",
+          "source_showcase_commit": "a0accf830249ba5e5e2640951b51100d04dd8562"
         }
       ],
       "handoff_state": "AWAITING_COMPLETION",
@@ -3543,7 +3554,7 @@
   ],
   "next_queue_key": "A03@v14-r01",
   "next_item": "A03@v14-r01",
-  "next_ready_queue_key": "A03@v14-r01",
+  "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
@@ -3563,9 +3574,14 @@
       "title": "Centre–Periphery Relations and Inference across Domains",
       "scientific_version": "v14-r01",
       "checked": false,
-      "status": "PENDING_RESEARCH_SITE_UPDATE",
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
       "owner_role": "RESEARCH_SITE_CONVERSATION",
-      "claim": null,
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "A03-v14-r01-site-2026-12-15",
+        "claimed_on": "2026-12-15",
+        "timezone": "Europe/Istanbul"
+      },
       "published_version_doi": "10.5281/zenodo.25233519",
       "zenodo_record_url": "https://zenodo.org/records/25233519",
       "doi_bearing_publication_language": "en",
