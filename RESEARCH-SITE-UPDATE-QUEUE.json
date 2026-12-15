@@ -747,7 +747,17 @@
       "status": "AWAITING_SHOWCASE_HANDOFF",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
+      "history": [
+        {
+          "event": "SITE_START_BLOCKED_MISSING_UPSTREAM_HANDOFF",
+          "date": "2026-12-15",
+          "timezone": "Europe/Istanbul",
+          "checked_site_head": "f16a28c323af4cc1abf37582f4121b33359b7509",
+          "publication_performed": false,
+          "new_scientific_version_inferred": false,
+          "site_queue_item_left_unchecked": true
+        }
+      ],
       "handoff_state": "AWAITING_COMPLETION",
       "current_public_version": "v02",
       "article_route": "makaleler/Y03-GECIS-01.html",
@@ -758,7 +768,13 @@
         "tr",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": false,
+      "missing_inputs": [
+        "Hebûn–Zanabûn aşamasının aynı makale ve güncel sürüm için tamamlanma alındısı.",
+        "Onaylı İngilizce ve Kurmancî tam metinlerin sabit kaynak commiti, dosya yolları, boyutları ve SHA-256 özetleri.",
+        "Aynı bilimsel sürümün Türkçe tam metin dosyaları ve SHA-256 özetleri.",
+        "Yayımlanmış sürüm DOI’si, kayıt bağlantısı ve dosya–sürüm eşleşmesi."
+      ]
     },
     {
       "queue_position": 9,

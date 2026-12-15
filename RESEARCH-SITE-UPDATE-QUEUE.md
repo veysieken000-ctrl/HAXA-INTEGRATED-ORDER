@@ -85,5 +85,13 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 
+## 8. makale · site devri bekleniyor · 15 Aralık 2026
 
+**Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları.** Güncel devir site listesinde bulunmadığından yayın güncellemesi başlatılmadı; yeni sürüm tahmin edilmedi. 8. satır işaretsiz ve sıradaki kayıt olarak korundu.
 
+Beklenen bilgiler:
+
+- Hebûn–Zanabûn aşamasının aynı makale ve güncel sürüm için tamamlanma alındısı.
+- Onaylı İngilizce ve Kurmancî tam metinlerin sabit kaynak commiti, dosya yolları, boyutları ve SHA-256 özetleri.
+- Aynı bilimsel sürümün Türkçe tam metin dosyaları ve SHA-256 özetleri.
+- Yayımlanmış sürüm DOI’si, kayıt bağlantısı ve dosya–sürüm eşleşmesi.
