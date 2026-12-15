@@ -315,13 +315,14 @@
       "scientific_version": "v13-r01",
       "queue_key": "H02@v13-r01",
       "checked": false,
-      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "status": "AWAITING_SPECIFIC_PUBLICATION_APPROVAL",
       "claim": {
         "owner_role": "RESEARCH_SITE_CONVERSATION",
         "task": "H02-v13-r01-site-2026-12-15",
         "started_on": "2026-12-15",
         "timezone": "Europe/Istanbul",
-        "scope": "Update existing H02 research-site reading, downloads and catalogue from the exact incoming handoff; verify live publication before checking the row."
+        "scope": "Update existing H02 research-site reading, downloads and catalogue from the exact incoming handoff; verify live publication before checking the row.",
+        "state": "PAUSED_FOR_PUBLICATION_APPROVAL"
       },
       "completion_evidence": null,
       "history": [
@@ -332,6 +333,13 @@
             "Hebûn–Zanabûn H02 v13-r01 tamamlanma alındısı ve aynı sürüm EN/Kurmancî/Türkçe dosya devri."
           ],
           "showcase_commit": "31941700d7de1ae41715d5dbf64c95be92c9df86"
+        },
+        {
+          "event": "AUTOMATIC_APPROVAL_REVIEW_BLOCKED_TURKISH_FILE_PUBLICATION",
+          "date": "2026-12-15",
+          "prepared_file_count": 51,
+          "publication_activated": false,
+          "queue_checked": false
         }
       ],
       "handoff_state": "AWAITING_COMPLETION",
@@ -345,7 +353,9 @@
         "kmr"
       ],
       "upstream_checked": true,
-      "missing_inputs": [],
+      "missing_inputs": [
+        "Explicit disclosure approval for the five named Turkish H02 v13-r01 manuscript files in the public research-site repository, requested after automatic approval review rejection."
+      ],
       "handoff_reference": {
         "collection": "pending_items",
         "queue_key": "H02@v13-r01"
@@ -3417,7 +3427,7 @@
   ],
   "next_queue_key": "H02@v13-r01",
   "next_item": "H02@v13-r01",
-  "next_ready_queue_key": "H03@v14-r01",
+  "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
@@ -3438,14 +3448,15 @@
       "scientific_version": "v13-r01",
       "translation_version": "v13-r01-ku-t01",
       "checked": false,
-      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "status": "AWAITING_SPECIFIC_PUBLICATION_APPROVAL",
       "owner_role": "RESEARCH_SITE_CONVERSATION",
       "claim": {
         "owner_role": "RESEARCH_SITE_CONVERSATION",
         "task": "H02-v13-r01-site-2026-12-15",
         "started_on": "2026-12-15",
         "timezone": "Europe/Istanbul",
-        "scope": "Update existing H02 research-site reading, downloads and catalogue from the exact incoming handoff; verify live publication before checking the row."
+        "scope": "Update existing H02 research-site reading, downloads and catalogue from the exact incoming handoff; verify live publication before checking the row.",
+        "state": "PAUSED_FOR_PUBLICATION_APPROVAL"
       },
       "published_version_doi": "10.5281/zenodo.25213436",
       "zenodo_record_url": "https://zenodo.org/records/25213436",
@@ -3770,7 +3781,9 @@
         "ai_assisted": true,
         "independent_language_review_complete": false
       },
-      "missing_inputs": [],
+      "missing_inputs": [
+        "Explicit disclosure approval for the five named Turkish H02 v13-r01 manuscript files in the public research-site repository, requested after automatic approval review rejection."
+      ],
       "upstream_checked": true,
       "instructions": [
         "Update the existing H02 entry; preserve old versions, DOI history and other articles.",
