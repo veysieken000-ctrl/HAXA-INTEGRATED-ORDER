@@ -315,8 +315,14 @@
       "scientific_version": "v13-r01",
       "queue_key": "H02@v13-r01",
       "checked": false,
-      "status": "PENDING_RESEARCH_SITE_UPDATE",
-      "claim": null,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner_role": "RESEARCH_SITE_CONVERSATION",
+        "task": "H02-v13-r01-site-2026-12-15",
+        "started_on": "2026-12-15",
+        "timezone": "Europe/Istanbul",
+        "scope": "Update existing H02 research-site reading, downloads and catalogue from the exact incoming handoff; verify live publication before checking the row."
+      },
       "completion_evidence": null,
       "history": [
         {
@@ -3420,9 +3426,15 @@
       "scientific_version": "v13-r01",
       "translation_version": "v13-r01-ku-t01",
       "checked": false,
-      "status": "PENDING_RESEARCH_SITE_UPDATE",
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
       "owner_role": "RESEARCH_SITE_CONVERSATION",
-      "claim": null,
+      "claim": {
+        "owner_role": "RESEARCH_SITE_CONVERSATION",
+        "task": "H02-v13-r01-site-2026-12-15",
+        "started_on": "2026-12-15",
+        "timezone": "Europe/Istanbul",
+        "scope": "Update existing H02 research-site reading, downloads and catalogue from the exact incoming handoff; verify live publication before checking the row."
+      },
       "published_version_doi": "10.5281/zenodo.25213436",
       "zenodo_record_url": "https://zenodo.org/records/25213436",
       "doi_bearing_publication_language": "en",
