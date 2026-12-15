@@ -107,13 +107,10 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön baskısı. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
 
-**H04 v14 — Six-plus-Tek: From Possibility to Responsibility** [açık preprint](https://zenodo.org/records/24740320), CC BY 4.0.
+**H04 v15-r01 — Six-plus-Tek: From Possibility to Responsibility** · [Açık ön baskı DOI](https://doi.org/10.5281/zenodo.25229369) · CC BY 4.0.
 
-- [İngilizce tam metin](publications/H04/v14/en.html) · [Kurmancî tam çeviri v14-ku-t01](publications/H04/v14/ku.html)
-- [Özgün Türkçe Cj](publications/H04/v14/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/H04/v14/source-cj-ku.html)
-- [Tam metin JSON](publications/H04/v14/MACHINE-READABLE.json) · [Tam metin JSON-LD](publications/H04/v14/scholarly-article.jsonld) · [Özgün PDF](publications/H04/v14/H04-v14-EN.pdf)
-
-Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI destekli çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+[Türkçe tam metin](publications/H04/v15-r01/tr.html) · [English](publications/H04/v15-r01/en.html) · [Kurmancî](publications/H04/v15-r01/ku.html) · [Okuma ve indirme](publications/H04/v15-r01/index.html).
+[Üç dilde tam metin JSON](publications/H04/v15-r01/MACHINE-READABLE.json) · [Modeller ve sonuçlar](verification/H04/v15-r01/index.html) · [Önceki v14](publications/H04/v14/index.html).
 
 **Y03-MABUN-FIN-01 v02 — Multiperiod Obligations and Resilience in Tax-Free Service Financing** [açık preprint olarak yayımlandı](https://zenodo.org/records/24729959).
 

@@ -481,28 +481,37 @@
       ],
       "science_order": 6,
       "science_section": 2,
-      "title": "6+Tek: imkândan sorumluluğa",
+      "title": "6+Tek: İmkândan Sorumluluğa",
       "title_en": "Six-plus-Tek: From Possibility to Responsibility",
       "question": "İmkân hangi eşiklerde sorumluluğa dönüşür?",
       "route": "makaleler/H04.html",
       "reading_status": "public_full_text",
-      "public_version": "v14",
+      "public_version": "v15-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/H04/v14/en.html"
+          "path": "publications/H04/v15-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/H04/v15-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/H04/v14/ku.html"
+          "path": "publications/H04/v15-r01/ku.html"
         }
       ],
-      "files_path": "publications/H04/v14/index.html",
-      "machine_path": "publications/H04/v14/MACHINE-READABLE.json",
+      "files_path": "publications/H04/v15-r01/index.html",
+      "machine_path": "publications/H04/v15-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H01"
-      ]
+      ],
+      "title_ku": "Şeş-plus-Tek: Ji Îmkanê ber bi Berpirsiyariyê",
+      "doi": "10.5281/zenodo.25229369",
+      "doi_state": "PUBLISHED",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H04/v15-r01/index.html"
     },
     {
       "key": "A03",

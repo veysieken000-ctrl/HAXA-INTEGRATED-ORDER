@@ -119,6 +119,8 @@ def render(root):
             if r.get('doi'):
                 body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p>'
             body+=f'<p>Doğrulama kaynakları: {anchor(byid["H03"].get("verification_url", AI+"verification/H03/v13-r01/index.html"),"Kaynaklar, örnekler ve doğrulama dosyaları")}. Bu dosyalar AI-native model deposunda tutulur.</p>'
+        if r['key']=='H04' and r.get('doi'):
+            body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p><p>{anchor(r["verification_url"],"Zamanında eylem ve gözlem modelleri: kod ve sonuçlar")}</p>'
         body+='</article><section class="catalog-section"><h2>İlgili konular</h2>'+topic_links([r['primary_topic']]+r['related_topics'],p)
         linked=[byid[k] for k in r['related_articles'] if k in byid and k!=r['key']]
         if linked:body+='<h3 class="catalog-related">Bağlantılı çalışmalar</h3><ul class="catalog-reading-links">'+''.join('<li>'+anchor(p+x['route'],x['title'])+'</li>' for x in linked)+'</ul>'

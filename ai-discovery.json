@@ -139,7 +139,13 @@
     "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
     "HEBUN-CONTEXT.json",
     "publications/H03/v14-r01/index.html",
-    "publications/H03/v14-r01/MACHINE-READABLE.json"
+    "publications/H03/v14-r01/MACHINE-READABLE.json",
+    "publications/H04/v15-r01/index.html",
+    "publications/H04/v15-r01/en.html",
+    "publications/H04/v15-r01/tr.html",
+    "publications/H04/v15-r01/ku.html",
+    "publications/H04/v15-r01/PUBLICATION.json",
+    "publications/H04/v15-r01/MACHINE-READABLE.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -225,19 +231,54 @@
   "publications": [
     {
       "article_id": "H04",
-      "version": "v14",
+      "version": "v15-r01",
       "title": "Six-plus-Tek: From Possibility to Responsibility",
-      "doi": "10.5281/zenodo.24740320",
+      "doi": "10.5281/zenodo.25229369",
       "status": "AUTHOR_PREPRINT",
-      "record": "publications/H04/v14/PUBLICATION.json",
-      "reading_page": "publications/H04/v14/index.html",
+      "record": "publications/H04/v15-r01/PUBLICATION.json",
+      "reading_page": "publications/H04/v15-r01/index.html",
       "languages": [
         "en",
+        "tr",
         "kmr"
       ],
-      "original_supplement_language": "tr",
-      "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
-      "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
+      "kurmanci_translation": "v15-r01; AI-assisted; independent language review open",
+      "machine_readable": "publications/H04/v15-r01/MACHINE-READABLE.json",
+      "date": "2026-12-15",
+      "original": "publications/H04/v15-r01/en.html",
+      "turkish": "publications/H04/v15-r01/tr.html",
+      "kurmanci": "publications/H04/v15-r01/ku.html",
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H04/v15-r01/index.html",
+      "translation": {
+        "language": "kmr",
+        "scientific_version": "v15-r01",
+        "source_file_version": "v15-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25229369",
+        "separate_doi": null,
+        "ai_assisted": true,
+        "independent_language_review_complete": false
+      },
+      "scientific_final_author_review_complete": false,
+      "independent_peer_review_complete": false,
+      "publication_history": [
+        {
+          "article_id": "H04",
+          "version": "v14",
+          "title": "Six-plus-Tek: From Possibility to Responsibility",
+          "doi": "10.5281/zenodo.24740320",
+          "status": "AUTHOR_PREPRINT",
+          "record": "publications/H04/v14/PUBLICATION.json",
+          "reading_page": "publications/H04/v14/index.html",
+          "languages": [
+            "en",
+            "kmr"
+          ],
+          "original_supplement_language": "tr",
+          "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
+          "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
+        }
+      ]
     },
     {
       "article_id": "L2-K03",
