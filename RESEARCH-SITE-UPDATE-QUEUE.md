@@ -17,7 +17,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
 5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25134445) · `LIVE_PUBLICATION_VERIFIED`
-6. [ ] **H04 — 6+Tek: imkândan sorumluluğa** · v14 · `AWAITING_SHOWCASE_HANDOFF`
+6. [ ] **H04 — 6+Tek: imkândan sorumluluğa** · v14 · `AWAITING_SHOWCASE_HANDOFF` · Devir alındısı, aynı sürüm EN/TR/Kurmancî dosyaları, SHA-256 özetleri ve sürüm DOI’si bekleniyor.
 7. [ ] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v13 · `AWAITING_SHOWCASE_HANDOFF`
 8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v02 · `AWAITING_SHOWCASE_HANDOFF`
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v08 · `AWAITING_SHOWCASE_HANDOFF`
