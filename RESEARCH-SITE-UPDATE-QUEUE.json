@@ -23,7 +23,7 @@
   "downstream_queue": null,
   "schema": "zanistarast.publication-stage-queue.v1",
   "stage": "research_site",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "timezone": "Europe/Istanbul",
   "protocol": "PUBLICATION-PIPELINE.json",
   "start_commands": [
@@ -740,12 +740,17 @@
       "code": "ZS-SYS-12",
       "legacy_number": 12,
       "phase": "ZS",
-      "title": "Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları",
-      "scientific_version": "v02",
-      "queue_key": "Y03-GECIS-01@v02",
+      "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-GECIS-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_SHOWCASE_HANDOFF",
-      "claim": null,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "Y03-GECIS-01-v03-r01-site-2026-12-16",
+        "claimed_on": "2026-12-16",
+        "timezone": "Europe/Istanbul"
+      },
       "completion_evidence": null,
       "history": [
         {
@@ -756,25 +761,43 @@
           "publication_performed": false,
           "new_scientific_version_inferred": false,
           "site_queue_item_left_unchecked": true
+        },
+        {
+          "event": "USER_AUTHORIZED_DIRECT_SOURCE_HANDOFF_RECOVERED",
+          "date": "2026-12-16",
+          "previous_scientific_version": "v02",
+          "previous_queue_key": "Y03-GECIS-01@v02",
+          "previous_status": "AWAITING_SHOWCASE_HANDOFF",
+          "resolved_missing_inputs": [
+            "Hebûn–Zanabûn aşamasının aynı makale ve güncel sürüm için tamamlanma alındısı.",
+            "Onaylı İngilizce ve Kurmancî tam metinlerin sabit kaynak commiti, dosya yolları, boyutları ve SHA-256 özetleri.",
+            "Aynı bilimsel sürümün Türkçe tam metin dosyaları ve SHA-256 özetleri.",
+            "Yayımlanmış sürüm DOI’si, kayıt bağlantısı ve dosya–sürüm eşleşmesi."
+          ],
+          "source_content_commit": "b97d2796c149ee3172043e312d29d42fb762c1bd",
+          "source_publication_doi": "10.5281/zenodo.25267499",
+          "showcase_stage_complete": false
         }
       ],
       "handoff_state": "AWAITING_COMPLETION",
       "current_public_version": "v02",
       "article_route": "makaleler/Y03-GECIS-01.html",
       "current_reading_route": "publications/Y03-GECIS-01/v02/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25267499",
       "required_languages": [
         "en",
         "tr",
         "kmr"
       ],
-      "upstream_checked": false,
-      "missing_inputs": [
-        "Hebûn–Zanabûn aşamasının aynı makale ve güncel sürüm için tamamlanma alındısı.",
-        "Onaylı İngilizce ve Kurmancî tam metinlerin sabit kaynak commiti, dosya yolları, boyutları ve SHA-256 özetleri.",
-        "Aynı bilimsel sürümün Türkçe tam metin dosyaları ve SHA-256 özetleri.",
-        "Yayımlanmış sürüm DOI’si, kayıt bağlantısı ve dosya–sürüm eşleşmesi."
-      ]
+      "upstream_checked": true,
+      "missing_inputs": [],
+      "upstream_verified_stage": "ZENODO",
+      "handoff_origin": "USER_AUTHORIZED_DIRECT_CORPUS_ZENODO_TRANSFER",
+      "showcase_stage_complete": false,
+      "handoff_reference": {
+        "collection": "pending_items",
+        "queue_key": "Y03-GECIS-01@v03-r01"
+      }
     },
     {
       "queue_position": 9,
@@ -3586,8 +3609,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "Y03-GECIS-01@v02",
-  "next_item": "Y03-GECIS-01@v02",
+  "next_queue_key": "Y03-GECIS-01@v03-r01",
+  "next_item": "Y03-GECIS-01@v03-r01",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
@@ -3598,7 +3621,108 @@
   },
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
-  "pending_items": [],
+  "pending_items": [
+    {
+      "queue_position": 8,
+      "execution_order": 8,
+      "queue_key": "Y03-GECIS-01@v03-r01",
+      "article_id": "Y03-GECIS-01",
+      "code": "ZS-SYS-12",
+      "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
+      "scientific_version": "v03-r01",
+      "checked": false,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "owner_role": "RESEARCH_SITE_CONVERSATION",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "Y03-GECIS-01-v03-r01-site-2026-12-16",
+        "claimed_on": "2026-12-16",
+        "timezone": "Europe/Istanbul"
+      },
+      "published_version_doi": "10.5281/zenodo.25267499",
+      "zenodo_record_url": "https://zenodo.org/records/25267499",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "source_content_commit": "b97d2796c149ee3172043e312d29d42fb762c1bd",
+      "source_receipt_commit": "ae0f95ec6d0eaaf7e86cf024c548c1b86327678d",
+      "handoff_origin": "USER_AUTHORIZED_DIRECT_CORPUS_ZENODO_TRANSFER",
+      "showcase_stage_complete": false,
+      "source_publication_verified": true,
+      "private_input_languages": [
+        "tr",
+        "kmr"
+      ],
+      "private_source_files_verified": true,
+      "missing_inputs": [],
+      "public_files": [
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.docx",
+          "filename": "Y03-GECIS-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 49649,
+          "sha256": "95373418abce4aab73527929dfa10bcec9335afb4ff92bdfc8b24fd6cf99d352",
+          "md5": "cead3707b882a7bb29abb01f33074e0d",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
+          "filename": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
+          "language": "en",
+          "format": "JSON_FULLTEXT",
+          "bytes": 56767,
+          "sha256": "b7a3081b74f7601630376f8e64effc07f40ce8b0fa4ad4e7d30ce6e159441a2b",
+          "md5": "9b87dd70d0ceb684808e178bc2953e1f",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.html",
+          "filename": "Y03-GECIS-01-EN-v03-r01.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 83491,
+          "sha256": "a453c91727bba3277be29853a04d13af112ccb10249ec1e3feff38209072fa98",
+          "md5": "2e2f915edd9e63443c16f4cf9d3e17c8",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.html?download=1"
+        },
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.pdf",
+          "filename": "Y03-GECIS-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 309323,
+          "sha256": "2880c404b88b32cfa83332004d4b5e8f650438b8e238842c6dc75f88c65e7f37",
+          "md5": "7a8d6c2453541a7b34f5e80ebb8d10fd",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.pdf?download=1"
+        },
+        {
+          "file": "model-results.json",
+          "filename": "model-results.json",
+          "language": "language_neutral",
+          "format": "JSON",
+          "bytes": 5097,
+          "sha256": "c2fcdee78ba500be3a8ae5fbb9ec1f04030d583e13636587a1f5ca9d63c67266",
+          "md5": "cb28455d3fd1144e3293333ca2d8fd6a",
+          "url": "https://zenodo.org/records/25267499/files/model-results.json?download=1"
+        },
+        {
+          "file": "transition_models.py",
+          "filename": "transition_models.py",
+          "language": "language_neutral",
+          "format": "PY",
+          "bytes": 13230,
+          "sha256": "658ccf5ab4d36094cd4e38ef788adf251207473d765887a45bd2850914f76d84",
+          "md5": "0047a35e88c4abfbdbb615bafa9ced4e",
+          "url": "https://zenodo.org/records/25267499/files/transition_models.py?download=1"
+        }
+      ]
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
