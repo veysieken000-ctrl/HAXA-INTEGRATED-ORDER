@@ -453,129 +453,750 @@
       "legacy_number": 22,
       "phase": "ZS",
       "title": "Varolmanın Düzeni ve Sistem Haritası",
-      "scientific_version": "v01-r04",
-      "queue_key": "VAROLMA-DUZEN-SISTEM-01@v01-r04",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v02-r01",
+      "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
+      "checked": false,
+      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
-        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
-        "files": [
-          {
-            "path": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VAROLMA-DUZEN-SISTEM-01.html",
-            "status": 200,
-            "sha256": "6694b72e2a4c954c0fb29df0604d7d28238cdbc66487db9cd5aa2b3c7d7aa797",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
-            "status": 200,
-            "sha256": "922c4b29be98f52061e62914a92e749b390c7120ecacf2cd6cfa65e01bd4c99d",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "d3cb6578feadb70939f297dd9a9d82ef46f60b2e06233899e6aba3f631f9d554",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
-            "status": 200,
-            "sha256": "9e7ac61cb397b1e5c4f56416b592d766af1f649bcf6336f76536b34e36f21587",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
-            "status": 200,
-            "sha256": "1245449880291aaa254c4e1eab431aebdb5500551f7607d434d4397ea320a4ab",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
-            "status": 200,
-            "sha256": "4d62d469db64af39c5ec57bfba1bfb56edebd39300f1d6a90ac90b054eea8ba2",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
+          "row": {
+            "queue_position": 5,
+            "execution_order": 5,
+            "article_id": "VAROLMA-DUZEN-SISTEM-01",
+            "code": "ZS-SYS-22",
+            "legacy_number": 22,
+            "phase": "ZS",
+            "title": "Varolmanın Düzeni ve Sistem Haritası",
+            "scientific_version": "v01-r04",
+            "queue_key": "VAROLMA-DUZEN-SISTEM-01@v01-r04",
+            "checked": true,
+            "status": "LIVE_PUBLICATION_VERIFIED",
+            "claim": null,
+            "completion_evidence": {
+              "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+              "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+              "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+              "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+              "files": [
+                {
+                  "path": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+                  "status": 200,
+                  "sha256": "6694b72e2a4c954c0fb29df0604d7d28238cdbc66487db9cd5aa2b3c7d7aa797",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+                  "status": 200,
+                  "sha256": "922c4b29be98f52061e62914a92e749b390c7120ecacf2cd6cfa65e01bd4c99d",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+                  "status": 200,
+                  "sha256": "d3cb6578feadb70939f297dd9a9d82ef46f60b2e06233899e6aba3f631f9d554",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html",
+                  "status": 200,
+                  "sha256": "9e7ac61cb397b1e5c4f56416b592d766af1f649bcf6336f76536b34e36f21587",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html",
+                  "status": 200,
+                  "sha256": "1245449880291aaa254c4e1eab431aebdb5500551f7607d434d4397ea320a4ab",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html",
+                  "status": 200,
+                  "sha256": "4d62d469db64af39c5ec57bfba1bfb56edebd39300f1d6a90ac90b054eea8ba2",
+                  "repository_bytes_equal": true
+                }
+              ],
+              "downloads": [
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/FILE-MANIFEST.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/SUPPLEMENT-A-EN.md",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/SUPPLEMENT-A-TR.md",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.docx",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.md",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.pdf",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/fulltext-en.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.md",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.pdf",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/fulltext-tr.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/translation/VAROLMA-DUZEN-SISTEM-01-v01-r04-ku-t01.md",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/translation/fulltext-ku.json",
+                  "status": 200
+                }
+              ],
+              "published_version_doi": "10.5281/zenodo.25134445",
+              "checked_at": "2026-12-14T23:18:05.842369+00:00"
+            },
+            "history": [],
+            "handoff_state": "TERMINAL_STAGE",
+            "current_public_version": "v01-r04",
+            "article_route": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "current_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
+            "published_version_doi": "10.5281/zenodo.25134445",
+            "required_languages": [
+              "en",
+              "tr",
+              "kmr"
+            ],
+            "upstream_checked": true
           }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/FILE-MANIFEST.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/SUPPLEMENT-A-EN.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/SUPPLEMENT-A-TR.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/VAROLMA-DUZEN-SISTEM-01-v01-r04-en.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/original/fulltext-en.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/VAROLMA-DUZEN-SISTEM-01-v01-r04-tr.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/source-tr/fulltext-tr.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/translation/VAROLMA-DUZEN-SISTEM-01-v01-r04-ku-t01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/translation/fulltext-ku.json",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25134445",
-        "checked_at": "2026-12-14T23:18:05.842369+00:00"
-      },
-      "history": [],
-      "handoff_state": "TERMINAL_STAGE",
+        }
+      ],
+      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
       "current_public_version": "v01-r04",
       "article_route": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
       "current_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
-      "published_version_doi": "10.5281/zenodo.25134445",
+      "published_version_doi": "10.5281/zenodo.25268674",
       "required_languages": [
         "en",
         "tr",
         "kmr"
       ],
-      "upstream_checked": true
+      "upstream_checked": true,
+      "owner_role": "RESEARCH_SITE_CONVERSATION",
+      "zenodo_record_url": "https://zenodo.org/records/25268674",
+      "source_repository": "veysieken000-ctrl/hebun-zanabun",
+      "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+      "source_publication_record": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "showcase_publication_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+      "showcase_queue_completion_commit": "9ef3133d32440034cabf2ba66b3304b5cfd4bc07",
+      "showcase_completion_evidence": {
+        "verification_scope": "Showcase live publication, stable entry, catalogue, language links, downloads and machine-readable files; all 32 changed files compared byte-for-byte to the pinned public repository commit. Scientific manuscript review is not claimed.",
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25268674",
+        "checked_at": "2026-12-16T19:05:16.498Z",
+        "remote_readback_exact_files": 32,
+        "live_byte_equal_files": 32,
+        "files": [
+          {
+            "path": "llms.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/llms.txt",
+            "status": 200,
+            "bytes": 19586,
+            "sha256": "c858b0dd4fee49c527fb5b913b439f01021edc7b3a73c1038def49058bd11251",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "status": 200,
+            "bytes": 3457,
+            "sha256": "6f3ad7a509bb295ead880352cbf49284a846c95bb3f4676a333397e871f39fe9",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publication-catalog.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publication-catalog.json",
+            "status": 200,
+            "bytes": 85056,
+            "sha256": "e84fbe216a7015e3dacad3e149e0ce4c2291f210c2f00440dd51d7a4e24403d5",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+            "status": 200,
+            "bytes": 341,
+            "sha256": "70b6aace346d3bbec95d544bb5ab369750f230cf4ab28dab793ec2e33ba720eb",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.cff",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.cff",
+            "status": 200,
+            "bytes": 426,
+            "sha256": "926922d0c430f43d22b265906e904116986e9544859a43b27077db5d2307e95a",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/FILE-MANIFEST.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/FILE-MANIFEST.json",
+            "status": 200,
+            "bytes": 7623,
+            "sha256": "3e65b876b9476346b423f149827e2cbd86051935ecf66c24c246257adc95b7a3",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+            "status": 200,
+            "bytes": 139,
+            "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "bytes": 13767,
+            "sha256": "3e13ecb50c31808eae2258df5886f1222dc6bef46c4f13be5086cf76ea96f8fd",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+            "status": 200,
+            "bytes": 15897,
+            "sha256": "ed5dcf20aab95776f39f78d04f6c46d0b7cab16fd0dc89e1a5ab7b09d391d32c",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+            "status": 200,
+            "bytes": 38758,
+            "sha256": "7bdff915f0a86ceb33ac1c0d1dcf09e42b643570be4989477f5f36c9ef5036d3",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+            "status": 200,
+            "bytes": 261132,
+            "sha256": "cea377b972d66ee7237fb64c141001df03953b75fbc9d06b0c738296d9858ad5",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+            "status": 200,
+            "bytes": 185310,
+            "sha256": "bcead2bb68eabbd423b43db623b85aca85cb11ae39d46ca2b8169b5ec262aacb",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+            "status": 200,
+            "bytes": 135152,
+            "sha256": "d299845cbe415f40d2bef112e25a5c086e15d81cbf43a00d556cc94fe2944764",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+            "status": 200,
+            "bytes": 71094,
+            "sha256": "acd833a34a2a3d71e1da216de2857f22b969d323fded4a415e50f386707279a8",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+            "status": 200,
+            "bytes": 511327,
+            "sha256": "62be336f79c844aa226a7d51cd7220c6f85720b906897b4305750de781af7cab",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+            "status": 200,
+            "bytes": 268201,
+            "sha256": "bf582032cde90f0d05310ec8d911fb48fcf39780aff65ea78a8550418e6f2cc9",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+            "status": 200,
+            "bytes": 188616,
+            "sha256": "e74e6933cb6f621e04018e4ea5afc2f937be24b1b8b8077b61573e2b77e597f1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+            "status": 200,
+            "bytes": 136666,
+            "sha256": "d5a55775b0bf864724fd0912585d7193054cda8a16cf68cc182ad62171a3dff5",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+            "status": 200,
+            "bytes": 72870,
+            "sha256": "461301df16262b7399735cb53c2825065dee06ba7a99bdc49e3a12f50e9f4300",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+            "status": 200,
+            "bytes": 529700,
+            "sha256": "d6b6d8ded05d2cfe85f8ff6235c0c7ac3610fead5c962d446a512339d182a4fd",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html",
+            "status": 200,
+            "bytes": 136186,
+            "sha256": "32a8969a86008c7fe85a5f7175cbfbd38dd94393d3d88a0f11d7c278fedf6a80",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+            "status": 200,
+            "bytes": 3905,
+            "sha256": "07180f95857c26e9c5aead572631f9469887b06360c84602e3ee0ad0668cb565",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+            "status": 200,
+            "bytes": 3904,
+            "sha256": "39fe4ecfd935cd87dfe850e37a917af028c77a6765ccd6ad199d8d4912a4c5f4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+            "status": 200,
+            "bytes": 15330,
+            "sha256": "4a50497ff5833666cce6d7c2c5373d03d1f6f3aa6a9a86410560517ee7e06f6e",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+            "status": 200,
+            "bytes": 15436,
+            "sha256": "768e06795383f8eba1008a3b0d2f474c821d4d4088921dbe52ff755eefcafa2b",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+            "status": 200,
+            "bytes": 5010,
+            "sha256": "ec0c540284bc4f3ab76d08f03c8e0c25ce9f1b49d071e240ee8721ffb6432f7d",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+            "status": 200,
+            "bytes": 5015,
+            "sha256": "38ab32d0a33020ff2c1f18b0f3071836731daabbd9f3e0a258f9de43d788ddd4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+            "status": 200,
+            "bytes": 8668,
+            "sha256": "90b8bf96fe14df6133ac5136386c6cd27d80b4af445e864db6a3e351e6d3f2e4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+            "status": 200,
+            "bytes": 8676,
+            "sha256": "5d763c060475649528b953a4760ecf8b011c7a035754886ee7dc02abe3893815",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+            "status": 200,
+            "bytes": 4620,
+            "sha256": "9e13c04a405e9bf0197a9c630b6b65e7b13df6207cb989254cd44f30247dc1be",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html",
+            "status": 200,
+            "bytes": 137700,
+            "sha256": "8e0a41248f2a8a62073762b23c658e815f3344128adfa74e9c2a5e3887e851c1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/llms.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/llms.txt",
+            "status": 200,
+            "bytes": 535,
+            "sha256": "efbf596f4de32a6468eb56f8e2c9184fecf47e2b957b06e27ea3d7af9fecae7c",
+            "repository_bytes_equal": true
+          }
+        ],
+        "deployment_checks": [
+          {
+            "id": 153710667250,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/49879350197/job/153710667250"
+          },
+          {
+            "id": 153710667223,
+            "name": "report-build-status",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/49879350197/job/153710667223"
+          },
+          {
+            "id": 153710454116,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/49879350197/job/153710454116"
+          }
+        ],
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "prepared_kurmanji_files_byte_identical": true,
+        "published_english_files_byte_identical": true,
+        "other_catalogue_rows_preserved": 71
+      },
+      "public_files": [
+        {
+          "file": "CITATION.bib",
+          "language": "language_neutral",
+          "format": "BIB",
+          "bytes": 341,
+          "sha256": "70b6aace346d3bbec95d544bb5ab369750f230cf4ab28dab793ec2e33ba720eb",
+          "git_blob": "fd7a491b2a1b2ccb6e8c3986cf968d94c4a02f02",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/CITATION.bib?download=1"
+        },
+        {
+          "file": "LICENSE.txt",
+          "language": "language_neutral",
+          "format": "TXT",
+          "bytes": 139,
+          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+          "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/LICENSE.txt?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01-sources.zip",
+          "language": "en",
+          "format": "ZIP",
+          "bytes": 38758,
+          "sha256": "7bdff915f0a86ceb33ac1c0d1dcf09e42b643570be4989477f5f36c9ef5036d3",
+          "git_blob": "b0697dd22245c719b246cb97fd0d9ce76678d5ba",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01-sources.zip?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 261132,
+          "sha256": "cea377b972d66ee7237fb64c141001df03953b75fbc9d06b0c738296d9858ad5",
+          "git_blob": "ac3620311ab75de8ced3f2d115cd35943a4cd638",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.docx?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.fulltext.json",
+          "language": "en",
+          "format": "JSON_FULLTEXT",
+          "bytes": 185310,
+          "sha256": "bcead2bb68eabbd423b43db623b85aca85cb11ae39d46ca2b8169b5ec262aacb",
+          "git_blob": "ef7d5066ba8bcf27ddc25d8ee8202364fcb16db7",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 135152,
+          "sha256": "d299845cbe415f40d2bef112e25a5c086e15d81cbf43a00d556cc94fe2944764",
+          "git_blob": "d10a292673642930d9d7645b6e4345d74ba506dd",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.html?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.md",
+          "language": "en",
+          "format": "MD",
+          "bytes": 71094,
+          "sha256": "acd833a34a2a3d71e1da216de2857f22b969d323fded4a415e50f386707279a8",
+          "git_blob": "5452f41074db87eb12cbfb29785c6e5767079d57",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 511327,
+          "sha256": "62be336f79c844aa226a7d51cd7220c6f85720b906897b4305750de781af7cab",
+          "git_blob": "0b1ed72cee4f9142c5fc0515ae253b8f4fff717f",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.pdf?download=1"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.docx",
+          "language": "kmr",
+          "format": "DOCX",
+          "bytes": 268201,
+          "sha256": "bf582032cde90f0d05310ec8d911fb48fcf39780aff65ea78a8550418e6f2cc9",
+          "git_blob": "9685343afe33c7dfd68b805e8a381f36aac713c3",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.fulltext.json",
+          "language": "kmr",
+          "format": "JSON_FULLTEXT",
+          "bytes": 188616,
+          "sha256": "e74e6933cb6f621e04018e4ea5afc2f937be24b1b8b8077b61573e2b77e597f1",
+          "git_blob": "48b82a6e176aaac62b5be3d394cfba7c3da835a6",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.html",
+          "language": "kmr",
+          "format": "HTML",
+          "bytes": 136666,
+          "sha256": "d5a55775b0bf864724fd0912585d7193054cda8a16cf68cc182ad62171a3dff5",
+          "git_blob": "5d66a3808397302670c9dafe434c99a36bcd6958",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.md",
+          "language": "kmr",
+          "format": "MD",
+          "bytes": 72870,
+          "sha256": "461301df16262b7399735cb53c2825065dee06ba7a99bdc49e3a12f50e9f4300",
+          "git_blob": "8e00a781a2d05292ca91f7d220e1f68377f35c28",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.pdf",
+          "language": "kmr",
+          "format": "PDF",
+          "bytes": 529700,
+          "sha256": "d6b6d8ded05d2cfe85f8ff6235c0c7ac3610fead5c962d446a512339d182a4fd",
+          "git_blob": "ca21d71387603283bb7b4c411d9bb84abfa4a143",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/animal-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 3905,
+          "sha256": "07180f95857c26e9c5aead572631f9469887b06360c84602e3ee0ad0668cb565",
+          "git_blob": "6e682c44659f34ad3d2cafd914dbe551b21208ce",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/animal-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 3904,
+          "sha256": "39fe4ecfd935cd87dfe850e37a917af028c77a6765ccd6ad199d8d4912a4c5f4",
+          "git_blob": "1517011f043876724f045c0161a74e822f74fc86",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/division-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 15330,
+          "sha256": "4a50497ff5833666cce6d7c2c5373d03d1f6f3aa6a9a86410560517ee7e06f6e",
+          "git_blob": "094b8e433ac568211c4d3ae2e1270961c59bda74",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/division-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 15436,
+          "sha256": "768e06795383f8eba1008a3b0d2f474c821d4d4088921dbe52ff755eefcafa2b",
+          "git_blob": "ae5ef7ced3458f75ee08f94e50641f1dd4137f4b",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/phase-domain-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 5010,
+          "sha256": "ec0c540284bc4f3ab76d08f03c8e0c25ce9f1b49d071e240ee8721ffb6432f7d",
+          "git_blob": "676a306323550f6f8d4ab4b4a25827c4f157eca0",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/phase-domain-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 5015,
+          "sha256": "38ab32d0a33020ff2c1f18b0f3071836731daabbd9f3e0a258f9de43d788ddd4",
+          "git_blob": "14809052ba28f012f1778243647f953674e11aa9",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/system-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 8668,
+          "sha256": "90b8bf96fe14df6133ac5136386c6cd27d80b4af445e864db6a3e351e6d3f2e4",
+          "git_blob": "c04557febedae71c5a5a77c86969df77dcbb030d",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/system-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 8676,
+          "sha256": "5d763c060475649528b953a4760ecf8b011c7a035754886ee7dc02abe3893815",
+          "git_blob": "c4aab73254b4633ad956224adbc7d1cbff9f87c7",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        }
+      ],
+      "matching_turkish_source_details_included": false,
+      "translation": {
+        "language": "kmr",
+        "scientific_version": "v02-r01",
+        "source_doi": "10.5281/zenodo.25268674",
+        "separate_doi": null
+      },
+      "missing_inputs": [
+        "The research-site role must retrieve and verify the matching complete Turkish text within its existing authorized source workflow before publishing."
+      ],
+      "instructions": [
+        "Use the same named English and Kurmanji files from the pinned public showcase commit; preserve their hashes and scientific contents.",
+        "Obtain and verify matching Turkish full text within the research-site conversation's own authorized source workflow. This public handoff contains only already-public showcase files.",
+        "Update the existing article route and site catalogue only under the research-site conversation's own start command.",
+        "Tick the research-site row only after actual live EN/TR/Kurmanji publication and file checks."
+      ],
+      "scientific_final_author_acceptance": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "target_version": "v02-r01",
+      "target_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html"
     },
     {
       "queue_position": 6,
@@ -3609,15 +4230,15 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "Y03-GECIS-01@v03-r01",
-  "next_item": "Y03-GECIS-01@v03-r01",
+  "next_queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
+  "next_item": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 19,
-    "unchecked": 53
+    "completed": 18,
+    "unchecked": 54
   },
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
@@ -3721,6 +4342,614 @@
           "url": "https://zenodo.org/records/25267499/files/transition_models.py?download=1"
         }
       ]
+    },
+    {
+      "queue_position": 5,
+      "execution_order": 5,
+      "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
+      "article_id": "VAROLMA-DUZEN-SISTEM-01",
+      "code": "ZS-SYS-22",
+      "title": "Varolmanın Düzeni ve Sistem Haritası",
+      "scientific_version": "v02-r01",
+      "checked": false,
+      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "owner_role": "RESEARCH_SITE_CONVERSATION",
+      "claim": null,
+      "published_version_doi": "10.5281/zenodo.25268674",
+      "zenodo_record_url": "https://zenodo.org/records/25268674",
+      "source_repository": "veysieken000-ctrl/hebun-zanabun",
+      "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+      "source_publication_record": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "showcase_publication_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+      "showcase_queue_completion_commit": "9ef3133d32440034cabf2ba66b3304b5cfd4bc07",
+      "showcase_completion_evidence": {
+        "verification_scope": "Showcase live publication, stable entry, catalogue, language links, downloads and machine-readable files; all 32 changed files compared byte-for-byte to the pinned public repository commit. Scientific manuscript review is not claimed.",
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25268674",
+        "checked_at": "2026-12-16T19:05:16.498Z",
+        "remote_readback_exact_files": 32,
+        "live_byte_equal_files": 32,
+        "files": [
+          {
+            "path": "llms.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/llms.txt",
+            "status": 200,
+            "bytes": 19586,
+            "sha256": "c858b0dd4fee49c527fb5b913b439f01021edc7b3a73c1038def49058bd11251",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+            "status": 200,
+            "bytes": 3457,
+            "sha256": "6f3ad7a509bb295ead880352cbf49284a846c95bb3f4676a333397e871f39fe9",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publication-catalog.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publication-catalog.json",
+            "status": 200,
+            "bytes": 85056,
+            "sha256": "e84fbe216a7015e3dacad3e149e0ce4c2291f210c2f00440dd51d7a4e24403d5",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+            "status": 200,
+            "bytes": 341,
+            "sha256": "70b6aace346d3bbec95d544bb5ab369750f230cf4ab28dab793ec2e33ba720eb",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.cff",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.cff",
+            "status": 200,
+            "bytes": 426,
+            "sha256": "926922d0c430f43d22b265906e904116986e9544859a43b27077db5d2307e95a",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/FILE-MANIFEST.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/FILE-MANIFEST.json",
+            "status": 200,
+            "bytes": 7623,
+            "sha256": "3e65b876b9476346b423f149827e2cbd86051935ecf66c24c246257adc95b7a3",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+            "status": 200,
+            "bytes": 139,
+            "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "bytes": 13767,
+            "sha256": "3e13ecb50c31808eae2258df5886f1222dc6bef46c4f13be5086cf76ea96f8fd",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+            "status": 200,
+            "bytes": 15897,
+            "sha256": "ed5dcf20aab95776f39f78d04f6c46d0b7cab16fd0dc89e1a5ab7b09d391d32c",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+            "status": 200,
+            "bytes": 38758,
+            "sha256": "7bdff915f0a86ceb33ac1c0d1dcf09e42b643570be4989477f5f36c9ef5036d3",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+            "status": 200,
+            "bytes": 261132,
+            "sha256": "cea377b972d66ee7237fb64c141001df03953b75fbc9d06b0c738296d9858ad5",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+            "status": 200,
+            "bytes": 185310,
+            "sha256": "bcead2bb68eabbd423b43db623b85aca85cb11ae39d46ca2b8169b5ec262aacb",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+            "status": 200,
+            "bytes": 135152,
+            "sha256": "d299845cbe415f40d2bef112e25a5c086e15d81cbf43a00d556cc94fe2944764",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+            "status": 200,
+            "bytes": 71094,
+            "sha256": "acd833a34a2a3d71e1da216de2857f22b969d323fded4a415e50f386707279a8",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+            "status": 200,
+            "bytes": 511327,
+            "sha256": "62be336f79c844aa226a7d51cd7220c6f85720b906897b4305750de781af7cab",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+            "status": 200,
+            "bytes": 268201,
+            "sha256": "bf582032cde90f0d05310ec8d911fb48fcf39780aff65ea78a8550418e6f2cc9",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+            "status": 200,
+            "bytes": 188616,
+            "sha256": "e74e6933cb6f621e04018e4ea5afc2f937be24b1b8b8077b61573e2b77e597f1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+            "status": 200,
+            "bytes": 136666,
+            "sha256": "d5a55775b0bf864724fd0912585d7193054cda8a16cf68cc182ad62171a3dff5",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+            "status": 200,
+            "bytes": 72870,
+            "sha256": "461301df16262b7399735cb53c2825065dee06ba7a99bdc49e3a12f50e9f4300",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+            "status": 200,
+            "bytes": 529700,
+            "sha256": "d6b6d8ded05d2cfe85f8ff6235c0c7ac3610fead5c962d446a512339d182a4fd",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html",
+            "status": 200,
+            "bytes": 136186,
+            "sha256": "32a8969a86008c7fe85a5f7175cbfbd38dd94393d3d88a0f11d7c278fedf6a80",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+            "status": 200,
+            "bytes": 3905,
+            "sha256": "07180f95857c26e9c5aead572631f9469887b06360c84602e3ee0ad0668cb565",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+            "status": 200,
+            "bytes": 3904,
+            "sha256": "39fe4ecfd935cd87dfe850e37a917af028c77a6765ccd6ad199d8d4912a4c5f4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+            "status": 200,
+            "bytes": 15330,
+            "sha256": "4a50497ff5833666cce6d7c2c5373d03d1f6f3aa6a9a86410560517ee7e06f6e",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+            "status": 200,
+            "bytes": 15436,
+            "sha256": "768e06795383f8eba1008a3b0d2f474c821d4d4088921dbe52ff755eefcafa2b",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+            "status": 200,
+            "bytes": 5010,
+            "sha256": "ec0c540284bc4f3ab76d08f03c8e0c25ce9f1b49d071e240ee8721ffb6432f7d",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+            "status": 200,
+            "bytes": 5015,
+            "sha256": "38ab32d0a33020ff2c1f18b0f3071836731daabbd9f3e0a258f9de43d788ddd4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+            "status": 200,
+            "bytes": 8668,
+            "sha256": "90b8bf96fe14df6133ac5136386c6cd27d80b4af445e864db6a3e351e6d3f2e4",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+            "status": 200,
+            "bytes": 8676,
+            "sha256": "5d763c060475649528b953a4760ecf8b011c7a035754886ee7dc02abe3893815",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+            "status": 200,
+            "bytes": 4620,
+            "sha256": "9e13c04a405e9bf0197a9c630b6b65e7b13df6207cb989254cd44f30247dc1be",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html",
+            "status": 200,
+            "bytes": 137700,
+            "sha256": "8e0a41248f2a8a62073762b23c658e815f3344128adfa74e9c2a5e3887e851c1",
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/llms.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/llms.txt",
+            "status": 200,
+            "bytes": 535,
+            "sha256": "efbf596f4de32a6468eb56f8e2c9184fecf47e2b957b06e27ea3d7af9fecae7c",
+            "repository_bytes_equal": true
+          }
+        ],
+        "deployment_checks": [
+          {
+            "id": 153710667250,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/49879350197/job/153710667250"
+          },
+          {
+            "id": 153710667223,
+            "name": "report-build-status",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/49879350197/job/153710667223"
+          },
+          {
+            "id": 153710454116,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/49879350197/job/153710454116"
+          }
+        ],
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "prepared_kurmanji_files_byte_identical": true,
+        "published_english_files_byte_identical": true,
+        "other_catalogue_rows_preserved": 71
+      },
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "public_files": [
+        {
+          "file": "CITATION.bib",
+          "language": "language_neutral",
+          "format": "BIB",
+          "bytes": 341,
+          "sha256": "70b6aace346d3bbec95d544bb5ab369750f230cf4ab28dab793ec2e33ba720eb",
+          "git_blob": "fd7a491b2a1b2ccb6e8c3986cf968d94c4a02f02",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/CITATION.bib?download=1"
+        },
+        {
+          "file": "LICENSE.txt",
+          "language": "language_neutral",
+          "format": "TXT",
+          "bytes": 139,
+          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+          "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/LICENSE.txt?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01-sources.zip",
+          "language": "en",
+          "format": "ZIP",
+          "bytes": 38758,
+          "sha256": "7bdff915f0a86ceb33ac1c0d1dcf09e42b643570be4989477f5f36c9ef5036d3",
+          "git_blob": "b0697dd22245c719b246cb97fd0d9ce76678d5ba",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01-sources.zip?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 261132,
+          "sha256": "cea377b972d66ee7237fb64c141001df03953b75fbc9d06b0c738296d9858ad5",
+          "git_blob": "ac3620311ab75de8ced3f2d115cd35943a4cd638",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.docx?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.fulltext.json",
+          "language": "en",
+          "format": "JSON_FULLTEXT",
+          "bytes": 185310,
+          "sha256": "bcead2bb68eabbd423b43db623b85aca85cb11ae39d46ca2b8169b5ec262aacb",
+          "git_blob": "ef7d5066ba8bcf27ddc25d8ee8202364fcb16db7",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 135152,
+          "sha256": "d299845cbe415f40d2bef112e25a5c086e15d81cbf43a00d556cc94fe2944764",
+          "git_blob": "d10a292673642930d9d7645b6e4345d74ba506dd",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.html?download=1"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.md",
+          "language": "en",
+          "format": "MD",
+          "bytes": 71094,
+          "sha256": "acd833a34a2a3d71e1da216de2857f22b969d323fded4a415e50f386707279a8",
+          "git_blob": "5452f41074db87eb12cbfb29785c6e5767079d57",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-EN-v02-r01.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 511327,
+          "sha256": "62be336f79c844aa226a7d51cd7220c6f85720b906897b4305750de781af7cab",
+          "git_blob": "0b1ed72cee4f9142c5fc0515ae253b8f4fff717f",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+          "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.pdf?download=1"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.docx",
+          "language": "kmr",
+          "format": "DOCX",
+          "bytes": 268201,
+          "sha256": "bf582032cde90f0d05310ec8d911fb48fcf39780aff65ea78a8550418e6f2cc9",
+          "git_blob": "9685343afe33c7dfd68b805e8a381f36aac713c3",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.fulltext.json",
+          "language": "kmr",
+          "format": "JSON_FULLTEXT",
+          "bytes": 188616,
+          "sha256": "e74e6933cb6f621e04018e4ea5afc2f937be24b1b8b8077b61573e2b77e597f1",
+          "git_blob": "48b82a6e176aaac62b5be3d394cfba7c3da835a6",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.html",
+          "language": "kmr",
+          "format": "HTML",
+          "bytes": 136666,
+          "sha256": "d5a55775b0bf864724fd0912585d7193054cda8a16cf68cc182ad62171a3dff5",
+          "git_blob": "5d66a3808397302670c9dafe434c99a36bcd6958",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.md",
+          "language": "kmr",
+          "format": "MD",
+          "bytes": 72870,
+          "sha256": "461301df16262b7399735cb53c2825065dee06ba7a99bdc49e3a12f50e9f4300",
+          "git_blob": "8e00a781a2d05292ca91f7d220e1f68377f35c28",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "VAROLMA-KU-v02-r01.pdf",
+          "language": "kmr",
+          "format": "PDF",
+          "bytes": 529700,
+          "sha256": "d6b6d8ded05d2cfe85f8ff6235c0c7ac3610fead5c962d446a512339d182a4fd",
+          "git_blob": "ca21d71387603283bb7b4c411d9bb84abfa4a143",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/animal-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 3905,
+          "sha256": "07180f95857c26e9c5aead572631f9469887b06360c84602e3ee0ad0668cb565",
+          "git_blob": "6e682c44659f34ad3d2cafd914dbe551b21208ce",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/animal-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 3904,
+          "sha256": "39fe4ecfd935cd87dfe850e37a917af028c77a6765ccd6ad199d8d4912a4c5f4",
+          "git_blob": "1517011f043876724f045c0161a74e822f74fc86",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/division-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 15330,
+          "sha256": "4a50497ff5833666cce6d7c2c5373d03d1f6f3aa6a9a86410560517ee7e06f6e",
+          "git_blob": "094b8e433ac568211c4d3ae2e1270961c59bda74",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/division-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 15436,
+          "sha256": "768e06795383f8eba1008a3b0d2f474c821d4d4088921dbe52ff755eefcafa2b",
+          "git_blob": "ae5ef7ced3458f75ee08f94e50641f1dd4137f4b",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/phase-domain-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 5010,
+          "sha256": "ec0c540284bc4f3ab76d08f03c8e0c25ce9f1b49d071e240ee8721ffb6432f7d",
+          "git_blob": "676a306323550f6f8d4ab4b4a25827c4f157eca0",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/phase-domain-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 5015,
+          "sha256": "38ab32d0a33020ff2c1f18b0f3071836731daabbd9f3e0a258f9de43d788ddd4",
+          "git_blob": "14809052ba28f012f1778243647f953674e11aa9",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/system-map-en.svg",
+          "language": "en",
+          "format": "SVG",
+          "bytes": 8668,
+          "sha256": "90b8bf96fe14df6133ac5136386c6cd27d80b4af445e864db6a3e351e6d3f2e4",
+          "git_blob": "c04557febedae71c5a5a77c86969df77dcbb030d",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        },
+        {
+          "file": "figures/system-map-ku.svg",
+          "language": "kmr",
+          "format": "SVG",
+          "bytes": 8676,
+          "sha256": "5d763c060475649528b953a4760ecf8b011c7a035754886ee7dc02abe3893815",
+          "git_blob": "c4aab73254b4633ad956224adbc7d1cbff9f87c7",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+          "source_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+        }
+      ],
+      "matching_turkish_source_details_included": false,
+      "translation": {
+        "language": "kmr",
+        "scientific_version": "v02-r01",
+        "source_doi": "10.5281/zenodo.25268674",
+        "separate_doi": null
+      },
+      "missing_inputs": [
+        "The research-site role must retrieve and verify the matching complete Turkish text within its existing authorized source workflow before publishing."
+      ],
+      "upstream_checked": true,
+      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "instructions": [
+        "Use the same named English and Kurmanji files from the pinned public showcase commit; preserve their hashes and scientific contents.",
+        "Obtain and verify matching Turkish full text within the research-site conversation's own authorized source workflow. This public handoff contains only already-public showcase files.",
+        "Update the existing article route and site catalogue only under the research-site conversation's own start command.",
+        "Tick the research-site row only after actual live EN/TR/Kurmanji publication and file checks."
+      ],
+      "scientific_final_author_acceptance": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false
     }
   ],
   "completed_items": [
