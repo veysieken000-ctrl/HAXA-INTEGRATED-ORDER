@@ -1,6 +1,6 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **18/72**.
+Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **19/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -21,7 +21,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 5. [ ] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
-8. [ ] **Y03-GECIS-01 — Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `IN_PROGRESS_RESEARCH_SITE_UPDATE`
+8. [x] **Y03-GECIS-01 — Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `LIVE_PUBLICATION_VERIFIED`
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v08-r02 · [DOI](https://doi.org/10.5281/zenodo.25136380) · `LIVE_PUBLICATION_VERIFIED`
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25135781) · `LIVE_PUBLICATION_VERIFIED`
@@ -101,3 +101,7 @@ Beklenen bilgiler:
 ## 8. makale · doğrudan kaynak aktarımı · 16 Aralık 2026
 
 Kullanıcının açık talimatıyla onaylı Corpus v03-r01 dosyaları ve yayımlanmış Zenodo 25267499 kaydı doğrulandı. Site güncellemesi bu kaynaklardan yürütülüyor. Önceki bekleme kaydı tarihçedir; vitrin aşamasının tamamlandığı varsayılmadı. İşaret canlı site doğrulamasından sonra konulacak.
+
+## 8. makale · canlı site doğrulandı · 16 Aralık 2026
+
+Y03-GECIS-01 v03-r01 üç dilde yayımlandı; 49/49 canlı dosya eşleşti. 8. satır tamamlandı. [Yayın ve doğrulama alındısı](publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json). Önceki bekleme ve aktarım notları tarihçedir.

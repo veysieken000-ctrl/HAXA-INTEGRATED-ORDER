@@ -1364,15 +1364,26 @@
       "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-GECIS-01@v03-r01",
-      "checked": false,
-      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
-      "claim": {
-        "owner": "RESEARCH_SITE_CONVERSATION",
-        "task": "Y03-GECIS-01-v03-r01-site-2026-12-16",
-        "claimed_on": "2026-12-16",
-        "timezone": "Europe/Istanbul"
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "49/49 live files match prepared bytes; three scientific bodies, 15 manuscript downloads, two models, six source Zenodo downloads, DOI metadata and v02 archive verified.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "16926464ce3f6f6a0a6ef5b066cd55e57bf3fba1",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/index.html",
+        "files": 49,
+        "downloads": 15,
+        "model_supplements": 2,
+        "published_version_doi": "10.5281/zenodo.25267499",
+        "checked_at": "2026-12-16",
+        "receipt_path": "publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "f16903156d3c0b9f17d5099802331c1a10b36a02",
+        "receipt_sha256": "61b7b015f2cb282a7cb1cfcf739c60e6386195a664d2b9889b77a338b4fcf1ca",
+        "pages_run_id": 49883446041,
+        "pages_conclusion": "success"
       },
-      "completion_evidence": null,
       "history": [
         {
           "event": "SITE_START_BLOCKED_MISSING_UPSTREAM_HANDOFF",
@@ -1398,12 +1409,20 @@
           "source_content_commit": "b97d2796c149ee3172043e312d29d42fb762c1bd",
           "source_publication_doi": "10.5281/zenodo.25267499",
           "showcase_stage_complete": false
+        },
+        {
+          "event": "RESEARCH_SITE_LIVE_PUBLICATION_VERIFIED",
+          "date": "2026-12-16",
+          "publication_commit": "16926464ce3f6f6a0a6ef5b066cd55e57bf3fba1",
+          "receipt_path": "publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+          "receipt_sha256": "61b7b015f2cb282a7cb1cfcf739c60e6386195a664d2b9889b77a338b4fcf1ca",
+          "direct_source_transfer_authorized": true
         }
       ],
-      "handoff_state": "AWAITING_COMPLETION",
-      "current_public_version": "v02",
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v03-r01",
       "article_route": "makaleler/Y03-GECIS-01.html",
-      "current_reading_route": "publications/Y03-GECIS-01/v02/index.html",
+      "current_reading_route": "publications/Y03-GECIS-01/v03-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25267499",
       "required_languages": [
         "en",
@@ -1416,7 +1435,7 @@
       "handoff_origin": "USER_AUTHORIZED_DIRECT_CORPUS_ZENODO_TRANSFER",
       "showcase_stage_complete": false,
       "handoff_reference": {
-        "collection": "pending_items",
+        "collection": "completed_items",
         "queue_key": "Y03-GECIS-01@v03-r01"
       }
     },
@@ -4237,112 +4256,12 @@
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 18,
-    "unchecked": 54
+    "completed": 19,
+    "unchecked": 53
   },
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "pending_items": [
-    {
-      "queue_position": 8,
-      "execution_order": 8,
-      "queue_key": "Y03-GECIS-01@v03-r01",
-      "article_id": "Y03-GECIS-01",
-      "code": "ZS-SYS-12",
-      "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
-      "scientific_version": "v03-r01",
-      "checked": false,
-      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
-      "owner_role": "RESEARCH_SITE_CONVERSATION",
-      "claim": {
-        "owner": "RESEARCH_SITE_CONVERSATION",
-        "task": "Y03-GECIS-01-v03-r01-site-2026-12-16",
-        "claimed_on": "2026-12-16",
-        "timezone": "Europe/Istanbul"
-      },
-      "published_version_doi": "10.5281/zenodo.25267499",
-      "zenodo_record_url": "https://zenodo.org/records/25267499",
-      "doi_bearing_publication_language": "en",
-      "scientific_original_language": "en",
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "source_content_commit": "b97d2796c149ee3172043e312d29d42fb762c1bd",
-      "source_receipt_commit": "ae0f95ec6d0eaaf7e86cf024c548c1b86327678d",
-      "handoff_origin": "USER_AUTHORIZED_DIRECT_CORPUS_ZENODO_TRANSFER",
-      "showcase_stage_complete": false,
-      "source_publication_verified": true,
-      "private_input_languages": [
-        "tr",
-        "kmr"
-      ],
-      "private_source_files_verified": true,
-      "missing_inputs": [],
-      "public_files": [
-        {
-          "file": "Y03-GECIS-01-EN-v03-r01.docx",
-          "filename": "Y03-GECIS-01-EN-v03-r01.docx",
-          "language": "en",
-          "format": "DOCX",
-          "bytes": 49649,
-          "sha256": "95373418abce4aab73527929dfa10bcec9335afb4ff92bdfc8b24fd6cf99d352",
-          "md5": "cead3707b882a7bb29abb01f33074e0d",
-          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.docx?download=1"
-        },
-        {
-          "file": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
-          "filename": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
-          "language": "en",
-          "format": "JSON_FULLTEXT",
-          "bytes": 56767,
-          "sha256": "b7a3081b74f7601630376f8e64effc07f40ce8b0fa4ad4e7d30ce6e159441a2b",
-          "md5": "9b87dd70d0ceb684808e178bc2953e1f",
-          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.fulltext.json?download=1"
-        },
-        {
-          "file": "Y03-GECIS-01-EN-v03-r01.html",
-          "filename": "Y03-GECIS-01-EN-v03-r01.html",
-          "language": "en",
-          "format": "HTML",
-          "bytes": 83491,
-          "sha256": "a453c91727bba3277be29853a04d13af112ccb10249ec1e3feff38209072fa98",
-          "md5": "2e2f915edd9e63443c16f4cf9d3e17c8",
-          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.html?download=1"
-        },
-        {
-          "file": "Y03-GECIS-01-EN-v03-r01.pdf",
-          "filename": "Y03-GECIS-01-EN-v03-r01.pdf",
-          "language": "en",
-          "format": "PDF",
-          "bytes": 309323,
-          "sha256": "2880c404b88b32cfa83332004d4b5e8f650438b8e238842c6dc75f88c65e7f37",
-          "md5": "7a8d6c2453541a7b34f5e80ebb8d10fd",
-          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.pdf?download=1"
-        },
-        {
-          "file": "model-results.json",
-          "filename": "model-results.json",
-          "language": "language_neutral",
-          "format": "JSON",
-          "bytes": 5097,
-          "sha256": "c2fcdee78ba500be3a8ae5fbb9ec1f04030d583e13636587a1f5ca9d63c67266",
-          "md5": "cb28455d3fd1144e3293333ca2d8fd6a",
-          "url": "https://zenodo.org/records/25267499/files/model-results.json?download=1"
-        },
-        {
-          "file": "transition_models.py",
-          "filename": "transition_models.py",
-          "language": "language_neutral",
-          "format": "PY",
-          "bytes": 13230,
-          "sha256": "658ccf5ab4d36094cd4e38ef788adf251207473d765887a45bd2850914f76d84",
-          "md5": "0047a35e88c4abfbdbb615bafa9ced4e",
-          "url": "https://zenodo.org/records/25267499/files/transition_models.py?download=1"
-        }
-      ]
-    },
     {
       "queue_position": 5,
       "execution_order": 5,
@@ -6534,15 +6453,129 @@
       },
       "site_publication_commit": "cb19fd0501e2f1a22129f0c212a396af3382050b",
       "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A03/v14-r01/SITE-PUBLICATION-RECEIPT.json"
+    },
+    {
+      "queue_position": 8,
+      "execution_order": 8,
+      "queue_key": "Y03-GECIS-01@v03-r01",
+      "article_id": "Y03-GECIS-01",
+      "code": "ZS-SYS-12",
+      "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
+      "scientific_version": "v03-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "owner_role": "RESEARCH_SITE_CONVERSATION",
+      "claim": null,
+      "published_version_doi": "10.5281/zenodo.25267499",
+      "zenodo_record_url": "https://zenodo.org/records/25267499",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "source_content_commit": "b97d2796c149ee3172043e312d29d42fb762c1bd",
+      "source_receipt_commit": "ae0f95ec6d0eaaf7e86cf024c548c1b86327678d",
+      "handoff_origin": "USER_AUTHORIZED_DIRECT_CORPUS_ZENODO_TRANSFER",
+      "showcase_stage_complete": false,
+      "source_publication_verified": true,
+      "private_input_languages": [
+        "tr",
+        "kmr"
+      ],
+      "private_source_files_verified": true,
+      "missing_inputs": [],
+      "public_files": [
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.docx",
+          "filename": "Y03-GECIS-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 49649,
+          "sha256": "95373418abce4aab73527929dfa10bcec9335afb4ff92bdfc8b24fd6cf99d352",
+          "md5": "cead3707b882a7bb29abb01f33074e0d",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
+          "filename": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
+          "language": "en",
+          "format": "JSON_FULLTEXT",
+          "bytes": 56767,
+          "sha256": "b7a3081b74f7601630376f8e64effc07f40ce8b0fa4ad4e7d30ce6e159441a2b",
+          "md5": "9b87dd70d0ceb684808e178bc2953e1f",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.html",
+          "filename": "Y03-GECIS-01-EN-v03-r01.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 83491,
+          "sha256": "a453c91727bba3277be29853a04d13af112ccb10249ec1e3feff38209072fa98",
+          "md5": "2e2f915edd9e63443c16f4cf9d3e17c8",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.html?download=1"
+        },
+        {
+          "file": "Y03-GECIS-01-EN-v03-r01.pdf",
+          "filename": "Y03-GECIS-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 309323,
+          "sha256": "2880c404b88b32cfa83332004d4b5e8f650438b8e238842c6dc75f88c65e7f37",
+          "md5": "7a8d6c2453541a7b34f5e80ebb8d10fd",
+          "url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.pdf?download=1"
+        },
+        {
+          "file": "model-results.json",
+          "filename": "model-results.json",
+          "language": "language_neutral",
+          "format": "JSON",
+          "bytes": 5097,
+          "sha256": "c2fcdee78ba500be3a8ae5fbb9ec1f04030d583e13636587a1f5ca9d63c67266",
+          "md5": "cb28455d3fd1144e3293333ca2d8fd6a",
+          "url": "https://zenodo.org/records/25267499/files/model-results.json?download=1"
+        },
+        {
+          "file": "transition_models.py",
+          "filename": "transition_models.py",
+          "language": "language_neutral",
+          "format": "PY",
+          "bytes": 13230,
+          "sha256": "658ccf5ab4d36094cd4e38ef788adf251207473d765887a45bd2850914f76d84",
+          "md5": "0047a35e88c4abfbdbb615bafa9ced4e",
+          "url": "https://zenodo.org/records/25267499/files/transition_models.py?download=1"
+        }
+      ],
+      "completion_evidence": {
+        "verification_scope": "49/49 live files match prepared bytes; three scientific bodies, 15 manuscript downloads, two models, six source Zenodo downloads, DOI metadata and v02 archive verified.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "16926464ce3f6f6a0a6ef5b066cd55e57bf3fba1",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/index.html",
+        "files": 49,
+        "downloads": 15,
+        "model_supplements": 2,
+        "published_version_doi": "10.5281/zenodo.25267499",
+        "checked_at": "2026-12-16",
+        "receipt_path": "publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "f16903156d3c0b9f17d5099802331c1a10b36a02",
+        "receipt_sha256": "61b7b015f2cb282a7cb1cfcf739c60e6386195a664d2b9889b77a338b4fcf1ca",
+        "pages_run_id": 49883446041,
+        "pages_conclusion": "success"
+      },
+      "site_publication_commit": "16926464ce3f6f6a0a6ef5b066cd55e57bf3fba1",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json"
     }
   ],
   "last_completed_task": {
-    "article_id": "A03",
-    "scientific_version": "v14-r01",
-    "queue_position": 7,
-    "publication_commit": "cb19fd0501e2f1a22129f0c212a396af3382050b",
-    "receipt_path": "publications/A03/v14-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "1ef0b484ca4f1078e194ab5f22877a76d172f6cd",
-    "checked_on": "2026-12-15"
+    "article_id": "Y03-GECIS-01",
+    "scientific_version": "v03-r01",
+    "queue_position": 8,
+    "publication_commit": "16926464ce3f6f6a0a6ef5b066cd55e57bf3fba1",
+    "receipt_path": "publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "f16903156d3c0b9f17d5099802331c1a10b36a02",
+    "checked_on": "2026-12-16"
   }
 }
