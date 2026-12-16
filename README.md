@@ -94,9 +94,10 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 **From Inclusion to Onset: Temporal Support and the Earliest Recorded Trace** · [DOI](https://doi.org/10.5281/zenodo.24814351) · [English](publications/L2-VARLIK/v07/en.html) · [Kurmancî](publications/L2-VARLIK/v07/ku.html) · [Machine-readable full text](publications/L2-VARLIK/v07/MACHINE-READABLE.json). CC BY 4.0. Author preprint. AI assistance disclosed; final human translation acceptance not recorded.
 
-## Y03-GECIS-01 v02 — original preprint and Kurmancî
+## Y03-GECIS-01 v03-r01 — Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions
 
-**Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions** · [DOI](https://doi.org/10.5281/zenodo.24787001) · [English](publications/Y03-GECIS-01/v02/en.html) · [Kurmancî](publications/Y03-GECIS-01/v02/ku.html) · [Machine-readable text](publications/Y03-GECIS-01/v02/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.
+[İngilizce yayın DOI](https://doi.org/10.5281/zenodo.25267499) · CC BY 4.0.
+[Türkçe](publications/Y03-GECIS-01/v03-r01/tr.html) · [English](publications/Y03-GECIS-01/v03-r01/en.html) · [Kurmancî](publications/Y03-GECIS-01/v03-r01/ku.html) · [Dosyalar ve atıf](publications/Y03-GECIS-01/v03-r01/index.html) · [Üç dilde tam metin JSON](publications/Y03-GECIS-01/v03-r01/MACHINE-READABLE.json) · [Modeller ve sonuçlar](verification/Y03-GECIS-01/v03-r01/index.html) · [v02 arşivi](publications/Y03-GECIS-01/v02/index.html).
 
 ## Y03-KULTUR-DEGER-01 v03 — original preprint and Kurmancî
 

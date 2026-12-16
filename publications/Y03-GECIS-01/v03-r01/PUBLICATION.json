@@ -1,0 +1,227 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-GECIS-01",
+  "code": "ZS-SYS-12",
+  "queue_position": 8,
+  "fixed_catalogue_number": 12,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+  "titles": {
+    "en": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+    "tr": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
+    "kmr": "Derbasbûnên di Navbera Rehendan de: Nasname, Hilgir û Mercên Astanê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-16",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25267499",
+  "doi_url": "https://doi.org/10.5281/zenodo.25267499",
+  "concept_doi": "10.5281/zenodo.24787000",
+  "zenodo_record_url": "https://zenodo.org/records/25267499",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-GECIS-01/v03-r01/index.html",
+  "english": "publications/Y03-GECIS-01/v03-r01/en.html",
+  "turkish": "publications/Y03-GECIS-01/v03-r01/tr.html",
+  "kurmanci": "publications/Y03-GECIS-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-GECIS-01/v03-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "Y03-GECIS-01-EN-v03-r01.docx",
+      "language": "en",
+      "format": "DOCX",
+      "bytes": 49649,
+      "sha256": "95373418abce4aab73527929dfa10bcec9335afb4ff92bdfc8b24fd6cf99d352",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.docx?download=1"
+    },
+    {
+      "file": "Y03-GECIS-01-EN-v03-r01.fulltext.json",
+      "language": "en",
+      "format": "JSON_FULLTEXT",
+      "bytes": 56767,
+      "sha256": "b7a3081b74f7601630376f8e64effc07f40ce8b0fa4ad4e7d30ce6e159441a2b",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.fulltext.json?download=1"
+    },
+    {
+      "file": "Y03-GECIS-01-EN-v03-r01.html",
+      "language": "en",
+      "format": "HTML",
+      "bytes": 83491,
+      "sha256": "a453c91727bba3277be29853a04d13af112ccb10249ec1e3feff38209072fa98",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.html?download=1"
+    },
+    {
+      "file": "Y03-GECIS-01-EN-v03-r01.md",
+      "language": "en",
+      "format": "MD",
+      "bytes": 49891,
+      "sha256": "b9733fc33da784dd549d335f087687af931abb31920092117d47d610136bf347",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.md"
+    },
+    {
+      "file": "Y03-GECIS-01-EN-v03-r01.pdf",
+      "language": "en",
+      "format": "PDF",
+      "bytes": 309323,
+      "sha256": "2880c404b88b32cfa83332004d4b5e8f650438b8e238842c6dc75f88c65e7f37",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25267499/files/Y03-GECIS-01-EN-v03-r01.pdf?download=1"
+    },
+    {
+      "file": "Y03-GECIS-01-KU-v03-r01.docx",
+      "language": "kmr",
+      "format": "DOCX",
+      "bytes": 49768,
+      "sha256": "961130af8f152011953e7bb3c77c123f93378522a567e3555d3ce1a4a5de8996",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.docx"
+    },
+    {
+      "file": "Y03-GECIS-01-KU-v03-r01.fulltext.json",
+      "language": "kmr",
+      "format": "JSON_FULLTEXT",
+      "bytes": 58931,
+      "sha256": "0d4abe2e388de2c119eef1e66acbaf0a195a959a5ec1f15a2aacb09db7d00968",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "Y03-GECIS-01-KU-v03-r01.html",
+      "language": "kmr",
+      "format": "HTML",
+      "bytes": 86392,
+      "sha256": "a4c9671112d236afc6a960defa750a57a9dfd99db4409217d7c18d891fe3a72a",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.html"
+    },
+    {
+      "file": "Y03-GECIS-01-KU-v03-r01.md",
+      "language": "kmr",
+      "format": "MD",
+      "bytes": 52304,
+      "sha256": "5e1ff0c3f335ac55dd5636bdd3ef0af03cf8c422de83390e0b218970bd2f7a36",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.md"
+    },
+    {
+      "file": "Y03-GECIS-01-KU-v03-r01.pdf",
+      "language": "kmr",
+      "format": "PDF",
+      "bytes": 310868,
+      "sha256": "1f9eed78cbc34e4d608f63adabfa754bf0456ebe886344f50e4336fd913cf19e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.pdf"
+    },
+    {
+      "file": "Y03-GECIS-01-TR-v03-r01.docx",
+      "language": "tr",
+      "format": "DOCX",
+      "bytes": 49922,
+      "sha256": "7772dd4bec0af1047cf526b536ce5e44edb70cce28e979e44db445908893a156",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-TR-v03-r01.docx"
+    },
+    {
+      "file": "Y03-GECIS-01-TR-v03-r01.fulltext.json",
+      "language": "tr",
+      "format": "JSON_FULLTEXT",
+      "bytes": 55937,
+      "sha256": "2886ee857d31ce44847f1125b7f5fceece0eed11869e6a63ae43434dbadd3d09",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-TR-v03-r01.fulltext.json"
+    },
+    {
+      "file": "Y03-GECIS-01-TR-v03-r01.html",
+      "language": "tr",
+      "format": "HTML",
+      "bytes": 82473,
+      "sha256": "572cd7f85f159ffa898acc6b7190af3d2109ab2b9323d8246770137450e654ee",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-TR-v03-r01.html"
+    },
+    {
+      "file": "Y03-GECIS-01-TR-v03-r01.md",
+      "language": "tr",
+      "format": "MD",
+      "bytes": 49404,
+      "sha256": "c5fbcfa7470c779d0ef2f2112dede0dda8aa6b5f76f141e9d06e72dcfe5f7286",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-TR-v03-r01.md"
+    },
+    {
+      "file": "Y03-GECIS-01-TR-v03-r01.pdf",
+      "language": "tr",
+      "format": "PDF",
+      "bytes": 307540,
+      "sha256": "98ca0583eaa8e98b4479d7270eaf988810f387a438b6632bc8f94e3b22dbba1f",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-TR-v03-r01.pdf"
+    }
+  ],
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "scientific_version": "v03-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25267499",
+    "separate_doi": null,
+    "ai_assisted": true,
+    "independent_language_review_complete": false
+  },
+  "counts_each_language": {
+    "main_sections": 12,
+    "subsections": 33,
+    "tables": 5,
+    "display_equations": 13,
+    "math_expressions": 89
+  },
+  "pdf_pages": {
+    "en": 18,
+    "tr": 17,
+    "kmr": 18
+  },
+  "doi_history": [
+    {
+      "version": "v02",
+      "doi": "10.5281/zenodo.24787001",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-GECIS-01/v02/index.html",
+      "preserved": true
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "transition_models.py",
+      "bytes": 13230,
+      "sha256": "658ccf5ab4d36094cd4e38ef788adf251207473d765887a45bd2850914f76d84",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/transition_models.py",
+      "zenodo_url": "https://zenodo.org/records/25267499/files/transition_models.py?download=1"
+    },
+    {
+      "file": "model-results.json",
+      "bytes": 5097,
+      "sha256": "c2fcdee78ba500be3a8ae5fbb9ec1f04030d583e13636587a1f5ca9d63c67266",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/model-results.json",
+      "zenodo_url": "https://zenodo.org/records/25267499/files/model-results.json?download=1"
+    }
+  ],
+  "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/index.html",
+  "source": {
+    "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+    "commit": "b97d2796c149ee3172043e312d29d42fb762c1bd",
+    "scientific_body_unchanged": true,
+    "source_files_verified": 17,
+    "english_zenodo_files_byte_identical": true,
+    "turkish_kurmanji_prepared_files_byte_identical": true,
+    "direct_site_transfer_authorized": true,
+    "showcase_completion_inferred": false
+  },
+  "author_publication_permission_recorded": true,
+  "scientific_final_author_review_complete": false,
+  "independent_peer_review_complete": false
+}

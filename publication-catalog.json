@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 72,
@@ -569,28 +569,37 @@
       ],
       "science_order": 8,
       "science_section": 2,
-      "title": "Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları",
+      "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
       "title_en": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
       "question": "Boyut değişiminde kimlik nasıl izlenir?",
       "route": "makaleler/Y03-GECIS-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02",
+      "public_version": "v03-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-GECIS-01/v02/en.html"
+          "path": "publications/Y03-GECIS-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-GECIS-01/v03-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-GECIS-01/v02/ku.html"
+          "path": "publications/Y03-GECIS-01/v03-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-GECIS-01/v02/index.html",
-      "machine_path": "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-GECIS-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-GECIS-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H01"
-      ]
+      ],
+      "title_ku": "Derbasbûnên di Navbera Rehendan de: Nasname, Hilgir û Mercên Astanê",
+      "doi": "10.5281/zenodo.25267499",
+      "doi_state": "PUBLISHED",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/index.html"
     },
     {
       "key": "A15",

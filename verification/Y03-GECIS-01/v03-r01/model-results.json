@@ -1,0 +1,193 @@
+{
+  "schema": "zanistarast.gecis.finite-analysis.v2",
+  "article_id": "Y03-GECIS-01",
+  "version": "v03-r01",
+  "inherited_v02": {
+    "schema": "zanistarast.gecis.finite-analysis.v1",
+    "graphs_enumerated": 530,
+    "cases": 12420,
+    "predicate_comparisons": 24840,
+    "mismatches": [],
+    "by_size": [
+      {
+        "vertices": 1,
+        "graphs": 2,
+        "cases": 4
+      },
+      {
+        "vertices": 2,
+        "graphs": 16,
+        "cases": 128
+      },
+      {
+        "vertices": 3,
+        "graphs": 512,
+        "cases": 12288
+      }
+    ],
+    "named_countermodels": [
+      {
+        "case": "closure_without_target",
+        "possible": false,
+        "necessary": false
+      },
+      {
+        "case": "possible_not_necessary",
+        "possible": true,
+        "necessary": false
+      },
+      {
+        "case": "forced_target",
+        "possible": true,
+        "necessary": true
+      },
+      {
+        "case": "dead_end_is_not_success",
+        "possible": false,
+        "necessary": false
+      },
+      {
+        "case": "waiting_loop_requires_fairness",
+        "possible": true,
+        "necessary": false
+      },
+      {
+        "case": "initial_target",
+        "possible": true,
+        "necessary": true
+      },
+      {
+        "case": "empty_target",
+        "possible": false,
+        "necessary": false
+      }
+    ],
+    "mixed_continuity_counterhistory": {
+      "stages": [
+        "parent_at_t0",
+        "parent_at_t1",
+        "offspring_at_t2"
+      ],
+      "entity_ids": [
+        "P",
+        "P",
+        "C"
+      ],
+      "links": [
+        "individual_identity",
+        "lineage"
+      ],
+      "composite_is_individual_identity": false
+    },
+    "semantics": {
+      "all_maximal_paths": true,
+      "fairness_assumed": false,
+      "dead_end_outside_target_is_failure": true,
+      "initial_target_is_success": true
+    },
+    "scope": "Finite synthetic graph verification only; no physical, biological, clinical or afterlife data."
+  },
+  "carrier_witness_extension": {
+    "configured_graph_target_start_models": 2056,
+    "complete_label_outcomes_examined": 5010,
+    "predicate_comparisons": 14132,
+    "certified_possible_models": 1156,
+    "certified_necessary_models": 1060,
+    "mismatches": 0,
+    "by_size": [
+      {
+        "vertices": 1,
+        "edge_label_configurations": 4,
+        "target_start_cases": 8
+      },
+      {
+        "vertices": 2,
+        "edge_label_configurations": 256,
+        "target_start_cases": 2048
+      }
+    ],
+    "all_combinations_are_formal_test_inputs_not_physical_identity_models": true,
+    "completion_independence_or_probability_inferred": false
+  },
+  "named_carrier_cases": {
+    "cases": [
+      {
+        "case": "verified_chain",
+        "ordinary_possible": true,
+        "ordinary_necessary": true,
+        "certified_possible": true,
+        "certified_necessary": true
+      },
+      {
+        "case": "unresolved_link",
+        "ordinary_possible": true,
+        "ordinary_necessary": true,
+        "certified_possible": false,
+        "certified_necessary": false
+      },
+      {
+        "case": "established_different_carrier",
+        "ordinary_possible": true,
+        "ordinary_necessary": true,
+        "certified_possible": false,
+        "certified_necessary": false
+      },
+      {
+        "case": "target_guaranteed_mixed_carriers",
+        "ordinary_possible": true,
+        "ordinary_necessary": true,
+        "certified_possible": true,
+        "certified_necessary": false
+      },
+      {
+        "case": "verified_waiting_loop",
+        "ordinary_possible": true,
+        "ordinary_necessary": false,
+        "certified_possible": true,
+        "certified_necessary": false
+      },
+      {
+        "case": "nontarget_dead_end",
+        "ordinary_possible": false,
+        "ordinary_necessary": false,
+        "certified_possible": false,
+        "certified_necessary": false
+      },
+      {
+        "case": "initial_target",
+        "ordinary_possible": true,
+        "ordinary_necessary": true,
+        "certified_possible": true,
+        "certified_necessary": true
+      }
+    ],
+    "edge_deletion_counterexample": {
+      "ordinary_necessary": true,
+      "certified_necessary": false,
+      "incorrect_result_after_deleting_failed_edge": true
+    },
+    "coupled_completion_family": {
+      "family_size": 2,
+      "all_actual_family_predicates": [
+        false,
+        false
+      ],
+      "optimistic_envelope_predicates": [
+        true,
+        true
+      ],
+      "optimistic_envelope_not_in_family": true,
+      "empty_families_not_accepted_as_evidence": true
+    },
+    "unresolved_is_not_an_assertion_of_actual_nonidentity": true
+  },
+  "schwarzschild": {
+    "exact_positive_rational_substitutions": 27,
+    "unit_dimensions": "K has length^-4; G*M/c^2 has length",
+    "new_observations": 0
+  },
+  "passed": true,
+  "new_empirical_data": 0,
+  "independent_language_or_peer_review_claimed": false,
+  "scope": "Conditional finite models and witnesses; no numerical identity, spirit or postmortem event inferred from computation."
+}

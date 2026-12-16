@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.public-current.v1",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
   "role": "Bilimsel site, .org araştırmacı görünümü, .com anlatım/video görünümü ve AI erişim kayıtları",
   "author": {
@@ -77,16 +77,6 @@
     "publications/Y03-KULTUR-DEGER-01/v03/fulltext-ku.json",
     "publications/Y03-KULTUR-DEGER-01/v03/Y03-KULTUR-DEGER-01-v03-EN-scholarlyarticle.jsonld",
     "publications/Y03-KULTUR-DEGER-01/v03/ku.jsonld",
-    "publications/Y03-GECIS-01/v02/README.md",
-    "publications/Y03-GECIS-01/v02/index.html",
-    "publications/Y03-GECIS-01/v02/PUBLICATION.json",
-    "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json",
-    "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN-fulltext.json",
-    "publications/Y03-GECIS-01/v02/fulltext-ku.json",
-    "publications/Y03-GECIS-01/v02/Y03-GECIS-01-v02-EN-scholarlyarticle.jsonld",
-    "publications/Y03-GECIS-01/v02/ku.jsonld",
-    "publications/Y03-GECIS-01/v02/en-text-math.html",
-    "publications/Y03-GECIS-01/v02/ku-text-math.html",
     "publications/L2-VARLIK/v07/README.md",
     "publications/L2-VARLIK/v07/index.html",
     "publications/L2-VARLIK/v07/PUBLICATION.json",
@@ -230,7 +220,15 @@
     "publications/A03/v14-r01/tr.html",
     "publications/A03/v14-r01/ku.html",
     "publications/A03/v14-r01/PUBLICATION.json",
-    "publications/A03/v14-r01/MACHINE-READABLE.json"
+    "publications/A03/v14-r01/MACHINE-READABLE.json",
+    "publications/Y03-GECIS-01/v03-r01/index.html",
+    "publications/Y03-GECIS-01/v03-r01/en.html",
+    "publications/Y03-GECIS-01/v03-r01/tr.html",
+    "publications/Y03-GECIS-01/v03-r01/ku.html",
+    "publications/Y03-GECIS-01/v03-r01/PUBLICATION.json",
+    "publications/Y03-GECIS-01/v03-r01/MACHINE-READABLE.json",
+    "publications/Y03-GECIS-01/v03-r01/fulltext-tr.json",
+    "publications/Y03-GECIS-01/v03-r01/fulltext-ku.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -383,18 +381,55 @@
     },
     {
       "article_id": "Y03-GECIS-01",
-      "version": "v02",
+      "version": "v03-r01",
       "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
-      "doi": "10.5281/zenodo.24787001",
+      "doi": "10.5281/zenodo.25267499",
       "status": "AUTHOR_PREPRINT",
-      "record": "publications/Y03-GECIS-01/v02/PUBLICATION.json",
-      "reading_page": "publications/Y03-GECIS-01/v02/index.html",
+      "record": "publications/Y03-GECIS-01/v03-r01/PUBLICATION.json",
+      "reading_page": "publications/Y03-GECIS-01/v03-r01/index.html",
       "languages": [
         "en",
+        "tr",
         "kmr"
       ],
-      "kurmanci_translation": "v02-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json"
+      "kurmanci_translation": "v03-r01; AI-assisted; independent language review open",
+      "machine_readable": "publications/Y03-GECIS-01/v03-r01/MACHINE-READABLE.json",
+      "date": "2026-12-16",
+      "original": "publications/Y03-GECIS-01/v03-r01/en.html",
+      "turkish": "publications/Y03-GECIS-01/v03-r01/tr.html",
+      "kurmanci": "publications/Y03-GECIS-01/v03-r01/ku.html",
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/index.html",
+      "translation": {
+        "languages": [
+          "tr",
+          "kmr"
+        ],
+        "scientific_version": "v03-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25267499",
+        "separate_doi": null,
+        "ai_assisted": true,
+        "independent_language_review_complete": false
+      },
+      "scientific_final_author_review_complete": false,
+      "independent_peer_review_complete": false,
+      "publication_history": [
+        {
+          "article_id": "Y03-GECIS-01",
+          "version": "v02",
+          "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
+          "doi": "10.5281/zenodo.24787001",
+          "status": "AUTHOR_PREPRINT",
+          "record": "publications/Y03-GECIS-01/v02/PUBLICATION.json",
+          "reading_page": "publications/Y03-GECIS-01/v02/index.html",
+          "languages": [
+            "en",
+            "kmr"
+          ],
+          "kurmanci_translation": "v02-ku-t01; AI-assisted; human final acceptance not recorded; no separate DOI",
+          "machine_readable": "publications/Y03-GECIS-01/v02/MACHINE-READABLE.json"
+        }
+      ]
     },
     {
       "article_id": "L2-VARLIK",
