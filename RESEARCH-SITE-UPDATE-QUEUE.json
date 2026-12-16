@@ -1485,24 +1485,58 @@
       "legacy_number": 34,
       "phase": "ZS",
       "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
-      "scientific_version": "v08",
-      "queue_key": "A15@v08",
+      "scientific_version": "v10-r02",
+      "queue_key": "A15@v10-r02",
       "checked": false,
-      "status": "AWAITING_SHOWCASE_HANDOFF",
-      "claim": null,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "A15-v10-r02-site-2026-12-16",
+        "claimed_on": "2026-12-16",
+        "timezone": "Europe/Istanbul"
+      },
       "completion_evidence": null,
-      "history": [],
+      "history": [
+        {
+          "event": "SITE_START_ON_VERIFIED_PUBLISHED_VERSION",
+          "date": "2026-12-16",
+          "previous_queue_entry": {
+            "queue_key": "A15@v08",
+            "scientific_version": "v08",
+            "status": "AWAITING_SHOWCASE_HANDOFF",
+            "checked": false,
+            "current_public_version": "v09-r01",
+            "current_reading_route": "publications/A15/v09-r01/index.html"
+          },
+          "source_stage": "ZENODO",
+          "site_start_authorized_after_handoff_status_reported": true
+        }
+      ],
       "handoff_state": "AWAITING_COMPLETION",
       "current_public_version": "v09-r01",
       "article_route": "makaleler/A15.html",
       "current_reading_route": "publications/A15/v09-r01/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25270061",
       "required_languages": [
         "en",
         "tr",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": false,
+      "handoff_origin": "DIRECT_SITE_START_AFTER_LIVE_ZENODO_VERIFICATION",
+      "showcase_stage_complete": false,
+      "source_publication_verified": true,
+      "zenodo_record_url": "https://zenodo.org/records/25270061",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "source_verification": {
+        "published_source_stage": "ZENODO",
+        "published_version_doi": "10.5281/zenodo.25270061",
+        "english_zenodo_files": 9,
+        "site_source_files": 19,
+        "scientific_body_matches_approved_source": true
+      },
+      "missing_inputs": []
     },
     {
       "queue_position": 10,
@@ -4287,8 +4321,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "A15@v08",
-  "next_item": "A15@v08",
+  "next_queue_key": "A15@v10-r02",
+  "next_item": "A15@v10-r02",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
@@ -4299,7 +4333,48 @@
   },
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
-  "pending_items": [],
+  "pending_items": [
+    {
+      "scientific_version": "v10-r02",
+      "queue_key": "A15@v10-r02",
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "A15-v10-r02-site-2026-12-16",
+        "claimed_on": "2026-12-16",
+        "timezone": "Europe/Istanbul"
+      },
+      "checked": false,
+      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_origin": "DIRECT_SITE_START_AFTER_LIVE_ZENODO_VERIFICATION",
+      "upstream_checked": false,
+      "showcase_stage_complete": false,
+      "source_publication_verified": true,
+      "published_version_doi": "10.5281/zenodo.25270061",
+      "zenodo_record_url": "https://zenodo.org/records/25270061",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "source_verification": {
+        "published_source_stage": "ZENODO",
+        "published_version_doi": "10.5281/zenodo.25270061",
+        "english_zenodo_files": 9,
+        "site_source_files": 19,
+        "scientific_body_matches_approved_source": true
+      },
+      "missing_inputs": [],
+      "queue_position": 9,
+      "execution_order": 9,
+      "article_id": "A15",
+      "code": "ZS-SYS-34",
+      "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "owner_role": "RESEARCH_SITE_CONVERSATION"
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
