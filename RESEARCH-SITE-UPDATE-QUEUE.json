@@ -1487,15 +1487,26 @@
       "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
       "scientific_version": "v10-r02",
       "queue_key": "A15@v10-r02",
-      "checked": false,
-      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
-      "claim": {
-        "owner": "RESEARCH_SITE_CONVERSATION",
-        "task": "A15-v10-r02-site-2026-12-16",
-        "claimed_on": "2026-12-16",
-        "timezone": "Europe/Istanbul"
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verification_scope": "42 live files matched the immutable publication commit. Three complete readers, 15 manuscript downloads, three model files, the English Zenodo DOI and the v09-r01 archive were verified.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/index.html",
+        "files": 42,
+        "downloads": 15,
+        "model_supplements": 3,
+        "published_version_doi": "10.5281/zenodo.25270061",
+        "checked_at": "2026-12-16",
+        "receipt_path": "publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "ec5c39af10cd77552f428f10a8377163d77b76e2",
+        "receipt_sha256": "6466f4155534ddf2ea4433cf407cbdc6b88302fbc6e90d99637f5d3a49ff66f3",
+        "pages_run_id": 49894211594,
+        "pages_conclusion": "success"
       },
-      "completion_evidence": null,
       "history": [
         {
           "event": "SITE_START_ON_VERIFIED_PUBLISHED_VERSION",
@@ -1510,12 +1521,20 @@
           },
           "source_stage": "ZENODO",
           "site_start_authorized_after_handoff_status_reported": true
+        },
+        {
+          "event": "RESEARCH_SITE_LIVE_PUBLICATION_VERIFIED",
+          "date": "2026-12-16",
+          "publication_commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+          "receipt_path": "publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+          "receipt_sha256": "6466f4155534ddf2ea4433cf407cbdc6b88302fbc6e90d99637f5d3a49ff66f3",
+          "source_stage": "ZENODO"
         }
       ],
-      "handoff_state": "AWAITING_COMPLETION",
-      "current_public_version": "v09-r01",
+      "handoff_state": "TERMINAL_STAGE",
+      "current_public_version": "v10-r02",
       "article_route": "makaleler/A15.html",
-      "current_reading_route": "publications/A15/v09-r01/index.html",
+      "current_reading_route": "publications/A15/v10-r02/index.html",
       "published_version_doi": "10.5281/zenodo.25270061",
       "required_languages": [
         "en",
@@ -1536,7 +1555,11 @@
         "site_source_files": 19,
         "scientific_body_matches_approved_source": true
       },
-      "missing_inputs": []
+      "missing_inputs": [],
+      "handoff_reference": {
+        "collection": "completed_items",
+        "queue_key": "A15@v10-r02"
+      }
     },
     {
       "queue_position": 10,
@@ -4321,60 +4344,19 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "A15@v10-r02",
-  "next_item": "A15@v10-r02",
+  "next_queue_key": "A13@v05",
+  "next_item": "A13@v05",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 20,
-    "unchecked": 52
+    "completed": 21,
+    "unchecked": 51
   },
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
-  "pending_items": [
-    {
-      "scientific_version": "v10-r02",
-      "queue_key": "A15@v10-r02",
-      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
-      "claim": {
-        "owner": "RESEARCH_SITE_CONVERSATION",
-        "task": "A15-v10-r02-site-2026-12-16",
-        "claimed_on": "2026-12-16",
-        "timezone": "Europe/Istanbul"
-      },
-      "checked": false,
-      "handoff_state": "AWAITING_COMPLETION",
-      "handoff_origin": "DIRECT_SITE_START_AFTER_LIVE_ZENODO_VERIFICATION",
-      "upstream_checked": false,
-      "showcase_stage_complete": false,
-      "source_publication_verified": true,
-      "published_version_doi": "10.5281/zenodo.25270061",
-      "zenodo_record_url": "https://zenodo.org/records/25270061",
-      "doi_bearing_publication_language": "en",
-      "scientific_original_language": "en",
-      "source_verification": {
-        "published_source_stage": "ZENODO",
-        "published_version_doi": "10.5281/zenodo.25270061",
-        "english_zenodo_files": 9,
-        "site_source_files": 19,
-        "scientific_body_matches_approved_source": true
-      },
-      "missing_inputs": [],
-      "queue_position": 9,
-      "execution_order": 9,
-      "article_id": "A15",
-      "code": "ZS-SYS-34",
-      "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "owner_role": "RESEARCH_SITE_CONVERSATION"
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 1,
@@ -6698,15 +6680,69 @@
       },
       "site_publication_commit": "ef32e15b5d0972dee0811d1358559bc60ebba5fa",
       "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/SITE-PUBLICATION-RECEIPT.json"
+    },
+    {
+      "scientific_version": "v10-r02",
+      "queue_key": "A15@v10-r02",
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "checked": true,
+      "handoff_state": "TERMINAL_STAGE",
+      "handoff_origin": "DIRECT_SITE_START_AFTER_LIVE_ZENODO_VERIFICATION",
+      "upstream_checked": false,
+      "showcase_stage_complete": false,
+      "source_publication_verified": true,
+      "published_version_doi": "10.5281/zenodo.25270061",
+      "zenodo_record_url": "https://zenodo.org/records/25270061",
+      "doi_bearing_publication_language": "en",
+      "scientific_original_language": "en",
+      "source_verification": {
+        "published_source_stage": "ZENODO",
+        "published_version_doi": "10.5281/zenodo.25270061",
+        "english_zenodo_files": 9,
+        "site_source_files": 19,
+        "scientific_body_matches_approved_source": true
+      },
+      "missing_inputs": [],
+      "queue_position": 9,
+      "execution_order": 9,
+      "article_id": "A15",
+      "code": "ZS-SYS-34",
+      "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "owner_role": "RESEARCH_SITE_CONVERSATION",
+      "completion_evidence": {
+        "verification_scope": "42 live files matched the immutable publication commit. Three complete readers, 15 manuscript downloads, three model files, the English Zenodo DOI and the v09-r01 archive were verified.",
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/index.html",
+        "files": 42,
+        "downloads": 15,
+        "model_supplements": 3,
+        "published_version_doi": "10.5281/zenodo.25270061",
+        "checked_at": "2026-12-16",
+        "receipt_path": "publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "ec5c39af10cd77552f428f10a8377163d77b76e2",
+        "receipt_sha256": "6466f4155534ddf2ea4433cf407cbdc6b88302fbc6e90d99637f5d3a49ff66f3",
+        "pages_run_id": 49894211594,
+        "pages_conclusion": "success"
+      },
+      "site_publication_commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json"
     }
   ],
   "last_completed_task": {
-    "article_id": "VAROLMA-DUZEN-SISTEM-01",
-    "scientific_version": "v02-r01",
-    "queue_position": 5,
-    "publication_commit": "ef32e15b5d0972dee0811d1358559bc60ebba5fa",
-    "receipt_path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "14390463bf31ecf4b60f93755468a6b1d56d8e8c",
+    "article_id": "A15",
+    "scientific_version": "v10-r02",
+    "queue_position": 9,
+    "publication_commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+    "receipt_path": "publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "ec5c39af10cd77552f428f10a8377163d77b76e2",
     "checked_on": "2026-12-16"
   }
 }

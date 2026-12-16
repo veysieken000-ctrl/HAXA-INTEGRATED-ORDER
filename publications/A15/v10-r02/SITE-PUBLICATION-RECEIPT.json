@@ -1,0 +1,746 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "A15",
+  "code": "ZS-SYS-34",
+  "queue_position": 9,
+  "fixed_catalogue_number": 34,
+  "scientific_version": "v10-r02",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "verified_on": "2026-12-16",
+  "timezone": "Europe/Istanbul",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "publication_commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/40b60604dbb0cfe06337f93793ff1263913f11e5",
+  "deployment": {
+    "id": 49894211594,
+    "name": "pages build and deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/49894211594",
+    "jobs": [
+      {
+        "id": 153763019580,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/49894211594/job/153763019580"
+      },
+      {
+        "id": 153763590122,
+        "name": "report-build-status",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/49894211594/job/153763590122"
+      },
+      {
+        "id": 153763590157,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/49894211594/job/153763590157"
+      }
+    ]
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "titles": {
+    "en": "Being, New Production, and Inquiry about the Creator",
+    "tr": "Varlık, Yeni Üretim ve Yaratıcı Hakkında Araştırma",
+    "kmr": "Hebûn, Hilberîna Nû û Lêkolîn li ser Afirîner"
+  },
+  "license": "CC-BY-4.0",
+  "doi_bearing_publication_language": "en",
+  "published_version_doi": "10.5281/zenodo.25270061",
+  "concept_doi": "10.5281/zenodo.25136059",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A15.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/MACHINE-READABLE.json",
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/FILE-MANIFEST.json",
+  "verification_resources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/index.html",
+  "source_transfer": {
+    "method": "DIRECT_SITE_START_AFTER_LIVE_ZENODO_VERIFICATION",
+    "published_source_stage": "ZENODO",
+    "site_start_authorized_after_handoff_status_reported": true,
+    "showcase_stage_complete_at_site_start": false,
+    "site_sources": {
+      "source_files_verified": 19,
+      "zenodo_downloads_verified": 9,
+      "source_and_published_english_html_body_equal": true,
+      "source_and_published_english_json_scientific_fields_equal": true,
+      "english_json_changed_metadata_keys": [
+        "doi",
+        "presentation_version",
+        "publication_date",
+        "publication_state",
+        "record_id",
+        "record_url",
+        "schema_org"
+      ],
+      "published_presentation_files": [
+        "A15-EN-v10-r02.fulltext.json",
+        "A15-EN-v10-r02.html",
+        "CITATION.bib"
+      ],
+      "version_doi": "10.5281/zenodo.25270061",
+      "previous_version_doi": "10.5281/zenodo.25136060",
+      "concept_doi": "10.5281/zenodo.25136059"
+    }
+  },
+  "source_zenodo_download_verification": [
+    {
+      "file": "A15-EN-v10-r02.md",
+      "status": 200,
+      "bytes": 43081,
+      "sha256": "2bf0490e58225cb36e52ca60d84efa89ea17f3bb661518462d8628747eb9c00c",
+      "md5": "b012b64f211c1313e3a98d9ec1247036",
+      "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.md?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "A15-EN-v10-r02.html",
+      "status": 200,
+      "bytes": 63264,
+      "sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+      "md5": "2bfec8be7af8b35abaf3f28a83e60e51",
+      "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.html?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "A15-EN-v10-r02.docx",
+      "status": 200,
+      "bytes": 42123,
+      "sha256": "a806c0394749d13038586d5955a7347ac1bd9d3af6f028e8bb44d614a9902205",
+      "md5": "11509bc1e42a32273a0173c9731a78ae",
+      "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.docx?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "A15-EN-v10-r02.pdf",
+      "status": 200,
+      "bytes": 250760,
+      "sha256": "38dbb1d67e534cff69050d208a9f71ec79b55b60d1b388dc8d29238fde9f1609",
+      "md5": "0e2f07eeb178dde85af39152103ba7df",
+      "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.pdf?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "A15-EN-v10-r02.fulltext.json",
+      "status": 200,
+      "bytes": 91950,
+      "sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+      "md5": "e399178b6382ee609a933dab8fcbbe50",
+      "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.fulltext.json?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "A15-models-v10-r02.py",
+      "status": 200,
+      "bytes": 8659,
+      "sha256": "2d507d606c0296fd736c8a569a2fff6873e268009c0e4bc017cea43ae936bbe6",
+      "md5": "894768e1354591ba731b9623dae15315",
+      "url": "https://zenodo.org/records/25270061/files/A15-models-v10-r02.py?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "A15-model-results-v10-r02.json",
+      "status": 200,
+      "bytes": 5263,
+      "sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614",
+      "md5": "147087db1e36d37ddfdfda56cbcec445",
+      "url": "https://zenodo.org/records/25270061/files/A15-model-results-v10-r02.json?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "requirements.txt",
+      "status": 200,
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "md5": "85809e2e13c79065d9ac458090612e27",
+      "url": "https://zenodo.org/records/25270061/files/requirements.txt?download=1",
+      "matches_published_receipt": true
+    },
+    {
+      "file": "CITATION.bib",
+      "status": 200,
+      "bytes": 308,
+      "sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+      "md5": "a23d1d60095c004b335fa1d2f125e8df",
+      "url": "https://zenodo.org/records/25270061/files/CITATION.bib?download=1",
+      "matches_published_receipt": true
+    }
+  ],
+  "doi_registry_verification": {
+    "doi": "10.5281/zenodo.25270061",
+    "version": "v10-r02",
+    "registry_state": "findable",
+    "registry_api": "https://api.datacite.org/dois/10.5281/zenodo.25270061",
+    "registered_target": "https://zenodo.org/doi/10.5281/zenodo.25270061",
+    "status": 200
+  },
+  "live_http_byte_verification": {
+    "matched": 42,
+    "total": 42,
+    "all_match": true,
+    "files": [
+      {
+        "path": "CURRENT.json",
+        "status": 200,
+        "bytes": 46272,
+        "sha256": "814af927e8dd52f85ab3b59bec94552927da539428f95f5dd5e33ef61935e1ec",
+        "matches_prepared": true
+      },
+      {
+        "path": "ai-discovery.json",
+        "status": 200,
+        "bytes": 34189,
+        "sha256": "2bc81be9a9ad8c1fde1a7de0c2827edcfb3e5e808408f44ab3ad8b719233e460",
+        "matches_prepared": true
+      },
+      {
+        "path": "llms.txt",
+        "status": 200,
+        "bytes": 39978,
+        "sha256": "e003a8c0f6d75fbbeac0914f3e0e1bd9af7371b65536827ed5e687fc8762eb5a",
+        "matches_prepared": true
+      },
+      {
+        "path": "makaleler/A15.html",
+        "status": 200,
+        "bytes": 4201,
+        "sha256": "9284b5dedf066e572e9d774749ff3c8e84261ed334c52c46228374a3594a269c",
+        "matches_prepared": true
+      },
+      {
+        "path": "publication-catalog.json",
+        "status": 200,
+        "bytes": 88326,
+        "sha256": "075f9edfaec92195971feb62605d7d07c44957e771e432b4cbbfa22068a48f50",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-EN-v10-r02.docx",
+        "status": 200,
+        "bytes": 42123,
+        "sha256": "a806c0394749d13038586d5955a7347ac1bd9d3af6f028e8bb44d614a9902205",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-EN-v10-r02.fulltext.json",
+        "status": 200,
+        "bytes": 91950,
+        "sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-EN-v10-r02.html",
+        "status": 200,
+        "bytes": 63264,
+        "sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-EN-v10-r02.md",
+        "status": 200,
+        "bytes": 43081,
+        "sha256": "2bf0490e58225cb36e52ca60d84efa89ea17f3bb661518462d8628747eb9c00c",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-EN-v10-r02.pdf",
+        "status": 200,
+        "bytes": 250760,
+        "sha256": "38dbb1d67e534cff69050d208a9f71ec79b55b60d1b388dc8d29238fde9f1609",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-KU-v10-r02.docx",
+        "status": 200,
+        "bytes": 42534,
+        "sha256": "904425a7543cbb05e049f2f79b155290b175f36dbed8169aa62751a9def0112d",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-KU-v10-r02.fulltext.json",
+        "status": 200,
+        "bytes": 95548,
+        "sha256": "8ab5d7144c2b542d5d5ac10b3725d0d8a846e2e03278c004a0947e7038d4b1f0",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-KU-v10-r02.html",
+        "status": 200,
+        "bytes": 64904,
+        "sha256": "a9ed6f5ba0493bbe64ff75d3986065bc3f42b8a484bebde7df1395fb41fa645b",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-KU-v10-r02.md",
+        "status": 200,
+        "bytes": 45170,
+        "sha256": "9e1ad28593f2d4de2df2b52328c51b8f76b46b3f0937ff17b5369743b8014831",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-KU-v10-r02.pdf",
+        "status": 200,
+        "bytes": 250959,
+        "sha256": "2edac2fc39152510d292051b44c4f3757d54051b3d2af901f9a43d89a09466a5",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-TR-v10-r02.docx",
+        "status": 200,
+        "bytes": 42418,
+        "sha256": "2b4ec247e162b12e2e7fb271ff12676202c6ecf9c3f653c0c50e8a0ec6f18db4",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-TR-v10-r02.fulltext.json",
+        "status": 200,
+        "bytes": 93403,
+        "sha256": "89175e74e3a2e91cab862f24feeacff306ce838b0807afe74cf24c575c481820",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-TR-v10-r02.html",
+        "status": 200,
+        "bytes": 63875,
+        "sha256": "4261a1827fc7f00314b0802a8ada1211aa5ed915dcb974924fc245a6fc6b48ad",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-TR-v10-r02.md",
+        "status": 200,
+        "bytes": 44028,
+        "sha256": "47f08efa1adeddec92f6474984be35a519b43bb8a952add9a9398a79237e5f8e",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/A15-TR-v10-r02.pdf",
+        "status": 200,
+        "bytes": 251525,
+        "sha256": "4b4c8ce71f570a7412c21e5e8f96ef6803d4322389f008b1d658163ec3ee981e",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/CITATION.bib",
+        "status": 200,
+        "bytes": 308,
+        "sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/CITATION.cff",
+        "status": 200,
+        "bytes": 454,
+        "sha256": "c518cf272d4a32e27aed6a968fd87ed012bc9d7d997352ae3e05776001b7b870",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/FILE-MANIFEST.json",
+        "status": 200,
+        "bytes": 9256,
+        "sha256": "6e6b9da2014c4089fc45cdc415812c77072058f768d5ea386ffbd469517eda62",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/MACHINE-READABLE.json",
+        "status": 200,
+        "bytes": 9133,
+        "sha256": "42e224cdc0d5be80cecf5efdb493807d68e6d4c299130a9cc6eb7b88b01684bf",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/PUBLICATION.json",
+        "status": 200,
+        "bytes": 9652,
+        "sha256": "0a02826b01218545c1f0a544d7caffd75f0573bdb577aa4ec3c3a65c7251d4a6",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/SHA256SUMS",
+        "status": 200,
+        "bytes": 2566,
+        "sha256": "1687e7ecd6a99ad499736b8ba793d0a7b1f93d7a9ea78d15a80bdc2ce3e4b257",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/en.html",
+        "status": 200,
+        "bytes": 61025,
+        "sha256": "93f5d8c0f8eafdb45dcf04ed817d76157129dec78abf4b8dfdbecf418bc042af",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/en.jsonld",
+        "status": 200,
+        "bytes": 618,
+        "sha256": "20a0491fda4ec6604cc3afd424d9c240be3c7b312f419c7e99ca35bd4f65a44a",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/fulltext-ku.json",
+        "status": 200,
+        "bytes": 96247,
+        "sha256": "d7e937300032b523f0eb5d73c810a1d9f517ffa71cb18241f206aa9a4708575c",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/fulltext-tr.json",
+        "status": 200,
+        "bytes": 94102,
+        "sha256": "bc936c6fe2745c3c30957624c6204e7caec76cb4231d418eafafe69158856a75",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/index.html",
+        "status": 200,
+        "bytes": 3551,
+        "sha256": "392bbd70e5a9702fbf77c891e8e8e31f27129fe3be5af41af4205c6f14fa39d2",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/ku.html",
+        "status": 200,
+        "bytes": 62953,
+        "sha256": "0168abb4173f27621ca8142cf22ef654218415251e69b763c31dfff04e8887eb",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/ku.jsonld",
+        "status": 200,
+        "bytes": 664,
+        "sha256": "c02ab58e752173a20e97c0189c3a86eb34b1a9f1d82fbe92cc69469bc4d39108",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/llms.txt",
+        "status": 200,
+        "bytes": 781,
+        "sha256": "f56ec26a6f8693c4286d0549a90e86039f728c45f7fbf8e2e7834f6c647555c9",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/style.css",
+        "status": 200,
+        "bytes": 5600,
+        "sha256": "adbb260c51d84eb2a2a305e72653165c246edbbfa725d91a7f7133e8c67b1130",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/tr.html",
+        "status": 200,
+        "bytes": 61929,
+        "sha256": "7842f58050561b736c347d554de5536041d9b71a8db7deedd50f0130823a91cc",
+        "matches_prepared": true
+      },
+      {
+        "path": "publications/A15/v10-r02/tr.jsonld",
+        "status": 200,
+        "bytes": 668,
+        "sha256": "fe7c45d0152398ab6183b91c09b04b8a5ee5d6fcc241337caf09bb98278a7571",
+        "matches_prepared": true
+      },
+      {
+        "path": "scripts/build-publication-navigation.py",
+        "status": 200,
+        "bytes": 21555,
+        "sha256": "3238fbcd44d4ca7ff027a7ca2585d0bbccde8c022c6f1fd5ed84bd3b564b5be7",
+        "matches_prepared": true
+      },
+      {
+        "path": "verification/A15/v10-r02/A15-model-results-v10-r02.json",
+        "status": 200,
+        "bytes": 5263,
+        "sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614",
+        "matches_prepared": true
+      },
+      {
+        "path": "verification/A15/v10-r02/A15-models-v10-r02.py",
+        "status": 200,
+        "bytes": 8659,
+        "sha256": "2d507d606c0296fd736c8a569a2fff6873e268009c0e4bc017cea43ae936bbe6",
+        "matches_prepared": true
+      },
+      {
+        "path": "verification/A15/v10-r02/index.html",
+        "status": 200,
+        "bytes": 1286,
+        "sha256": "50f39318ad11a16d03612e7287310a885e8c722219b1714d7dda4cf57b4421cd",
+        "matches_prepared": true
+      },
+      {
+        "path": "verification/A15/v10-r02/requirements.txt",
+        "status": 200,
+        "bytes": 14,
+        "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+        "matches_prepared": true
+      }
+    ]
+  },
+  "immutable_git_readback": {
+    "commit": "40b60604dbb0cfe06337f93793ff1263913f11e5",
+    "text_files_exact": 36,
+    "binary_files_exact": 6
+  },
+  "manuscript_downloads": [
+    {
+      "file": "A15-EN-v10-r02.md",
+      "bytes": 43081,
+      "sha256": "2bf0490e58225cb36e52ca60d84efa89ea17f3bb661518462d8628747eb9c00c",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-EN-v10-r02.md",
+      "language": "en",
+      "format": "md",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.md?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.html",
+      "bytes": 63264,
+      "sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-EN-v10-r02.html",
+      "language": "en",
+      "format": "html",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.html?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.docx",
+      "bytes": 42123,
+      "sha256": "a806c0394749d13038586d5955a7347ac1bd9d3af6f028e8bb44d614a9902205",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-EN-v10-r02.docx",
+      "language": "en",
+      "format": "docx",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.docx?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.pdf",
+      "bytes": 250760,
+      "sha256": "38dbb1d67e534cff69050d208a9f71ec79b55b60d1b388dc8d29238fde9f1609",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-EN-v10-r02.pdf",
+      "language": "en",
+      "format": "pdf",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.pdf?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.fulltext.json",
+      "bytes": 91950,
+      "sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-EN-v10-r02.fulltext.json",
+      "language": "en",
+      "format": "fulltext_json",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.fulltext.json?download=1"
+    },
+    {
+      "file": "A15-TR-v10-r02.md",
+      "bytes": 44028,
+      "sha256": "47f08efa1adeddec92f6474984be35a519b43bb8a952add9a9398a79237e5f8e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-TR-v10-r02.md",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "A15-TR-v10-r02.html",
+      "bytes": 63875,
+      "sha256": "4261a1827fc7f00314b0802a8ada1211aa5ed915dcb974924fc245a6fc6b48ad",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-TR-v10-r02.html",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "A15-TR-v10-r02.docx",
+      "bytes": 42418,
+      "sha256": "2b4ec247e162b12e2e7fb271ff12676202c6ecf9c3f653c0c50e8a0ec6f18db4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-TR-v10-r02.docx",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "A15-TR-v10-r02.pdf",
+      "bytes": 251525,
+      "sha256": "4b4c8ce71f570a7412c21e5e8f96ef6803d4322389f008b1d658163ec3ee981e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-TR-v10-r02.pdf",
+      "language": "tr",
+      "format": "pdf"
+    },
+    {
+      "file": "A15-TR-v10-r02.fulltext.json",
+      "bytes": 93403,
+      "sha256": "89175e74e3a2e91cab862f24feeacff306ce838b0807afe74cf24c575c481820",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-TR-v10-r02.fulltext.json",
+      "language": "tr",
+      "format": "fulltext_json"
+    },
+    {
+      "file": "A15-KU-v10-r02.md",
+      "bytes": 45170,
+      "sha256": "9e1ad28593f2d4de2df2b52328c51b8f76b46b3f0937ff17b5369743b8014831",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-KU-v10-r02.md",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "A15-KU-v10-r02.html",
+      "bytes": 64904,
+      "sha256": "a9ed6f5ba0493bbe64ff75d3986065bc3f42b8a484bebde7df1395fb41fa645b",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-KU-v10-r02.html",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "A15-KU-v10-r02.docx",
+      "bytes": 42534,
+      "sha256": "904425a7543cbb05e049f2f79b155290b175f36dbed8169aa62751a9def0112d",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-KU-v10-r02.docx",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "A15-KU-v10-r02.pdf",
+      "bytes": 250959,
+      "sha256": "2edac2fc39152510d292051b44c4f3757d54051b3d2af901f9a43d89a09466a5",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-KU-v10-r02.pdf",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "A15-KU-v10-r02.fulltext.json",
+      "bytes": 95548,
+      "sha256": "8ab5d7144c2b542d5d5ac10b3725d0d8a846e2e03278c004a0947e7038d4b1f0",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/A15-KU-v10-r02.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext_json"
+    }
+  ],
+  "model_supplements": [
+    {
+      "file": "A15-models-v10-r02.py",
+      "bytes": 8659,
+      "sha256": "2d507d606c0296fd736c8a569a2fff6873e268009c0e4bc017cea43ae936bbe6",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/A15-models-v10-r02.py",
+      "language": "language_neutral",
+      "format": "py",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-models-v10-r02.py?download=1"
+    },
+    {
+      "file": "A15-model-results-v10-r02.json",
+      "bytes": 5263,
+      "sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/A15-model-results-v10-r02.json",
+      "language": "language_neutral",
+      "format": "json",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-model-results-v10-r02.json?download=1"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/requirements.txt",
+      "language": "language_neutral",
+      "format": "txt",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/requirements.txt?download=1"
+    }
+  ],
+  "model_reproduction": {
+    "status": "PASS",
+    "joint_models": 21008,
+    "policy_comparisons": 21008,
+    "direct_decoder_comparisons": 50,
+    "refinement_implications_checked": 49936,
+    "closed_interval_triples": 3375,
+    "mismatches": 0,
+    "reproduced_results_byte_identical": true,
+    "sympy_version": "1.14.0",
+    "results_sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614"
+  },
+  "browser_verification": {
+    "status": "VERIFIED",
+    "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/index.html",
+    "readings": [
+      {
+        "language": "en",
+        "title": "Being, New Production, and Inquiry about the Creator",
+        "tables": 3,
+        "math_expressions": 40,
+        "visible_format_links": 4
+      },
+      {
+        "language": "tr",
+        "title": "Varlık, Yeni Üretim ve Yaratıcı Hakkında Araştırma",
+        "tables": 3,
+        "math_expressions": 40,
+        "visible_format_links": 4
+      },
+      {
+        "language": "kmr",
+        "title": "Hebûn, Hilberîna Nû û Lêkolîn li ser Afirîner",
+        "tables": 3,
+        "math_expressions": 40,
+        "visible_format_links": 4
+      }
+    ],
+    "model_page_title": "Sonlu model doğrulaması",
+    "model_code_and_results_links_visible": true
+  },
+  "scientific_html_bodies": {
+    "en": {
+      "html": "en.html",
+      "body_sha256": "991ee02e63927d529b0018df260fb016b0d1a18ec122e75388f3a0c6074b456a",
+      "sections": 26,
+      "tables": 3,
+      "math_expressions": 40,
+      "display_equations": 5,
+      "pdf_pages": 14
+    },
+    "tr": {
+      "html": "tr.html",
+      "body_sha256": "1f6274f9257d1f78d78352903127563eba350bd413e7ac31d9681576ae0a1da0",
+      "sections": 26,
+      "tables": 3,
+      "math_expressions": 40,
+      "display_equations": 5,
+      "pdf_pages": 14
+    },
+    "kmr": {
+      "html": "ku.html",
+      "body_sha256": "fdb3d0ceb87345c05dce7ea2e8146697e625735c2845ea24e82f34a4f7419b7e",
+      "sections": 26,
+      "tables": 3,
+      "math_expressions": 40,
+      "display_equations": 5,
+      "pdf_pages": 14
+    }
+  },
+  "old_versions_live": [
+    {
+      "path": "publications/A15/v09-r01/index.html",
+      "status": 200,
+      "bytes": 3490,
+      "sha256": "c23c5e4daf68d7dcc3398f61fdfd70b65810bc322f7625ac4ab1f18d00bd9c9c",
+      "repository_bytes_equal": true
+    },
+    {
+      "path": "publications/A15/v09-r01/PUBLICATION.json",
+      "status": 200,
+      "bytes": 1446,
+      "sha256": "01f5ca5632caad2b009ec1eb622dde357942810f3c0d8bba5c8b0b2dd60f06e6",
+      "repository_bytes_equal": true
+    }
+  ],
+  "other_catalogue_rows_preserved": 71,
+  "separate_translation_doi": null,
+  "scientific_final_author_review_complete": false,
+  "independent_peer_review_complete": false
+}

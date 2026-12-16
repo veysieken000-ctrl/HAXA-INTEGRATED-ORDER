@@ -1,12 +1,12 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **20/72**.
+Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **21/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** A15@v10-r02.
+**Sıradaki açık kayıt:** A13@v05.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -22,7 +22,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
 8. [x] **Y03-GECIS-01 — Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `LIVE_PUBLICATION_VERIFIED`
-9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `IN_PROGRESS_RESEARCH_SITE_UPDATE`
+9. [x] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json)
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v08-r02 · [DOI](https://doi.org/10.5281/zenodo.25136380) · `LIVE_PUBLICATION_VERIFIED`
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25135781) · `LIVE_PUBLICATION_VERIFIED`
 12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25142839) · `LIVE_PUBLICATION_VERIFIED`
