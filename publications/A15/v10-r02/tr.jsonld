@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Varlık, Yeni Üretim ve Yaratıcı Hakkında Araştırma",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "datePublished": "2026-12-16",
+  "inLanguage": "tr",
+  "version": "v10-r02",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/tr.html",
+  "translationOfWork": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25270061",
+    "inLanguage": "en"
+  }
+}

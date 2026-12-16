@@ -1,0 +1,289 @@
+{
+  "schema": "zanistarast.a15.exact-model-check.v1",
+  "article_id": "A15",
+  "scientific_version": "v10-r02",
+  "status": "PASS",
+  "mismatches": 0,
+  "empirical_observations": false,
+  "inherited_v09_cases": {
+    "status": "CONDITIONAL_EXAMPLES_RECOMPUTED",
+    "empirical_data": false,
+    "finite_agreement_example": {
+      "inputs": [
+        -1,
+        0,
+        2
+      ],
+      "outputs": [
+        -2,
+        0,
+        4
+      ],
+      "q_at_3": 6,
+      "other_at_3": 66
+    },
+    "threshold_condition": "6+d < T <= 9-d, d >= 0",
+    "threshold_exists_iff": "d < 3/2",
+    "T7_discrimination_iff": "0 <= d < 1",
+    "boundary_checks": [
+      {
+        "d": "0",
+        "T": "5",
+        "disjoint": false
+      },
+      {
+        "d": "0",
+        "T": "6",
+        "disjoint": false
+      },
+      {
+        "d": "0",
+        "T": "13/2",
+        "disjoint": true
+      },
+      {
+        "d": "0",
+        "T": "7",
+        "disjoint": true
+      },
+      {
+        "d": "0",
+        "T": "15/2",
+        "disjoint": true
+      },
+      {
+        "d": "0",
+        "T": "8",
+        "disjoint": true
+      },
+      {
+        "d": "0",
+        "T": "9",
+        "disjoint": true
+      },
+      {
+        "d": "1/2",
+        "T": "5",
+        "disjoint": false
+      },
+      {
+        "d": "1/2",
+        "T": "6",
+        "disjoint": false
+      },
+      {
+        "d": "1/2",
+        "T": "13/2",
+        "disjoint": false
+      },
+      {
+        "d": "1/2",
+        "T": "7",
+        "disjoint": true
+      },
+      {
+        "d": "1/2",
+        "T": "15/2",
+        "disjoint": true
+      },
+      {
+        "d": "1/2",
+        "T": "8",
+        "disjoint": true
+      },
+      {
+        "d": "1/2",
+        "T": "9",
+        "disjoint": false
+      },
+      {
+        "d": "1",
+        "T": "5",
+        "disjoint": false
+      },
+      {
+        "d": "1",
+        "T": "6",
+        "disjoint": false
+      },
+      {
+        "d": "1",
+        "T": "13/2",
+        "disjoint": false
+      },
+      {
+        "d": "1",
+        "T": "7",
+        "disjoint": false
+      },
+      {
+        "d": "1",
+        "T": "15/2",
+        "disjoint": true
+      },
+      {
+        "d": "1",
+        "T": "8",
+        "disjoint": true
+      },
+      {
+        "d": "1",
+        "T": "9",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "5",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "6",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "13/2",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "7",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "15/2",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "8",
+        "disjoint": false
+      },
+      {
+        "d": "3/2",
+        "T": "9",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "5",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "6",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "13/2",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "7",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "15/2",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "8",
+        "disjoint": false
+      },
+      {
+        "d": "2",
+        "T": "9",
+        "disjoint": false
+      }
+    ],
+    "unknown_threshold_outputs": {
+      "q": [
+        "inspect",
+        "routine"
+      ],
+      "r": [
+        "inspect"
+      ]
+    },
+    "allocations": {
+      "A": [
+        6,
+        4
+      ],
+      "B": [
+        4,
+        6
+      ],
+      "C": [
+        5,
+        5
+      ]
+    },
+    "satisfies_both_4_5": {
+      "A": false,
+      "B": true,
+      "C": true
+    },
+    "integer_options_for_6_5_with_budget10": 0,
+    "real_feasibility_argument": "a>=6 and b>=5 imply a+b>=11>10",
+    "creator_bridge_truth_table_rows": 16,
+    "limitations": "Symbolic/numerical checks of the stated constructed cases; no field validation or proof of the constitutive ontology."
+  },
+  "state_sizes": [
+    1,
+    2,
+    3
+  ],
+  "target_labels": 2,
+  "actions": 3,
+  "all_action_subsets_including_empty": 8,
+  "joint_models": 21008,
+  "policy_comparisons": 21008,
+  "direct_decoder_comparisons": 50,
+  "refinement_implications_checked": 49936,
+  "closed_interval_triples": 3375,
+  "by_state_size": {
+    "1": {
+      "partitions": 1,
+      "joint_models": 16
+    },
+    "2": {
+      "partitions": 2,
+      "joint_models": 512
+    },
+    "3": {
+      "partitions": 5,
+      "joint_models": 20480
+    }
+  },
+  "counterexample": {
+    "admissible": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "a",
+        "c"
+      ]
+    ],
+    "pairwise_intersections_nonempty": true,
+    "total_intersection": [],
+    "minimum_reports_for_safe_choice": 2
+  },
+  "proof_relation": "Independent enumeration of functions checks finite instances; written proofs establish the stated general finite criteria.",
+  "limits": [
+    "Model coverage and observation adequacy are premises.",
+    "No field efficacy or historical priority is inferred."
+  ]
+}

@@ -233,7 +233,13 @@
     "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
     "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
     "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/fulltext-tr.json",
-    "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/fulltext-ku.json"
+    "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/fulltext-ku.json",
+    "publications/A15/v10-r02/index.html",
+    "publications/A15/v10-r02/en.html",
+    "publications/A15/v10-r02/tr.html",
+    "publications/A15/v10-r02/ku.html",
+    "publications/A15/v10-r02/PUBLICATION.json",
+    "publications/A15/v10-r02/MACHINE-READABLE.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -954,6 +960,55 @@
       "machine_readable": "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
       "record": "publications/ZS-CHEM-C03/v01-r02/PUBLICATION.json",
       "turkish": "publications/ZS-CHEM-C03/v01-r02/tr.html"
+    },
+    {
+      "article_id": "A15",
+      "version": "v10-r02",
+      "scientific_version": "v10-r02",
+      "date": "2026-12-16",
+      "title": "Being, New Production, and Inquiry about the Creator",
+      "title_tr": "Varlık, Yeni Üretim ve Yaratıcı Hakkında Araştırma",
+      "title_kmr": "Hebûn, Hilberîna Nû û Lêkolîn li ser Afirîner",
+      "author": "Veysi yê MALA SAF",
+      "ORCID": "https://orcid.org/0009-0000-8560-6826",
+      "doi": "10.5281/zenodo.25270061",
+      "concept_doi": "10.5281/zenodo.25136059",
+      "zenodo_state": "PUBLISHED",
+      "zenodo_url": "https://zenodo.org/records/25270061",
+      "status": "AUTHOR_PREPRINT",
+      "record": "publications/A15/v10-r02/PUBLICATION.json",
+      "reading_page": "publications/A15/v10-r02/index.html",
+      "original": "publications/A15/v10-r02/en.html",
+      "turkish": "publications/A15/v10-r02/tr.html",
+      "kurmanci": "publications/A15/v10-r02/ku.html",
+      "machine_readable": "publications/A15/v10-r02/MACHINE-READABLE.json",
+      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/index.html",
+      "languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "original_language": "en",
+      "licence": "CC-BY-4.0",
+      "translation": {
+        "languages": [
+          "tr",
+          "kmr"
+        ],
+        "scientific_version": "v10-r02",
+        "source_doi": "10.5281/zenodo.25270061",
+        "translated_from_language": "en",
+        "separate_doi": null,
+        "independent_language_review_complete": false
+      },
+      "doi_history": [
+        {
+          "version": "v09-r01",
+          "doi": "10.5281/zenodo.25136060",
+          "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v09-r01/index.html",
+          "preserved": true
+        }
+      ]
     }
   ],
   "central_synthesis": {

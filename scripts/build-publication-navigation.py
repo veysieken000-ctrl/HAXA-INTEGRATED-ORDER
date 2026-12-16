@@ -125,7 +125,7 @@ def render(root):
             body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p><p>{anchor(r["verification_url"],"Alanlar arası çıkarım modelleri: kod ve sonuçlar")}</p>'
         if r['key']=='Y03-GECIS-01' and r.get('doi'):
             body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p><p>{anchor(r["verification_url"],"Geçiş ve taşıyıcı modelleri: kod ve sonuçlar")}</p>'
-        if r['key']=='VAROLMA-DUZEN-SISTEM-01' and r.get('doi'):
+        if r['key'] in ('VAROLMA-DUZEN-SISTEM-01','A15') and r.get('doi'):
             body+=f'<p>İngilizce ön baskı {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p><p>{anchor(r["verification_url"],"Model kodu ve sonuçlar")}</p>'
         body+='</article><section class="catalog-section"><h2>İlgili konular</h2>'+topic_links([r['primary_topic']]+r['related_topics'],p)
         linked=[byid[k] for k in r['related_articles'] if k in byid and k!=r['key']]
