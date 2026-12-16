@@ -1,0 +1,327 @@
+{
+  "schema": "zanistarast.site-file-manifest.v1",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "scientific_version": "v02-r01",
+  "source_publication_doi": "10.5281/zenodo.25268674",
+  "manuscripts": [
+    {
+      "file": "VAROLMA-EN-v02-r01.docx",
+      "bytes": 261132,
+      "sha256": "cea377b972d66ee7237fb64c141001df03953b75fbc9d06b0c738296d9858ad5",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+      "language": "en",
+      "format": "DOCX",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.docx?download=1"
+    },
+    {
+      "file": "VAROLMA-EN-v02-r01.fulltext.json",
+      "bytes": 185310,
+      "sha256": "bcead2bb68eabbd423b43db623b85aca85cb11ae39d46ca2b8169b5ec262aacb",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+      "language": "en",
+      "format": "JSON_FULLTEXT",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.fulltext.json?download=1"
+    },
+    {
+      "file": "VAROLMA-EN-v02-r01.html",
+      "bytes": 135152,
+      "sha256": "d299845cbe415f40d2bef112e25a5c086e15d81cbf43a00d556cc94fe2944764",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+      "language": "en",
+      "format": "HTML",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.html?download=1"
+    },
+    {
+      "file": "VAROLMA-EN-v02-r01.md",
+      "bytes": 71094,
+      "sha256": "acd833a34a2a3d71e1da216de2857f22b969d323fded4a415e50f386707279a8",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+      "language": "en",
+      "format": "MD"
+    },
+    {
+      "file": "VAROLMA-EN-v02-r01.pdf",
+      "bytes": 511327,
+      "sha256": "62be336f79c844aa226a7d51cd7220c6f85720b906897b4305750de781af7cab",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+      "language": "en",
+      "format": "PDF",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01.pdf?download=1"
+    },
+    {
+      "file": "VAROLMA-KU-v02-r01.docx",
+      "bytes": 268201,
+      "sha256": "bf582032cde90f0d05310ec8d911fb48fcf39780aff65ea78a8550418e6f2cc9",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+      "language": "kmr",
+      "format": "DOCX"
+    },
+    {
+      "file": "VAROLMA-KU-v02-r01.fulltext.json",
+      "bytes": 188616,
+      "sha256": "e74e6933cb6f621e04018e4ea5afc2f937be24b1b8b8077b61573e2b77e597f1",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+      "language": "kmr",
+      "format": "JSON_FULLTEXT"
+    },
+    {
+      "file": "VAROLMA-KU-v02-r01.html",
+      "bytes": 136666,
+      "sha256": "d5a55775b0bf864724fd0912585d7193054cda8a16cf68cc182ad62171a3dff5",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+      "language": "kmr",
+      "format": "HTML"
+    },
+    {
+      "file": "VAROLMA-KU-v02-r01.md",
+      "bytes": 72870,
+      "sha256": "461301df16262b7399735cb53c2825065dee06ba7a99bdc49e3a12f50e9f4300",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+      "language": "kmr",
+      "format": "MD"
+    },
+    {
+      "file": "VAROLMA-KU-v02-r01.pdf",
+      "bytes": 529700,
+      "sha256": "d6b6d8ded05d2cfe85f8ff6235c0c7ac3610fead5c962d446a512339d182a4fd",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+      "language": "kmr",
+      "format": "PDF"
+    },
+    {
+      "file": "VAROLMA-TR-v02-r01.docx",
+      "bytes": 244368,
+      "sha256": "c4c2339ed7dd3f52bc8e4a5a885e85e2eaa793cbd6c4a00cc909797cadae789e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-TR-v02-r01.docx",
+      "language": "tr",
+      "format": "DOCX"
+    },
+    {
+      "file": "VAROLMA-TR-v02-r01.fulltext.json",
+      "bytes": 181448,
+      "sha256": "8d7508650e02905a1a059f5e0a1e4fd746bbb34b004b2d4a58aa26c5726850bd",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-TR-v02-r01.fulltext.json",
+      "language": "tr",
+      "format": "JSON_FULLTEXT"
+    },
+    {
+      "file": "VAROLMA-TR-v02-r01.html",
+      "bytes": 133167,
+      "sha256": "42a03b188c759b621622f5e62d5e124b4a21a51594ad8242c3d558d27d4fbd1d",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-TR-v02-r01.html",
+      "language": "tr",
+      "format": "HTML"
+    },
+    {
+      "file": "VAROLMA-TR-v02-r01.md",
+      "bytes": 69394,
+      "sha256": "579a9bc23e97cb6bdb64941a8e8cd56a66b1172af8e8f8ae7cb310a1b09acfb7",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-TR-v02-r01.md",
+      "language": "tr",
+      "format": "MD"
+    },
+    {
+      "file": "VAROLMA-TR-v02-r01.pdf",
+      "bytes": 491355,
+      "sha256": "9f78af74acae42afd8499e541e25e07ffbdc72c4031d4fb814e4fc13bbb2d786",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-TR-v02-r01.pdf",
+      "language": "tr",
+      "format": "PDF"
+    }
+  ],
+  "figures": [
+    {
+      "file": "figures/animal-map-en.svg",
+      "bytes": 3905,
+      "sha256": "07180f95857c26e9c5aead572631f9469887b06360c84602e3ee0ad0668cb565",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+      "language": "en",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/animal-map-ku.svg",
+      "bytes": 3904,
+      "sha256": "39fe4ecfd935cd87dfe850e37a917af028c77a6765ccd6ad199d8d4912a4c5f4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+      "language": "kmr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/division-map-en.svg",
+      "bytes": 15330,
+      "sha256": "4a50497ff5833666cce6d7c2c5373d03d1f6f3aa6a9a86410560517ee7e06f6e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+      "language": "en",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/division-map-ku.svg",
+      "bytes": 15436,
+      "sha256": "768e06795383f8eba1008a3b0d2f474c821d4d4088921dbe52ff755eefcafa2b",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+      "language": "kmr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/phase-domain-map-en.svg",
+      "bytes": 5010,
+      "sha256": "ec0c540284bc4f3ab76d08f03c8e0c25ce9f1b49d071e240ee8721ffb6432f7d",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+      "language": "en",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/phase-domain-map-ku.svg",
+      "bytes": 5015,
+      "sha256": "38ab32d0a33020ff2c1f18b0f3071836731daabbd9f3e0a258f9de43d788ddd4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+      "language": "kmr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/system-map-en.svg",
+      "bytes": 8668,
+      "sha256": "90b8bf96fe14df6133ac5136386c6cd27d80b4af445e864db6a3e351e6d3f2e4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+      "language": "en",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/system-map-ku.svg",
+      "bytes": 8676,
+      "sha256": "5d763c060475649528b953a4760ecf8b011c7a035754886ee7dc02abe3893815",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+      "language": "kmr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/animal-map-tr.svg",
+      "bytes": 3908,
+      "sha256": "2529cac2f8c3687404e7d17b1f60b1153a934031f65348d9095c8e539213addd",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-tr.svg",
+      "language": "tr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/division-map-tr.svg",
+      "bytes": 15334,
+      "sha256": "2d9779c640afbc53120084aae76b5585d846a1a8610bfd65f0bd96366bd646ef",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-tr.svg",
+      "language": "tr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/phase-domain-map-tr.svg",
+      "bytes": 5002,
+      "sha256": "c5ced591a874306d6cb181ebebfccf405b39089f4f5a06759faf10d11836dd6e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-tr.svg",
+      "language": "tr",
+      "format": "SVG"
+    },
+    {
+      "file": "figures/system-map-tr.svg",
+      "bytes": 8668,
+      "sha256": "4e4148c2d595da6c134ac9c3340e2eb9389ea1054b94152393145f299ec3e612",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-tr.svg",
+      "language": "tr",
+      "format": "SVG"
+    }
+  ],
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "bytes": 341,
+      "sha256": "70b6aace346d3bbec95d544bb5ab369750f230cf4ab28dab793ec2e33ba720eb",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+      "language": "language_neutral",
+      "format": "BIB",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/CITATION.bib?download=1"
+    },
+    {
+      "file": "LICENSE.txt",
+      "bytes": 139,
+      "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+      "language": "language_neutral",
+      "format": "TXT",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/LICENSE.txt?download=1"
+    },
+    {
+      "file": "VAROLMA-EN-v02-r01-sources.zip",
+      "bytes": 38758,
+      "sha256": "7bdff915f0a86ceb33ac1c0d1dcf09e42b643570be4989477f5f36c9ef5036d3",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+      "language": "en",
+      "format": "ZIP",
+      "zenodo_url": "https://zenodo.org/records/25268674/files/VAROLMA-EN-v02-r01-sources.zip?download=1"
+    }
+  ],
+  "readings": [
+    {
+      "file": "en.html",
+      "bytes": 133072,
+      "sha256": "f43506d6957260b21ae59b0f28e6718ec9076051bde3e4809839ef9c2fca3391",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html",
+      "language": "en",
+      "scientific_body_sha256": "4b6bf48fe7480191af99464a554d9d719125156cc5a87783c12ed38c7fec0711"
+    },
+    {
+      "file": "tr.html",
+      "bytes": 131369,
+      "sha256": "d130f1785bfb0d221fae5fac6e60d43c3022c668aa0d1dee36ebb79424878c3d",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/tr.html",
+      "language": "tr",
+      "scientific_body_sha256": "2d75fb7eabd2457c7306834b5aa097e66a2ffc2010682fef3642f3c6fe572548"
+    },
+    {
+      "file": "ku.html",
+      "bytes": 134865,
+      "sha256": "dd3ebe6a8d9a74bcf22b4bd2beb05a032b7099a09dde5398cafe8a6c43923e93",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html",
+      "language": "kmr",
+      "scientific_body_sha256": "199e36b2f66a3fc6899223de758ed24410bf0eef8369174a5f4d9c53eeb2e928"
+    }
+  ],
+  "current_json_bindings": [
+    {
+      "file": "fulltext-tr.json",
+      "bytes": 182239,
+      "sha256": "b092fa3381b3a9020f4e6333d1719d1a3a5884eb73ec6baefa58a96a7f16bc6c",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/fulltext-tr.json",
+      "language": "tr"
+    },
+    {
+      "file": "fulltext-ku.json",
+      "bytes": 189407,
+      "sha256": "4d27575fbaa3c59a208705a51eb5dfb1a1fa27f0bbc8377022efb04dca733ef9",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/fulltext-ku.json",
+      "language": "kmr"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "README.md",
+      "bytes": 775,
+      "sha256": "ac646b79df91e2ec655a24efe59371749d5d85ec4a90ab49f6ea25fc6a957026",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/README.md",
+      "language": "language_neutral",
+      "format": "MD"
+    },
+    {
+      "file": "check_models.py",
+      "bytes": 10802,
+      "sha256": "aacb8b85d56c4005c0597bd4051bb82ed9bb07b709cd8cf24f0aeb1e5291b921",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/check_models.py",
+      "language": "language_neutral",
+      "format": "PY"
+    },
+    {
+      "file": "finite-model-results.json",
+      "bytes": 4063,
+      "sha256": "c6b4f666c0971989071f42d95ec60a56d30aa67616781b30afbe4fb0689c9c1f",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/finite-model-results.json",
+      "language": "language_neutral",
+      "format": "JSON"
+    }
+  ]
+}

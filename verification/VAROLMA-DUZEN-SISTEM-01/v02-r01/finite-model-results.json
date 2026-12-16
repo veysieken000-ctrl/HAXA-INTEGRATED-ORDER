@@ -1,0 +1,177 @@
+{
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "scientific_version": "v02-r01",
+  "scope": "Stipulated finite evidence and relabelling models; no empirical biological,moral or metaphysical validation.",
+  "inherited_division": {
+    "article_id": "VAROLMA-DUZEN-SISTEM-01",
+    "version": "v01-r04",
+    "scope": "Exhaustive finite checks for the explicitly defined graph and symmetry construction; not a biological or ontological validation.",
+    "definitions": "Every node of a closed nonempty subset has an incoming and outgoing maintenance edge within it.",
+    "before_edges": [
+      [
+        "a1",
+        "a2"
+      ],
+      [
+        "a2",
+        "b1"
+      ],
+      [
+        "b1",
+        "b2"
+      ],
+      [
+        "b2",
+        "a1"
+      ]
+    ],
+    "after_edges": [
+      [
+        "a1",
+        "a2"
+      ],
+      [
+        "a2",
+        "a1"
+      ],
+      [
+        "b1",
+        "b2"
+      ],
+      [
+        "b2",
+        "b1"
+      ]
+    ],
+    "before_closed_sets": [
+      [
+        "a1",
+        "a2",
+        "b1",
+        "b2"
+      ]
+    ],
+    "after_closed_sets": [
+      [
+        "a1",
+        "a2"
+      ],
+      [
+        "b1",
+        "b2"
+      ],
+      [
+        "a1",
+        "a2",
+        "b1",
+        "b2"
+      ]
+    ],
+    "checks": [
+      {
+        "name": "Both graphs have four roles and four links",
+        "result": "PASS"
+      },
+      {
+        "name": "Degree profiles coincide",
+        "result": "PASS"
+      },
+      {
+        "name": "Before has exactly one nonempty closed subset",
+        "result": "PASS"
+      },
+      {
+        "name": "After has exactly three nonempty closed subsets",
+        "result": "PASS"
+      },
+      {
+        "name": "After has two minimal closed subsets",
+        "result": "PASS"
+      },
+      {
+        "name": "After whole splits into two disjoint closed subsets",
+        "result": "PASS"
+      },
+      {
+        "name": "Before whole does not split into closed subsets",
+        "result": "PASS"
+      },
+      {
+        "name": "All fifteen nonempty subsets examined per graph",
+        "result": "PASS"
+      },
+      {
+        "name": "One-versus-two result holds for all twenty-four relabellings",
+        "result": "PASS"
+      },
+      {
+        "name": "External supply is excluded from the typed maintenance relation",
+        "result": "PASS"
+      },
+      {
+        "name": "A broken before-cycle has no closed subset",
+        "result": "PASS"
+      },
+      {
+        "name": "Breaking one after-cycle preserves only the other closed pair",
+        "result": "PASS"
+      },
+      {
+        "name": "Structural exchange preserves both specified intervals",
+        "result": "PASS"
+      },
+      {
+        "name": "No single successor is fixed by the complete swap",
+        "result": "PASS"
+      }
+    ],
+    "checks_passed": 14
+  },
+  "selectors": {
+    "candidate_counts": [
+      1,
+      2,
+      3
+    ],
+    "directed_graphs_have_no_self_loops": true,
+    "binary_observational_labels": true,
+    "evidence_structures": 530,
+    "invariant_candidate_instances_including_empty": 3772,
+    "labelled_function_assignments_examined": 391234,
+    "distinct_orbits_of_evidence_and_candidates": 720,
+    "equivariant_selector_count_histogram": {
+      "0": 626,
+      "1": 1454,
+      "2": 1272,
+      "3": 420
+    },
+    "mismatches": 0
+  },
+  "refinement": {
+    "same_candidates_and_underlying_relations": true,
+    "additional_observational_labels_compared": 3380,
+    "mismatches": 0
+  },
+  "witnesses": {
+    "symmetric_pair_fixed_candidates": [],
+    "distinguishing_label_fixed_candidates": [
+      0,
+      1
+    ],
+    "justified_single_candidate_fixed_candidates": [
+      0
+    ],
+    "three_candidate_coarse_fixed": [
+      0
+    ],
+    "three_candidate_refined_fixed": [
+      0,
+      1,
+      2
+    ],
+    "refinement_preserves_existence": true,
+    "refinement_can_remove_uniqueness_of_the_equivariance_constraint": true,
+    "actual_numerical_identity_inferred_from_these_examples": false
+  },
+  "all_checks_passed": true
+}

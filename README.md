@@ -15,19 +15,14 @@ Bilimde doğrulama filtresi, toplumda yaklaşım; temel Hebûn ontolojisi ile Za
 
 [Güncel kavramlar ve iki yönlü araştırma yöntemi](docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) · [Makine kaydı](HEBUN-CONTEXT.json). Öz’ün zamansızlığı ve değişmezliği; Öz–Tek–Yek–Varlıksı ayrımı; insanın ölçü oluşu; Zelal–Delal; fıtrî ve iradî ahlak bu ortak kayıttan okunur. İlgili eski özetler bu kapsamda güncel tanım sayılmaz. Yayımlanmış metinler kendi sürümleriyle korunur.
 
-# Varolmanın Düzeni ve Sistem Haritası · v01-r03
+# Varolmanın Düzeni ve Sistem Haritası · v02-r01
 
-The Order of Existence and the System Map
+The Order of Existence and the System Map · Rêza Hebûnê û Nexşeya Sîstemê · Veysi yê MALA SAF · CC BY 4.0.
 
-Rêza Hebûnê û Nexşeya Sîstemê
+[English](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html) · [Türkçe](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/tr.html) · [Kurmancî](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html) · [Dosyalar ve atıf](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html) · [İngilizce DOI](https://doi.org/10.5281/zenodo.25268674).
 
-Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
+[Üç dilde tam metin JSON](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json) · [Model kodu ve sonuçlar](verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html) · [v01-r04 arşivi](publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html) · [v01-r03 arşivi](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html).
 
-Original DOI: https://doi.org/10.5281/zenodo.25084837 · CC BY 4.0
-
-[English full text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/en.html) · [Türkçe](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/tr.html) · [Kurmancî](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/ku.html) · [Files and citation](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html) · [Complete machine-readable text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/MACHINE-READABLE.json)
-
-The full author preprint includes four tables, three maps and six equations. Substantial ChatGPT/OpenAI assistance is disclosed. The complete Kurmancî translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded. Independent peer review is not claimed. The central synthesis remains ANA-SENTEZ-01 v07-r01.
 
 ---
 

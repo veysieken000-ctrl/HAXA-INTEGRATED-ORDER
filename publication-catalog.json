@@ -446,27 +446,32 @@
       "question": "Ortak düzen bireyselliği nasıl korur?",
       "route": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r04",
+      "public_version": "v02-r01",
       "full_text": [
         {
-          "language": "tr",
-          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/tr.html"
+          "language": "en",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html"
         },
         {
-          "language": "en",
-          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/en.html"
+          "language": "tr",
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/ku.html"
+          "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html"
         }
       ],
-      "files_path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
-      "machine_path": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/MACHINE-READABLE.json",
+      "files_path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+      "machine_path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H01"
-      ]
+      ],
+      "title_ku": "Rêza Hebûnê û Nexşeya Sîstemê",
+      "doi": "10.5281/zenodo.25268674",
+      "doi_state": "PUBLISHED",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html"
     },
     {
       "key": "H04",

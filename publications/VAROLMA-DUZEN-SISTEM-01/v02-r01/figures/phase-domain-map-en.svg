@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="216pt" viewBox="0 0 468 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>VAROLMA build_figures.py</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 468 216 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.72444 184.394805 
+L 207.21636 184.394805 
+Q 211.75596 184.394805 211.75596 179.953247 
+L 211.75596 59.142857 
+Q 211.75596 54.701299 207.21636 54.701299 
+L 24.72444 54.701299 
+Q 20.18484 54.701299 20.18484 59.142857 
+L 20.18484 179.953247 
+Q 20.18484 184.394805 24.72444 184.394805 
+z
+" clip-path="url(#p708aa46ee0)" style="fill: #ffffff; stroke: #28556f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 56.50164 164.407792 
+L 175.43916 164.407792 
+Q 179.97876 164.407792 179.97876 159.966234 
+L 179.97876 116.883117 
+Q 179.97876 112.441558 175.43916 112.441558 
+L 56.50164 112.441558 
+Q 51.96204 112.441558 51.96204 116.883117 
+L 51.96204 159.966234 
+Q 51.96204 164.407792 56.50164 164.407792 
+z
+" clip-path="url(#p708aa46ee0)" style="fill: #edf3f6; stroke: #28556f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 247.16484 102.225974 
+L 450.08496 102.225974 
+Q 454.62456 102.225974 454.62456 97.784416 
+L 454.62456 69.358442 
+Q 454.62456 64.916883 450.08496 64.916883 
+L 247.16484 64.916883 
+Q 242.62524 64.916883 242.62524 69.358442 
+L 242.62524 97.784416 
+Q 242.62524 102.225974 247.16484 102.225974 
+z
+" clip-path="url(#p708aa46ee0)" style="fill: #edf3f6; stroke: #28556f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 247.16484 184.394805 
+L 450.08496 184.394805 
+Q 454.62456 184.394805 454.62456 179.953247 
+L 454.62456 151.527273 
+Q 454.62456 147.085714 450.08496 147.085714 
+L 247.16484 147.085714 
+Q 242.62524 147.085714 242.62524 151.527273 
+L 242.62524 179.953247 
+Q 242.62524 184.394805 247.16484 184.394805 
+z
+" clip-path="url(#p708aa46ee0)" style="fill: #edf3f6; stroke: #28556f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 348.39792 146.751649 
+Q 348.39792 124.655533 348.39792 103.901058 
+" clip-path="url(#p708aa46ee0)" style="fill: none; stroke: #52636c; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 346.19792 108.301058 
+L 348.39792 103.901058 
+L 350.59792 108.301058 
+z
+" clip-path="url(#p708aa46ee0)" style="fill: #52636c; stroke: #52636c; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="115.9704" y="19.612987" transform="rotate(-0 115.9704 19.612987)">Physical constitution</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="115.9704" y="76.464935" transform="rotate(-0 115.9704 76.464935)">P2: physical whole</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17252c" x="115.9704" y="141.322019" transform="rotate(-0 115.9704 141.322019)">P1: proper part</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="352.0296" y="19.612987" transform="rotate(-0 352.0296 19.612987)">Living organisation</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17252c" x="348.6249" y="86.468772" transform="rotate(-0 348.6249 86.468772)">D2: living maintenance</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17252c" x="348.6249" y="168.637603" transform="rotate(-0 348.6249 168.637603)">D1: physical support</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_7">
+     <path d="M 279.401576 130.8325 
+L 417.394264 130.8325 
+L 417.394264 119.811656 
+L 279.401576 119.811656 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: middle" x="348.39792" y="127.612359" transform="rotate(-0 348.39792 127.612359)">Additional maintenance grounds</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p708aa46ee0">
+   <rect x="7.02" y="5.4" width="453.96" height="205.2"/>
+  </clipPath>
+ </defs>
+</svg>
