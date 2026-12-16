@@ -456,8 +456,13 @@
       "scientific_version": "v02-r01",
       "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
       "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "claim": null,
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "VAROLMA-DUZEN-SISTEM-01-v02-r01-site-2026-12-16",
+        "claimed_on": "2026-12-16",
+        "timezone": "Europe/Istanbul"
+      },
       "completion_evidence": null,
       "history": [
         {
@@ -594,9 +599,20 @@
             ],
             "upstream_checked": true
           }
+        },
+        {
+          "event": "SITE_PUBLICATION_SOURCES_VERIFIED",
+          "date": "2026-12-16",
+          "source_verification": {
+            "english_and_kurmanci_showcase_files": 21,
+            "matching_turkish_files": 9,
+            "public_model_files": 3,
+            "zenodo_file_matches": 7,
+            "published_version_doi": "10.5281/zenodo.25268674"
+          }
         }
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "AWAITING_COMPLETION",
       "current_public_version": "v01-r04",
       "article_route": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
       "current_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v01-r04/index.html",
@@ -1183,9 +1199,7 @@
         "source_doi": "10.5281/zenodo.25268674",
         "separate_doi": null
       },
-      "missing_inputs": [
-        "The research-site role must retrieve and verify the matching complete Turkish text within its existing authorized source workflow before publishing."
-      ],
+      "missing_inputs": [],
       "instructions": [
         "Use the same named English and Kurmanji files from the pinned public showcase commit; preserve their hashes and scientific contents.",
         "Obtain and verify matching Turkish full text within the research-site conversation's own authorized source workflow. This public handoff contains only already-public showcase files.",
@@ -1196,7 +1210,8 @@
       "independent_language_review_complete": false,
       "independent_peer_review_complete": false,
       "target_version": "v02-r01",
-      "target_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html"
+      "target_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+      "matching_turkish_source_verified": true
     },
     {
       "queue_position": 6,
@@ -4271,9 +4286,14 @@
       "title": "Varolmanın Düzeni ve Sistem Haritası",
       "scientific_version": "v02-r01",
       "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "status": "IN_PROGRESS_RESEARCH_SITE_UPDATE",
       "owner_role": "RESEARCH_SITE_CONVERSATION",
-      "claim": null,
+      "claim": {
+        "owner": "RESEARCH_SITE_CONVERSATION",
+        "task": "VAROLMA-DUZEN-SISTEM-01-v02-r01-site-2026-12-16",
+        "claimed_on": "2026-12-16",
+        "timezone": "Europe/Istanbul"
+      },
       "published_version_doi": "10.5281/zenodo.25268674",
       "zenodo_record_url": "https://zenodo.org/records/25268674",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4855,11 +4875,9 @@
         "source_doi": "10.5281/zenodo.25268674",
         "separate_doi": null
       },
-      "missing_inputs": [
-        "The research-site role must retrieve and verify the matching complete Turkish text within its existing authorized source workflow before publishing."
-      ],
+      "missing_inputs": [],
       "upstream_checked": true,
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "AWAITING_COMPLETION",
       "instructions": [
         "Use the same named English and Kurmanji files from the pinned public showcase commit; preserve their hashes and scientific contents.",
         "Obtain and verify matching Turkish full text within the research-site conversation's own authorized source workflow. This public handoff contains only already-public showcase files.",
@@ -4868,7 +4886,8 @@
       ],
       "scientific_final_author_acceptance": false,
       "independent_language_review_complete": false,
-      "independent_peer_review_complete": false
+      "independent_peer_review_complete": false,
+      "matching_turkish_source_verified": true
     }
   ],
   "completed_items": [

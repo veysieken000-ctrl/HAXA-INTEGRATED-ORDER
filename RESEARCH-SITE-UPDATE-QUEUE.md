@@ -12,13 +12,13 @@ Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **19/72**.
 
 Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyasındadır. Başlangıç ve devir düzeni: [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json).
 
-5. VAROLMA-DUZEN-SISTEM-01 v02-r01, doğrulanmış açık Hebûn–Zanabûn sürümünden devredildi. İngilizce/Kurmancî tam metinler, şekiller ve indirme dosyaları aynı sabit vitrin kaydına bağlıdır. Site sohbeti aynı sürümün Türkçe tam metnini kendi yetkili kaynak akışından doğrular. Önceki v01-r04 alındısı tarihçede korunur; yeni sürümün site satırı işaretsizdir.
+5. VAROLMA-DUZEN-SISTEM-01 v02-r01, doğrulanmış açık Hebûn–Zanabûn sürümünden devredildi. İngilizce/Kurmancî tam metinler, şekiller ve indirme dosyaları aynı sabit vitrin kaydına bağlıdır. Türkçe tam metin ve dört şekil aynı sürümde doğrulandı. Araştırma sitesi yayını hazırlanıyor.
 
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
-5. [ ] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+5. [ ] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `IN_PROGRESS_RESEARCH_SITE_UPDATE`
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
 8. [x] **Y03-GECIS-01 — Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `LIVE_PUBLICATION_VERIFIED`
