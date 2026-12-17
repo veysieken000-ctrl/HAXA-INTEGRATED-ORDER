@@ -1,12 +1,12 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **20/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** ZS-CHEM-C03@v02-r01.
+**Sıradaki açık kayıt:** ZS-BIO-C04@v02-r02.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -22,7 +22,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 
 13. ZS-COS-C02 v02-r01 [araştırma sitesinde üç dilde yayımlandı](publications/ZS-COS-C02/v02-r01/index.html). Canlı yayındaki 37 dosyanın doğrulaması [yayın alındısında](publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
 
-14. ZS-CHEM-C03 v02-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v01-r02 site alındısı sürüm geçmişinde kayıtlıdır.
+14. ZS-CHEM-C03 v02-r01 [araştırma sitesinde üç dilde yayımlandı](publications/ZS-CHEM-C03/v02-r01/index.html). Canlı yayındaki 37 dosyanın doğrulaması [yayın alındısında](publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
 
 15. ZS-BIO-C04 v02-r02 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v02-r02/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v01-r04 site alındısı sürüm geçmişinde kayıtlıdır.
 
@@ -39,7 +39,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 13. [x] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json)
-14. [ ] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+14. [x] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 15. [ ] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25165310) · `LIVE_PUBLICATION_VERIFIED`
 17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v17-r02 · [DOI](https://doi.org/10.5281/zenodo.25176905) · `LIVE_PUBLICATION_VERIFIED`

@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "ZS-CHEM-C03@v02-r01",
-  "next_item": "ZS-CHEM-C03@v02-r01",
+  "next_queue_key": "ZS-BIO-C04@v02-r02",
+  "next_item": "ZS-BIO-C04@v02-r02",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 19,
-    "unchecked": 53
+    "completed": 20,
+    "unchecked": 52
   },
   "ordered_items": [
     {
@@ -1403,8 +1403,8 @@
       "title": "Kimya ve Moleküler Varlık Sistemleri",
       "scientific_version": "v02-r01",
       "queue_key": "ZS-CHEM-C03@v02-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/ZS-CHEM-C03.html",
       "required_languages": [
@@ -1413,9 +1413,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25301143",
-      "current_public_version": "v01-r02",
-      "current_reading_route": "publications/ZS-CHEM-C03/v01-r02/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v02-r01",
+      "current_reading_route": "publications/ZS-CHEM-C03/v02-r01/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -1676,7 +1676,26 @@
         "published_version_doi": "10.5281/zenodo.25301143"
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "2a91bb85bd3bcbd3153f536f2c8eda4aa8a9edf4",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "2a91bb85bd3bcbd3153f536f2c8eda4aa8a9edf4",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v02-r01/index.html",
+        "files": 37,
+        "downloads": 15,
+        "figures": 6,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25301143",
+        "checked_at": "2026-12-17T16:28:46.727681+00:00",
+        "receipt_path": "publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "c42fdef7bcceaa2ff1949854adca6d511263b2e1",
+        "receipt_sha256": "26423c4c32a58826c2b5f0ffbc15dfc0cdc2d1fc8294fa4d2513b0b6341117de",
+        "pages_run_id": 50101015367,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 15,
@@ -3216,35 +3235,6 @@
   ],
   "pending_items": [
     {
-      "queue_position": 14,
-      "article_id": "ZS-CHEM-C03",
-      "code": "ZS-CHEM-C03",
-      "scientific_version": "v02-r01",
-      "target_version": "v02-r01",
-      "queue_key": "ZS-CHEM-C03@v02-r01",
-      "title": "Kimya ve Moleküler Varlık Sistemleri",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
-      "source_publication_record": "publications/ZS-CHEM-C03/v02-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25301143",
-      "zenodo_record_url": "https://zenodo.org/records/25301143",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 14
-      }
-    },
-    {
       "queue_position": 15,
       "article_id": "ZS-BIO-C04",
       "code": "ZS-BIO-C04",
@@ -3560,15 +3550,27 @@
         "collection": "ordered_items",
         "queue_position": 13
       }
+    },
+    {
+      "queue_position": 14,
+      "article_id": "ZS-CHEM-C03",
+      "scientific_version": "v02-r01",
+      "version": "v02-r01",
+      "queue_key": "ZS-CHEM-C03@v02-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 14
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "ZS-COS-C02",
+    "article_id": "ZS-CHEM-C03",
     "scientific_version": "v02-r01",
-    "queue_position": 13,
-    "publication_commit": "10b01c917b1e30cc0aa5b580156bb1d30e5fad22",
-    "receipt_path": "publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "49fe3efafb7ac59f4c4bf2a37c9d074501208aca",
+    "queue_position": 14,
+    "publication_commit": "2a91bb85bd3bcbd3153f536f2c8eda4aa8a9edf4",
+    "receipt_path": "publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "c42fdef7bcceaa2ff1949854adca6d511263b2e1",
     "checked_on": "2026-12-17"
   }
 }
