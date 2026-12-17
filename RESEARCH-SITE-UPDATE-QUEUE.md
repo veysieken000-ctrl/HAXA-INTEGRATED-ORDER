@@ -1,12 +1,12 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **19/72**. Makinece okunabilir listede 10. satırın eşitlemesi bekliyor.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** L2-VARLIK@v09-r01.
+**Sıradaki açık kayıt:** ZS-HEB-C06@v02-r01.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -14,7 +14,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01, doğrulanmış açık Hebûn–Zanabûn sürümünden devredildi. İngilizce/Kurmancî tam metinler, şekiller ve indirme dosyaları aynı sabit vitrin kaydına bağlıdır. İngilizce, Türkçe ve Kurmancî metinler yayımlandı. Canlı sitedeki 60 dosya doğrulandı. [Yayın alındısı](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/SITE-PUBLICATION-RECEIPT.json).
 
-10. L2-VARLIK v09-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-VARLIK/v09-r01/index.html) sabit yayın kaydıyla eşleşti. Araştırma sitesi rolü eşleşen Türkçe tam metni yetkili Corpus kaydından doğrulayacak. Eski v08-r02 site alındısı sürüm geçmişinde kayıtlıdır.
+10. L2-VARLIK v09-r01 [araştırma sitesinde üç dilde yayımlandı](publications/L2-VARLIK/v09-r01/index.html). 33 dosyanın canlı yayın doğrulaması [yayın alındısında](publications/L2-VARLIK/v09-r01/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
 
 11. ZS-HEB-C06 v02-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metin yetkili Corpus kaydından araştırma sitesi aşamasında doğrulanacak. Önceki v01-r02 site alındısı sürüm geçmişinde kayıtlıdır.
 
@@ -29,7 +29,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
 8. [x] **Y03-GECIS-01 — Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `LIVE_PUBLICATION_VERIFIED`
 9. [x] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json)
-10. [ ] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/L2-VARLIK/v09-r01/SITE-PUBLICATION-RECEIPT.json)
 11. [ ] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 12. [ ] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 13. [x] **ZS-COS-C02 — Cosmology: The Origin and Physical Evolution of the Universe** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25150446) · `LIVE_PUBLICATION_VERIFIED`
