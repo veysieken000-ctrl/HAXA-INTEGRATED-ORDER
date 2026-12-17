@@ -1,6 +1,6 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**. Makinece okunabilir listede 10. satırın eşitlemesi bekliyor.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -10,7 +10,7 @@ Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**. Makinece okun
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
-Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyasındadır. Başlangıç ve devir düzeni: [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json).
+JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vitrin dosya özetleri ve yayın alındıları bulunur. Başlangıç ve devir düzeni: [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json).
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01, doğrulanmış açık Hebûn–Zanabûn sürümünden devredildi. İngilizce/Kurmancî tam metinler, şekiller ve indirme dosyaları aynı sabit vitrin kaydına bağlıdır. İngilizce, Türkçe ve Kurmancî metinler yayımlandı. Canlı sitedeki 60 dosya doğrulandı. [Yayın alındısı](publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/SITE-PUBLICATION-RECEIPT.json).
 
