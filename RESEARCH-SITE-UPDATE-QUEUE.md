@@ -1,6 +1,6 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **17/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -28,6 +28,10 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 
 16. EVREN-GENISLEME-01 v02-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EVREN-GENISLEME-01/v02-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v01-r03 site alındısı sürüm geçmişinde kayıtlıdır. Sürüm DOI’si Zenodo kaydında doğrulandı. DOI çözümleyicisi kontrolde HTTP 404 verdi.
 
+17. ZAMAN-01 v18-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v17-r02 site alındısı sürüm geçmişinde kayıtlıdır.
+
+18. L2-K04 v16-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v15-r01 site alındısı sürüm geçmişinde kayıtlıdır.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -44,8 +48,8 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 14. [x] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 15. [ ] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 16. [ ] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://zenodo.org/records/25321178) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
-17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v17-r02 · [DOI](https://doi.org/10.5281/zenodo.25176905) · `LIVE_PUBLICATION_VERIFIED`
-18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25177269) · `LIVE_PUBLICATION_VERIFIED`
+17. [ ] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+18. [ ] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25336772) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 19. [x] **L2-RUH-ZAMAN-01 — Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25178829) · `LIVE_PUBLICATION_VERIFIED`
 20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
 21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v05 · `AWAITING_SHOWCASE_HANDOFF`
