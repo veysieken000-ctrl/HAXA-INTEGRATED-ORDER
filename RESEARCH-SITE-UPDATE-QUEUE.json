@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "ZS-PHY-C01@v02-r01",
-  "next_item": "ZS-PHY-C01@v02-r01",
+  "next_queue_key": "ZS-COS-C02@v02-r01",
+  "next_item": "ZS-COS-C02@v02-r01",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 18,
-    "unchecked": 54
+    "completed": 19,
+    "unchecked": 53
   },
   "ordered_items": [
     {
@@ -811,8 +811,8 @@
       "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
       "scientific_version": "v02-r01",
       "queue_key": "ZS-PHY-C01@v02-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/ZS-PHY-C01.html",
       "required_languages": [
@@ -822,8 +822,8 @@
       ],
       "published_version_doi": "10.5281/zenodo.25286076",
       "zenodo_record_url": "https://zenodo.org/records/25286076",
-      "current_public_version": "v01-r03",
-      "current_reading_route": "publications/ZS-PHY-C01/v01-r03/index.html",
+      "current_public_version": "v02-r01",
+      "current_reading_route": "publications/ZS-PHY-C01/v02-r01/index.html",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -848,7 +848,7 @@
       "target_reading_route": "publications/ZS-PHY-C01/v02-r01/index.html",
       "showcase_stage_complete": true,
       "upstream_checked": true,
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "public_files": [
         {
           "file": "CITATION.bib",
@@ -1088,7 +1088,26 @@
         "live_byte_equal_files": 29
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/index.html",
+        "files": 40,
+        "downloads": 15,
+        "figures": 9,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25286076",
+        "checked_at": "2026-12-17T15:31:09.895693+00:00",
+        "receipt_path": "publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "7a87861aaeafd1c48c5bd44298806870b6e97a7d",
+        "receipt_sha256": "0c138fb2cb67a1f108476ef637e706debc8f9f0331245e9640d25fa16a5b8b5c",
+        "pages_run_id": 50088873562,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 13,
@@ -2938,35 +2957,6 @@
   ],
   "pending_items": [
     {
-      "queue_position": 12,
-      "article_id": "ZS-PHY-C01",
-      "code": "ZS-PHY-C01",
-      "scientific_version": "v02-r01",
-      "target_version": "v02-r01",
-      "queue_key": "ZS-PHY-C01@v02-r01",
-      "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-      "source_publication_record": "publications/ZS-PHY-C01/v02-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25286076",
-      "zenodo_record_url": "https://zenodo.org/records/25286076",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 12
-      }
-    },
-    {
       "queue_position": 13,
       "article_id": "ZS-COS-C02",
       "code": "ZS-COS-C02",
@@ -3284,15 +3274,27 @@
         "collection": "ordered_items",
         "queue_position": 11
       }
+    },
+    {
+      "queue_position": 12,
+      "article_id": "ZS-PHY-C01",
+      "scientific_version": "v02-r01",
+      "version": "v02-r01",
+      "queue_key": "ZS-PHY-C01@v02-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 12
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "ZS-HEB-C06",
+    "article_id": "ZS-PHY-C01",
     "scientific_version": "v02-r01",
-    "queue_position": 11,
-    "publication_commit": "f5b4d1d0f63169d5b8274a833818bdf72cca69d3",
-    "receipt_path": "publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "5659ef7c43799bfdb527efcb6e1591d14facc71a",
+    "queue_position": 12,
+    "publication_commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
+    "receipt_path": "publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "7a87861aaeafd1c48c5bd44298806870b6e97a7d",
     "checked_on": "2026-12-17"
   }
 }
