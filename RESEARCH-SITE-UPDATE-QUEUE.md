@@ -1,6 +1,6 @@
 # .org araştırma sitesi güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -22,6 +22,8 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 
 13. ZS-COS-C02 v02-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v01-r01 site alındısı sürüm geçmişinde kayıtlıdır.
 
+14. ZS-CHEM-C03 v02-r01 araştırma sitesi sırasına eklendi. [İngilizce ve Kurmancî vitrin dosyaları](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html) canlı yayında doğrulandı. Eşleşen Türkçe tam metni Araştırma Sitesi rolü doğrulayacak. Önceki v01-r02 site alındısı sürüm geçmişinde kayıtlıdır.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -35,7 +37,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 12. [ ] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 13. [ ] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
-14. [x] **ZS-CHEM-C03 — Chemistry and Molecular Systems of Being** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25158544) · `LIVE_PUBLICATION_VERIFIED`
+14. [ ] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25174857) · `LIVE_PUBLICATION_VERIFIED`
 16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25165310) · `LIVE_PUBLICATION_VERIFIED`
 17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v17-r02 · [DOI](https://doi.org/10.5281/zenodo.25176905) · `LIVE_PUBLICATION_VERIFIED`

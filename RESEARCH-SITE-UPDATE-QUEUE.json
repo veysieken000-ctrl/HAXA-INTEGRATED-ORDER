@@ -39,8 +39,8 @@
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 19,
-    "unchecked": 53
+    "completed": 18,
+    "unchecked": 54
   },
   "ordered_items": [
     {
@@ -1362,11 +1362,11 @@
       "code": "ZS-CHEM-C03",
       "legacy_number": null,
       "phase": "ZS",
-      "title": "Chemistry and Molecular Systems of Being",
-      "scientific_version": "v01-r02",
-      "queue_key": "ZS-CHEM-C03@v01-r02",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "title": "Kimya ve Moleküler Varlık Sistemleri",
+      "scientific_version": "v02-r01",
+      "queue_key": "ZS-CHEM-C03@v02-r01",
+      "checked": false,
+      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
       "claim": null,
       "article_route": "makaleler/ZS-CHEM-C03.html",
       "required_languages": [
@@ -1374,18 +1374,271 @@
         "tr",
         "kmr"
       ],
-      "published_version_doi": "10.5281/zenodo.25158544",
+      "published_version_doi": "10.5281/zenodo.25301143",
       "current_public_version": "v01-r02",
       "current_reading_route": "publications/ZS-CHEM-C03/v01-r02/index.html",
-      "completion_evidence": {
-        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
-        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/index.html",
-        "published_version_doi": "10.5281/zenodo.25158544",
-        "checked_at": "2026-12-14T23:18:33.252746+00:00"
+      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "history": [
+        {
+          "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
+          "row": {
+            "queue_position": 14,
+            "execution_order": 14,
+            "article_id": "ZS-CHEM-C03",
+            "code": "ZS-CHEM-C03",
+            "legacy_number": null,
+            "phase": "ZS",
+            "title": "Chemistry and Molecular Systems of Being",
+            "scientific_version": "v01-r02",
+            "queue_key": "ZS-CHEM-C03@v01-r02",
+            "checked": true,
+            "status": "LIVE_PUBLICATION_VERIFIED",
+            "claim": null,
+            "article_route": "makaleler/ZS-CHEM-C03.html",
+            "required_languages": [
+              "en",
+              "tr",
+              "kmr"
+            ],
+            "published_version_doi": "10.5281/zenodo.25158544",
+            "current_public_version": "v01-r02",
+            "current_reading_route": "publications/ZS-CHEM-C03/v01-r02/index.html",
+            "completion_evidence": {
+              "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+              "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+              "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/index.html",
+              "published_version_doi": "10.5281/zenodo.25158544",
+              "checked_at": "2026-12-14T23:18:33.252746+00:00"
+            },
+            "handoff_state": "TERMINAL_STAGE",
+            "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
+          }
+        }
+      ],
+      "zenodo_record_url": "https://zenodo.org/records/25301143",
+      "source_repository": "veysieken000-ctrl/hebun-zanabun",
+      "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+      "source_publication_record": "publications/ZS-CHEM-C03/v02-r01/PUBLICATION.json",
+      "target_version": "v02-r01",
+      "target_reading_route": "publications/ZS-CHEM-C03/v02-r01/index.html",
+      "showcase_stage_complete": true,
+      "upstream_checked": true,
+      "public_files": [
+        {
+          "file": "CITATION.bib",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/CITATION.bib",
+          "bytes": 330,
+          "sha256": "dc20dfab09f0846e558fe44a0f3165159896f0d2cd11580a16b4b26e8259eca2",
+          "language": "und",
+          "format": "BIB",
+          "path": "publications/ZS-CHEM-C03/v02-r01/CITATION.bib",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "36d593d9f40fd04fa7fb2e3561809f71affd1dcf",
+          "zenodo_url": "https://zenodo.org/records/25301143/files/CITATION.bib?download=1"
+        },
+        {
+          "file": "LICENSE.txt",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/LICENSE.txt",
+          "bytes": 155,
+          "sha256": "81f3ff5b190154dc94d8d41089b17680b6b3ad415ee5ffde95a9cab2c0c8cfd6",
+          "language": "und",
+          "format": "TXT",
+          "path": "publications/ZS-CHEM-C03/v02-r01/LICENSE.txt",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "c5245c04736508543c13e43c3cded09d1b2f2003",
+          "zenodo_url": "https://zenodo.org/records/25301143/files/LICENSE.txt?download=1"
+        },
+        {
+          "file": "ZS-CHEM-C03-EN-v02-r01.docx",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.docx",
+          "bytes": 313172,
+          "sha256": "128c504de1a554fc6117d022b62baa48072ab7c17aa58f46aab46bea4f26c192",
+          "language": "en",
+          "format": "DOCX",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "120bdd1e76a7f182fc2701fb7e87e5f7bc4ba69f",
+          "zenodo_url": "https://zenodo.org/records/25301143/files/ZS-CHEM-C03-EN-v02-r01.docx?download=1"
+        },
+        {
+          "file": "ZS-CHEM-C03-EN-v02-r01.fulltext.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.fulltext.json",
+          "bytes": 189984,
+          "sha256": "a9e8e10c50205be06f5124992cd4fefa4a523edb0a570a11bde91d4b5ceac11e",
+          "language": "en",
+          "format": "FULLTEXT_JSON",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.fulltext.json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "bc002db84a74a97914e19f0e8aa84918cfa0b5fb",
+          "zenodo_url": "https://zenodo.org/records/25301143/files/ZS-CHEM-C03-EN-v02-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "ZS-CHEM-C03-EN-v02-r01.html",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.html",
+          "bytes": 177705,
+          "sha256": "8529d678a75f7e31fd934b8b31db2d48ac12aef6b1394940717e49fe79c541a4",
+          "language": "en",
+          "format": "HTML",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "d10631e9a96dd57e17fc65e78a1c9339714927a1",
+          "zenodo_url": "https://zenodo.org/records/25301143/files/ZS-CHEM-C03-EN-v02-r01.html?download=1"
+        },
+        {
+          "file": "ZS-CHEM-C03-EN-v02-r01.md",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.md",
+          "bytes": 40037,
+          "sha256": "384209d6b812ca227e0df5d0154c51d7003743e3f711f19970330243f84eb95f",
+          "language": "en",
+          "format": "MD",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "227c43fae55c539aa7285ee979ef2edc4a6c5ceb"
+        },
+        {
+          "file": "ZS-CHEM-C03-EN-v02-r01.pdf",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.pdf",
+          "bytes": 546470,
+          "sha256": "32d762610776a411bc8bf3c31dc8de66a34608d27930115a41cde166f4d4e67c",
+          "language": "en",
+          "format": "PDF",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-EN-v02-r01.pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "b7b9a89d26458413ab043cd0a087ac2cf1eda90e",
+          "zenodo_url": "https://zenodo.org/records/25301143/files/ZS-CHEM-C03-EN-v02-r01.pdf?download=1"
+        },
+        {
+          "file": "ZS-CHEM-C03-KU-v02-r01.docx",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.docx",
+          "bytes": 313369,
+          "sha256": "03b4c670db66cd8a41adfd00275ee3a4c766aa3b5ef55fea380438cc04912220",
+          "language": "kmr",
+          "format": "DOCX",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "6e55bf42272d56273c895d80acf09398bd2a8a18"
+        },
+        {
+          "file": "ZS-CHEM-C03-KU-v02-r01.fulltext.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.fulltext.json",
+          "bytes": 192214,
+          "sha256": "b2ab4a71e6631910d5a5b9eb0ac95a02eb5f62ed7bc2ae3451c85acf599a6603",
+          "language": "kmr",
+          "format": "FULLTEXT_JSON",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.fulltext.json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "2ba110694b38cbac6f77e7e11506bd18dcaa162e"
+        },
+        {
+          "file": "ZS-CHEM-C03-KU-v02-r01.html",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.html",
+          "bytes": 178684,
+          "sha256": "84508645cb6645488d3b7873ab9d52ad9616f56438a60b448776fa8273918c40",
+          "language": "kmr",
+          "format": "HTML",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "192d78173aafba9fc12bc24c85cfb73c225ae210"
+        },
+        {
+          "file": "ZS-CHEM-C03-KU-v02-r01.md",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.md",
+          "bytes": 41315,
+          "sha256": "4f40beb8f8280f45471280f893286794f68c852422dd2e58debb9d06102084d5",
+          "language": "kmr",
+          "format": "MD",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "a0ebbbb575f6752a266ac595b4c9a2ded8d4975d"
+        },
+        {
+          "file": "ZS-CHEM-C03-KU-v02-r01.pdf",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.pdf",
+          "bytes": 539446,
+          "sha256": "24e829ca3adaa50d1676d6bca1a271983caa60b8b38e74ec07d146bcbcb72e24",
+          "language": "kmr",
+          "format": "PDF",
+          "path": "publications/ZS-CHEM-C03/v02-r01/ZS-CHEM-C03-KU-v02-r01.pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "f484b161e981b44a00877a0cd12d7935131a7302"
+        },
+        {
+          "file": "figures/continuity-comparison-en.svg",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/figures/continuity-comparison-en.svg",
+          "bytes": 42654,
+          "sha256": "b209054d4647bfce4e5f0053193430636c6d075f1422dc79343d3319d420eacd",
+          "language": "en",
+          "format": "SVG",
+          "path": "publications/ZS-CHEM-C03/v02-r01/figures/continuity-comparison-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "d6dd70c9e845cf606ea45eb953d8ce86cefe74f0"
+        },
+        {
+          "file": "figures/continuity-comparison-ku.svg",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/figures/continuity-comparison-ku.svg",
+          "bytes": 42579,
+          "sha256": "ce0939e4d482f2ff150831d220683a53111d6fe4e831cf0b8eb20cc43f65d9cb",
+          "language": "kmr",
+          "format": "SVG",
+          "path": "publications/ZS-CHEM-C03/v02-r01/figures/continuity-comparison-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "6c8f566415213217d7e638531159ecc35d2f087c"
+        },
+        {
+          "file": "figures/contrast-region-en.svg",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/figures/contrast-region-en.svg",
+          "bytes": 55055,
+          "sha256": "ccc9e6aef38edb4174336fb03db85cb91f5175218771d5d841022abbee8378c0",
+          "language": "en",
+          "format": "SVG",
+          "path": "publications/ZS-CHEM-C03/v02-r01/figures/contrast-region-en.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "f8413bbe8f96b9137b3e94e3611629faa1f1cc47"
+        },
+        {
+          "file": "figures/contrast-region-ku.svg",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/figures/contrast-region-ku.svg",
+          "bytes": 55062,
+          "sha256": "73e41bc2136724c2a9bf5297387becef00be57e96365d1958a5ed6b09b71561b",
+          "language": "kmr",
+          "format": "SVG",
+          "path": "publications/ZS-CHEM-C03/v02-r01/figures/contrast-region-ku.svg",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+          "git_blob": "d9fcbecf6b8d7fade462fa2b2adc9ea02af3ce3e"
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "file": "ZS-CHEM-C03-EN-v02-r01-sources.zip",
+          "url": "https://zenodo.org/records/25301143/files/ZS-CHEM-C03-EN-v02-r01-sources.zip?download=1",
+          "bytes": 81746,
+          "sha256": "fdd450658ec2c8f7e62b5766c3f4c21289ab153fd5e144b704a1604f9c8ef4a2"
+        }
+      ],
+      "showcase_completion_evidence": {
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25301143"
       },
-      "handoff_state": "TERMINAL_STAGE",
-      "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
+      "doi_bearing_publication_language": "en",
+      "matching_turkish_source_verified": false
     },
     {
       "queue_position": 15,
@@ -2741,6 +2994,35 @@
         "collection": "ordered_items",
         "queue_position": 13
       }
+    },
+    {
+      "queue_position": 14,
+      "article_id": "ZS-CHEM-C03",
+      "code": "ZS-CHEM-C03",
+      "scientific_version": "v02-r01",
+      "target_version": "v02-r01",
+      "queue_key": "ZS-CHEM-C03@v02-r01",
+      "title": "Kimya ve Moleküler Varlık Sistemleri",
+      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": false,
+      "claim": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "showcase_stage_complete": true,
+      "source_repository": "veysieken000-ctrl/hebun-zanabun",
+      "source_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+      "source_publication_record": "publications/ZS-CHEM-C03/v02-r01/PUBLICATION.json",
+      "published_version_doi": "10.5281/zenodo.25301143",
+      "zenodo_record_url": "https://zenodo.org/records/25301143",
+      "matching_turkish_source_verified": false,
+      "public_files_reference": {
+        "collection": "ordered_items",
+        "queue_position": 14
+      }
     }
   ],
   "completed_items": [
@@ -2885,9 +3167,12 @@
       "version": "v01-r02",
       "queue_key": "ZS-CHEM-C03@v01-r02",
       "checked": true,
-      "completion_evidence_reference": {
-        "collection": "ordered_items",
-        "queue_position": 14
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-CHEM-C03/v01-r02/index.html",
+        "published_version_doi": "10.5281/zenodo.25158544",
+        "checked_at": "2026-12-14T23:18:33.252746+00:00"
       }
     },
     {
