@@ -671,23 +671,23 @@
       "question": "Bir varlığın gelişme imkânı, bu imkânın gerçekleşmesi ve gelişimin bozulması nasıl ayırt edilir?",
       "route": "makaleler/L2-VARLIK.html",
       "reading_status": "public_full_text",
-      "public_version": "v08-r02",
+      "public_version": "v09-r01",
       "full_text": [
         {
-          "language": "tr",
-          "path": "publications/L2-VARLIK/v08-r02/tr.html"
+          "language": "en",
+          "path": "publications/L2-VARLIK/v09-r01/en.html"
         },
         {
-          "language": "en",
-          "path": "publications/L2-VARLIK/v08-r02/en.html"
+          "language": "tr",
+          "path": "publications/L2-VARLIK/v09-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-VARLIK/v08-r02/ku.html"
+          "path": "publications/L2-VARLIK/v09-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-VARLIK/v08-r02/index.html",
-      "machine_path": "publications/L2-VARLIK/v08-r02/MACHINE-READABLE.json",
+      "files_path": "publications/L2-VARLIK/v09-r01/index.html",
+      "machine_path": "publications/L2-VARLIK/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H01"
@@ -702,10 +702,13 @@
         "active_catalogue_entry": false,
         "archive_status_file": "publications/L2-VARLIK/v07/ARCHIVE-STATUS.json"
       },
-      "doi": "10.5281/zenodo.25136380",
-      "doi_language": "tr",
-      "zenodo_url": "https://zenodo.org/records/25136380",
-      "zenodo_status": "published"
+      "doi": "10.5281/zenodo.25281449",
+      "doi_language": "en",
+      "zenodo_url": "https://zenodo.org/records/25281449",
+      "zenodo_status": "published",
+      "title_ku": "Pêşketin û Gihîştin di Hebûnê de: Zelal–Delal, Astengkirin û Sererastkirin",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v09-r01/index.html"
     },
     {
       "key": "ZS-HEB-C06",

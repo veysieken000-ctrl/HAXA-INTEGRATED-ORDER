@@ -59,7 +59,7 @@ def render(root):
         ld={'@context':'https://schema.org','@type':'CollectionPage' if items else 'WebPage','name':title,'url':AI+path,'inLanguage':'tr','author':{'@type':'Person','name':d['author']}}
         entry=next((r for r in rows if r['route']==path),None)
         if entry and entry['key']=='L2-VARLIK' and entry.get('doi'):
-            ld['mainEntity']={'@type':'ScholarlyArticle','@id':'https://doi.org/'+entry['doi'],'name':entry['title'],'inLanguage':'tr','identifier':{'@type':'PropertyValue','propertyID':'DOI','value':entry['doi']}}
+            ld['mainEntity']={'@type':'ScholarlyArticle','@id':'https://doi.org/'+entry['doi'],'name':entry.get('title_en',entry['title']) if entry.get('doi_language')=='en' else entry['title'],'inLanguage':entry.get('doi_language','tr'),'identifier':{'@type':'PropertyValue','propertyID':'DOI','value':entry['doi']}}
         if items: ld['mainEntity']={'@type':'ItemList','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':r['title'],'url':AI+r['route']} for i,r in enumerate(items)]}
         js=json.dumps(ld,ensure_ascii=False).replace('</','<\\/')
         return f'''<!doctype html>

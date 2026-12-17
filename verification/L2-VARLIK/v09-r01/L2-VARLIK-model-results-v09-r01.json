@@ -1,0 +1,96 @@
+{
+  "article_id": "L2-VARLIK",
+  "scientific_version": "v09-r01",
+  "scope": "Constructed finite models; no biological or clinical efficacy claim.",
+  "order": {
+    "preserved_supply_commutation_states": 8,
+    "witness_repair_then_supply": [
+      1,
+      1,
+      1
+    ],
+    "witness_supply_then_repair": [
+      0,
+      1,
+      0
+    ]
+  },
+  "identification": {
+    "decoder_equivalence_cases": 1364,
+    "erasure_cases": 1796,
+    "erasure_witnesses": 736
+  },
+  "policies": {
+    "distinct_small_models": 972,
+    "explicit_policy_tree_comparisons": 8748,
+    "maximum_oracle_depth": 2,
+    "fixed_cost_refinement_checks": 2916,
+    "policy_trees_by_depth": {
+      "0": 1,
+      "1": 3,
+      "2": 19
+    }
+  },
+  "diagnostic_case": {
+    "states": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "goal": [
+      2,
+      3
+    ],
+    "initial_belief": [
+      0,
+      1
+    ],
+    "transitions": [
+      [
+        2,
+        5,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "diagnostic_observations": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "each_known_history_repairable_in_one_step": true,
+    "common_policy_in_one_step": false,
+    "diagnosis_then_conditional_repair_in_two_steps": true,
+    "coarse_diagnosis_common_policy_in_two_steps": false,
+    "timely_diagnosis_necessary_in_this_example": true
+  },
+  "all_checks_passed": true
+}

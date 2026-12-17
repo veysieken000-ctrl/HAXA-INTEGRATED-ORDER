@@ -1,0 +1,225 @@
+{
+  "schema": "zanistarast.public-files.v1",
+  "article_id": "L2-VARLIK",
+  "code": "ZS-SYS-13",
+  "queue_position": 10,
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "titles": {
+    "en": "Development and Maturation in Being: Zelal–Delal, Obstruction and Repair",
+    "tr": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+    "kmr": "Pêşketin û Gihîştin di Hebûnê de: Zelal–Delal, Astengkirin û Sererastkirin"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "CC-BY-4.0",
+  "doi": "10.5281/zenodo.25281449",
+  "concept_doi": "10.5281/zenodo.25136379",
+  "scientific_original_language": "en",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "files": [
+    {
+      "file": "L2-VARLIK-EN-v09-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 38332,
+      "sha256": "eb4775b0a195172604f7dedeade4b9b967f973307ae4a316310e90981d1244ca",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.md",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.md",
+      "git_blob": "bf823be58a6e3cfcd362053a1d930cbf1d5d6f01",
+      "zenodo_url": "https://zenodo.org/records/25281449/files/L2-VARLIK-EN-v09-r01.md?download=1"
+    },
+    {
+      "file": "L2-VARLIK-EN-v09-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 69493,
+      "sha256": "34848ca4e10faa95d19c016fa91df480e4d0950939e7ca475ba3f92346be8dea",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.html",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.html",
+      "git_blob": "3e2de4bb2baa4ce395aa8dcec493862b6627b27f",
+      "zenodo_url": "https://zenodo.org/records/25281449/files/L2-VARLIK-EN-v09-r01.html?download=1"
+    },
+    {
+      "file": "L2-VARLIK-EN-v09-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 40527,
+      "sha256": "69fbb908904ce41694a426fcb1f7dc966840b41cb72ff7bf68970a24faf6b9d0",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.docx",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.docx",
+      "git_blob": "e16b367d54fd035e7b74e795bca5b6aca29539fc",
+      "zenodo_url": "https://zenodo.org/records/25281449/files/L2-VARLIK-EN-v09-r01.docx?download=1"
+    },
+    {
+      "file": "L2-VARLIK-EN-v09-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 241735,
+      "sha256": "c2c68308932aee8962710fba1b36420033db86207d173d680486ee4a43ca13f9",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.pdf",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.pdf",
+      "git_blob": "07c765f30eca1f181714886bc0216bad966f1170",
+      "zenodo_url": "https://zenodo.org/records/25281449/files/L2-VARLIK-EN-v09-r01.pdf?download=1"
+    },
+    {
+      "file": "L2-VARLIK-EN-v09-r01.fulltext.json",
+      "language": "en",
+      "format": "json_fulltext",
+      "bytes": 82722,
+      "sha256": "36475ed51b62c5a777062e468a660f1000e80dbf5189e3fa0d2355e6cbfb5229",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.fulltext.json",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.fulltext.json",
+      "git_blob": "2185ae17f6db64b61f8ccf8cbf58b4715363f567",
+      "zenodo_url": "https://zenodo.org/records/25281449/files/L2-VARLIK-EN-v09-r01.fulltext.json?download=1"
+    },
+    {
+      "file": "L2-VARLIK-KU-v09-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 39723,
+      "sha256": "310265e8c3a8cb215e1fc342f477e9e9d3c4d9f23899096ba0ca88bf2f16acce",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.md",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.md",
+      "git_blob": "c9544990c526c48f98c514ed85e550f56869f1b7"
+    },
+    {
+      "file": "L2-VARLIK-KU-v09-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 70778,
+      "sha256": "31c5f7d844f1f6426f020aad6664f1034c08e55868d4efd78e520f3a991766ae",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.html",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.html",
+      "git_blob": "ba7ab15109dba60653061fa99dbe8ad975fb00cf"
+    },
+    {
+      "file": "L2-VARLIK-KU-v09-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 40536,
+      "sha256": "3181bf4b3304cff550ea527230883ce7491a8068c19618b066bb25d88ab79416",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.docx",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.docx",
+      "git_blob": "f066b64b5903bce3c0f057f6fa57e6abd2ccf3d7"
+    },
+    {
+      "file": "L2-VARLIK-KU-v09-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 245763,
+      "sha256": "27275993c163b883b8ef65ff290ee86440aaa854e030a7f22ad7426189baa869",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.pdf",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.pdf",
+      "git_blob": "3931ab52a8928736e720e2cea1f9cc74d732bf3b"
+    },
+    {
+      "file": "L2-VARLIK-KU-v09-r01.fulltext.json",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "bytes": 85363,
+      "sha256": "3b50c39939918ae688343c10896f3f0ccb44f811893d84dd9e1cd431bd4cf7cb",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.fulltext.json",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.fulltext.json",
+      "git_blob": "60373a87d30c5e6a122d2a6a7be79d73054329a3"
+    },
+    {
+      "file": "CITATION.bib",
+      "language": "language_neutral",
+      "format": "bib",
+      "bytes": 337,
+      "sha256": "6a980d0d44fd10a950a947db91243a78e64b2fe416461b699bed127bb421cc89",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/CITATION.bib",
+      "path": "publications/L2-VARLIK/v09-r01/CITATION.bib",
+      "git_blob": "e17afc43c38aeff2eb61e394f442f9d0c1e4f3ca",
+      "zenodo_url": "https://zenodo.org/records/25281449/files/CITATION.bib?download=1"
+    },
+    {
+      "file": "L2-VARLIK-TR-v09-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 38077,
+      "sha256": "9a7d23685f09f22f21526f22d5f8df79610cd08d6e7edbc759a078dd0d4b66df",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.md",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.md",
+      "git_blob": "4a4212f938cfa0b7d31eb3460daacd3847731877"
+    },
+    {
+      "file": "L2-VARLIK-TR-v09-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 68956,
+      "sha256": "d23e90dc1bab76db64714a9ea20e0608fa1448aea8bd48306c43265dec8bf4e5",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.html",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.html",
+      "git_blob": "69e9958f4d796406cfb9c00f12244cbe7d06840f"
+    },
+    {
+      "file": "L2-VARLIK-TR-v09-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 40323,
+      "sha256": "3747d690a4d4da20a0e389ea0d671893686d51493ee6155b441a488b174930c1",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.docx",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.docx",
+      "git_blob": "59a5fdeb13a58655babf2cdcef4481285f927939"
+    },
+    {
+      "file": "L2-VARLIK-TR-v09-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 244476,
+      "sha256": "87c3764642acbb7044d796776500777936e2d15e009b6ba2717c0252882b117f",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.pdf",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.pdf",
+      "git_blob": "c2fcc102148996990349470d4bd9e481dbe6d78a"
+    },
+    {
+      "file": "L2-VARLIK-TR-v09-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext_json",
+      "bytes": 81769,
+      "sha256": "028dfb9ad5753e0272b4cb79b2e22524920539c5427077e71e4d5551bc79ce9c",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.fulltext.json",
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-TR-v09-r01.fulltext.json",
+      "git_blob": "9379483656d48b3c33a8d0b6121fa949d18c00de"
+    },
+    {
+      "file": "L2-VARLIK-models-v09-r01.py",
+      "language": "language_neutral",
+      "format": "py",
+      "bytes": 8040,
+      "sha256": "6164de9356e2dbb07f8e890c38393587ba8fe2ced15bd72d386a266d3d48000a",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v09-r01/L2-VARLIK-models-v09-r01.py",
+      "path": "verification/L2-VARLIK/v09-r01/L2-VARLIK-models-v09-r01.py",
+      "git_blob": "bb90ad389dddcf914b49acc3a97ee943052e2746"
+    },
+    {
+      "file": "L2-VARLIK-model-results-v09-r01.json",
+      "language": "language_neutral",
+      "format": "json",
+      "bytes": 1621,
+      "sha256": "733e24bbfb2fda56966a810f0fa7893b0e1179562e361f87fd2d69b7dc6f580f",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v09-r01/L2-VARLIK-model-results-v09-r01.json",
+      "path": "verification/L2-VARLIK/v09-r01/L2-VARLIK-model-results-v09-r01.json",
+      "git_blob": "62b2d2f6ebc1663c759d7c25ae13109a8677792e"
+    },
+    {
+      "file": "requirements.txt",
+      "language": "language_neutral",
+      "format": "txt",
+      "bytes": 74,
+      "sha256": "5a217b9970e46ade1b2ce10c621115ae3548b3057a97a73706bec5d1d3f39acf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v09-r01/requirements.txt",
+      "path": "verification/L2-VARLIK/v09-r01/requirements.txt",
+      "git_blob": "a550b24084ebd7db66e6ac7d6aa21b29ab1fe105"
+    }
+  ]
+}
