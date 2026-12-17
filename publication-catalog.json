@@ -890,23 +890,23 @@
       "question": "Can identical isotope-population curves conceal different scaffold histories, and which preparation identifies the missing kinetic mode?",
       "route": "makaleler/ZS-CHEM-C03.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r02",
+      "public_version": "v02-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZS-CHEM-C03/v01-r02/en.html"
+          "path": "publications/ZS-CHEM-C03/v02-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZS-CHEM-C03/v01-r02/tr.html"
+          "path": "publications/ZS-CHEM-C03/v02-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZS-CHEM-C03/v01-r02/ku.html"
+          "path": "publications/ZS-CHEM-C03/v02-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZS-CHEM-C03/v01-r02/index.html",
-      "machine_path": "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
+      "files_path": "publications/ZS-CHEM-C03/v02-r01/index.html",
+      "machine_path": "publications/ZS-CHEM-C03/v02-r01/MACHINE-READABLE.json",
       "related_articles": [
         "VAROLMA-DUZEN-SISTEM-01",
         "Y03-GECIS-01",
@@ -917,11 +917,11 @@
       "journal_selection_required": false,
       "excluded_from_journal_queue": true,
       "title_tr": "Kimya ve Moleküler Varlık Sistemleri",
-      "doi": "10.5281/zenodo.25158544",
+      "doi": "10.5281/zenodo.25301143",
       "doi_language": "en",
       "publication_language": "en",
       "zenodo_status": "published",
-      "zenodo_url": "https://zenodo.org/records/25158544",
+      "zenodo_url": "https://zenodo.org/records/25301143",
       "scientific_status": "research_resource_draft",
       "scientific_final_author_review_complete": false,
       "site_languages": [
@@ -932,7 +932,10 @@
       "journal_submission_allowed": false,
       "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
       "zenodo_file_count": 4,
-      "markdown_source_on_site": true
+      "markdown_source_on_site": true,
+      "title_ku": "Kîmya û Pergalên Hebûna Molekuler",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-CHEM-C03/v02-r01/index.html"
     },
     {
       "key": "ZS-BIO-C04",
