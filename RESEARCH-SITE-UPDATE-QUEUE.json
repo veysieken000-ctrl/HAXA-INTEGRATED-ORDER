@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "ZS-BIO-C04@v02-r02",
-  "next_item": "ZS-BIO-C04@v02-r02",
+  "next_queue_key": "A13@UNVERSIONED",
+  "next_item": "A13@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 17,
-    "unchecked": 55
+    "completed": 21,
+    "unchecked": 51
   },
   "ordered_items": [
     {
@@ -1707,8 +1707,8 @@
       "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
       "scientific_version": "v02-r02",
       "queue_key": "ZS-BIO-C04@v02-r02",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/ZS-BIO-C04.html",
       "required_languages": [
@@ -1717,9 +1717,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25304806",
-      "current_public_version": "v01-r04",
-      "current_reading_route": "publications/ZS-BIO-C04/v01-r04/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v02-r02",
+      "current_reading_route": "publications/ZS-BIO-C04/v02-r02/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -1967,7 +1967,26 @@
         "published_version_doi": "10.5281/zenodo.25304806"
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/index.html",
+        "files": 36,
+        "downloads": 15,
+        "figures": 6,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25304806",
+        "checked_at": "2026-12-17T20:47:55.822550+00:00",
+        "receipt_path": "publications/ZS-BIO-C04/v02-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "ac0d2511d277390140ea16a9d4fe3d60e23c58dd",
+        "receipt_sha256": "d33d3b517a941bbdb487e60fc953f4f4e052ec923bbb765406cf2ee494bcc687",
+        "pages_run_id": 50153583901,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 16,
@@ -1979,8 +1998,8 @@
       "title": "Evrenin Genişlemesi",
       "scientific_version": "v02-r01",
       "queue_key": "EVREN-GENISLEME-01@v02-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/EVREN-GENISLEME-01.html",
       "required_languages": [
@@ -1989,9 +2008,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25321178",
-      "current_public_version": "v01-r03",
-      "current_reading_route": "publications/EVREN-GENISLEME-01/v01-r03/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v02-r01",
+      "current_reading_route": "publications/EVREN-GENISLEME-01/v02-r01/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -2339,7 +2358,26 @@
         "doi_registry_verified": false
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/index.html",
+        "files": 48,
+        "downloads": 15,
+        "figures": 18,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25321178",
+        "checked_at": "2026-12-17T20:47:55.822550+00:00",
+        "receipt_path": "publications/EVREN-GENISLEME-01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "80aa1d3102d44db9ca97afe5e415c62d1bfb24ef",
+        "receipt_sha256": "768d7cfd70c8a9e9d8da21ee4879122df9d0591e24cfd915434c4beef54d07ab",
+        "pages_run_id": 50153583901,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 17,
@@ -2351,8 +2389,8 @@
       "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
       "scientific_version": "v18-r01",
       "queue_key": "ZAMAN-01@v18-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/ZAMAN-01.html",
       "required_languages": [
@@ -2361,9 +2399,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25330035",
-      "current_public_version": "v17-r02",
-      "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v18-r01",
+      "current_reading_route": "publications/ZAMAN-01/v18-r01/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -2615,7 +2653,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v18-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v18-r01/index.html",
+        "files": 36,
+        "downloads": 15,
+        "figures": 6,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25330035",
+        "checked_at": "2026-12-17T20:47:55.822550+00:00",
+        "receipt_path": "publications/ZAMAN-01/v18-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-01/v18-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "ba423ae69384544b5e71cb9a8af4513a258cd6a6",
+        "receipt_sha256": "3dc4e0c95146e74d6bae0301e26b93b5b2e7764e5f6f2785ee11c2e91e50a717",
+        "pages_run_id": 50153583901,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 18,
@@ -2627,8 +2684,8 @@
       "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
       "scientific_version": "v16-r01",
       "queue_key": "L2-K04@v16-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/L2-K04.html",
       "required_languages": [
@@ -2637,9 +2694,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25336772",
-      "current_public_version": "v15-r01",
-      "current_reading_route": "publications/L2-K04/v15-r01/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v16-r01",
+      "current_reading_route": "publications/L2-K04/v16-r01/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -2891,7 +2948,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v16-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v16-r01/index.html",
+        "files": 36,
+        "downloads": 15,
+        "figures": 6,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25336772",
+        "checked_at": "2026-12-17T20:47:55.822550+00:00",
+        "receipt_path": "publications/L2-K04/v16-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K04/v16-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "6c910bf3937df2725ce1a65011eb26165c05bf91",
+        "receipt_sha256": "48587fc4d55d47d6ed6d35959750be61aec622216c61c125a77f1e15deb97104",
+        "pages_run_id": 50153583901,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 19,
@@ -4061,124 +4137,7 @@
       "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
     }
   ],
-  "pending_items": [
-    {
-      "queue_position": 15,
-      "article_id": "ZS-BIO-C04",
-      "code": "ZS-BIO-C04",
-      "scientific_version": "v02-r02",
-      "target_version": "v02-r02",
-      "queue_key": "ZS-BIO-C04@v02-r02",
-      "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447",
-      "source_publication_record": "publications/ZS-BIO-C04/v02-r02/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25304806",
-      "zenodo_record_url": "https://zenodo.org/records/25304806",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 15
-      }
-    },
-    {
-      "queue_position": 16,
-      "article_id": "EVREN-GENISLEME-01",
-      "code": "EVREN-GENISLEME-01",
-      "scientific_version": "v02-r01",
-      "target_version": "v02-r01",
-      "queue_key": "EVREN-GENISLEME-01@v02-r01",
-      "title": "Evrenin Genişlemesi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "e294cce2e0a49deeea1d73939a2d703e452c20e0",
-      "source_publication_record": "publications/EVREN-GENISLEME-01/v02-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25321178",
-      "zenodo_record_url": "https://zenodo.org/records/25321178",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 16
-      }
-    },
-    {
-      "queue_position": 17,
-      "article_id": "ZAMAN-01",
-      "code": "ZS-TIME-44",
-      "scientific_version": "v18-r01",
-      "target_version": "v18-r01",
-      "queue_key": "ZAMAN-01@v18-r01",
-      "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
-      "source_publication_record": "publications/ZAMAN-01/v18-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25330035",
-      "zenodo_record_url": "https://zenodo.org/records/25330035",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 17
-      }
-    },
-    {
-      "queue_position": 18,
-      "article_id": "L2-K04",
-      "code": "ZS-TIME-54",
-      "scientific_version": "v16-r01",
-      "target_version": "v16-r01",
-      "queue_key": "L2-K04@v16-r01",
-      "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
-      "source_publication_record": "publications/L2-K04/v16-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25336772",
-      "zenodo_record_url": "https://zenodo.org/records/25336772",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 18
-      }
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -4486,15 +4445,63 @@
         "collection": "ordered_items",
         "queue_position": 14
       }
+    },
+    {
+      "queue_position": 15,
+      "article_id": "ZS-BIO-C04",
+      "scientific_version": "v02-r02",
+      "version": "v02-r02",
+      "queue_key": "ZS-BIO-C04@v02-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 15
+      }
+    },
+    {
+      "queue_position": 16,
+      "article_id": "EVREN-GENISLEME-01",
+      "scientific_version": "v02-r01",
+      "version": "v02-r01",
+      "queue_key": "EVREN-GENISLEME-01@v02-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 16
+      }
+    },
+    {
+      "queue_position": 17,
+      "article_id": "ZAMAN-01",
+      "scientific_version": "v18-r01",
+      "version": "v18-r01",
+      "queue_key": "ZAMAN-01@v18-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 17
+      }
+    },
+    {
+      "queue_position": 18,
+      "article_id": "L2-K04",
+      "scientific_version": "v16-r01",
+      "version": "v16-r01",
+      "queue_key": "L2-K04@v16-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 18
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "ZS-CHEM-C03",
-    "scientific_version": "v02-r01",
-    "queue_position": 14,
-    "publication_commit": "2a91bb85bd3bcbd3153f536f2c8eda4aa8a9edf4",
-    "receipt_path": "publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "c42fdef7bcceaa2ff1949854adca6d511263b2e1",
+    "article_id": "L2-K04",
+    "scientific_version": "v16-r01",
+    "queue_position": 18,
+    "publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+    "receipt_path": "publications/L2-K04/v16-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "6c910bf3937df2725ce1a65011eb26165c05bf91",
     "checked_on": "2026-12-17"
   }
 }

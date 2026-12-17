@@ -1,0 +1,394 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "EVREN-GENISLEME-01",
+  "code": "EVREN-GENISLEME-01",
+  "queue_position": 16,
+  "scientific_version": "v02-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-17T20:47:55.822550+00:00",
+  "publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/0dcf6ded37ce8b9d422754104bfc314ffe89a755",
+  "deployment": {
+    "id": 50153583901,
+    "conclusion": "success",
+    "url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50153583901"
+  },
+  "published_version_doi": "10.5281/zenodo.25321178",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25321178",
+  "doi_link": "https://zenodo.org/records/25321178",
+  "doi_registry": "https://api.datacite.org/dois/10.5281/zenodo.25321178",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EVREN-GENISLEME-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/MACHINE-READABLE.json",
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/FILE-MANIFEST.json",
+  "matching_turkish_files_verified": 11,
+  "showcase_english_and_kurmanji_files_verified": 22,
+  "scientific_full_text_bodies_preserved": true,
+  "published_manuscript_downloads": 15,
+  "figures": 18,
+  "model_supplements": 1,
+  "live_http_byte_verification": {
+    "count": 48,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "llms.txt",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/llms.txt",
+        "http_status": 200,
+        "bytes": 46875,
+        "sha256": "39a1455b7cb5b3dcfccf29f42e5b69d078405de6901c6ac1b90c86cce6fcbf79"
+      },
+      {
+        "path": "makaleler/EVREN-GENISLEME-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EVREN-GENISLEME-01.html",
+        "http_status": 200,
+        "bytes": 4677,
+        "sha256": "50ccf3732ec278e8fb50525271c49651c829a7f84896a86d2a211c21731af5e8"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 91131,
+        "sha256": "32b300d4017b193732b9c972c81b9ac6dce0ecf5a50b2e7b39ff0f4c208e2dc1"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 279,
+        "sha256": "5c61d8982e7ec78a36ae3db2c272062231e23ca5affe0abe7d0efa4f240d7113"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 19887,
+        "sha256": "074bb0d1de0a502c083a6dda8256dfc0e70574dad72520bd1135f537b57224a3"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 21123,
+        "sha256": "1cc155edead53bd8e14f12971f4a99bf13b895883f17aabff46e71937b95d6dd"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 21474,
+        "sha256": "fbe8eb671c7b4916c20c47289745a069125a6bf3f8e5085364108e8af0b5e168"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 3641,
+        "sha256": "fae71555ee12215c0dff7c58f62b982cb32c9338c4a1897f98fcb8c9db22934e"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.docx",
+        "http_status": 200,
+        "bytes": 223315,
+        "sha256": "119e68b67e7ae945e663e74061383ecf96bb889b2d5c20262e1eb464afd7022e"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 94923,
+        "sha256": "755b7c9ac7bad2056a8119ff12d314a22cb1f0c6f79e49e4a282f36c4157f3bb"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.html",
+        "http_status": 200,
+        "bytes": 193067,
+        "sha256": "a1f80aa98f5209d92f322fcd7a509bd86551c525003a9fd880387e1b3c83cf30"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.md",
+        "http_status": 200,
+        "bytes": 92630,
+        "sha256": "c385fce1ebca292e656589f2fa4df801b49bd774653dcd2fd7452dcd45ebf792"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.pdf",
+        "http_status": 200,
+        "bytes": 654315,
+        "sha256": "2bae1f06b7e462b1cb0e11277001ac3dfb270eaf624413a790d52cd0ba34f1bf"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.docx",
+        "http_status": 200,
+        "bytes": 223879,
+        "sha256": "afbdd18ea727a033e0fd8d3a34c58918f026a50fe49eabd8b04b1a38a603b9d8"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 95501,
+        "sha256": "7357774aecd715406135f675dd92c7ffe445382844f7d80c2c72aea50d244039"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.html",
+        "http_status": 200,
+        "bytes": 194191,
+        "sha256": "2bb2a9d3a20372c5074acc32e456feef90ced26e225e5610576159f3a8a26151"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.md",
+        "http_status": 200,
+        "bytes": 93235,
+        "sha256": "07be531198b9fa483c3f2d1ea6d2f56fda076169c32c26ecb248c1cc41c8ecef"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.pdf",
+        "http_status": 200,
+        "bytes": 640394,
+        "sha256": "e3c301fd3425b9e1d62ada29d53380e58a947dc45d85039efc0d45573722d167"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.docx",
+        "http_status": 200,
+        "bytes": 214982,
+        "sha256": "3cc93f18d65a653afbd2ab4fc6c8af5e516fc532fea121a4a9afc2e9b8cf8a3b"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 91233,
+        "sha256": "21ea0a59b239e2f70070349b65dd4ac479156903a0ba2ddfb1ca62c99004669f"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.html",
+        "http_status": 200,
+        "bytes": 189299,
+        "sha256": "bd4ec14ea7977078fb7b578cf526e0987a8c3f97488f47f8fec25664be5d4be9"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.md",
+        "http_status": 200,
+        "bytes": 89014,
+        "sha256": "1b90e4eab12b92aead067acbabcab2e95c94839d2006446ac4b3ce0a5dc724df"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-TR-v02-r01.pdf",
+        "http_status": 200,
+        "bytes": 640096,
+        "sha256": "58e5c3487fc43c8e4106490a70904ed3673d7ca2a2b1dc33fd0343620be6f39a"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/en.html",
+        "http_status": 200,
+        "bytes": 195852,
+        "sha256": "ce1c056b03211d74cbe706c3ba87764f826afbe9d312637897090866dc026cf7"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-en.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-en.png",
+        "http_status": 200,
+        "bytes": 93485,
+        "sha256": "0946146f3ef3881e813459bfaa209d3ec5af2e257c7a9086216ffccea6aa0785"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-en.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-en.svg",
+        "http_status": 200,
+        "bytes": 34815,
+        "sha256": "18b4259162e7dcca4abe4c68d8d449fd623198a34b275798118e0c22434aeb15"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-ku.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-ku.png",
+        "http_status": 200,
+        "bytes": 95487,
+        "sha256": "baf9c085f3ac4284d2857f3d44623b8c64617fae789eb6d1db941ff9a6dd165c"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-ku.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-ku.svg",
+        "http_status": 200,
+        "bytes": 35281,
+        "sha256": "f3a940c850cd24adb8d6965009b1beff301faea98defd1902f183d1f94530014"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-tr.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-tr.png",
+        "http_status": 200,
+        "bytes": 93732,
+        "sha256": "387fffcc9c618a91df858667a4fc93c8ab56978401703ea3fdf9358cb89c0504"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-tr.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-tr.svg",
+        "http_status": 200,
+        "bytes": 35019,
+        "sha256": "9cf220b439ea3a85008ccd094fd7b1d13613959238b4a272f40c2b90c52e0d1e"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-en.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-en.png",
+        "http_status": 200,
+        "bytes": 52257,
+        "sha256": "778540b93b60d6d46fb855bbe9528c821075690be24149dbb140579693678296"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-en.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-en.svg",
+        "http_status": 200,
+        "bytes": 8427,
+        "sha256": "184dda95b26301d39b49384f71d0158612d8dd1068eda8680e7e2dc64eee924b"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-ku.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-ku.png",
+        "http_status": 200,
+        "bytes": 48279,
+        "sha256": "07ab43600a868b7a7ddbe03d07b7d3206299d6bd8279aabd8a64adfe3dede603"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-ku.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-ku.svg",
+        "http_status": 200,
+        "bytes": 8645,
+        "sha256": "220161ecc9105cefdb49b7b911f4628d8674ed80d0919aad792ebdb8e45bf4c4"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-tr.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-tr.png",
+        "http_status": 200,
+        "bytes": 44891,
+        "sha256": "4effcb2057951231d495eb47efd40a217aad12149e6f212aab61873916780806"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-tr.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-tr.svg",
+        "http_status": 200,
+        "bytes": 8420,
+        "sha256": "d448b972326b5d93d1e8c933f647a1cdf16c808e0156f5228b9a0f91a4c73f3c"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-en.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-en.png",
+        "http_status": 200,
+        "bytes": 38954,
+        "sha256": "1b5d784db0f1360ee8f5c84c645cdd30203315ad79b3c824c0a838413284f1dd"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-en.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-en.svg",
+        "http_status": 200,
+        "bytes": 12535,
+        "sha256": "2586179fbf398847c935899d1b044c91c8072991d3a7336904c2101f524e8f78"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-ku.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-ku.png",
+        "http_status": 200,
+        "bytes": 42952,
+        "sha256": "b397140ef09be9e8782b9e9c031e63a8b71a27db6723af47d2a136879ba9a0c5"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-ku.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-ku.svg",
+        "http_status": 200,
+        "bytes": 12540,
+        "sha256": "e0dac27009975f20d2e878dec071a0d01e80c63a0a63cbd59d7349df3a3d2d13"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-tr.png",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-tr.png",
+        "http_status": 200,
+        "bytes": 37816,
+        "sha256": "ec92156fa6feef812f719668e4d51b024f0a1d0373f3663bab7a19ee85252074"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-tr.svg",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-tr.svg",
+        "http_status": 200,
+        "bytes": 12548,
+        "sha256": "cb8a9f056b6765efc6bfb46573538cbcabce1fbc3720cf7b6ea6950ebd9af22c"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/index.html",
+        "http_status": 200,
+        "bytes": 3804,
+        "sha256": "fe60697b753dea4151e7d5fe5ad90bee3c0bbecf18a10f0c6014101e93a59f4e"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/ku.html",
+        "http_status": 200,
+        "bytes": 196773,
+        "sha256": "eabcfa177ad43c993d735eca329d1bb658ae993e76b55ceb28bed5ebae38be18"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/style.css",
+        "http_status": 200,
+        "bytes": 644,
+        "sha256": "081c83681ca08bfb6fddc314ba19a094a6e488286af34d8e83db104e6c7c8535"
+      },
+      {
+        "path": "publications/EVREN-GENISLEME-01/v02-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v02-r01/tr.html",
+        "http_status": 200,
+        "bytes": 191874,
+        "sha256": "1081ee22a08ea3968b77ce8f7d663ab2ab2a1ecd5f8d5632cb53efdd0f0a58e7"
+      },
+      {
+        "path": "verification/EVREN-GENISLEME-01/v02-r01/EVREN-GENISLEME-01-EN-v02-r01-sources.zip",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v02-r01/EVREN-GENISLEME-01-EN-v02-r01-sources.zip",
+        "http_status": 200,
+        "bytes": 214227,
+        "sha256": "1896bb980a2d06271051ba5462474b2c8639c5867e15c95522ade272d9210162"
+      },
+      {
+        "path": "verification/EVREN-GENISLEME-01/v02-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v02-r01/index.html",
+        "http_status": 200,
+        "bytes": 931,
+        "sha256": "f04b2acabea039a187c5e516119b170e640e28c170af9c511d3650691ae82944"
+      }
+    ]
+  },
+  "archive": {
+    "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EVREN-GENISLEME-01/v01-r03/index.html",
+    "http_status": 200,
+    "doi": "10.5281/zenodo.25165310"
+  },
+  "separate_translation_doi": null,
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false
+}
