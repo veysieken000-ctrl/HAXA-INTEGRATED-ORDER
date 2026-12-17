@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "ZS-HEB-C06@v02-r01",
-  "next_item": "ZS-HEB-C06@v02-r01",
+  "next_queue_key": "ZS-PHY-C01@v02-r01",
+  "next_item": "ZS-PHY-C01@v02-r01",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 18,
-    "unchecked": 54
+    "completed": 19,
+    "unchecked": 53
   },
   "ordered_items": [
     {
@@ -551,8 +551,8 @@
       "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
       "scientific_version": "v02-r01",
       "queue_key": "ZS-HEB-C06@v02-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/ZS-HEB-C06.html",
       "required_languages": [
@@ -562,8 +562,8 @@
       ],
       "published_version_doi": "10.5281/zenodo.25283230",
       "zenodo_record_url": "https://zenodo.org/records/25283230",
-      "current_public_version": "v01-r02",
-      "current_reading_route": "publications/ZS-HEB-C06/v01-r02/index.html",
+      "current_public_version": "v02-r01",
+      "current_reading_route": "publications/ZS-HEB-C06/v02-r01/index.html",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -588,7 +588,7 @@
       "target_reading_route": "publications/ZS-HEB-C06/v02-r01/index.html",
       "showcase_stage_complete": true,
       "upstream_checked": true,
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "public_files": [
         {
           "file": "CITATION.bib",
@@ -780,7 +780,26 @@
         "live_byte_equal_files": 25
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "f5b4d1d0f63169d5b8274a833818bdf72cca69d3",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "f5b4d1d0f63169d5b8274a833818bdf72cca69d3",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v02-r01/index.html",
+        "files": 34,
+        "downloads": 15,
+        "figures": 3,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25283230",
+        "checked_at": "2026-12-17T15:08:58.908356+00:00",
+        "receipt_path": "publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "5659ef7c43799bfdb527efcb6e1591d14facc71a",
+        "receipt_sha256": "43dafdc096f8599f25dc533a3fae046e75a6e74c64d4d4cefb1bfb0d3e9a8662",
+        "pages_run_id": 50084057069,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 12,
@@ -2666,35 +2685,6 @@
   ],
   "pending_items": [
     {
-      "queue_position": 11,
-      "article_id": "ZS-HEB-C06",
-      "code": "ZS-HEB-C06",
-      "scientific_version": "v02-r01",
-      "target_version": "v02-r01",
-      "queue_key": "ZS-HEB-C06@v02-r01",
-      "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "670e41e80b96cf6198673ca8873b891a15532bc8",
-      "source_publication_record": "publications/ZS-HEB-C06/v02-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25283230",
-      "zenodo_record_url": "https://zenodo.org/records/25283230",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 11
-      }
-    },
-    {
       "queue_position": 12,
       "article_id": "ZS-PHY-C01",
       "code": "ZS-PHY-C01",
@@ -2997,15 +2987,27 @@
         "published_version_doi": "10.5281/zenodo.25150446",
         "checked_at": "2026-12-14T23:18:25.798500+00:00"
       }
+    },
+    {
+      "queue_position": 11,
+      "article_id": "ZS-HEB-C06",
+      "scientific_version": "v02-r01",
+      "version": "v02-r01",
+      "queue_key": "ZS-HEB-C06@v02-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 11
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "L2-VARLIK",
-    "scientific_version": "v09-r01",
-    "queue_position": 10,
-    "publication_commit": "2f20320e6a1e669e0e602fc1f9226b676a545d01",
-    "receipt_path": "publications/L2-VARLIK/v09-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "8e1c3866183a52cd067a384985daf61cda59949e",
+    "article_id": "ZS-HEB-C06",
+    "scientific_version": "v02-r01",
+    "queue_position": 11,
+    "publication_commit": "f5b4d1d0f63169d5b8274a833818bdf72cca69d3",
+    "receipt_path": "publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "5659ef7c43799bfdb527efcb6e1591d14facc71a",
     "checked_on": "2026-12-17"
   }
 }
