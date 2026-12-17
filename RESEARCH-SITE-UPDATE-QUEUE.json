@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "ZS-COS-C02@v02-r01",
-  "next_item": "ZS-COS-C02@v02-r01",
+  "next_queue_key": "ZS-CHEM-C03@v02-r01",
+  "next_item": "ZS-CHEM-C03@v02-r01",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 19,
-    "unchecked": 53
+    "completed": 20,
+    "unchecked": 52
   },
   "ordered_items": [
     {
@@ -1122,13 +1122,13 @@
         "tr",
         "kmr"
       ],
-      "current_public_version": "v01-r01",
-      "current_reading_route": "publications/ZS-COS-C02/v01-r01/index.html",
+      "current_public_version": "v02-r01",
+      "current_reading_route": "publications/ZS-COS-C02/v02-r01/index.html",
       "title": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
       "scientific_version": "v02-r01",
       "queue_key": "ZS-COS-C02@v02-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "published_version_doi": "10.5281/zenodo.25293286",
       "zenodo_record_url": "https://zenodo.org/records/25293286",
@@ -1156,7 +1156,7 @@
       "target_reading_route": "publications/ZS-COS-C02/v02-r01/index.html",
       "showcase_stage_complete": true,
       "upstream_checked": true,
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "public_files": [
         {
           "file": "CITATION.bib",
@@ -1372,7 +1372,26 @@
         "published_version_doi": "10.5281/zenodo.25293286"
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+      "site_publication_commit": "10b01c917b1e30cc0aa5b580156bb1d30e5fad22",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "10b01c917b1e30cc0aa5b580156bb1d30e5fad22",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/index.html",
+        "files": 37,
+        "downloads": 15,
+        "figures": 6,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25293286",
+        "checked_at": "2026-12-17T16:07:27.033525+00:00",
+        "receipt_path": "publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "49fe3efafb7ac59f4c4bf2a37c9d074501208aca",
+        "receipt_sha256": "44e30f0681a8f16de9cc1a587168c2c4c08e523a61e2997961395e7f1ea1485f",
+        "pages_run_id": 50095895715,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 14,
@@ -2957,35 +2976,6 @@
   ],
   "pending_items": [
     {
-      "queue_position": 13,
-      "article_id": "ZS-COS-C02",
-      "code": "ZS-COS-C02",
-      "scientific_version": "v02-r01",
-      "target_version": "v02-r01",
-      "queue_key": "ZS-COS-C02@v02-r01",
-      "title": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "60d5fbf194deb536071516fcde91d277b3e117a5",
-      "source_publication_record": "publications/ZS-COS-C02/v02-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25293286",
-      "zenodo_record_url": "https://zenodo.org/records/25293286",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 13
-      }
-    },
-    {
       "queue_position": 14,
       "article_id": "ZS-CHEM-C03",
       "code": "ZS-CHEM-C03",
@@ -3286,15 +3276,27 @@
         "collection": "ordered_items",
         "queue_position": 12
       }
+    },
+    {
+      "queue_position": 13,
+      "article_id": "ZS-COS-C02",
+      "scientific_version": "v02-r01",
+      "version": "v02-r01",
+      "queue_key": "ZS-COS-C02@v02-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 13
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "ZS-PHY-C01",
+    "article_id": "ZS-COS-C02",
     "scientific_version": "v02-r01",
-    "queue_position": 12,
-    "publication_commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
-    "receipt_path": "publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "7a87861aaeafd1c48c5bd44298806870b6e97a7d",
+    "queue_position": 13,
+    "publication_commit": "10b01c917b1e30cc0aa5b580156bb1d30e5fad22",
+    "receipt_path": "publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "49fe3efafb7ac59f4c4bf2a37c9d074501208aca",
     "checked_on": "2026-12-17"
   }
 }
