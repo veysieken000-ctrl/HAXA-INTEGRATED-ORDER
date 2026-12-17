@@ -828,23 +828,23 @@
       "question": "How are cosmic constitutive ground, local wholes and shared space–time relations explained, and when can identical expansion admit different accounts of constitution?",
       "route": "makaleler/ZS-COS-C02.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r01",
+      "public_version": "v02-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZS-COS-C02/v01-r01/en.html"
+          "path": "publications/ZS-COS-C02/v02-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZS-COS-C02/v01-r01/tr.html"
+          "path": "publications/ZS-COS-C02/v02-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZS-COS-C02/v01-r01/ku.html"
+          "path": "publications/ZS-COS-C02/v02-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZS-COS-C02/v01-r01/index.html",
-      "machine_path": "publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+      "files_path": "publications/ZS-COS-C02/v02-r01/index.html",
+      "machine_path": "publications/ZS-COS-C02/v02-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ZAMAN-01",
         "VARLIK-TARIHI-01",
@@ -853,10 +853,10 @@
         "EVREN-GENISLEME-01"
       ],
       "title_tr": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
-      "doi": "10.5281/zenodo.25150446",
+      "doi": "10.5281/zenodo.25293286",
       "doi_language": "en",
       "publication_language": "en",
-      "zenodo_url": "https://zenodo.org/records/25150446",
+      "zenodo_url": "https://zenodo.org/records/25293286",
       "zenodo_status": "published",
       "scientific_status": "research_draft_preprint",
       "scientific_final_author_review_complete": false,
@@ -870,7 +870,10 @@
       "journal_selection_required": false,
       "excluded_from_journal_queue": true,
       "journal_submission_allowed": false,
-      "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
+      "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
+      "title_ku": "Kozmolojî: Pêkhatin û Pêşketina Fîzîkî ya Gerdûnê",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v02-r01/index.html"
     },
     {
       "key": "ZS-CHEM-C03",

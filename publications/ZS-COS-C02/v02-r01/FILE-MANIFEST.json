@@ -1,0 +1,276 @@
+{
+  "schema": "zanistarast.public-files.v1",
+  "article_id": "ZS-COS-C02",
+  "code": "ZS-COS-C02",
+  "queue_position": 13,
+  "version": "v02-r01",
+  "scientific_version": "v02-r01",
+  "titles": {
+    "en": "Cosmology: The Origin and Physical Evolution of the Universe",
+    "tr": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
+    "kmr": "Kozmolojî: Pêkhatin û Pêşketina Fîzîkî ya Gerdûnê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "CC-BY-4.0",
+  "doi": "10.5281/zenodo.25293286",
+  "concept_doi": "10.5281/zenodo.25150445",
+  "scientific_original_language": "en",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 347,
+      "sha256": "3a5d4c3063d622dd00ce80f27e82c75119aff1b4e6eb162fdf0bf8faf6774350",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/CITATION.bib",
+      "path": "publications/ZS-COS-C02/v02-r01/CITATION.bib",
+      "git_blob": "dd80f6750ea423f57519e4bd14f9118a86881ff4",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/CITATION.bib?download=1"
+    },
+    {
+      "file": "LICENSE.txt",
+      "language": "und",
+      "format": "txt",
+      "bytes": 139,
+      "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/LICENSE.txt",
+      "path": "publications/ZS-COS-C02/v02-r01/LICENSE.txt",
+      "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/LICENSE.txt?download=1"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 238867,
+      "sha256": "185d8b904c5cc2e75310f1c4ea28395120841fec88659f9d3f22e62f79406749",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.docx",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.docx",
+      "git_blob": "c85f6b1ebc622dcded07c3e669f43df34c6ca9c3",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.docx?download=1"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+      "language": "en",
+      "format": "json_fulltext",
+      "bytes": 179901,
+      "sha256": "dbca7769bce5edf2912af4ab06716a280170b8de32857b72811305991877aea6",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.fulltext.json",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.fulltext.json",
+      "git_blob": "3d610f5b4ccfc6982f22499fe807fa8d4102d769",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.fulltext.json?download=1"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 161140,
+      "sha256": "be55f61f4d186b71ba0aac119cf31f96f672a8dd0e89fc734d037bed5b844027",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.html",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.html",
+      "git_blob": "3627b8800351298b0c7a45fd4f512ea3d2057378",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.html?download=1"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 50441,
+      "sha256": "6fe8443ab041b12b06bc813a8d14cb9ea75ab29b2a09739003ed28d81c92b594",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.md",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.md",
+      "git_blob": "7ba333797159a20b371a2a8b5fae6ea70d9d1b83"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 536211,
+      "sha256": "678480223e3b5c8377624a03d2cb30a8da2bfd5cd0d5c211c614c248a092e8b3",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.pdf",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.pdf",
+      "git_blob": "50e59d802b9db560075be67c6ff9745e6827be43",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.pdf?download=1"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 233770,
+      "sha256": "8b97d8a8aaa6c63dd1b3512b2464e58f1d985697b6b379cf21572b83cfd9fda1",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.docx",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.docx",
+      "git_blob": "50531bcacb5a49aad0078fe91c54888c520743df"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.fulltext.json",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "bytes": 178024,
+      "sha256": "21bbe9b418963aba1103d063dd444648e0e92d30e92d86f8474ad6d09db301b4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.fulltext.json",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.fulltext.json",
+      "git_blob": "61b3f3352d66fd609a755b872946b924b15706e2"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 160533,
+      "sha256": "1cfb26bb239e18d934a38657499f4e202db980a6bf7a531ac173272ae7f08619",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.html",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.html",
+      "git_blob": "8ec910e70e6a08fa3baedc8ed0dc68e84f1293bc"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 50012,
+      "sha256": "552dbe68725e3fe5524751070667daf7ce5672c742ea827e66b078b88de951e0",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.md",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.md",
+      "git_blob": "a8771911fe526fe92e109068249303925b12b638"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 532231,
+      "sha256": "393ff2e664c0456775bd60868d2ee1acea22f28e8bc9d7618a16b2d6201dacdb",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.pdf",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.pdf",
+      "git_blob": "e2da34155862c0d5a417f551dc067144d4e9096b"
+    },
+    {
+      "file": "figures/expansion-growth-en.svg",
+      "language": "en",
+      "format": "svg",
+      "bytes": 36909,
+      "sha256": "1fb9b6d4b5e433bca7bfa937270a9d890613e335d72aa2cc1c06736bb4e24a54",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/figures/expansion-growth-en.svg",
+      "path": "publications/ZS-COS-C02/v02-r01/figures/expansion-growth-en.svg",
+      "git_blob": "35d8c4d98b488bd05e22fa7433e6c4d89cdb141f"
+    },
+    {
+      "file": "figures/expansion-growth-ku.svg",
+      "language": "kmr",
+      "format": "svg",
+      "bytes": 36916,
+      "sha256": "f0bad288cc1e5944a48adacb5d2d812d48c0d699bf54ba7f5b3d49de384840ee",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/figures/expansion-growth-ku.svg",
+      "path": "publications/ZS-COS-C02/v02-r01/figures/expansion-growth-ku.svg",
+      "git_blob": "2fee10a4a612e3c486135bb6ff0e0ff92319a12c"
+    },
+    {
+      "file": "figures/response-family-en.svg",
+      "language": "en",
+      "format": "svg",
+      "bytes": 28067,
+      "sha256": "52fb1a2f0d3f7979b3d2318c128dd363c2b5e9867ea7cf1abd14ed680df349d4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/figures/response-family-en.svg",
+      "path": "publications/ZS-COS-C02/v02-r01/figures/response-family-en.svg",
+      "git_blob": "0d8e815e6fd00dc78b861b09cf7f8d496a67bf96"
+    },
+    {
+      "file": "figures/response-family-ku.svg",
+      "language": "kmr",
+      "format": "svg",
+      "bytes": 28081,
+      "sha256": "010b9c6198f6bdc543b650c25f492aaed11249dfe83c5646b8915742d7e98f33",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/figures/response-family-ku.svg",
+      "path": "publications/ZS-COS-C02/v02-r01/figures/response-family-ku.svg",
+      "git_blob": "956a4f0b9944ebecd773cc1daf8b9218df264b9a"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01-sources.zip",
+      "language": "en",
+      "format": "zip",
+      "bytes": 41148,
+      "sha256": "9c160cc9e7784b7ef25345572d1df205a249430b090466d8282d9b1c7746d31e",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01-sources.zip",
+      "path": "verification/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01-sources.zip",
+      "git_blob": "ee0886b7e28bb3a133a38bc2eb59612ced9271ff",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01-sources.zip?download=1"
+    },
+    {
+      "file": "ZS-COS-C02-TR-v02-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 232742,
+      "sha256": "efbfdfaea2e198696a902746e25685168f0359d0d43af3e5c0e27c0df0fc6280",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.docx",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.docx",
+      "git_blob": "191ed5e9286719dc6a4bfb723ae82b1a4cb7a523"
+    },
+    {
+      "file": "ZS-COS-C02-TR-v02-r01.fulltext.json",
+      "language": "tr",
+      "format": "json_fulltext",
+      "bytes": 174548,
+      "sha256": "d9bea29c746e4c4bdb673c345dcfc7ef100418c313521d3ffd713d189a8feced",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.fulltext.json",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.fulltext.json",
+      "git_blob": "8594f4a66a2c2764e529d74f1b8726159ac71e48"
+    },
+    {
+      "file": "ZS-COS-C02-TR-v02-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 158838,
+      "sha256": "25ed9c48ff57259862b01e2421cc8b3c77485c0faafc9d770ba3bcf4116ac17f",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.html",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.html",
+      "git_blob": "975a96fbf700c468def1ef7fcceb28beb37424fb"
+    },
+    {
+      "file": "ZS-COS-C02-TR-v02-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 48347,
+      "sha256": "f140ed68c3efc4f05687fae2bb34ea240d26c75bc29efa51b1426d6671125623",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.md",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.md",
+      "git_blob": "c56afe8f515baf8dc22fbc229093756e57546b0f"
+    },
+    {
+      "file": "ZS-COS-C02-TR-v02-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 544058,
+      "sha256": "987931d616bedfd8dbb7550c580ec5f77ecb72e2d9d08faf3476627b9e5cd670",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.pdf",
+      "path": "publications/ZS-COS-C02/v02-r01/ZS-COS-C02-TR-v02-r01.pdf",
+      "git_blob": "aaacffe78e3de0bde5a29e55e722e46d7c38c14b"
+    },
+    {
+      "file": "figures/expansion-growth-tr.svg",
+      "language": "tr",
+      "format": "svg",
+      "bytes": 36933,
+      "sha256": "bffe0edc1db628b4405a1521c1d3cbb5b13aaf166e676fa44b7036c225aa5f37",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/figures/expansion-growth-tr.svg",
+      "path": "publications/ZS-COS-C02/v02-r01/figures/expansion-growth-tr.svg",
+      "git_blob": "18e69324c47802540f30e700e1764257774034e5"
+    },
+    {
+      "file": "figures/response-family-tr.svg",
+      "language": "tr",
+      "format": "svg",
+      "bytes": 28072,
+      "sha256": "533ea8ff9f12fa2f70cc66926a65eebe76bec305180719e6e19cd9b302adf067",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-COS-C02/v02-r01/figures/response-family-tr.svg",
+      "path": "publications/ZS-COS-C02/v02-r01/figures/response-family-tr.svg",
+      "git_blob": "2e6228536c2262a0c67c70b43021d9a7e0af476d"
+    }
+  ]
+}
