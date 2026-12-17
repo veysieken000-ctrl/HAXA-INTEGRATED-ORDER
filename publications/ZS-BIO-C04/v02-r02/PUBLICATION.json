@@ -1,0 +1,324 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "ZS-BIO-C04",
+  "code": "ZS-BIO-C04",
+  "queue_position": 15,
+  "version": "v02-r02",
+  "scientific_version": "v02-r02",
+  "titles": {
+    "en": "Biology: The Emergence and Development of Life",
+    "tr": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
+    "kmr": "Biyolojî: Avabûn û Pêşketina Jiyanê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "CC-BY-4.0",
+  "doi": "10.5281/zenodo.25304806",
+  "concept_doi": "10.5281/zenodo.25174856",
+  "scientific_original_language": "en",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "date": "2026-12-16",
+  "title": "Biology: The Emergence and Development of Life — Comparing Chlamydomonas explanations and a question-relative method for continuity",
+  "status": "AUTHOR_PREPRINT",
+  "doi_url": "https://doi.org/10.5281/zenodo.25304806",
+  "doi_link": "https://doi.org/10.5281/zenodo.25304806",
+  "purpose": "RESEARCH_RESOURCE_FOR_FUTURE_STUDIES",
+  "research_resource": true,
+  "excluded_from_journal_queue": true,
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "zenodo_record_url": "https://zenodo.org/records/25304806",
+  "zenodo_publication_language": "en",
+  "reading_page": "publications/ZS-BIO-C04/v02-r02/index.html",
+  "readings": {
+    "en": "publications/ZS-BIO-C04/v02-r02/en.html",
+    "tr": "publications/ZS-BIO-C04/v02-r02/tr.html",
+    "kmr": "publications/ZS-BIO-C04/v02-r02/ku.html"
+  },
+  "machine_readable": "publications/ZS-BIO-C04/v02-r02/MACHINE-READABLE.json",
+  "reproducibility": "verification/ZS-BIO-C04/v02-r02/index.html",
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "scientific_version": "v02-r02",
+    "source_doi": "10.5281/zenodo.25304806",
+    "separate_doi": null
+  },
+  "source_verification": {
+    "english_and_kurmanji_showcase_files": 14,
+    "turkish_source_files": 7,
+    "sha256_verified": true
+  },
+  "previous_version": {
+    "version": "v01-r04",
+    "doi": "10.5281/zenodo.25174857",
+    "reading": "../v01-r04/index.html"
+  },
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 303,
+      "sha256": "bcb78a45b2f17991def7d73becef01589fd247a678321af472fc75e00d5ad7da",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/CITATION.bib",
+      "path": "publications/ZS-BIO-C04/v02-r02/CITATION.bib",
+      "git_blob": "c599c8e37743cf4a5d0e3d3e4eb78730cfb5f53f"
+    },
+    {
+      "file": "ZS-BIO-C04-EN-v02-r02.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 160356,
+      "sha256": "0ea33204cdff13f5808c97cec5958d6deaa01bf32a21bd135430fff1fece76d0",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.docx",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.docx",
+      "git_blob": "4083d5c5521d79578e944d9da19d0da0974ebee6",
+      "zenodo_url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.docx?download=1"
+    },
+    {
+      "file": "ZS-BIO-C04-EN-v02-r02.fulltext.json.gz",
+      "language": "en",
+      "format": "json_fulltext",
+      "bytes": 51640,
+      "sha256": "476f189d2b9ea762d9f703fd03379e57c094c1d5fbb03cb548ee645609f94262",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.fulltext.json.gz",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.fulltext.json.gz",
+      "git_blob": "a7a310b12be287d8cf945d79924ab5277b8ac196",
+      "zenodo_url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.fulltext.json?download=1",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 1003500,
+        "sha256": "683eba527e953459a0f8eecb50e7c428f804c694b9fe18e77d5fb97bcfc9cbd4",
+        "git_blob": "03f625a0ee80f45aba10ad17e04264180b3bd4d6"
+      }
+    },
+    {
+      "file": "ZS-BIO-C04-EN-v02-r02.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 239920,
+      "sha256": "3e171d3da04818c444054d3b3009998e835db45848d738d5bbf2cedac19a2eb5",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.html",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.html",
+      "git_blob": "6ee7c3a24c55674978cbb4948c7e72f5ba766ad1",
+      "zenodo_url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.html?download=1"
+    },
+    {
+      "file": "ZS-BIO-C04-EN-v02-r02.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 46494,
+      "sha256": "77366ae56d54e14289db280959b47877085bcfeeb45a9a37733cefaa107a5599",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.md",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.md",
+      "git_blob": "01580305e90b13ba3bac271b4bb94a1e9067cef7",
+      "zenodo_url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.md?download=1"
+    },
+    {
+      "file": "ZS-BIO-C04-EN-v02-r02.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 428110,
+      "sha256": "d70523e9f62e6b76874918a40f26a006417204102ee3c2b4e08c6d3eb0cc5dc8",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.pdf",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.pdf",
+      "git_blob": "a3751768bd7d61bafcc4d6bae6a9b9b765a294a0",
+      "zenodo_url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.pdf?download=1"
+    },
+    {
+      "file": "ZS-BIO-C04-KU-v02-r02.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 158575,
+      "sha256": "14b1184e083b92bc8d607af8fc41b14ae6dccf862f57f8df50220f2e9684afd6",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.docx",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.docx",
+      "git_blob": "845fc78b61d9c2763fc727ef2dfa84f8027f11bb"
+    },
+    {
+      "file": "ZS-BIO-C04-KU-v02-r02.fulltext.json.gz",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "bytes": 53031,
+      "sha256": "5d25330efaf66f94af2e6397136eb3076e1de5b6ab51e47625334383f3b65aa4",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.fulltext.json.gz",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.fulltext.json.gz",
+      "git_blob": "28c0b95effb097e51d75c2dd9ec0042dd4727761",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 1066709,
+        "sha256": "c5d86fcb2254c676fcbc488781a6bc61c72261ae8b80b733278d10fcbe795066",
+        "git_blob": "3447063a5792abe461977d5c4404c44f2d2d1764"
+      }
+    },
+    {
+      "file": "ZS-BIO-C04-KU-v02-r02.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 238447,
+      "sha256": "4c001d7e3328ab21c7bd6635faf84f0556be6d9a8bdc3c05bd0f7cb1500a6003",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.html",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.html",
+      "git_blob": "f200077c210f20a9c50be25725478709e1c9910f"
+    },
+    {
+      "file": "ZS-BIO-C04-KU-v02-r02.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 48148,
+      "sha256": "442ea078cac30ea0d86d47f3e9f39ffe4f35e04135c702fecd4c95bf9ffe67df",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.md",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.md",
+      "git_blob": "95bd28790e5b71582a187002e7fa12e9499e2d8f"
+    },
+    {
+      "file": "ZS-BIO-C04-KU-v02-r02.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 424679,
+      "sha256": "ea0142b26947f6fcb88a1456ec3fa6708b0a344e026914a613a5e3bff9e4d822",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.pdf",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.pdf",
+      "git_blob": "d220c38f51ea32245e14b25d4fdf5ef20e69b000"
+    },
+    {
+      "file": "figures/life-cycle-EN.png",
+      "language": "en",
+      "format": "png",
+      "bytes": 127635,
+      "sha256": "0ef67729452edbec1ddf2154dc00fe11f6ca03ab69e767e3ea4d423da56a1e62",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/figures/life-cycle-EN.png",
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-EN.png",
+      "git_blob": "1d4e00169e9329c23b568b7da7a054022ee85ba7"
+    },
+    {
+      "file": "figures/life-cycle-EN.svg",
+      "language": "en",
+      "format": "svg",
+      "bytes": 34308,
+      "sha256": "c4c26bc2f940d5f7e9927a5a16e793446e08ef97da781c790cecc332d27be9b6",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/figures/life-cycle-EN.svg",
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-EN.svg",
+      "git_blob": "521479a3ba3da7017f747f109b2c18402a7c77db"
+    },
+    {
+      "file": "figures/life-cycle-KU.png",
+      "language": "kmr",
+      "format": "png",
+      "bytes": 125487,
+      "sha256": "844822e89a897bb6a920d83483d89a150789e3070bd13dd24df4c747f50652dd",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/figures/life-cycle-KU.png",
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-KU.png",
+      "git_blob": "0d9d3d784a6d2da1715a53e53d9053feecec8a9b"
+    },
+    {
+      "file": "figures/life-cycle-KU.svg",
+      "language": "kmr",
+      "format": "svg",
+      "bytes": 35014,
+      "sha256": "1bad59159e0a79736bfd40e7a67383ae7004d4c99db34d3f1f744b6a5fbadafb",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/figures/life-cycle-KU.svg",
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-KU.svg",
+      "git_blob": "19d50559203ebafa2a73622178e034e26217e195"
+    },
+    {
+      "file": "ZS-BIO-C04-TR-v02-r02.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 154295,
+      "sha256": "a09ee0446466ad4d45be732e5a8080f2ddeea2eb7ed9510c8106e28c68b379f1",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.docx",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.docx",
+      "git_blob": "5b3b18624adfb274729426639350b3cc89b19ca1"
+    },
+    {
+      "file": "ZS-BIO-C04-TR-v02-r02.fulltext.json.gz",
+      "language": "tr",
+      "format": "json_fulltext",
+      "bytes": 51638,
+      "sha256": "f0d1d8e09534640bc2df86621b0409106bb5d64eb67d6933bfc360a0c6710a25",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.fulltext.json.gz",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.fulltext.json.gz",
+      "git_blob": "e2aa0198963ea5421966b43683edba41b5a7f8f9",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 887233,
+        "sha256": "d4fb766d5c5d8a5b048bb533ae8efe8aac356af7ab2f0936594d229682b2bfed",
+        "git_blob": "c7fc280d5a544e6b847b7279edb7f2db065fd23b"
+      }
+    },
+    {
+      "file": "ZS-BIO-C04-TR-v02-r02.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 231493,
+      "sha256": "7acdcdfbba2bf454cd31d4ba88cf2882b322622d0db67093732b5e5bcb7d25dd",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.html",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.html",
+      "git_blob": "424f516b57f8dc07c996635ff59e158c4df6712b"
+    },
+    {
+      "file": "ZS-BIO-C04-TR-v02-r02.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 47350,
+      "sha256": "878dc2ea65660cfa8c6adc65cb659eea20e5c5f64e16c696282867b9165cc5e7",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.md",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.md",
+      "git_blob": "2a2004589349aa4fa0b3d1949cd5698fafe40050"
+    },
+    {
+      "file": "ZS-BIO-C04-TR-v02-r02.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 421983,
+      "sha256": "874aea96bab2c57b29ded4693c39064c6a31cdbbcc3def1243a0030fdc0bc512",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.pdf",
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-TR-v02-r02.pdf",
+      "git_blob": "9d81bcc5ba4836246b2b3184bf01081f3d6a37fc"
+    },
+    {
+      "file": "figures/life-cycle-TR.png",
+      "language": "tr",
+      "format": "png",
+      "bytes": 121005,
+      "sha256": "5951ec9d865591a97c8ff80feb9619feb8240554f329177156ef25a4d54c35f8",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/figures/life-cycle-TR.png",
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-TR.png",
+      "git_blob": "9fe3468a483caf5d3f8d8878655b2837bf34c344"
+    },
+    {
+      "file": "figures/life-cycle-TR.svg",
+      "language": "tr",
+      "format": "svg",
+      "bytes": 36018,
+      "sha256": "3b5683ca78ce43aa7f4f9f354b0aa7b287b1b7a48c6fcdc8c46a771895857960",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-BIO-C04/v02-r02/figures/life-cycle-TR.svg",
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-TR.svg",
+      "git_blob": "f004d877c964809479be0dcc57730825c263f7f0"
+    },
+    {
+      "file": "ZS-BIO-C04-EN-v02-r02-sources.zip",
+      "language": "en",
+      "format": "zip",
+      "bytes": 788721,
+      "sha256": "b175ea76f69949ebf9a89304073adbd4d8c96bd8fdddf807e54d7f541c05cab8",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-BIO-C04/v02-r02/ZS-BIO-C04-EN-v02-r02-sources.zip",
+      "path": "verification/ZS-BIO-C04/v02-r02/ZS-BIO-C04-EN-v02-r02-sources.zip",
+      "git_blob": "4456838b5e3968714ae5452911548f7255b9479d",
+      "zenodo_url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02-sources.zip?download=1"
+    }
+  ]
+}

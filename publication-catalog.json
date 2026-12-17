@@ -952,23 +952,23 @@
       "question": "Canlı bütünün devamı, soyun sürmesi ve çevreye etkisi hangi ölçüt ve gözlemlerle ayrılır?",
       "route": "makaleler/ZS-BIO-C04.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r04",
+      "public_version": "v02-r02",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZS-BIO-C04/v01-r04/en.html"
+          "path": "publications/ZS-BIO-C04/v02-r02/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZS-BIO-C04/v01-r04/tr.html"
+          "path": "publications/ZS-BIO-C04/v02-r02/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZS-BIO-C04/v01-r04/ku.html"
+          "path": "publications/ZS-BIO-C04/v02-r02/ku.html"
         }
       ],
-      "files_path": "publications/ZS-BIO-C04/v01-r04/index.html",
-      "machine_path": "publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+      "files_path": "publications/ZS-BIO-C04/v02-r02/index.html",
+      "machine_path": "publications/ZS-BIO-C04/v02-r02/MACHINE-READABLE.json",
       "related_articles": [
         "JEOLOJI-01",
         "L2-K02",
@@ -986,7 +986,7 @@
       "previous_public_versions": [
         "v01-r01"
       ],
-      "doi": "10.5281/zenodo.25174857",
+      "doi": "10.5281/zenodo.25304806",
       "reserved_doi": "10.5281/zenodo.25174857",
       "zenodo_state": "published",
       "publication_date": "2026-12-14",
@@ -994,7 +994,13 @@
       "english_fulltext_complete": true,
       "kurmanji_fulltext_complete": true,
       "independent_language_review_complete": false,
-      "method_superiority_established": false
+      "method_superiority_established": false,
+      "title_ku": "Biyolojî: Avabûn û Pêşketina Jiyanê",
+      "doi_language": "en",
+      "zenodo_url": "https://zenodo.org/records/25304806",
+      "zenodo_status": "published",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-BIO-C04/v02-r02/index.html"
     },
     {
       "key": "EVREN-GENISLEME-01",
@@ -1018,23 +1024,23 @@
       "question": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?",
       "route": "makaleler/EVREN-GENISLEME-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r03",
+      "public_version": "v02-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/EVREN-GENISLEME-01/v01-r03/en.html"
+          "path": "publications/EVREN-GENISLEME-01/v02-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/EVREN-GENISLEME-01/v01-r03/tr.html"
+          "path": "publications/EVREN-GENISLEME-01/v02-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/EVREN-GENISLEME-01/v01-r03/ku.html"
+          "path": "publications/EVREN-GENISLEME-01/v02-r01/ku.html"
         }
       ],
-      "files_path": "publications/EVREN-GENISLEME-01/v01-r03/index.html",
-      "machine_path": "publications/EVREN-GENISLEME-01/v01-r03/MACHINE-READABLE.json",
+      "files_path": "publications/EVREN-GENISLEME-01/v02-r01/index.html",
+      "machine_path": "publications/EVREN-GENISLEME-01/v02-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ZS-PHY-C01",
         "ZS-COS-C02",
@@ -1058,15 +1064,18 @@
         "kmr"
       ],
       "publication_language": "en",
-      "doi": "10.5281/zenodo.25165310",
+      "doi": "10.5281/zenodo.25321178",
       "doi_language": "en",
       "zenodo_status": "published",
-      "zenodo_url": "https://zenodo.org/records/25165310",
+      "zenodo_url": "https://zenodo.org/records/25321178",
       "zenodo_file_count": 4,
       "scientific_status": "research_preprint",
       "independent_language_review_complete": false,
       "peer_reviewed": false,
-      "journal_submission_reported": false
+      "journal_submission_reported": false,
+      "title_ku": "Berfirehbûna Gerdûnê",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v02-r01/index.html"
     },
     {
       "key": "ZAMAN-01",
@@ -1085,23 +1094,23 @@
       "question": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?",
       "route": "makaleler/ZAMAN-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v17-r02",
+      "public_version": "v18-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZAMAN-01/v17-r02/en.html"
+          "path": "publications/ZAMAN-01/v18-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZAMAN-01/v17-r02/tr.html"
+          "path": "publications/ZAMAN-01/v18-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZAMAN-01/v17-r02/ku.html"
+          "path": "publications/ZAMAN-01/v18-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZAMAN-01/v17-r02/index.html",
-      "machine_path": "publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+      "files_path": "publications/ZAMAN-01/v18-r01/index.html",
+      "machine_path": "publications/ZAMAN-01/v18-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
@@ -1112,10 +1121,16 @@
       "independent_language_review_complete": false,
       "independent_peer_review_complete": false,
       "conditional_theorem_count": 4,
-      "doi": "10.5281/zenodo.25176905",
+      "doi": "10.5281/zenodo.25330035",
       "zenodo_state": "published",
       "publication_date": "2026-12-14",
-      "zenodo_record_url": "https://zenodo.org/records/25176905"
+      "zenodo_record_url": "https://zenodo.org/records/25176905",
+      "title_ku": "Zeman: Zemana Yekê, zemana aleman û zemana hukumê",
+      "doi_language": "en",
+      "zenodo_url": "https://zenodo.org/records/25330035",
+      "zenodo_status": "published",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v18-r01/index.html"
     },
     {
       "key": "L2-K04",
@@ -1132,23 +1147,23 @@
       "question": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?",
       "route": "makaleler/L2-K04.html",
       "reading_status": "public_full_text",
-      "public_version": "v15-r01",
+      "public_version": "v16-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-K04/v15-r01/en.html"
+          "path": "publications/L2-K04/v16-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/L2-K04/v15-r01/tr.html"
+          "path": "publications/L2-K04/v16-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-K04/v15-r01/ku.html"
+          "path": "publications/L2-K04/v16-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-K04/v15-r01/index.html",
-      "machine_path": "publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+      "files_path": "publications/L2-K04/v16-r01/index.html",
+      "machine_path": "publications/L2-K04/v16-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
@@ -1159,10 +1174,16 @@
       "independent_language_review_complete": false,
       "independent_peer_review_complete": false,
       "conditional_theorem_count": 1,
-      "doi": "10.5281/zenodo.25177269",
+      "doi": "10.5281/zenodo.25336772",
       "zenodo_state": "published",
       "publication_date": "2026-12-14",
-      "zenodo_record_url": "https://zenodo.org/records/25177269"
+      "zenodo_record_url": "https://zenodo.org/records/25177269",
+      "title_ku": "Dem, Entropî û Pêgihîştin: Domandina Avabûnê bi Çavkaniyên Sînorkirî",
+      "doi_language": "en",
+      "zenodo_url": "https://zenodo.org/records/25336772",
+      "zenodo_status": "published",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v16-r01/index.html"
     },
     {
       "key": "L2-RUH-ZAMAN-01",
