@@ -725,23 +725,23 @@
       "question": "Parça değişimi ve bölünmede kimlik ölçütleri çatışır mı?",
       "route": "makaleler/ZS-HEB-C06.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r02",
+      "public_version": "v02-r01",
       "full_text": [
         {
-          "language": "tr",
-          "path": "publications/ZS-HEB-C06/v01-r02/tr.html"
+          "language": "en",
+          "path": "publications/ZS-HEB-C06/v02-r01/en.html"
         },
         {
-          "language": "en",
-          "path": "publications/ZS-HEB-C06/v01-r02/en.html"
+          "language": "tr",
+          "path": "publications/ZS-HEB-C06/v02-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZS-HEB-C06/v01-r02/ku.html"
+          "path": "publications/ZS-HEB-C06/v02-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZS-HEB-C06/v01-r02/index.html",
-      "machine_path": "publications/ZS-HEB-C06/v01-r02/MACHINE-READABLE.json",
+      "files_path": "publications/ZS-HEB-C06/v02-r01/index.html",
+      "machine_path": "publications/ZS-HEB-C06/v02-r01/MACHINE-READABLE.json",
       "related_articles": [
         "H01",
         "ANA-SENTEZ-01",
@@ -749,7 +749,13 @@
         "ZAMAN-01"
       ],
       "scientific_status": "research_draft_author_review_pending",
-      "doi": "10.5281/zenodo.25135781"
+      "doi": "10.5281/zenodo.25283230",
+      "title_ku": "Öz, Tek û Yek: Nasname û Tevahî",
+      "doi_language": "en",
+      "zenodo_url": "https://zenodo.org/records/25283230",
+      "zenodo_status": "published",
+      "publication_status": "AUTHOR_PREPRINT",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v02-r01/index.html"
     },
     {
       "key": "ZS-PHY-C01",
