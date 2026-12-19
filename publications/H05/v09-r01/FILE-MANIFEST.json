@@ -5,14 +5,15 @@
   "doi": "10.5281/zenodo.25368687",
   "files": [
     {
-      "file": "article/H05-EN-v09-r01.md",
-      "path": "publications/H05/v09-r01/article/H05-EN-v09-r01.md",
+      "file": "article/H05-EN-v09-r01.md.txt",
+      "path": "publications/H05/v09-r01/article/H05-EN-v09-r01.md.txt",
       "language": "en",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-EN-v09-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-EN-v09-r01.md.txt",
       "bytes": 41705,
       "sha256": "0ef6200eb89edeadbdbba9baecaa33d2483048ab51c6db46605fac75a3020959",
-      "git_blob": "ee796bf07886fb06432076fd84878dbb6dd921ba"
+      "git_blob": "ee796bf07886fb06432076fd84878dbb6dd921ba",
+      "download_name": "H05-EN-v09-r01.md"
     },
     {
       "file": "article/H05-EN-v09-r01.docx",
@@ -55,14 +56,15 @@
       "git_blob": "6ebba92566b43b87d392103bee1ad4285ac258c1"
     },
     {
-      "file": "article/H05-KU-v09-r01.md",
-      "path": "publications/H05/v09-r01/article/H05-KU-v09-r01.md",
+      "file": "article/H05-KU-v09-r01.md.txt",
+      "path": "publications/H05/v09-r01/article/H05-KU-v09-r01.md.txt",
       "language": "kmr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-KU-v09-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-KU-v09-r01.md.txt",
       "bytes": 44299,
       "sha256": "555315ddb15bf519edde7ce3fe755c761c26c4ec2cb441bf483c6f140226f8cb",
-      "git_blob": "5c511703465fd7ecac75d91089093026a73955af"
+      "git_blob": "5c511703465fd7ecac75d91089093026a73955af",
+      "download_name": "H05-KU-v09-r01.md"
     },
     {
       "file": "article/H05-KU-v09-r01.docx",
@@ -105,14 +107,15 @@
       "git_blob": "e7165c3c763a5593c664e5d3b98522e094fe778b"
     },
     {
-      "file": "article/H05-TR-v09-r01.md",
-      "path": "publications/H05/v09-r01/article/H05-TR-v09-r01.md",
+      "file": "article/H05-TR-v09-r01.md.txt",
+      "path": "publications/H05/v09-r01/article/H05-TR-v09-r01.md.txt",
       "language": "tr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-TR-v09-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-TR-v09-r01.md.txt",
       "bytes": 42977,
       "sha256": "f8b20dcae5d8fa85a932d71a332cdb207f95373907dd6bf4a742b92a8719f517",
-      "git_blob": "4904aac81c5048eb7ae7e9face00260d69fac02c"
+      "git_blob": "4904aac81c5048eb7ae7e9face00260d69fac02c",
+      "download_name": "H05-TR-v09-r01.md"
     },
     {
       "file": "article/H05-TR-v09-r01.pdf",

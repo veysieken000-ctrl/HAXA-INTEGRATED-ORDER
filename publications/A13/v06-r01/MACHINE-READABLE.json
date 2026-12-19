@@ -13,7 +13,7 @@
       "language": "en",
       "title": "Self, Feeling, Reason and Ethics in an Integrated Human Being",
       "html": "en.html",
-      "markdown": "article/A13-EN-v06-r01.md",
+      "markdown": "article/A13-EN-v06-r01.md.txt",
       "full_text_json": "article/A13-EN-v06-r01.fulltext.json",
       "source_doi": "10.5281/zenodo.25343525",
       "separate_doi": null
@@ -22,7 +22,7 @@
       "language": "tr",
       "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
       "html": "tr.html",
-      "markdown": "article/A13-TR-v06-r01.md",
+      "markdown": "article/A13-TR-v06-r01.md.txt",
       "full_text_json": "article/A13-TR-v06-r01.site.fulltext.json",
       "source_doi": "10.5281/zenodo.25343525",
       "separate_doi": null
@@ -31,7 +31,7 @@
       "language": "kmr",
       "title": "Xwe, hîs, aqil û etîk di mirovekî yekgirtî de",
       "html": "ku.html",
-      "markdown": "article/A13-KU-v06-r01.md",
+      "markdown": "article/A13-KU-v06-r01.md.txt",
       "full_text_json": "article/A13-KU-v06-r01.fulltext.json",
       "source_doi": "10.5281/zenodo.25343525",
       "separate_doi": null
@@ -39,14 +39,15 @@
   ],
   "files": [
     {
-      "file": "article/A13-EN-v06-r01.md",
-      "path": "publications/A13/v06-r01/article/A13-EN-v06-r01.md",
+      "file": "article/A13-EN-v06-r01.md.txt",
+      "path": "publications/A13/v06-r01/article/A13-EN-v06-r01.md.txt",
       "language": "en",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-EN-v06-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-EN-v06-r01.md.txt",
       "bytes": 64017,
       "sha256": "f7861b5f701a4b742529b8dea2068c38f140cc4f760d36327e1df89a4745f573",
-      "git_blob": "62393f30671ac223af500b4f5557e63cc219ee74"
+      "git_blob": "62393f30671ac223af500b4f5557e63cc219ee74",
+      "download_name": "A13-EN-v06-r01.md"
     },
     {
       "file": "article/A13-EN-v06-r01.docx",
@@ -89,14 +90,15 @@
       "git_blob": "a94389ce9f5e40d2b97b439811e9c1a6adf46dd8"
     },
     {
-      "file": "article/A13-KU-v06-r01.md",
-      "path": "publications/A13/v06-r01/article/A13-KU-v06-r01.md",
+      "file": "article/A13-KU-v06-r01.md.txt",
+      "path": "publications/A13/v06-r01/article/A13-KU-v06-r01.md.txt",
       "language": "kmr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-KU-v06-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-KU-v06-r01.md.txt",
       "bytes": 66635,
       "sha256": "dbca3d6c83e34e63c425a0357ab6a337296180e3288d72074a660f10ca10acfa",
-      "git_blob": "336c688e44aa50f20ab7b858af69dc24cf9d0818"
+      "git_blob": "336c688e44aa50f20ab7b858af69dc24cf9d0818",
+      "download_name": "A13-KU-v06-r01.md"
     },
     {
       "file": "article/A13-KU-v06-r01.docx",
@@ -149,14 +151,15 @@
       "git_blob": "30d6b1afff2082856f89bbe19e4d5b729f321e71"
     },
     {
-      "file": "article/A13-TR-v06-r01.md",
-      "path": "publications/A13/v06-r01/article/A13-TR-v06-r01.md",
+      "file": "article/A13-TR-v06-r01.md.txt",
+      "path": "publications/A13/v06-r01/article/A13-TR-v06-r01.md.txt",
       "language": "tr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-TR-v06-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-TR-v06-r01.md.txt",
       "bytes": 65481,
       "sha256": "575a2f85bdc43f845bf568094b39606a4f01dac1bdcad15d2b29942e8c0ab260",
-      "git_blob": "45cf8425f5e5314c65fce0d734f4c3ad6e2a3950"
+      "git_blob": "45cf8425f5e5314c65fce0d734f4c3ad6e2a3950",
+      "download_name": "A13-TR-v06-r01.md"
     },
     {
       "file": "article/A13-TR-v06-r01.docx",
