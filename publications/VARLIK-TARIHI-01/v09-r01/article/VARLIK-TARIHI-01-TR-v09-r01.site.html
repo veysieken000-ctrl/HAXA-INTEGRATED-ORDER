@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr" xml:lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<h1 id="varlık-tarihinde-bağımlılık-kronoloji-ve-sorumluluk">Varlık
+Tarihinde Bağımlılık, Kronoloji ve Sorumluluk</h1>
+<p><strong>Veysi yê MALA SAF</strong> · <a
+href="https://orcid.org/0009-0000-8560-6826">ORCID
+0009-0000-8560-6826</a></p>
+<h2 id="öz">Öz</h2>
+<p>Bir tarihsel işlevin hangi koşullarda başladığını araştırırken,
+işlevi sürdüren desteği, daha önce tamamlanan hazırlığı ve her ikisinin
+arşivde kalan izini ayrı sınamak gerekir. Bu makale, gerekçeli bir zaman
+farkı aralığı ile bağımsız olarak kurulan bağlamsal eşleşmeler altında,
+sonlu bir ortak kronoloji kümesine uygulanabilen bir öncül denetimi
+geliştirir. Her kabul edilebilir kronolojide en az bir uygun aday içeren
+en küçük aday listesini bulur. Analiz için kurulan dört kronolojide iki
+ayrı asgari liste vardır. Kanıt kronolojileri ikiye indirdiğinde tek
+aday listeyi kapsayabilir. Tarihler sabitken o adayın bir bağlantısı
+geçersizleştiğinde yeniden iki kimlik gerekebilir. En çok belirli sayıda
+aday kimliğinin kaybına dayanıklılık, kronoloji başına en az uygun aday
+sayısıyla tam olarak belirlenir. Ortak bir arşiv kaydının yitimi birden
+çok adayı birlikte etkileyebilir veya kronoloji kümesini değiştirebilir.
+Hebûn, Zanabûn ve Rasterast bu denetimde sırasıyla bağımlılığın türünü,
+gözlenen izin bilgi değerini ve alternatiflerin nasıl eleneceğini
+açıklar. Kronoloji nedensel araştırmayı sınırlar. İnsanın sorumluluğuna
+ilişkin hüküm, ayrıca eylem imkânı, yükümlülük ve sonuç kanıtı
+gerektirir.</p>
+<p><strong>Anahtar kelimeler</strong> varlık tarihi, tarihsel
+bağımlılık, set örtüsü, arşiv kaybı, sorumluluk, Zanistarast</p>
+<h2 id="tarihsel-araştırmanın-sorusu">1. Tarihsel araştırmanın
+sorusu</h2>
+<p>Bir olaydan önce kaydedilmiş olgu, nasıl bir ölçüte göre o olayın
+öncülü sayılabilir? Tek başına tarih sırası çoğu kez çok sayıda olası
+adayı bir arada bırakır. Tamamlanmış bir hazırlığa ilişkin iddia, olayın
+tanımını, adayın aynı yer, topluluk veya süreçle bağını ve iki olay
+arasında beklenen süreyi gerekçelendirmelidir. Bunların her biri farklı
+bir karşı örnekle zayıflar. Tarih aralığı çakışabilir fakat aday başka
+bir topluluğa ait olabilir. Adayın bağlamsal ilişkisi belgelenebilir
+fakat tamamlanma tarihi, varsayılan gecikme aralığının dışında
+kalabilir.</p>
+<p>Varlık tarihine ilişkin önceki çözümleme [V0], eşzamanlı destekten
+elde edilen zayıf başlangıç sırasını, eşleştirilmiş öncüllerin ortak
+kronolojiye bağlılığını ve her kabul edilebilir kronolojide bir tanık
+bulunması ile bütün kronolojiler için aynı tanığın bulunmasını ayırır.
+Buradaki araştırma sorusu bu ayrımı denetim kararına taşır. Tarihler ve
+bağlantılar gerekçelendirildiğinde, mümkün kronolojilerin her birinde en
+az bir adayı inceleyebilmek için en az kaç ayrı aday kimliği gerekir?
+Bazı kronolojiler dışlandığında, mevcut bağ geçersizleştiğinde ya da
+birkaç aday aynı arşiv kaydına dayandığında bu cevap nasıl değişir?
+Matematiksel bileşen klasik set örtüsüne dayanır [M1]. Uygulamadaki
+katkı, aday seçiminin kronoloji, bağlamsal uygunluk ve arşiv kaybı
+karşısında nasıl denetlenebileceğini açık koşullarla göstermektir.</p>
+<h2 id="ontolojik-ve-epistemik-dayanak">2. Ontolojik ve epistemik
+dayanak</h2>
+<p>Zanistarast sentezi varlık, bilgi ve doğrulama sorularının birlikte
+ele alınmasını ister [Z1]. Hebûn açısından yaratılmış ilişkilerin kurucu
+dayanağı Ehad’dır. Öz yaratılmışın kendine özgü, zamansız ve değişmez
+ontolojik zeminini, Tek tekilliğini, Yek ise katman ve ilişkilerle
+gerçekleşen örgütlü bütünlüğünü ifade eder. Ehad’ın yaratılmamışlığı ile
+yaratılmışın bu üç yönü arasındaki ayrım, kurucu bağımlılığı iki tarihli
+olay arasındaki önceliğe indirgemeyi engeller [Z2]. Bir işlevin
+sürmesiyle birlikte var olan maddi, biyolojik veya kurumsal destek başka
+bir ilişki türüdür. Önceden biten hazırlık ise bitiş ile sonraki
+başlangıç arasında sınanabilir bir bağ gerektirir. Bir kuruluşun
+açılmasını mümkün kılan son izin ile açık kaldığı sürede işleyen bakım
+ağı bu iki bağımlılık tipine örnektir. Sorulacak tarih ve aranacak iz de
+tipe göre değişir.</p>
+<p>Altı-artı-Tek çerçevesinde fizik (D1), biyoloji (D2), zihin (D3),
+fıtrat ve ruh (D4), ahlâk (D5) ve ilahî nihai hüküm (D6), araştırmanın
+aynı türden altı ölçüsü olarak kabul edilmez [Z5]. H3 zihni, H4 bireysel
+ruh ve fıtratı, H5 fıtrî işleyişi, H6 ise iradî değerlendirme ve seçimi
+ayırır. H6’nın ahlâki karşılığı D5’tedir. D6 ilahî hüküm alanıdır.
+Fizik–biyoloji–zihin fıtratın yaratılmış kuruluşunu, zihin–bilgi–güç
+işleyişini, öz–duygu–akıl ise iradî yöneliş ve seçimi açıklamak için
+kullanılır. Bir işlevin gözlenmesi, iradî bir tercih veya tercihe
+ilişkin yükümlülük olduğunu kendi başına ortaya koyamaz.</p>
+<p>Zemanê Yekê bireyin yaşadığı süreçleri, Zemanê Aleman çevre ve ilişki
+dinamikleriyle sonraki etkileri, Zemanê Hukum ise teolojik temel ve
+hüküm boyutunu ifade eder [V0]. Hesaplamanın kullandığı ileri yönlü
+zaman doğrusu verinin ortak bir sıraya yerleştirilebildiği varsayımına
+dayanır. Bu doğru, üç Zeman düzeyini ortak bir saate dönüştürmez ve
+Ehad’a süre içinde bir durum atfetmez. Başlangıç, uç nokta veya fizik
+zamanının kendisinin kökeni bu varsayımdan çıkmaz. Buzul sonrasında yeni
+yerleşim imkânı ya da kitlesel yok oluş sonrasında bir soyun yayılma
+potansiyeli, tarihlenmiş varlık izinden ayrı bir iddiadır. Doğrusal
+gelişmenin ek işlev veya gerekçeli bilgi sağladığı, döngüsel devamın
+ilişkileri koruduğu ve düzelttiği ilgili örnekte gösterilmelidir. Bir
+sürecin kemali veya yeniden başlaması için gözlenebilir ölçüt baştan
+belirlenir.</p>
+<p>Zanabûn’da iddianın gerçek bir karşılığı bulunması, bilenin o
+karşılığa ulaşması ve kabulün gerekçesi farklı sorulardır [Z3]. Olayın
+meydana gelmesi, izinin korunması ve araştırmacının onu tanıması da
+birbirine eşit değildir. İkinci bilen, iddianın ilişki içinde
+belirlenmiş hakikat karşılığını ve bu karşılığa dayanan gerekçeli kabulü
+ifade eder. Bir başka araştırmacı, belirli bir hatayı ayırt edecek
+bağımsız bir inceleme yaptığında bu kabul için ek gerekçe sağlayabilir.
+İncelemenin yalnızca planlanması ile uygulanıp seçenekleri ayırt
+edememesi iki ayrı durumdur [V1]. Rasterast’ın Xwendin, Şopandin, Rexne,
+Nirxandin ve Sererastkirin adımları belgenin okunmasından kökeninin
+izlenmesine, rakip yorumların sınanmasına, hükmün değerlendirilmesine ve
+düzeltmenin kaydedilmesine kadar bu farkları görünür tutar [Z4].</p>
+<h2 id="eşzamanlı-destekten-ortak-kronolojiye">3. Eşzamanlı destekten
+ortak kronolojiye</h2>
+<p>Bir hedef işlev, belirli bir destek olmadan gerçekleşemiyorsa,
+işlevin gerçekten gerçekleştiği anlar desteğin gerçekten bulunduğu
+anların alt kümesidir. Her iki kümenin de ilk anı varsa destek işlevden
+daha geç başlamaz. Eşzamanlı başlangıç bu koşulla uyumludur. Zayıf
+sıralama, işlevden önce tamamlanmış bir hazırlığa ilişkin ek süre
+çıkarımı vermez. Mekanizma çözümlemelerinde Craver ve Bechtel’in kurucu
+ilişkiler ile nedensel ilişkileri ayırması aynı ihtiyacı açıklaştırır
+[E1]. Bir işlevin bileşenleriyle aynı anda gerçekleşmesi ile onu
+hazırlayan olayın önce gelmesi farklı iddialardır.</p>
+<p>İleri yönlü zamanda tamamlanma
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>,
+hedef işlevin başlangıcı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+ve gerekçeli gecikme sınırları
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mo>ℓ</mo><mo>≤</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">0\le \ell\le u</annotation></semantics></math>
+olsun. Eşleşen iki tarih
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mo>≤</mo><mi>t</mi><mo>−</mo><mi>s</mi><mo>≤</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">\ell\le t-s\le u</annotation></semantics></math>
+koşulunu sağlamalıdır.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+için
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>L</mi><mo>,</mo><mi>U</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[L,U]</annotation></semantics></math>
+aralığı biliniyorsa, ihtiyatlı öncül arama aralığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>L</mi><mo>−</mo><mi>u</mi><mo>,</mo><mi>U</mi><mo>−</mo><mo>ℓ</mo><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[L-u,U-\ell]</annotation></semantics></math>
+olur. Bu dış sınır, aralıktaki her adayın gerçekten aynı süreçle
+ilişkili olduğunu veya aralıktaki her tarihin ortak kanıtla bağdaştığını
+göstermez. Üst ve alt gecikme sınırları aynı bağ için gerekçelendirilir.
+Bu süreleri, ilk bilinen örnekleri alınan iki geniş olay türüne aktarmak
+ayrı bir varsayım gerektirir.</p>
+<p>Örneğin tamamlanma için olası değerler 8 ve 10, başlangıç için 12 ve
+14, geçerli gecikme 3–5 olsun. İki doğrudan eşleşme
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,12)</annotation></semantics></math>
+ile
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>10</mn><mo>,</mo><mn>14</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(10,14)</annotation></semantics></math>
+dört birimlik gecikme verir. Kanıt yalnızca çapraz çiftlere
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>,</mo><mn>14</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(8,14)</annotation></semantics></math>
+ile
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>10</mn><mo>,</mo><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(10,12)</annotation></semantics></math>
+izin veriyorsa gecikmeler altı ve iki birimdir, dolayısıyla geçerli çift
+yoktur. Her iki durumda tek tek tarihlerin mümkün değerleri aynıdır. Bu
+nedenle uygunluk, tarih aralıklarının basit birleştirilmesiyle değil,
+ortak kanıtın izin verdiği eşleşmelerle sınanır [V0]. Kabul edilebilir
+kronoloji kümesi boş değilse uygunluk her tarih bileşiminde, yalnız
+bazılarında ya da hiçbirinde sağlanır. Küme boşsa tarih varsayımları ve
+kanıtın kullanımı yeniden gözden geçirilir.</p>
+<p>Fosil kalibrasyonu bir başka sınırlama türünü gösterir. Bir fosilin
+güvenilir biçimde soy grubuna atanması, örneğin tabaka kökeni ve yaşı
+ayrı gerekçeler ister [E2]. Güvenli izin ileri zaman koordinatındaki
+aralığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>e</mi><mo>,</mo><mi>f</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[e,f]</annotation></semantics></math>
+ise, ilgili başlangıç için elde edilen üst sınır
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>’dir.
+Fosilin kesin tarihi bilinmediği için, daha erken sınır
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+ancak ek kanıtla kullanılabilir. Arşivde bugüne kadar tanınan en eski
+iz, daha önceki üyelerin bulunmadığını göstermez. İz üretimi, korunma,
+örnekleme ve tanı süreçleri eksik olduğunda iz yokluğunun değeri de
+sınırlıdır.</p>
+<h2 id="bütün-kronolojileri-kapsayan-adaylar">4. Bütün kronolojileri
+kapsayan adaylar</h2>
+<p>Ortak kanıtla uyumlu, boş olmayan sonlu kronoloji kümesi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>,
+incelenen aday kimlikleri kümesi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+olsun. Her
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+kronolojisindeki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">J(h)</annotation></semantics></math>,
+o kronolojide bağımsız uygunluk ölçütünü karşılayan, hedefe bağlamsal
+olarak bağlanan ve süre sınırına uyan aday kimliklerini içerir. Kimlik
+bir belgeyi saymaz. Aynı öncül için birden çok belge bulunabilir ve bir
+belge birkaç bağı destekleyebilir. Aday listesinin amacı her kabul
+edilebilir kronolojide en az bir uygun kimliğe erişmektir. Eşit
+listeleme maliyeti altında asgari denetim örtüsünün boyutu şöyledir.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>min</mo><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>A</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>:</mo><mi>A</mi><mo>⊆</mo><mi>I</mi><mo>,</mo><mspace width="0.222em"></mspace><mo>∀</mo><mi>h</mi><mo>∈</mo><mi>H</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>A</mi><mo>∩</mo><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≠</mo><mi>⌀</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\tau(H)=\min\{|A|: A\subseteq I,\ \forall h\in H,\ A\cap J(h)\ne\varnothing\}. \tag{1}
+</annotation></semantics></math></p>
+<p>En az bir kabul edilebilir kronolojide
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">J(h)</annotation></semantics></math>
+boşsa hiçbir liste koşulu sağlayamaz. Bu durumda
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">\tau(H)=\infty</annotation></semantics></math>
+yazılır. Bu gösterim boş kronoloji kümesine uygulanmaz. Bir adayın bütün
+kronolojilerde ortak olmasına göre, her kronolojide herhangi bir uygun
+aday bulunması daha zayıf bir koşuldur. Vidal ve Fargier benzer
+niceleyici farkı, her gerçekleşme için geçerli bir çizelgenin bulunması
+ile bütün gerçekleşmeler için aynı çizelgenin geçerli olması arasında
+kurar [M3]. Burada geriye dönük olarak sınanacak tarihsel adaylar
+vardır. Asgari örtü, onlardan kaçının denetim listesinde tutulması
+gerektiğini ölçer.</p>
+<p>Analiz için kurulan dört kronolojide hedef başlangıç
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t=10</annotation></semantics></math>
+ve gerekçeli gecikme aralığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[3,5]</annotation></semantics></math>
+olsun. Dört aday da ilk koşulda bağımsız uygunluk ve bağlantı denetimini
+geçer. Tamamlanma 6 ise gecikme 4, tamamlanma 2 ise gecikme 8’dir.</p>
+<p><strong>Tablo 1. Dört ortak kronoloji ve uygun öncül
+kimlikleri</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Kronoloji</th>
+<th style="text-align: right;">Aday 1</th>
+<th style="text-align: right;">Aday 2</th>
+<th style="text-align: right;">Aday 3</th>
+<th style="text-align: right;">Aday 4</th>
+<th>Uygun kimlikler</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td>{1,4}</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td>{1,2}</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td>{2,3}</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td>{3,4}</td>
+</tr>
+</tbody>
+</table>
+<p>Her kimlik iki kronolojide bulunur, dolayısıyla tek kimlik yetmez.
+Tamamlayıcı olan {1,3} ve {2,4} çiftleri dört kronolojinin her birine
+ulaşır. Diğer dört çiftin her biri bir kronolojiyi açık bırakır. Böylece
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\tau(H)=2</annotation></semantics></math>
+ve iki olası asgari liste vardır. Sayı aday kimliklerini ölçer.
+Kronolojiler eşit olasılıklı kabul edilmez. Denetim listesinin
+kapsayıcılığı, hem hangi kronolojinin gerçekleştiğini hem de gerçekleşen
+kronolojide hangi adayın rol oynadığını açık bırakır.</p>
+<h2 id="yeni-kanıt-ve-ortak-arşiv-kaybı">5. Yeni kanıt ve ortak arşiv
+kaybı</h2>
+<p>Bağlam ve uygunluk değerlendirmeleri değişmeden, yeni bir belge bazı
+kronolojileri dışlıyorsa daha önce geçerli olan her liste kalanları da
+kapsar. Dolayısıyla boş olmayan yeni kümede en küçük gerekli liste
+büyüyemez.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>⌀</mi><mo>≠</mo><mi>H</mi><mi>′</mi><mo>⊆</mo><mi>H</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>τ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>τ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\varnothing\ne H&#39;\subseteq H\quad\Longrightarrow\quad \tau(H&#39;)\leq\tau(H). \tag{2}
+</annotation></semantics></math></p>
+<p>Örneğin geçerli bir gerekçe yalnız A ve B’yi bırakırsa, her ikisinde
+görülen 1 tek başına yeterlidir. A’da 4, B’de 2 de uygun olduğu için
+gerçekte ilişkiyi hangi adayın taşıdığı açık kalır. Tarihlere dokunmadan
+B’de 1’in bağlamsal ilişkisi geçersizleşirse, yalnızca 2 o kronolojide
+uygun kalır. Asgari listeler {1,2} ve {2,4} olur. B’de 2’nin uygunluğu
+da ortadan kalkarsa B kabul edilebilir kalırken hiçbir liste onu
+kapsayamaz.</p>
+<p><strong>Tablo 2. Kanıtın veya aday bağının değişmesinin
+etkisi</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Kanıttaki değişiklik</th>
+<th>Kronolojiler</th>
+<th style="text-align: right;">Asgari boyut</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Başlangıç koşulları</td>
+<td>A, B, C, D</td>
+<td style="text-align: right;">2</td>
+<td>{1,3} veya {2,4}</td>
+</tr>
+<tr class="even">
+<td>Kronolojiler daralır</td>
+<td>A, B</td>
+<td style="text-align: right;">1</td>
+<td>{1}</td>
+</tr>
+<tr class="odd">
+<td>B’de 1’in bağı geçersizleşir</td>
+<td>A, B</td>
+<td style="text-align: right;">2</td>
+<td>{1,2} veya {2,4}</td>
+</tr>
+<tr class="even">
+<td>B’de 2 de uygunluğunu yitirir</td>
+<td>A, B</td>
+<td style="text-align: right;">∞</td>
+<td>B’de uygun aday yok</td>
+</tr>
+</tbody>
+</table>
+<p>Kronolojiler ve uygunluk ilişkileri sabitken
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+negatif olmayan bir tam sayı ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+kaybedilen aday kimliklerinin kümesi olsun. Her kronolojide en az bir
+uygun kimlik kalmasının koşulu şöyledir.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∀</mo><mi>L</mi><mo>⊆</mo><mi>I</mi><mo>,</mo><mspace width="0.222em"></mspace><mrow><mo stretchy="true" form="prefix">|</mo><mi>L</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>k</mi><mo>:</mo><mspace width="0.222em"></mspace><mo>∀</mo><mi>h</mi><mo>∈</mo><mi>H</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>\</mo><mi>L</mi><mo>≠</mo><mi>⌀</mi><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><munder><mo>min</mo><mrow><mi>h</mi><mo>∈</mo><mi>H</mi></mrow></munder><mrow><mo stretchy="true" form="prefix">|</mo><mi>J</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mo>&gt;</mo><mi>k</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\forall L\subseteq I,\ |L|\leq k:\ \forall h\in H,\ J(h)\setminus L\ne\varnothing\quad\Longleftrightarrow\quad \min_{h\in H}|J(h)|&gt;k. \tag{3}
+</annotation></semantics></math></p>
+<p>Her kronolojide
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>’dan
+fazla uygun kimlik varsa en çok
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+kimlik silmek herhangi bir kronolojiyi boş bırakamaz. En az bir
+kronolojide en çok
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+uygun kimlik varsa o kronolojinin bütün uygun kimliklerinin silinmesi
+yeterlidir. Tablo 1 her kronolojide iki aday içerir ve herhangi bir tek
+kimliğin kaybına dayanır. Bununla birlikte B’de hem 1 hem 2 aynı raporun
+sağlayabildiği bir bağa dayanıyorsa, o tek raporun kaybı B’yi örtüsüz
+bırakabilir. Belge kaybı olayın meydana gelmesini geri almaz. Bağlantıyı
+savunmak için elde kalan kanıtı değiştirir.</p>
+<p>Uygulamada hangi kayıpların birlikte meydana geldiği
+gerekçelendirilebiliyorsa, yalnız bu kayıp kümeleri ayrı ayrı
+sınanabilir. Bir kalibrasyon kaydının kaybı daha önce dışlanmış
+kronolojileri de mümkün kılabilir. Böyle bir durumda her kayıp
+senaryosunda kronoloji kümesi ve aday uygunluğu yeniden kurulmalıdır.
+Denklem (3) ancak bunlar sabitken geçerlidir. Farklı kayıpların
+olasılığı veya arşivin tamamlığı hakkında bu ölçüden hüküm çıkmaz.</p>
+<h2 id="fizik-biyoloji-ve-jeolojiyle-karşılaştırma">6. Fizik, biyoloji
+ve jeolojiyle karşılaştırma</h2>
+<p>Seager, Sasselov ve Scott’ın atomik rekombinasyon hesabı, erken
+evrendeki hidrojen ve helyumun iyonlaşma tarihini fiziksel varsayımlar
+altında çıkarır [E4]. Hesap, belirli atomik geçişlerin iyonlaşma oranına
+etkisini test etmeye izin verir. Ölçülen zamanın kökeni hakkında ek bir
+sonuç vermez. Bozdag ve çalışma arkadaşları, başlangıçta zaten çok
+hücreli kar tanesi mayası kümelerinde seçilim altında milimetre ölçeğine
+ulaşan makroskopik büyüme göstermişlerdir [E3]. Bu gözlem belirli bir
+model sisteminde işlevsel ve yapısal gelişimin sınanmasını sağlar. İlk
+çok hücreliliği tarihlendirmez ve her biyolojik tarih için ortak bir
+geçiş ileri sürmez.</p>
+<p>Uluslararası Kronostratigrafi Çizelgesi, birimlere tanımlı sınırlar
+ve bunlara ilişkin zaman ölçeği verir [E5]. İlgili bir tabaka, bir
+fosilin korunması veya bir işlevin ortaya çıkması hakkındaki yerel
+iddia, ek konum, ilişkilendirme ve tarihleme kanıtına dayanır [E2]. Üç
+karşılaştırma da aday seçimine girecek ortak kronolojinin hangi ölçüm ve
+modellerle sınırlandırıldığının açıkça kaydedilmesini gerektirir. Bir
+belirteç ve daha sonraki işlev ortak bir koşulun ayrı etkileri olabilir.
+Bu durumda önceki belirteç zamana uyduğu hâlde hedefi meydana getiren
+süreç sayılmaz. Ciddi bir nedensel açıklama, kronolojiye ek olarak
+mekanizmayı, verinin nasıl oluştuğunu ve rakip açıklamaların neyle ayırt
+edilebildiğini gösterir [E1].</p>
+<h2 id="sorumluluk-ve-kayıtların-düzeltilmesi">7. Sorumluluk ve
+kayıtların düzeltilmesi</h2>
+<p>Bir tarihsel eylemle zarar arasında bağ kurulduğunda bile nedensel
+katkı ile kusur ayrı gerekçeler ister. Kimin neyi bildiği veya
+bilebileceği, kimin karar yetkisine sahip olduğu, uygulanabilir
+seçeneklerin ne olduğu, hangi yükümlülüğün doğduğu ve eylemin kimleri
+nasıl etkilediği araştırılmalıdır. Mevcut kanıt geçmiş kusur için
+yetersizken, güncel onarım yükümlülüğü için yeterli olabilir. Fıtrî bir
+süreç kendiliğinden sürdüğü hâlde, insanların o sürece ilişkin iradî
+koruma veya önleme kararları sorumluluk konusudur [Z5]. Mabûn’un
+paylaşım ve Rabûn’un yönetim yönü, bağlam içinde dağılımı ve karar
+yetkisini incelemek için kullanılabilir [Z1].</p>
+<p>Örneğin bir su tahsis kuralının kabul ediliş kaydı daha sonra yaşanan
+kesintiden önceye tarihlenebilir. İnceleme, kuralın gerçekten
+uygulandığını, suyun hangi hanelere nasıl dağıtıldığını, başka bir
+kesinti nedeni olup olmadığını ve müdahale yetkisini ayrı belgelerle
+araştırır. Fiilî dağılımı gösteren bir kayıt, kararın ilanı ve ulaşılan
+sonuç arasında ayrım sağlar. Etkilenenlerin suya erişim talebi, geçmişe
+ait bütün sorular çözülünceye kadar ertelenmemelidir. Bununla birlikte
+birine kusur yüklemek için yetki, bilgi ve davranış arasındaki bağ
+gösterilmelidir.</p>
+<p>Kur’an’ın Enfâl 8:25 ve Rûm 30:41 ayetleri ortak zarar ve insan
+davranışının sonuçları üzerine teolojik ve ahlâki yön gösterir [R1].
+Buhârî’deki gemi anlatısı, aynı yapıyı paylaşanların eylem sonuçlarının
+başkalarına nasıl ulaştığını düşündürür [R2]. Said Nursî’nin <em>On
+Dördüncü Söz’ün Zeyli</em>’ndeki dördüncü ve altıncı cevapları, ortak
+musibette masumların etkilenmesini ve fiziksel sebeplerle teolojik
+anlamın nasıl birlikte düşünüldüğünü tartışır [R3]. Buradan zarar
+görenlerin suçluluğu sonucuna varılamaz. İlahî nihai hüküm ile insanın
+delile dayalı, düzeltilebilir değerlendirmesi ayrı alanlardır.
+Rasterast, kabul edilen bağlantıyı ve onu zayıflatacak kanıtı
+kaydetmeyi, belgeleri erişilebilir tutmayı ve yeni verinin değişiklik
+gerektirip gerektirmediğini yeniden incelemeyi sağlar [Z4].</p>
+<h2 id="sonuç">8. Sonuç</h2>
+<p>Birlikte süren destek, tamamlanmış hazırlık, korunmuş iz ve tanınmış
+kayıt aynı tarihin farklı adları değildir. Bu ayrım kurulduğunda, asgari
+denetim örtüsü tarihsel öncül adaylarını bir ortak kronoloji kümesi
+üzerinde karşılaştırmaya imkân verir. Kurulan örnek, kronolojilerin
+dışlanmasıyla küçülen bir listenin, bağlantı kanıtının
+geçersizleşmesiyle yeniden büyüyebildiğini gösterir. Sabit ilişkiler
+altında aday kimliği kaybına dayanıklılığın ölçüsü en az uygun aday
+sayısıdır. Ortak bir kaynağın kaybı yeni kronolojileri mümkün kıldığında
+veya aynı anda birkaç bağlantıyı ortadan kaldırdığında hesap yeniden
+yapılır. Gerçek olayları tarihlendirmek, nedensel yolları doğrulamak ve
+insan sorumluluğunu değerlendirmek, her araştırmada kendi kaynaklarıyla
+gerekçelendirilmesi gereken ayrı sonuçlardır.</p>
+<h2 id="kaynakça">Kaynakça</h2>
+<p>[Z1] Veysi yê MALA SAF. <em>Zanistarast Sentezi</em>. §§2.3, 3, 5.1,
+7.</p>
+<p>[Z2] Veysi yê MALA SAF. <em>Hebûn Ontology: Constitutive Source,
+Singularity and Layered Wholeness</em>. §§2–3, 4.3–4.4, 6.9.</p>
+<p>[Z3] Veysi yê MALA SAF. <em>Zanabûn Epistemology: Being, Knowing,
+Truth Counterparts and Responsible Knowledge</em>. §§3.2–3.3, 8.1.</p>
+<p>[Z4] Veysi yê MALA SAF. <em>Rasterast in Science and Society:
+Verification, Truth and Responsible Correction</em>. §§1.4, 6.2,
+8.3.</p>
+<p>[Z5] Veysi yê MALA SAF. <em>Six-plus-Tek: From Possibility to
+Responsibility</em>. §§2.2–2.3, 4.5.</p>
+<p>[V0] Veysi yê MALA SAF. <em>Dependence, Chronology, and
+Responsibility in a History of Being</em>. Zenodo. <a
+href="https://doi.org/10.5281/zenodo.24833498">DOI
+10.5281/zenodo.24833498</a>.</p>
+<p>[V1] Veysi yê MALA SAF. <em>A Second Knower and a Specified Error:
+What Another Assessment Adds</em>. §§2.1, 3.3–3.6.</p>
+<p>[M1] Karp, R. M. (1972). Reducibility among combinatorial problems.
+In R. E. Miller &amp; J. W. Thatcher (Eds.), <em>Complexity of Computer
+Computations</em>, pp. 85–103. Plenum Press. <a
+href="https://doi.org/10.1007/978-1-4684-2001-2_9">DOI
+10.1007/978-1-4684-2001-2_9</a>.</p>
+<p>[M3] Vidal, T., &amp; Fargier, H. (1997). Contingent durations in
+temporal CSPs: From consistency to controllabilities. <em>Proceedings of
+the Fourth International Workshop on Temporal Representation and
+Reasoning</em>, pp. 78–85. <a
+href="https://doi.org/10.1109/TIME.1997.600786">DOI
+10.1109/TIME.1997.600786</a>.</p>
+<p>[E1] Craver, C. F., &amp; Bechtel, W. (2007). Top-down causation
+without top-down causes. <em>Biology &amp; Philosophy</em>, 22, 547–563.
+<a href="https://doi.org/10.1007/s10539-006-9028-8">DOI
+10.1007/s10539-006-9028-8</a>.</p>
+<p>[E2] Parham, J. F., et al. (2012). Best practices for justifying
+fossil calibrations. <em>Systematic Biology</em>, 61(2), 346–359. <a
+href="https://doi.org/10.1093/sysbio/syr107">DOI
+10.1093/sysbio/syr107</a>.</p>
+<p>[E3] Bozdag, G. O., et al. (2023). De novo evolution of macroscopic
+multicellularity. <em>Nature</em>, 617, 747–754. <a
+href="https://doi.org/10.1038/s41586-023-06052-1">DOI
+10.1038/s41586-023-06052-1</a>.</p>
+<p>[E4] Seager, S., Sasselov, D. D., &amp; Scott, D. (1999). A new
+calculation of the recombination epoch. <em>The Astrophysical Journal
+Letters</em>, 523, L1–L5. <a href="https://doi.org/10.1086/312250">DOI
+10.1086/312250</a>.</p>
+<p>[E5] International Commission on Stratigraphy. (2026).
+<em>International Chronostratigraphic Chart</em>, ed. 2026/06. <a
+href="https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf">Çizelge</a>.</p>
+<p>[R1] <em>Al-Qurʾān</em>. <a href="https://quran.com/8/25">Al-Anfāl
+8:25</a> ve <a href="https://quran.com/30/41">Al-Rūm 30:41</a>.</p>
+<p>[R2] al-Bukhārī, M. ibn I. <em>Ṣaḥīḥ al-Bukhārī</em>. Kitāb
+al-sharika, <a href="https://sunnah.com/bukhari:2493">2493</a>.</p>
+<p>[R3] Nursî, S. <em>Sözler</em>. On Dördüncü Söz’ün Zeyli, dördüncü ve
+altıncı sualler. <a
+href="https://www.risaleinurenstitusu.org/kulliyat/sozler/199/">Risale-i
+Nur Enstitüsü, p. 199</a> ve <a
+href="https://www.risaleinurenstitusu.org/kulliyat/sozler/200/">p. 200</a>.</p>
+</body>
+</html>

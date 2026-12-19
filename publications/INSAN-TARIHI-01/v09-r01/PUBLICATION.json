@@ -1,0 +1,247 @@
+{
+  "article_id": "INSAN-TARIHI-01",
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "Human History: Evidence, Voluntary Agency, and Institutional Responsibility",
+  "titles": {
+    "en": "Human History: Evidence, Voluntary Agency, and Institutional Responsibility",
+    "tr": "İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk",
+    "kmr": "Dîroka Mirovî: Delîl, Kirdeyîna bi Îrade û Berpirsiyariya Sazî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25405486",
+  "doi_url": "https://doi.org/10.5281/zenodo.25405486",
+  "concept_doi": "10.5281/zenodo.25405485",
+  "zenodo_record_url": "https://zenodo.org/records/25405486",
+  "license": "CC-BY-4.0",
+  "schema": "zanistarast.publication.v2",
+  "code": "ZS-HIST-29",
+  "queue_position": 30,
+  "doi_link": "https://zenodo.org/records/25405486",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "doi_bearing_publication_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/INSAN-TARIHI-01/v09-r01/index.html",
+  "readings": {
+    "en": "publications/INSAN-TARIHI-01/v09-r01/en.html",
+    "tr": "publications/INSAN-TARIHI-01/v09-r01/tr.html",
+    "kmr": "publications/INSAN-TARIHI-01/v09-r01/ku.html"
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25405486",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/INSAN-TARIHI-01/v09-r01/MACHINE-READABLE.json",
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "source_verification": {
+    "english_and_kurmanji_showcase_files": 8,
+    "turkish_source_files": 3,
+    "sha256_verified": true
+  },
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/CITATION.bib",
+      "bytes": 253,
+      "sha256": "3b78ce42d0837bdd1da8c0dc4073c27ee9fe2a60bf1c8fba681595d6b7db68ae",
+      "git_blob": "382b0db7f57aaab5d9afad49eea358c68ddabb39"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-EN-v09-r01.md",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.md",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.md",
+      "bytes": 31679,
+      "sha256": "d40fe821b5af04fd5878e482d21aa6c3847122df0f69b5918628b2b3ffb25c8f",
+      "git_blob": "440e77d81725492788e1d40be5a92dda9892ced4"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-EN-v09-r01.docx",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.docx",
+      "bytes": 28273,
+      "sha256": "9319cbccaa20114530dff43471e1055d7b6fb6f67d3384189efa03f419e81c70",
+      "git_blob": "20d9acc799bf2bc2460e14347089bfd9621d6850"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-EN-v09-r01.pdf",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.pdf",
+      "bytes": 196230,
+      "sha256": "95fbbbe30ef651f824fc69bc62510afb29194104cfc8ce4e56110e3e6869c697",
+      "git_blob": "50181867dd19d67635cdbd1976f2297e047ccd46"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-EN-v09-r01.html",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.html",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.html",
+      "bytes": 38696,
+      "sha256": "b2e7bf0943ea1b1063a6d1678d175ee7e342660f2321938c83621f0a2fcdffa2",
+      "git_blob": "8d209431595185bd4f73747e4b1701e9e4c94fd3"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-EN-v09-r01.fulltext.json",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.fulltext.json",
+      "language": "en",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.fulltext.json",
+      "bytes": 32275,
+      "sha256": "8b4002ae534971c49f8db9476725ee5bda5ed0de5759fc35a21ecde5fdb29f20",
+      "git_blob": "a1ae4b0ad3f33b52dc3e02eb17b22a8c66e5cf3d"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-KU-v09-r01.docx",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.docx",
+      "bytes": 27678,
+      "sha256": "0918e2aca554a87b85e004197fccc2907f4b5a4926261b10a90b663e62ffee58",
+      "git_blob": "d882b749621a5034cc2875c6097a678f92d00970"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-KU-v09-r01.md",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.md",
+      "bytes": 30316,
+      "sha256": "7783e699679b98341167b4ba7673ed387edc0e60bc9316572643f7b9b13d0f85",
+      "git_blob": "e7559295e2be08f04a492052dea78cfeed755f62"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-KU-v09-r01.pdf",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.pdf",
+      "bytes": 202210,
+      "sha256": "38bcf0b31f89545d9c1226e9e0535527123e1904f9dcd9017518b45d0b57d00f",
+      "git_blob": "00b74b51748f4a66b8551e4223bbd4da260ac31e"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-TR-v09-r01.docx",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.docx",
+      "bytes": 27865,
+      "sha256": "eee7a627635c6b3c456ac530a59d6055b08c4b36ceb12858b6547c54e1eebc21",
+      "git_blob": "2950feb180489cf84e9bc6fb8ff9d60ab9f49174"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-TR-v09-r01.md",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.md",
+      "language": "tr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.md",
+      "bytes": 30068,
+      "sha256": "7dc8df74af84084a868de8273c8bd0b25da5cee35ea3278a40557ec18760e971",
+      "git_blob": "b7be51e27b741f054422fb03c0f23a5cdcd2c55f"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-TR-v09-r01.pdf",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.pdf",
+      "bytes": 192503,
+      "sha256": "542db64de3f8cdeacb59c88d7a0e7b4e0ebf9e5801745a1f8bf5644f0608aa56",
+      "git_blob": "92fdb3d30c5603eba40a4ba437090253a28e53c7"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-TR-v09-r01.site.html",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.site.html",
+      "language": "tr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.site.html",
+      "bytes": 36487,
+      "sha256": "58f6dea1532b269e92a08ff1bbdaef10cb0a9c47e9a5e1c3997b3fe437ebb56e",
+      "git_blob": "0e1a6f03d623d0c8fd8a95eb679d3a5a72ff2b43",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "7dc8df74af84084a868de8273c8bd0b25da5cee35ea3278a40557ec18760e971"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-TR-v09-r01.site.fulltext.json",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.site.fulltext.json",
+      "language": "tr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-TR-v09-r01.site.fulltext.json",
+      "bytes": 30649,
+      "sha256": "bab9b446661d630afa84c35043d4180a5134c51a08cd70f303b6df63333f3822",
+      "git_blob": "513fe3d398ed90e91484e703912b9ab7b3157e9d",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "7dc8df74af84084a868de8273c8bd0b25da5cee35ea3278a40557ec18760e971"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-KU-v09-r01.site.html",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.site.html",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.site.html",
+      "bytes": 36674,
+      "sha256": "a385aaca4511d1ab35c45e04fedac66b78a41542fb05a7b34312e0687ac639bf",
+      "git_blob": "e721131e33702a1fb80631b978d39890bc081e4c",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "7783e699679b98341167b4ba7673ed387edc0e60bc9316572643f7b9b13d0f85"
+    },
+    {
+      "file": "article/INSAN-TARIHI-01-KU-v09-r01.site.fulltext.json",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.site.fulltext.json",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.site.fulltext.json",
+      "bytes": 30912,
+      "sha256": "41826826194dc4fc8bbb17e4f3036e13c2965bb73e5e031c79edc5fc83a1bb49",
+      "git_blob": "96715aed681d53d502d134b59b3828035f2f325e",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "7783e699679b98341167b4ba7673ed387edc0e60bc9316572643f7b9b13d0f85"
+    },
+    {
+      "file": "supplement/INSAN-TARIHI-01-v09-r01-case-coding.csv",
+      "path": "publications/INSAN-TARIHI-01/v09-r01/supplement/INSAN-TARIHI-01-v09-r01-case-coding.csv",
+      "language": "und",
+      "format": "csv",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/supplement/INSAN-TARIHI-01-v09-r01-case-coding.csv",
+      "bytes": 6141,
+      "sha256": "8ca2ca3e94c4e7099e9e7b1b24252e0af5a0243a601a3665b2db2a997c1e4eae",
+      "git_blob": "2df21f866f9cda16fad4793d15d02d8f62fbe748",
+      "zenodo_url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-v09-r01-case-coding.csv?download=1"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "INSAN-TARIHI-01-v09-r01-case-coding.csv",
+      "url": "supplement/INSAN-TARIHI-01-v09-r01-case-coding.csv",
+      "bytes": 6141,
+      "sha256": "8ca2ca3e94c4e7099e9e7b1b24252e0af5a0243a601a3665b2db2a997c1e4eae"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "ZS-MIND-C05",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25405403",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "title": "Mind, Intelligence and Reason",
+      "html": "en.html",
+      "markdown": "article/ZS-MIND-C05-EN-v01-r01.md",
+      "full_text_json": "article/ZS-MIND-C05-EN-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25405403",
+      "separate_doi": null
+    },
+    {
+      "language": "tr",
+      "title": "Zihin, Zekâ ve Akıl",
+      "html": "tr.html",
+      "markdown": "article/ZS-MIND-C05-TR-v01-r01.md",
+      "full_text_json": "article/ZS-MIND-C05-TR-v01-r01.site.fulltext.json",
+      "source_doi": "10.5281/zenodo.25405403",
+      "separate_doi": null
+    },
+    {
+      "language": "kmr",
+      "title": "Zihin, Zekâ û Akıl",
+      "html": "ku.html",
+      "markdown": "article/ZS-MIND-C05-KU-v01-r01.md",
+      "full_text_json": "article/ZS-MIND-C05-KU-v01-r01.site.fulltext.json",
+      "source_doi": "10.5281/zenodo.25405403",
+      "separate_doi": null
+    }
+  ],
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/ZS-MIND-C05/v01-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/CITATION.bib",
+      "bytes": 203,
+      "sha256": "38181ffe05687c5c7d03324ef75254681ef96c5c684c165dabf0686ef250e01b",
+      "git_blob": "608c09bbbe6e03a9fcb9f2abfcaa0b21160687fa"
+    },
+    {
+      "file": "article/ZS-MIND-C05-EN-v01-r01.md",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.md",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.md",
+      "bytes": 22570,
+      "sha256": "fc6a9d16d79e12e81eb616fdb848917dc9c9ccefc0dc2bed11885dccef4ab3d1",
+      "git_blob": "5c7329c90bdfaa6750e4bbccd5c0012e61f88ffd"
+    },
+    {
+      "file": "article/ZS-MIND-C05-EN-v01-r01.docx",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.docx",
+      "bytes": 21578,
+      "sha256": "22a9811429555f5ab6b4a5f399fddcbc08fdc5a27cfc30a055527f33efa7c9de",
+      "git_blob": "9ab19723b307ddc61a43741f84c64a4ae9110414"
+    },
+    {
+      "file": "article/ZS-MIND-C05-EN-v01-r01.pdf",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.pdf",
+      "bytes": 165148,
+      "sha256": "5068c9a3e03738f9eec7dd50ee14b846764350ed396d23f66e385e0db65a85f8",
+      "git_blob": "f1938071742a1efb26d5eb82fb9da19dee0f327a"
+    },
+    {
+      "file": "article/ZS-MIND-C05-EN-v01-r01.html",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.html",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.html",
+      "bytes": 39241,
+      "sha256": "935760e58d6f633c4b05bbcfad10f0b2bdc0aa6fff4b3f782e8e85937bd5042d",
+      "git_blob": "2fd9254b7ebff7bac23c56b98744af77fb026380"
+    },
+    {
+      "file": "article/ZS-MIND-C05-EN-v01-r01.fulltext.json",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.fulltext.json",
+      "language": "en",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.fulltext.json",
+      "bytes": 23097,
+      "sha256": "71330364c1d926e75177b53ae0f3fa6b9a59d4760f72519d237b6a10b61f58e0",
+      "git_blob": "6105dfa74fd0725d001fc5713833ffb135e5332e"
+    },
+    {
+      "file": "article/ZS-MIND-C05-KU-v01-r01.docx",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.docx",
+      "bytes": 20480,
+      "sha256": "3a451af9cc5d2e30a84ddda4628b4818e4fcdd6ccba292f20b48c27e0d7c98a2",
+      "git_blob": "3e480681b13cf33c836b5e548fe85dbf34fa5190"
+    },
+    {
+      "file": "article/ZS-MIND-C05-KU-v01-r01.md",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.md",
+      "bytes": 21739,
+      "sha256": "66a5c7490223251bfd4739bb75e9f66f9383c095bb78c2ba98bd99c149180268",
+      "git_blob": "1bbe447d83e8813ff09bf5cabe220de7e645f015"
+    },
+    {
+      "file": "article/ZS-MIND-C05-KU-v01-r01.pdf",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.pdf",
+      "bytes": 150651,
+      "sha256": "da4f76d4c731c84ed7baff0f413eab0a4d40fdbe0d4a543c730ffa9d729c4827",
+      "git_blob": "cdc3079fb9a0a86489b778a8aa7c79dedb75d264"
+    },
+    {
+      "file": "article/ZS-MIND-C05-TR-v01-r01.docx",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.docx",
+      "bytes": 20782,
+      "sha256": "e38b984d10340e7c17a751e72b64547b0608ae0c1f8afb5b57b272bb82420ab9",
+      "git_blob": "66cffabf96b6ad6a23fc29033061bf4829444fcc"
+    },
+    {
+      "file": "article/ZS-MIND-C05-TR-v01-r01.md",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.md",
+      "language": "tr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.md",
+      "bytes": 21299,
+      "sha256": "31dc45dc61135cb95b0aee958ece60b674172a9724098e38aa8379068140b650",
+      "git_blob": "56e399b79558d28f3b124ff763c31179f6d01862"
+    },
+    {
+      "file": "article/ZS-MIND-C05-TR-v01-r01.pdf",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.pdf",
+      "bytes": 160640,
+      "sha256": "187b03aab7f8d37c2eb405056adc7b3f638e05616d675cab97e78ecdd4880510",
+      "git_blob": "a32be51ce17c2fd336752c045dca8293b9df70a1"
+    },
+    {
+      "file": "article/ZS-MIND-C05-TR-v01-r01.site.html",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.site.html",
+      "language": "tr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.site.html",
+      "bytes": 36563,
+      "sha256": "fe857a585e024523401198585ee8aadb5e179fc5fb1f38418cca4bf81d14ab3f",
+      "git_blob": "295f43e43de9856021e4265a7cf8257395c8f953",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "31dc45dc61135cb95b0aee958ece60b674172a9724098e38aa8379068140b650"
+    },
+    {
+      "file": "article/ZS-MIND-C05-TR-v01-r01.site.fulltext.json",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.site.fulltext.json",
+      "language": "tr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-TR-v01-r01.site.fulltext.json",
+      "bytes": 21845,
+      "sha256": "d3f3e20c9fa3fe43e89ed6a2cf18a8bc9b9436a04e69b23569e8b0f7839d2e72",
+      "git_blob": "d7245a285de434a1edf5a7bb8b3399baedd28202",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "31dc45dc61135cb95b0aee958ece60b674172a9724098e38aa8379068140b650"
+    },
+    {
+      "file": "article/ZS-MIND-C05-KU-v01-r01.site.html",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.site.html",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.site.html",
+      "bytes": 28609,
+      "sha256": "577346ee58fa266f338257c4a3fadc4efc453eeefd2a55f167418f5cec49a036",
+      "git_blob": "bdad5b3e9339e454760d2366972891f0fc58b243",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "66a5c7490223251bfd4739bb75e9f66f9383c095bb78c2ba98bd99c149180268"
+    },
+    {
+      "file": "article/ZS-MIND-C05-KU-v01-r01.site.fulltext.json",
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.site.fulltext.json",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.site.fulltext.json",
+      "bytes": 22288,
+      "sha256": "ada4c244690295a369ca5171b335fe795316c06ace38d7fee5e34902afb25a73",
+      "git_blob": "07ed59fb93e24e640b82b2a1d2df1d077433e20d",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "66a5c7490223251bfd4739bb75e9f66f9383c095bb78c2ba98bd99c149180268"
+    },
+    {
+      "file": "supplement/ZS-MIND-C05-v01-r01-cases.py",
+      "path": "publications/ZS-MIND-C05/v01-r01/supplement/ZS-MIND-C05-v01-r01-cases.py",
+      "language": "und",
+      "format": "py",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/supplement/ZS-MIND-C05-v01-r01-cases.py",
+      "bytes": 4281,
+      "sha256": "3b118f53927decffd274811c4d5e7eae3ae291d179dc6255557e0ded811663b4",
+      "git_blob": "b118c60809344cfddccbb3e69e5112e36f181f5b",
+      "zenodo_url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-v01-r01-cases.py?download=1"
+    }
+  ],
+  "publication_metadata": "PUBLICATION.json",
+  "file_manifest": "FILE-MANIFEST.json"
+}

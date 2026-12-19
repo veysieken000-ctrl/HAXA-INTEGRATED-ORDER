@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr" xml:lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin
+Ek Gerekçe</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<h1
+id="ikinci-bilenin-değerlendirmeye-katkısı-belirli-bir-hata-için-ek-gerekçe">İkinci
+Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe</h1>
+<p><strong>Veysi yê MALA SAF</strong><br />
+ORCID: <a
+href="https://orcid.org/0009-0000-8560-6826">0009-0000-8560-6826</a></p>
+<h2 id="öz">Öz</h2>
+<p>İkinci bir değerlendirme, belirli bir savın gerekçesine ne ekler?
+Zanabûn’da ikinci bilen, sonucun kurulmuş hakikat karşılığını ve bu
+karşılığa dayanan kabulü ifade eder. Bu çalışma ek bir değerlendiricinin
+bu karşılığın kurulmasına hangi kanıtla katkı sağlayabildiğini belirler.
+12 cm’nin 120 mm olarak yeniden hesaplanması, 1.200 mm’lik hatalı raporu
+düzeltir ve ilk ölçümü açık bırakır. Koşullu olasılık modeli uyarıyı,
+tamamlanan uyarısız kontrolü ve incelenmediği belgelenen durumu ayırır.
+Uyarı yokluğu, hata varken hata yokluğuna göre daha az olasıysa hedef
+hatanın olasılığını düşürür. Tamamlanma, geçerli karşılaştırma grubunu
+değiştirebilir. Kurulmuş iki örnek, birleşik uyarısız kaydın tamamlanmış
+uyarısız kontrole göre yönü tersine çevirebildiğini ve uyarısız
+kontrolün tamamlanan grup içinde olasılığı düşürürken başlangıç
+önselinin üzerinde bırakabildiğini gösterir. Ek bir örnek, gerçekten
+yapılan ikinci kontrolün ilkinden sonra yeni kanıt sağlamayabileceğini
+ortaya koyar. Değerlendirme kaydı savı, hedef hatayı, fiilen yapılan
+işlemi, ortak bağımlılıkları, saklanan sonucu ve uygulanan düzeltmeyi
+belirtir. Ampirik oranlar, referans kararları ile yürütme ve uyarı
+oranları için bağımsız dayanak gerektirir.</p>
+<p><strong>Anahtar kelimeler:</strong> İkinci bilen, Zanabûn, epistemik
+bağımlılık, hedef hata, koşullu kanıt, değerlendirme</p>
+<h2 id="araştırma-sorusu-ve-katkı">1. Araştırma sorusu ve katkı</h2>
+<p>İkinci bir rapor ilk araştırmacının verisini, aracını veya
+kalibrasyonunu paylaşabilir. Yine de raporlar kanıtı kullanma biçimi ya
+da yazarların özgürce itiraz edebilmesi bakımından ayrılabilir. Buna
+karşılık tek bir araştırmacı yeni bir gözlem elde edip iki yargıyı da
+kendisi verebilir. Eklenen katkıyı değerlendirmek için ilave işlemin ilk
+gerekçenin hangi bölümünü sınadığı belirlenmelidir.</p>
+<p>Araştırma sorusu, ilk gerekçenin açık bıraktığı hangi belirli hatanın
+ek değerlendirmeyle ele alınabildiği ve bu değerlendirmenin bildirilen
+kapsamının nasıl gerekçelendirildiğidir. İnceleme birimi, belirli bir
+sav sürümü ve hedef hata için ilk–ikinci değerlendirme çiftidir. Uyuşma
+ve uyuşmazlık değerlendirmenin sonuçlarıdır. Her sonuca nasıl
+varıldığının kanıtı, değerlendiricilerin erişebildiği işlemlerden,
+kaynaklardan ve gerekçelerden gelir.</p>
+<p>Zanabûn onayı, doğruluğu ve gerekçeyi ayırır; ortak hatanın uzlaşmaya
+rağmen sürebileceğini gösterir [2, §§7–9]. Rasterast kaydedilmiş
+gerekçeyi, düzeltme önerisini ve sonraki sürümde gerçekten yapılmış
+değişikliği ayırır [3, §§5–8]. Bu makale ilave işlemin eklediği kanıtın
+nasıl tanımlanacağını sorar. Merkez–çevre çıkarımı incelemesi, raporun
+ulaşmasını rapor içeriğinin doğruluğundan ayırır [5, §4.2]. Buradaki
+hedef, o rapordaki belirli bir hatadır. Katkının birimi ikinci bir imza
+veya genel doğruluk belgesi değil, sav–hata–işlem ilişkisidir.</p>
+<p>Katkı, ikinci kontrolün erişimini belirtme ve değerlendirme yoludur.
+Değerlendiren bilenin kavramsal açıklaması, işlenmiş bir değerlendirme
+kaydı ve sınırlı tanı modeliyle bağlanır. Model nicel bir güvence için
+gerekli koşulları açıklaştırır. Bu koşullar henüz kestirilemiyorsa da
+kayıt yararlıdır: hangi işlemin yapıldığını ve hangi bağımlılıkları
+yerinde bıraktığını gösterebilir.</p>
+<h2 id="yöntem-ve-gerekçe">2. Yöntem ve gerekçe</h2>
+<h3 id="ontolojik-zemin-hakikat-karşılığı-ve-değerlendirme">2.1
+Ontolojik zemin, hakikat karşılığı ve değerlendirme</h3>
+<p>Yöntem kavramsal gerekçeyi, seçilmiş birincil karşılaştırmaları,
+kesin aritmetiği ve koşullu olasılığı birleştirir. Zanabûn’da
+epistemolojik anlamıyla ikinci bilen, sonucun kurulmuş hakikat
+karşılığını ve bu karşılığa dayanan kabulü ifade eder. Karşılığın
+kurulması, belirli bir nesne ve koşullarla ilgilidir. Değerlendiricinin
+kabulü eldeki dayanaklar üzerine verilen bir yargıdır. Bu dayanaklar
+belirlenen nesneye ilişkin soruyu çözdüğünde kabul, temellendirilmiş
+bilgi niteliği kazanır [2, §3.2; 3, §3.2].</p>
+<p>Hebûn’da yaratılmamış Ehad Tek ve Yek’tir; Yek’e göre yaratır.
+Yaratılmış bireyin kuruluşunda Tek özü, bütünleşmiş birey ise Yek’i
+belirtir. Özü ve onun katmanlarını Ehad yaratır. Bu kuruluş
+açıklamasında tümdengelim ve tümevarım diye adlandırılan yönler,
+mantıksal çıkarım yöntemlerinden ayrılmalıdır. Komel ayrı Yek’leri
+ilişkilendirir; ortak köken veya örgütlenme onları sayısal olarak tek
+birey yapmaz [1, §§3–5]. Bunlar felsefi ve teolojik kabullerdir;
+değerlendiriciye saptama oranı sağlamaz.</p>
+<p>Üç ilişki birbirinden ayrılır. Ontolojik muhatap (<em>Hebûna
+Hebûnî</em>), kuruluşu ve ilişkileri içinde etkilenen yaratılmış
+varlıktır. Bir atom önermeyi değerlendirmeden etkilenebilir. İnsanın
+Ehad karşısındaki ilişkisinde insan, kozmik bağlamda Tek, kişisel
+bütünleşmede Yek’tir. Bilmek ve iradî eylem insanın sorumluluğuna girer.
+Epistemolojik ilişki sonucun kurulmuş hakikat karşılığıyla ilgilidir.
+<em>Zanayê Nirxîner</em>, bu sonucun dayanaklarını inceleyen
+değerlendirici için kullanılan çalışma terimidir [1, §6.9; 2, §§3.2 ve
+6.3].</p>
+<p>İlk araştırmacı kayıt ve çıkarımdan bir sav oluşturur. Ek bir
+değerlendirici savı içeriğine uygun gerekçelerle kabul edebilir,
+düzeltebilir, reddedebilir veya açık bırakabilir. Aynı kişinin sonraki
+kontrolü öz değerlendirmedir. Bir dil modeli veya hesap, denetlenebilir
+bir itirazın ortaya çıkmasına yardımcı olabilir. Kanıtsal katkı, itiraz
+ve dayanakları incelendiğinde ortaya çıkar. Başka bir kişinin iyi
+niyetle katılması da ancak bildirebildiği işlem ve kanıt ölçüsünde
+gerekçe sağlar [2, §7.1; 3, §§3.2 ve 8.3].</p>
+<p>İnsanın fıtratı ve fıtrî ahlakı verilmiş kuruluş ve işleyişle; iradî
+ahlakı bilgili ve niyetli yargısı ve eylemiyle ilgilidir. İnsanın hükmü
+ile nihai ilahî hükmün öznesi ve kapsamı ayrıdır. Kozmik boyutlar,
+insanın bütünleşmiş katmanları ve araştırma üretim katmanları ayrı
+eksenlerdir. Bu ayrımlar, ontolojik muhataplığın veya teknik uyuşmanın
+epistemik gerekçe ya da ahlaki sorumluluğun yerine sessizce
+geçirilemeyeceğini açıklar [1, §§4.3–4.4; 4, §§2–3].</p>
+<h3 id="belirli-bir-değerlendirmede-bağımlılık">2.2 Belirli bir
+değerlendirmede bağımlılık</h3>
+<p>Ayrılığın dört boyutu önemlidir. <strong>Fail ayrılığı</strong>
+işlemleri kimin yaptığını; <strong>kanıt ayrılığı</strong> gözlem ve
+kayıtların köklerini; <strong>yöntem ayrılığı</strong> önermeyi
+değerlendiren işlemleri; <strong>karar ayrılığı</strong>
+değerlendiricilerin özgürce yargıya varıp bunu bildirebilmesini ele
+alır. Her boyut ayrı bir soruyu yanıtlar. İstatistiksel bağımsızlık savı
+ise ilgili değişkenler ve birlikte değişme biçimleri hakkında kanıt
+gerektirir.</p>
+<p>Tablo 1, ek işlemleri korudukları ortak unsurlarla birlikte
+karşılaştırır.</p>
+<p><strong>Tablo 1. Korunan bağımlılıklar altında ek
+işlemler</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Korunan ortak unsur</th>
+<th>Ek işlem</th>
+<th>İşlemin ele alabildiği hata</th>
+<th>Açık kalan bağımlılık veya sorun</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kaydedilmiş 12 cm değeri</td>
+<td>Milimetreye dönüşümü yeniden hesaplama</td>
+<td>12 cm için 1.200 mm bildirilmesi</td>
+<td>İlk okumanın doğruluğu</td>
+</tr>
+<tr class="even">
+<td>Tek ölçüm aracı</td>
+<td>İkinci okuma yapma</td>
+<td>Geçici okuma veya kayıt uyuşmazlığı</td>
+<td>Ortak kalibrasyon yanlılığı</td>
+</tr>
+<tr class="odd">
+<td>Tek kalibrasyon standardı</td>
+<td>İkinci araç kullanma</td>
+<td>Araca özgü uyuşmazlık</td>
+<td>Paylaşılan standarttaki hata</td>
+</tr>
+<tr class="even">
+<td>Tek kaynak pasajı</td>
+<td>Bağlamı ve çıkarımı ayrıca inceleme</td>
+<td>Yanlış alıntı veya desteksiz çıkarım</td>
+<td>Kaynağın gözlemlerindeki hata</td>
+</tr>
+<tr class="odd">
+<td>Tek makale ve altındaki kanıt</td>
+<td>Başka bir sistemden gerekçeli itiraz isteme ve itirazı
+denetleme</td>
+<td>Bu denetimin desteklediği belirli itiraz</td>
+<td>Ortak kaynaklar ve olası model veya akıl yürütme bağımlılığı</td>
+</tr>
+</tbody>
+</table>
+<p>İlk satır hesapsal hedefi ayırır. Üçüncü satırda iki araç, standart
+ikisine de aynı yanlılığı verdiği için uyuşabilir. Uyuşma araçlar
+arasındaki bazı farklar hakkında kanıt verirken standart hatasını açık
+bırakır. Son satırda yeniden üretilebilir bir itiraz kendi
+gerekçeleriyle değerlendirilebilir. Sistemin adını değiştirmek
+paylaşılan kaynak veya varsayımlar hakkında pek az bilgi verir. İlgili
+bağımlılık, belirli hatayı iki değerlendirmede de üretebilen
+bağımlılıktır.</p>
+<p>Önerilen değerlendirme kaydı savı ve sürümünü, hedef hatayı, ilk
+gerekçeyi, ikinci işlemi, ortak bağımlılıkları, gözlenen sonucu, karar
+gerekçesini ve kalan belirsizliği içerir. Açıklanmamış bir unsur
+bilinmiyor diye kaydedilebilir. Karar ile uygulama ayrı alanlardır.
+Örneğin değerlendirici bir sayının düzeltilmesini önerirken sonraki bir
+dosya hâlâ eski sayıyı kullanıyor olabilir. Kayıt, ileri sürülen
+katkının incelenmesini sağlar. Adlandırdığı hatalara duyarlılığın
+belirlenmesi ise ayrı bir araştırma gerektirir [2, §7; 3, §§5–8].</p>
+<h3 id="tanı-modelinin-koşulları">2.3 Tanı modelinin koşulları</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>,
+ilk değerlendirmeden sonra belirli bir hatanın kaldığını,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+ise ikinci işlemin bu hedef için uyarı verdiğini göstersin. Hata yokken
+de uyarı verilebilir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+ilk kayıt,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+planlanan ikinci işlemdir. Oranları yorumlamadan önce sav sürümü,
+referans kararı ve uyarı ölçütü sabitlenir. Bütün olasılıklar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>’ye
+koşulludur. Koşullu önsel
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\pi=P(E\mid A,D)</annotation></semantics></math>,
+ilk değerlendirmeden sonraki durumu belirtir. Saptama olasılığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo>∣</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">d=P(F\mid E,A,D)</annotation></semantics></math>
+ve yanlış alarm olasılığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo>∣</mo><mo>¬</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f=P(F\mid \neg E,A,D)</annotation></semantics></math>’dir.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>π</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\pi&lt;1</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>d</mi><mo>,</mo><mi>f</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le d,f\le1</annotation></semantics></math>
+varsayılsın. Olasılıklar aynı hedef ve aynı koşullandırma bilgisi için
+tanımlıdır. Bu, ilk değerlendirme ile planlanan işlemin kanıt
+paylaşmasına izin verir. İşlem ilk kayıtta bulunan bir kuşku nedeniyle
+seçilmişse ilgili koşullu oranlar o bağlamı tanımlamalıdır. Modelin iki
+sonucu uyarı ve uyarı yoktur. Belirsiz rapor veya değerlendiricinin
+çalıştıramadığı kontrol, modele alınmadan önce sonuç tanımının açıkça
+değiştirilmesini gerektirir.</p>
+<p>Dönüşüm örneği sabit birim kuralı altında tek bir hatayı ele alır.
+Tanı modeli nicel güvence için gereken ek varsayımları belirtir. Sayısal
+örnekler kesin kesirler kullanır. Sonlu kontroller örneklerdeki uygulama
+hatalarını bulabilir; genel sonuçlar sonlu ızgaranın ispat sayılmasından
+değil cebirsel çıkarımdan gelir.</p>
+<h2 id="sonuçlar">3. Sonuçlar</h2>
+<h3 id="bir-düzeltme-ve-kanıtının-kapsamı">3.1 Bir düzeltme ve kanıtının
+kapsamı</h3>
+<p>Kurulmuş E1 durumunda ilk kayıt 12 cm, rapor ise bunun dönüşümü
+olarak 1.200 mm verir. Hedef hata, belirlenmiş 10 mm/cm kuralı altında
+kayıt ile rapor arasındaki uyuşmazlıktır. İkinci işlem 12 cm ile 10
+mm/cm’yi çarpar. Santimetre birimleri sadeleşir ve 120 mm elde edilir.
+Raporlanan değer, kaydedilmiş girdinin dönüşümünün on katıdır. Sonuç
+kaydedilmiş sayıya ve birim kuralına koşulludur.</p>
+<p>Düzeltme, dönüşümü 120 mm diye bildirmek ve önceki raporu sürüm
+geçmişinde korumaktır. Sonraki bir hesapta 1.200 mm kullanılmışsa
+bağımlılık yeniden incelenecek yeri belirler. Kaydedilmiş öneri
+değerlendirmeyi; değiştirilmiş ürün önerinin uygulanıp uygulanmadığını
+belgeler.</p>
+<p>Hedef belirli belirsizlik içinde bir çubuğun gerçek uzunluğu hâline
+gelirse kaynak gereksinimleri değişir. Ölçülen nesnenin kimliği, uç
+noktaları, ölçüm koşulları ve kalibrasyon önem kazanır. İlk görüntünün
+incelenmesi ölçeğin nasıl okunduğunu ele alabilir. Yeni fiziksel gözlem
+kendi kalibrasyonu ve karşılaştırılabilirliği koşuluyla ilk kayıttaki
+kusuru inceleyebilir. Başlangıçtaki 12 cm başka nesne için kaydedilmiş
+olsa bile aritmetiğin tekrarı aynı yerel sonucu verir. Böylece iki
+önerme tek değerlendirme kaydında farklı yargılar alabilir.</p>
+<h3 id="uyarı-vermeyen-raporun-neyi-gösterdiği">3.2 Uyarı vermeyen
+raporun neyi gösterdiği</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo>¬</mo><mi>F</mi><mo>∣</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s=P(\neg F\mid A,D)</annotation></semantics></math>
+olsun. Sonuçlar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>¬</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\neg E</annotation></semantics></math>
+üzerinden ayrıldığında,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+s=\pi(1-d)+(1-\pi)(1-f). \tag{1}
+</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s&gt;0</annotation></semantics></math>
+ise hata ile uyarı yokluğunun birleşik olasılığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\pi(1-d)</annotation></semantics></math>’dir.
+Bunu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>’ye
+bölüp önseli çıkardığımızda,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mo>¬</mo><mi>F</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mi>s</mi></mfrac><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mo>¬</mo><mi>F</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>π</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mi>s</mi></mfrac><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{aligned}
+P(E\mid \neg F,A,D)&amp;=\frac{\pi(1-d)}{s},\\
+P(E\mid \neg F,A,D)-\pi&amp;=\frac{\pi(1-\pi)(f-d)}{s}.
+\end{aligned} \tag{2}
+</annotation></semantics></math></p>
+<p>Farkın işareti
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>−</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">f-d</annotation></semantics></math>’nin
+işaretidir. Uyarı yokluğu bu hatanın koşullu olasılığını tam olarak
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&gt;</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">d&gt;f</annotation></semantics></math>
+iken azaltır,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">d=f</annotation></semantics></math>
+iken değiştirmez,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&lt;</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">d&lt;f</annotation></semantics></math>
+iken artırır. Son durumda uyarı yokluğu, hata varken yokluğuna göre daha
+olasıdır. Sınır durumu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>f</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d=f=1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math>
+verir; uyarı yokluğuna koşullu sonsal tanımsızdır. Bu, belirlenmiş
+modelde mümkün olmayan sonuçtur. Tanımsız sonsal kalan hata olasılığı
+sağlamaz.</p>
+<p>Tablo 2, belirlenmiş üç oran kümesi için sonsal olasılıkları
+verir.</p>
+<p><strong>Tablo 2. Belirlenmiş üç durumda sonsal hata
+olasılıkları</strong></p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kurulmuş durum</th>
+<th style="text-align: right;">Önsel
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math></th>
+<th style="text-align: right;">Saptama
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math></th>
+<th style="text-align: right;">Yanlış alarm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math></th>
+<th style="text-align: right;">Uyarı yokluğundan sonra hata
+olasılığı</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>E2, belirlenen yönde bilgilendirici</td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">4/5</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">1/10</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>19</mn></mrow><annotation encoding="application/x-tex">1/19</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td>E3, belirli hata için bilgisiz</td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">1/10</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">1/10</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td>E4, ters yönde bilgilendirici</td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">1/10</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>23</mn></mrow><annotation encoding="application/x-tex">5/23</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table>
+<p>E2’de uyarı sonucu mümkündür. Uyarı sonrasındaki hata olasılığı,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">\pi d</annotation></semantics></math>’nin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>d</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">\pi d+(1-\pi)f</annotation></semantics></math>’ye
+bölünmesiyle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">2/3</annotation></semantics></math>
+olur. Örnek olumlu oranlarda bile uyarı, düzeltme kararından önce
+önerilen hatanın denetlenmesini gerektirir. Bu kesirler belirlenmiş
+girdilerden çıkar. Kesin aritmetik kontrolleri dönüşümü, örnek
+kesirlerini ve sonlu ızgaradaki 1.080 tanımlı birleşimde işaret
+ilişkisini doğrular. Ayrıca
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mi>f</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d=f=1</annotation></semantics></math>
+için denenmiş dokuz önselin her birinde mümkün olmayan uyarısız sonuç
+bulunur. Bütün geçerli parametreler için sonuç cebirden gelir.</p>
+<p>Sonuç tek bir hata için tek bir sonuca ilişkindir. İkinci
+değerlendirici aritmetik hatayı bulup ampirik savda doğru verinin
+kullanılıp kullanılmadığı hakkında pek az bilgi sağlayabilir. Aritmetik
+maddelerinde ölçülmüş oran, aşırı genelleme veya kusurlu ölçüm oranından
+farklı bir soruyu yanıtlar. İlk değerlendirmede kullanılan kanıt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>’da
+kalır. İkinci rapor belirli hataya atanan olasılığı değiştirmeden önce
+ek kanıtın rolü açıklanmalıdır.</p>
+<h3 id="aşırı-genellenmiş-başarım-savında-ikinci-işlem">3.3 Aşırı
+genellenmiş başarım savında ikinci işlem</h3>
+<p>Yaratıcı bilim araştırması, hedefin yanlış dönüşüm veya yeni fiziksel
+gözlem olmadığı bir örnek ekler. Belirlenmiş
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">q(x)=2x</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">r(x)=x^2</annotation></semantics></math>
+kuralları, 2 girdisinde 4 verir. Bu ayarı tekrarlamak hesabın veya
+raporun yeniden üretilip üretilmediğini kontrol edebilir. Bu sonucu
+veren belirli kurallar sınıfı içinde, aynı ayardaki çıktıyla kurallar
+ayırt edilemez. Girdi 3 olduğunda adayların sayısal öngörüleri 6 ve
+9’dur. Yeni işlemin bu karşıtlığı erişilebilir kılması, sakladığı kayda
+bağlıdır. Bu kurulumda girdiler ve çıktılar boyutsuzdur; aygıt gözlemi
+sunulmaz [6, §§3.3 ve 3.8].</p>
+<p>Buradaki değerlendirme sorunu bakımından önemli adım, önerilen
+işlemin hedeflediği hatayı tanımlamaktır. Bir rapor 2 girdisindeki
+başarılı işlemin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+yerine
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>’yu
+belirlediğini yanlış biçimde ileri sürebilir. Yeni gözlem ve
+belirsizliği gerekçelendiriliyorsa karşıt ayar bu sava ilişkin olabilir.
+Başka bir rapor, sınırsız fonksiyon kümesinde tek kuralın
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+olduğunu iddia edebilir. Aynı işlem bu daha güçlü sonucu
+gerekçelendiremez. İlgili inceleme, denetlenmiş bütün sonlu girdilerde
+uyuşup başka yerde ayrılan adayın kurulabildiğini gösterir. Burada bu
+kurulum kullanılır; ikinci bağımsız keşif veya ek fiziksel deney
+değildir.</p>
+<p>Şimdi 3 girdisindeki ikinci işlemin gerçekten yapıldığını, raporda
+ise yalnızca 5 ve üzerindeki okumalar için verilen “incele” işletim
+kategorisinin kaldığını varsayalım. Kesin kurulumda iki aday okuma da
+aynı kategoriyi üretir. Uygun referansla tamamlanan işlem o ayardaki
+işlevsel sonuç için gerekçe sağlar. Kategori iki aday mekanizmada da
+aynı olduğundan kayıt aralarında uyumluluk farkı sağlamaz. Uygun
+belirsizlikle saklanan sayısal okuma, başka kapsamda kanıt olurdu.
+Yapılmış işlemi, değerlendiriciye gerçekten erişen çıktıyı ve bu
+çıktının dışlayabildiği alternatifi kaydetmek gerekir. Bu ayrım,
+tamamlanmış ama ayırt etmeyen kaydı §3.4’teki incelenmemiş durumdan
+ayırır [6, §3.8].</p>
+<p>Örnek, geçersiz çıkarımı düzeltmek ile hangi fiziksel açıklamanın
+doğru olduğunu belirlemeyi ayırır. İkinci değerlendirici yeni gözlem
+yapmadan da raporlanan kontrollerle uyumlu alternatif kurup eksik öncülü
+açığa çıkarabilir. Bu, ilk gerekçeye yöneltilmiş gerekçeli eleştiridir.
+Gerçek aygıt kuralının belirlenmesi, ilgili alternatifleri ayırt
+edebilen kanıt gerektirir. İki işlemin de inceleme diye adlandırılması,
+birinin istatistiksel saptama oranını öteki hedefe taşımaya yetmez. Sav
+değiştiğinde koşullandırma kaydı, hata tanımı ve önerilen uyarı yeniden
+ele alınmalıdır.</p>
+<p>Sonuç §2.2’deki değerlendirme kaydına döndürülür. İşlemin mevcut
+değeri yeniden hesapladığını mı, girdiyi değiştirdiğini mi, karşı örnek
+kurduğunu mu, ek ölçüm elde ettiğini mi belirtin. Hangi savı ele
+aldığını ve hangi bağımlılıkları koruduğunu yazın. Rapor geçerli hesabı
+kabul edip sınırsız belirleme savını reddedebilir ve fiziksel
+mekanizmayı açık bırakabilir. Tek gerekçeli karar üç yargıyı da
+içerebilir. Karar sayısı ve niteliksiz “uyarı yok” etiketi bu kapsamı
+iletmez. İlgili argümanın ikinci değerlendirmeye uygulanmasının kazancı
+budur: devralınan ayrım hedef hatayı ve işlemin ek kanıt rolünü
+belirler.</p>
+<h3 id="tamamlanan-kontroller-ve-incelenmemiş-durumlar">3.4 Tamamlanan
+kontroller ve incelenmemiş durumlar</h3>
+<p>İşlemi tekrarlamak ile ortak hatayı ayırt edebilen işlemi yapmak
+farklı gerekçelerdir [2, §9]. Raporlama merkezi, ilgili işlem
+yapılmadığında bile beklenen raporu alabilir [5, §4.2]. Bu nedenle
+okuma, izleme ve değerlendirme, planlanan işlemin ilgili sav ve sürüm
+üzerinde gerçekten yapılıp yapılmadığını kaydetmelidir [3, §§4–7].</p>
+<p>§3.2’deki gibi ilk kayıt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+ve planlanan işlem
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>’ye
+koşullanalım.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+belirtilmiş işlemin tamamlanması olsun ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>⊆</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">F\subseteq R</annotation></semantics></math>
+koşulu sağlansın. Tamamlanan kontrol uyarı verebilir
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>)
+veya uyarısız dönebilir
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>R</mi><mo>\</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">N=R\setminus F</annotation></semantics></math>).
+İncelenmemiş durumun statüsü
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mo>¬</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">U=\neg R</annotation></semantics></math>’dir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>∣</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_1=P(R\mid E,A,D)</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>0</mn></msub><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>∣</mo><mo>¬</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_0=P(R\mid\neg E,A,D)</annotation></semantics></math>
+olsun. İkisi de pozitif olsun ki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo>∣</mo><mi>R</mi><mo>,</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">d_R=P(F\mid R,E,A,D)</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>R</mi></msub><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo>∣</mo><mi>R</mi><mo>,</mo><mo>¬</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f_R=P(F\mid R,\neg E,A,D)</annotation></semantics></math>
+tanımlansın. Bunlar tamamlanan kontroller arasındaki oranlardır.
+Tamamlanma hataya bağlıysa bu grubun önseli
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mi>R</mi></msub><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>R</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\pi_R=P(E\mid R,A,D)</annotation></semantics></math>
+farklı olabilir. §3.2’nin bu gruba uygulanması,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>∣</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(N\mid A,D)&gt;0</annotation></semantics></math>
+koşulunda
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>N</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><msub><mi>π</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">P(E\mid N,A,D)&lt;\pi_R</annotation></semantics></math>
+eşitsizliğinin tam olarak
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>&gt;</mo><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">d_R&gt;f_R</annotation></semantics></math>
+iken sağlandığını gösterir.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>’yu
+birleştiren özet durum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mi>N</mi><mo>∪</mo><mi>U</mi></mrow><annotation encoding="application/x-tex">B=N\cup U</annotation></semantics></math>
+olsun. Bu eşitlik, tamamlanan kontrollerin ürettiği her uyarının özete
+kaydedildiğini varsayar. Kaybolan uyarı ayrı bir gözlem modeli
+gerektirir. Bu sonucun olabilirliği hata varken
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>r</mi><mn>1</mn></msub><msub><mi>d</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">1-r_1d_R</annotation></semantics></math>,
+hata yokken
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>r</mi><mn>0</mn></msub><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">1-r_0f_R</annotation></semantics></math>’dir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>π</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\pi&lt;1</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(B\mid A,D)&gt;0</annotation></semantics></math>
+için güncelleme,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>B</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>π</mi><mo>=</mo><mfrac><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>r</mi><mn>0</mn></msub><msub><mi>f</mi><mi>R</mi></msub><mo>−</mo><msub><mi>r</mi><mn>1</mn></msub><msub><mi>d</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+P(E\mid B,A,D)-\pi=
+\frac{\pi(1-\pi)(r_0f_R-r_1d_R)}{P(B\mid A,D)}. \tag{3}
+</annotation></semantics></math></p>
+<p>İşaret hem saptamaya hem tamamlanmaya bağlıdır. Özellikle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>&gt;</mo><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">d_R&gt;f_R</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><msub><mi>d</mi><mi>R</mi></msub><mo>&lt;</mo><msub><mi>r</mi><mn>0</mn></msub><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">r_1d_R&lt;r_0f_R</annotation></semantics></math>
+birlikte sağlanabilir. O zaman tamamlanan uyarısız kontrol, tamamlanan
+grubun önseline göre hatayı azaltırken birleşik rapor başlangıç önseline
+göre artırır. Karşılaştırmalar farklı koşullandırma kayıtları kullanır.
+Sonuç belirli bir incelenmemiş maddenin hata durumunu varsaymayı
+gerektirmez.</p>
+<p>Kurulmuş karşılaştırmada
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\pi=1/5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">r_1=1/4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r_0=1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>=</mo><mn>4</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">d_R=4/5</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>R</mi></msub><mo>=</mo><mn>2</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">f_R=2/5</annotation></semantics></math>
+olsun. Toplam 1 olasılık kütlesinde tamamlanan grup
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">5/100</annotation></semantics></math>
+hata ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">80/100</annotation></semantics></math>
+diğer kütle içerir. Hata payı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>17</mn></mrow><annotation encoding="application/x-tex">1/17</annotation></semantics></math>’dir.
+Tamamlanan uyarısız grupta
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">1/100</annotation></semantics></math>
+hata ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>48</mn><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">48/100</annotation></semantics></math>
+diğer kütle bulunduğundan hata payı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>49</mn></mrow><annotation encoding="application/x-tex">1/49</annotation></semantics></math>
+olur. Bu belirlenmiş örnekte tamamı hata olan
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">15/100</annotation></semantics></math>
+incelenmemiş kütlenin eklenmesi, birleşik hata payını
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mi>/</mi><mn>64</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">16/64=1/4</annotation></semantics></math>
+yapar; bu başlangıçtaki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math>’ten
+yüksektir. Kesirler model çıktılarıdır. Gerçekte tamamlanma referansa
+erişime, kontrolleri dağıtan karar kuralına veya başka özelliklere bağlı
+olabilir; bunlar birleşik statüden çıkarılamaz.</p>
+<p>Örnek kaydı hedef sürümü, tamamlanan işlemleri, her tamamlanmış
+kontrolün raporunu ve incelenmemiş durumun belgeli nedenini korumalıdır.
+Yürütme durumu bilinmiyorsa ayrı alan gerekir. Doğru sürümün çalıştırma
+kaydı yürütmeyi ele alabilir; referansın uygunluğu ve işlemin
+duyarlılığı ayrı gerekçeler gerektirir. Böylece ikinci raporun ulaşması
+kanıtsal işlemin yerine geçirilmeden ek değerlendirme kaydı
+genişletilir.</p>
+<h3 id="tamamlanan-uyarısız-kontrol-ve-iki-karşılaştırma-grubu">3.5
+Tamamlanan uyarısız kontrol ve iki karşılaştırma grubu</h3>
+<p>Rapor kontrolün tamamlandığını açıkça belirttiğinde de tamamlanan
+incelemeye seçilim önemlidir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><msub><mi>r</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>d</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=r_1(1-d_R)</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><msub><mi>r</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>f</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=r_0(1-f_R)</annotation></semantics></math>
+olsun.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+hata varken tamamlanan uyarısız sonucun;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>,
+hata yokken aynı sonucun olabilirliğidir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>∣</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(N\mid A,D)&gt;0</annotation></semantics></math>
+için,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>N</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi>π</mi><mi>a</mi></mrow><mrow><mi>π</mi><mi>a</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>b</mi></mrow></mfrac><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>N</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>π</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>π</mi><mi>a</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>b</mi></mrow></mfrac><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{aligned}
+P(E\mid N,A,D)&amp;=\frac{\pi a}{\pi a+(1-\pi)b},\\
+P(E\mid N,A,D)-\pi&amp;=\frac{\pi(1-\pi)(a-b)}{\pi a+(1-\pi)b}.
+\end{aligned} \tag{4}
+</annotation></semantics></math></p>
+<p>Böylece tamamlanan uyarısız kontrol başlangıç hata olasılığını tam
+olarak
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>d</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><msub><mi>r</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>f</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_1(1-d_R)&lt;r_0(1-f_R)</annotation></semantics></math>
+iken azaltır. Bu, tamamlanan grup içindeki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>&gt;</mo><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">d_R&gt;f_R</annotation></semantics></math>
+koşulundan farklı karşılaştırmadır. Zor veya kuşkulu durumları
+hedefleyen işlem, tamamlanan uyarısız grubun hata olasılığını başlangıç
+popülasyonundan yüksek bırakabilir; buna rağmen incelenen durumların
+konumunu uygun başlangıç gruplarına göre iyileştirebilir. Bu sonuç
+kontrolün yararsız olduğunu göstermez.</p>
+<p>Kesin kurulumda
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\pi=1/5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r_1=1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">r_0=1/10</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>=</mo><mn>4</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">d_R=4/5</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>R</mi></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">f_R=1/10</annotation></semantics></math>
+olsun. Tamamlanan grubun hata olasılığı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>7</mn></mrow><annotation encoding="application/x-tex">5/7</annotation></semantics></math>’dir.
+Tamamlanan uyarısız sonuç bunu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>14</mn></mrow><annotation encoding="application/x-tex">5/14</annotation></semantics></math>’e
+düşürür; çünkü hata ve hatasız uyarısız kütleler
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>25</mn></mrow><annotation encoding="application/x-tex">1/25</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mi>/</mi><mn>125</mn></mrow><annotation encoding="application/x-tex">9/125</annotation></semantics></math>’tir.
+Fakat
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>14</mn></mrow><annotation encoding="application/x-tex">5/14</annotation></semantics></math>,
+başlangıçtaki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math>’i
+aşar. Bu örnekte birleşik uyarı yok sonucunun hata olasılığı ise
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>104</mn></mrow><annotation encoding="application/x-tex">5/104</annotation></semantics></math>’tür.
+İki rapor farklı olaylar belirtir. §3.4’te ilgili kesirler
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>49</mn></mrow><annotation encoding="application/x-tex">1/49</annotation></semantics></math>
+ve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">1/4</annotation></semantics></math>
+idi. Kurulumlar sonuç tanımıyla karşılaştırma önselinin birlikte
+belirtilmesinin nedenini gösterir.</p>
+<p>Hata ve hatasız durumda tamamlanma eşit olasılıklıysa,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><msub><mi>r</mi><mn>0</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r_1=r_0&gt;0</annotation></semantics></math>
+olduğundan
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mi>R</mi></msub><mo>=</mo><mi>π</mi></mrow><annotation encoding="application/x-tex">\pi_R=\pi</annotation></semantics></math>
+olur; tamamlanan uyarısız sonucun koşulu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>R</mi></msub><mo>&gt;</mo><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">d_R&gt;f_R</annotation></semantics></math>’ye
+indirgenir. Bu, belirtilmiş varsayımlar altında yeterli sadeleştirmedir.
+Tamamlanmış kontrollerin listesinden veya fiilî tamamlanma seçiciyken
+rastgele tahsisten tek başına çıkarılamaz.</p>
+<p>Tablo 3, gözlenebilir üç sonucun olabilirliklerini birlikte gösterir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>
+burada tamamlanmadığı belgelenen işlemi belirtir. Yürütme kaydına
+erişilemeyen durum §3.6’da ele alınır.</p>
+<p><strong>Tablo 3. Hedef hata modelinde sonuç
+olabilirlikleri</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Belgelenmiş sonuç</th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+varken</th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>¬</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\neg E</annotation></semantics></math>
+varken</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Uyarı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><msub><mi>d</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">r_1d_R</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>0</mn></msub><msub><mi>f</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">r_0f_R</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td>Tamamlanmış uyarısız kontrol
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>d</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_1(1-d_R)</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>f</mi><mi>R</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_0(1-f_R)</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td>İncelenmemiş durum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>r</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">1-r_1</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>r</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">1-r_0</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table>
+<p>Toplam olasılığı pozitif olan
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math>
+satırındaki
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>1</mn></msub><mo>,</mo><msub><mo>ℓ</mo><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\ell_1,\ell_0</annotation></semantics></math>
+değerleri şu güncellemeyi verir.
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>O</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>π</mi><mo>=</mo><mfrac><mrow><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mo>ℓ</mo><mn>1</mn></msub><mo>−</mo><msub><mo>ℓ</mo><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>π</mi><msub><mo>ℓ</mo><mn>1</mn></msub><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo>ℓ</mo><mn>0</mn></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+P(E\mid O,A,D)-\pi
+=\frac{\pi(1-\pi)(\ell_1-\ell_0)}{\pi\ell_1+(1-\pi)\ell_0}. \tag{5}
+</annotation></semantics></math> İncelenmediği belgelenen bir durum,
+tamamlanma hata grubunda daha az olası olduğunda, yani
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>r</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">r_1&lt;r_0</annotation></semantics></math>
+iken, önseli yükseltir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>&gt;</mo><msub><mi>r</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">r_1&gt;r_0</annotation></semantics></math>
+iken önseli düşürür. Bu kanıt, hangi işlemlerin tamamlandığını
+belirleyen seçilimden gelir. Tabloda tamamlanmaya koşullu oranların
+ikisi de tanımlı olsun diye
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>,</mo><msub><mi>r</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">r_1,r_0</annotation></semantics></math>
+pozitif alınır. Bir grupta tamamlanma olasılığı sıfırsa o grupta
+tamamlanmış iki sonucun olabilirliği doğrudan sıfırdır.</p>
+<h3 id="tekrarlanan-değerlendirmeler-ve-bilinmeyen-yürütme">3.6
+Tekrarlanan değerlendirmeler ve bilinmeyen yürütme</h3>
+<p>Ek inceleme aynı marjinal kanıtın tekrar tekrar çarpılmasına izin
+vermez. Mümkün
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mn>1</mn></msub><mo>,</mo><msub><mi>N</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">N_1,N_2</annotation></semantics></math>
+olayları için zincir kuralı,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>N</mi><mn>1</mn></msub><mo>,</mo><msub><mi>N</mi><mn>2</mn></msub><mo>∣</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>N</mi><mn>1</mn></msub><mo>∣</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>N</mi><mn>2</mn></msub><mo>∣</mo><msub><mi>N</mi><mn>1</mn></msub><mo>,</mo><mi>E</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>D</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+P(N_1,N_2\mid E,A,D)=P(N_1\mid E,A,D)P(N_2\mid N_1,E,A,D). \tag{6}
+</annotation></semantics></math></p>
+<p>Aynı zincir kuralı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>¬</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\neg E</annotation></semantics></math>
+altında da geçerlidir. Koşullu ikinci çarpan, ilk sonucun ilgili grupta
+olasılığı pozitifse tanımlıdır. İki grupta da marjinal olabilirliklerin
+çarpılması, her iki grupta koşullu bağımsızlık gerektirir. Uyarısız
+sonucu kopyalayan bir raporun ikinci çarpanı, ilk sonucun mümkün olduğu
+her grupta birdir ve ek güncelleme sağlamaz.</p>
+<p>Gerçekten yapılan bir kontrol de gözlenen durumda ek kanıt
+sağlamayabilir. İki kontrolün her biri
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+altında
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>¬</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\neg E</annotation></semantics></math>
+altında
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">3/4</annotation></semantics></math>
+olasılıkla uyarısız sonuç versin. İkisi uyarısız, yalnız birincisi
+uyarısız, yalnız ikincisi uyarısız ve hiçbiri uyarısız sırasıyla
+birleşik olasılıklar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+için
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>3</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>6</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>6</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1/3,1/6,1/6,1/3)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>¬</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\neg E</annotation></semantics></math>
+için
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>4</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>4</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1/2,1/4,1/4,0)</annotation></semantics></math>
+olsun. Her kontrol tek başına uyarısız kalabilir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\pi=1/5</annotation></semantics></math>
+için tek bir uyarısız raporun sonsalı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>7</mn></mrow><annotation encoding="application/x-tex">1/7</annotation></semantics></math>’dir.
+Birinci kontrol uyarısız kaldığında ikinci uyarısız sonucun koşullu
+olasılığı iki grupta da
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">2/3</annotation></semantics></math>
+olduğundan iki sonuç birlikte yine
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>7</mn></mrow><annotation encoding="application/x-tex">1/7</annotation></semantics></math>
+verir. Marjinal olabilirliklerin çarpılması
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">1/10</annotation></semantics></math>
+sonucunu verirdi. Böylece gerçekten iki ayrı işlem yapıldığında bile
+gözlenen güncellemeyi belirleyen bağımlılık ortaya çıkar.</p>
+<p>Pratikte modelin üç sonucundan daha çok durum vardır. Kontrol
+başlatılıp engellenmiş, kayıt bulunamıyor, tamamlanan işlem önceki
+sürüme ilişkin veya saklanan çıktı hedef hatayı ayırt etmeye yetmiyor
+olabilir. Bunlar oldukları gibi kaydedilmelidir. İşlemin yapılamadığının
+belgelenmesi tamamlanmadığını gösterir. Kaydın eksikliği ise yürütme
+kanıtının eksikliğini gösterir; işlemin yapıldığını ya da yapılmadığını
+kanıtlamaz. §3.3’teki kategori kaydı gibi tamamlanan ama ayırt etmeyen
+işlem, incelenmemiş durum değildir. Uygulanabilir gözlem sürecinin
+oranları olmadan bu açıklamaların hiçbiri sayısal sonsalı
+gerekçelendirmez.</p>
+<p><strong>Tablo 4. Yürütme, kanıt ve karar ayrı alanlardır</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gözlenen kayıt</th>
+<th>Gerekçeli yerel tanım</th>
+<th>Hâlâ kanıt gerektiren soru</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Doğru sürümde tamamlanan ve sonucu saklanan kontrol</td>
+<td>Belirtilen işlem ve sonuç belgelidir</td>
+<td>Hedef hataya duyarlılık ve referansın uygunluğu</td>
+</tr>
+<tr class="even">
+<td>İşlemin yapılmadığı açık</td>
+<td>Bu işlem altında incelenmemiş</td>
+<td>Maddenin hata durumu</td>
+</tr>
+<tr class="odd">
+<td>Yürütme kanıtı erişilemiyor</td>
+<td>Yürütme durumu bilinmiyor</td>
+<td>İşlemin yapılıp yapılmadığı ve sonucu</td>
+</tr>
+<tr class="even">
+<td>Önceki sürümde tamamlanan kontrol</td>
+<td>Önceki hedefe ilişkin sonuç</td>
+<td>İlgili öncüllerin sonraki sürümde korunup korunmadığı</td>
+</tr>
+<tr class="odd">
+<td>İki rakipte aynı kategoriyi veren tamamlanmış işlem</td>
+<td>Bu rakipler için tamamlanmış ama ayırt etmeyen kayıt</td>
+<td>Rakipleri ayırabilen saklanmış karşıtlık</td>
+</tr>
+<tr class="even">
+<td>Sağlam düzeltme önerildi</td>
+<td>Gerekçeli revizyon önerisi</td>
+<td>Düzeltilmiş ürünün gerçekten çıkarılıp çıkarılmadığı</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tartışma">4. Tartışma</h2>
+<h3 id="bağımlılık-ve-yayımlanmış-karşılaştırmalar">4.1 Bağımlılık ve
+yayımlanmış karşılaştırmalar</h3>
+<p>Dietrich ve Spiekermann’ın epistemik demokrasi çözümlemesi, seçmenler
+arasında doğrudan etki bulunmamasının ortak nedenlerden gelen
+bağımlılığı dışlamadığını gösterir. Koşullu çerçeveleri ilgili sorunu ve
+ortak koşulları çözümlemeye katar, belirtilmiş öncüller altında
+toplulaştırma sonucu destekler. Soruları, kararlar sınıfında grupların
+başarımıdır. Buradaki soru ise sabit ilk kayıt ve açık bıraktığı hata
+verildiğinde tek işlemin eklediği kanıttır. Karşılaştırma bağımlılığı
+açık etme gerekçesi sağlar. Yukarıdaki tanı sonucu kendi yerel olasılık
+varsayımlarından çıkar [7, §2].</p>
+<p>National Academies of Sciences, Engineering, and Medicine, ortak
+hesap girdileri ve usullerle elde edilen tutarlılığı, her birinin kendi
+verisini topladığı araştırmalar arasındaki tutarlılıktan ayırır. Bu
+terminoloji dönüşüm örneğinin rolünü açıklaştırır: aynı kayıt üzerinde
+tek adımın kontrolüdür. Ek ölçüm yeni veri sağlar; yine de hedef
+açısından ortak bağımlılıkları önemlidir. İki ölçümün aynı niceliği
+tutarlı biçimde ele alması da koşullarına ve belirsizliklerine bağlıdır
+[8, ss. 45–46].</p>
+<p>Standart olabilirlik oranı yaklaşımı [13], önsel olasılık oranını
+gözlenen sonucun iki hata durumu altındaki olasılıklarının oranıyla
+günceller. §3.2’de uyarı yokluğu için bu oran,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>f</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1-f&gt;0</annotation></semantics></math>
+iken,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(1-d)/(1-f)</annotation></semantics></math>’dir.
+Gözlenen olay mümkün olduğu sürece fark formülleri, hata yokluğundaki
+olabilirliğin sıfır olduğu durumu da kapsar. Bu çalışmanın katkısı,
+geçerli sonucu tanımlamak ve olabilirliğini değerlendirme, yürütme ve
+kanıt kayıtlarına bağlamaktır. Godlee ve arkadaşları [14] rastgele
+atamalı hakemlik araştırmasında metne sekiz kusur yerleştirmiş ve
+değerlendiricilerin bulduklarını saymıştır. Bu çalışma, kendi metni ve
+koşullarında belirli hataların saptanmasını doğrudan ölçmüştür. Bu
+deney, hedefe özgü saptamanın nasıl sınanabileceğini örnekler.</p>
+<p>İki ampirik karşılaştırma kapsamı keskinleştirir. Lorenz ve
+arkadaşlarının [9] sayısal kestirim görevlerinde başkalarının
+kestirimlerine erişim çeşitliliği azalttı ve toplu doğrulukta karşılık
+gelen iyileşme olmadan güveni artırabildi. Gözlemler bu görevlere
+ilişkindir ve uzlaşmanın nasıl üretilebildiğine ışık tutar. Buradaki
+modelin parametrelerini vermez. Bertran ve arkadaşları [10], yapay zekâ
+denetçisinin çalıştırmaları taramasından sonra sabit veri kümeleri ve
+hipotezler üzerinde farklı analitik sonuçlar bildirir. Kanıtları, ortak
+veri altında yöntem seçimlerinin önemini örnekler; mevcut usulün
+sınaması veya sistemlerin genel sıralaması değildir. Sabit veri kümesi o
+karşılaştırmada da ortak kanıt kökü olarak kalır.</p>
+<h3 id="kapsam-güven-ve-sorumluluk">4.2 Kapsam, güven ve sorumluluk</h3>
+<p>Hedefe özgüllük bağımsızlık idealini zayıflatıyor görünebilir. Oysa
+bağımsızlığa ilişkin daha kesin sav kurmayı sağlar. Saptama oranları
+yokken itiraz özgürlüğü ve yargı için ayrı sorumluluk önemli tasarım
+özellikleri olabilir. Bu özelliklerin açıklanması usulün eleştiriye
+nasıl alan açtığını belirtir. Belirli hatayı gerçekten saptayıp
+saptamadığının ölçülmesi ayrı sorudur.</p>
+<p>Her bağımlılığı haritalamak fazla maliyetli de görünebilir. Gereken
+ayrıntı sava bağlıdır. Dönüşüm kontrolü kaynak kaydı ve birim kuralını
+belirtebilir. Tekrarlama savı yeni gözlemler, yöntemler ve hataların
+taşınma yolları hakkında kanıt gerektirir. Uzmana güven bu yaklaşımla
+bağdaşır. Okur, değerlendiricinin ilgili yeterliğine ve erişimine
+dayanırken bu güvenin temelini kaydedebilir ve onu doğrudan önermeye
+ilişkin gerekçelerden ayırabilir.</p>
+<p>Değerlendirme gerekçeli ve düzeltilebilir kararla kapanabilir.
+Uyuşmazlık kaynağın, yöntemin veya önermenin kapsamının incelenmesini
+sağlayabilir. Sonraki itiraz etkilenen savı ve belgelenmiş bağımlılarını
+yeniden açabilir. Kurumsal eylem karşılık verme yetkisini, ilgili
+kayıtlara erişimi ve uygulama kanıtını ekler. Bu sorular yetki,
+kullanılabilir katkı ve uygulama için ek açıklama gerektirir; tanı
+hesabından çıkmaz. Kurucunun iradî sorumluluk açıklaması insan failin
+seçimlerini ele alır. Teknik olarak doğru bulgu sorumlu veya sorumsuz
+kullanılabilir. Tek başına teknik kontrol sonucu bu yargıyı açık bırakır
+[1, §4; 2, §11; 3, §3.3; 4, §§2.3 ve 4.5].</p>
+<h3 id="değerlendiricinin-merkezi-ve-çevreyi-incelemesi">4.3
+Değerlendiricinin merkezi ve çevreyi incelemesi</h3>
+<p>Zanistarast, insanın kuruluşunu işleyişi açıklayan kavramlardan
+ayırır. Fıtrî ahlak, verilmiş fiziksel, biyolojik ve zihinsel kuruluşun
+işleyişiyle ilgilidir. İradî ahlak, kişinin gönüllü hükmünde öz, duygu
+ve aklı birleştirir. Zihin, bilgi ve güç neyin kavrandığını, hangi
+kanıtın elde olduğunu ve neyin yapılabileceğini açıklar. Değerlendirmede
+ilgili kapasite ve taşıyıcısı, bunlara ilişkin kanıt ve savı üreten akıl
+yürütme, yazılım veya devralınan yöntem belirlenir. İnsan değerlendirici
+hüküm verir ve sorumluluğunu taşır. Hesap araçları bir kontrol veya yeni
+bir inceleme gerekçesi sağlayabilir [1, §4.4; 2, §6.3; 4, §4.5; 12,
+§2].</p>
+<p>Odaktaki sav ve tanımladığı fail veya sistem değerlendirmenin
+merkezini belirler. Çevresi, kanıtı etkileyen işletim koşullarını;
+kaynak, araç ve kurum bağımlılıklarını kapsar. Değerlendirici hem
+çevrenin merkezin kapasitesini nasıl değiştirdiğini hem merkezdeki
+eylemlerin çevresini nasıl etkilediğini sormalıdır. Kurulmuş yaratıcı
+bilim örneğinde [6, §3.7] belirlenmiş yanıt fonksiyonu altında eylem
+karşıtlığı bir çevrede 2, diğerinde 4’tür. Çevreyi de değiştiren
+karşılaştırma farklı soru yanıtlar. İlk raporu bu bağımlılığı
+incelemeden tekrarlamak eksik karşıtlığı veya bağımsız gözlemi
+sağlamaz.</p>
+<p>Ayrı pratik kontrol, kimin fırsatlarının hangi aralıkta ve hangi
+tekrarlanan alışveriş ya da öğrenme çevrimleriyle genişlediğini veya
+daraldığını sorar. Yerel çıktı artışıyla alıcı çevrenin zayıflaması
+birlikte görülebilir. Ölçümü kabul etmek kullanımın iyiliğini karara
+bağlamaz. Yıkıcı kullanımı reddetmek sağlam aritmetik sonucu yanlış
+yapmaz. Kurucunun gelişim ölçütünde insan değerlendirme öncülünü
+belirtmeli; niyeti, erişilebilir bilgiyi, duyguyu, alternatifleri ve
+kontrolü incelemelidir. Doğrusal gelişim ve dairesel devamlılık kendi
+kanıtlarını gerektirir. İkinci değerlendirme böylece belirli sav için
+kabul, ret veya açık sonuç verirken başka ampirik ya da ahlaki soruyu
+kararsız bırakabilir.</p>
+<h3 id="itirazlar-ve-yanıtlar">4.4 İtirazlar ve yanıtlar</h3>
+<p><strong>Uzlaşma bilgiyi oluşturur mu?</strong> Dayanaksız onay ortak
+hatayı koruyabilir. İlgili eleştiri, savın nesnesine ilişkin
+dayanaklarını sınar. Değerlendirici, özgül bir itiraz ortaya koyup onu
+denetleyerek bu araştırmaya katkı sağlayabilir. Ontolojik karşı örnek
+doğrudandır: yaratılmış atom hiçbir ifadeyi yargılamadan etkilenen
+muhatap olabilir. Tersine insan dönüşümü denetlediğinde nihai ilahî
+yetki kazanmaz. Ontoloji–epistemoloji bağı araştırmanın imkân ve
+sorumluluklarıyla ilgilidir; onaylanan her önerme için tümdengelimsel
+doğruluk garantisi değildir [1, §6.9; 2, §§3.2 ve 7.1].</p>
+<p><strong>Her kontrol sonsuza kadar başka kontrol ister mi?</strong>
+Belirtilmiş sav ilgili erişilebilir kontrollerden geçmiş, esaslı
+itirazlar gerekçeyle yanıtlanmış ve kalan koşullar açık edilmişse sonlu
+ve düzeltilebilir kapanış mümkündür. Bu, her öncülü sonsuz gerilemede
+belgelendirmez. Yalnız araştırmacının bütün bilgisini de reddetmez: öz
+değerlendirme ve kişiler arası doğrulama farklı açıklamalardır [2,
+§7.1]. Sonraki çürütücü gerekçe, ilgisiz dayanakları silmek yerine savı
+ve gerçekten bağımlı çıkarımları yeniden açar.</p>
+<p><strong>Bütün kanıt yeni mi olmalıdır?</strong> Hayır. Aynı kaydı
+yeniden hesaplama dönüşüm hatasını belirleyebilir; uyumlu rakip geçersiz
+belirleme savını açığa çıkarabilir. Daha güçlü sonuç için yeni veri
+ancak mevcut gerekçeler soruyu yanıtlamıyorsa gerekir. Tersine görünüşte
+yeni veri ortak yanlılığı koruyabilir. Uygun soru kaç yeni rapor
+toplandığı değil, bu hedef için hangi bağımlılığın önemli olduğudur.</p>
+<p><strong>Formüller güvenilir incelemenin yeni yasasını mı
+kurar?</strong> Hayır. Bunlar belirli değerlendirme kaydına uygulanan
+temel koşullu olasılık özdeşlikleridir. Buradaki değerleri sonuçları,
+seçilimi ve karşılaştırma gruplarını açık etmeleridir. Daha iyi inceleme
+yapıldığına ilişkin ampirik sav; gözlenen hata etiketlerini, tamamlanma
+ve saptama verisini, uygun karşılaştırmaları ve belirsizlik
+kestirimlerini gerektirir. Felsefi çerçeve soruyu yönlendirir; cebir
+bütün çerçeveyi ampirik olarak doğrulamaz.</p>
+<h3 id="okuma-izleme-ve-birikimli-düzeltme">4.5 Okuma, izleme ve
+birikimli düzeltme</h3>
+<p>Rasterast’ın beş işlevi ikinci değerlendirmeyi kalıcı düzeltme
+sürecine bağlar. <em>Xwendin</em> kaynak ve bağlamı okur.
+<em>Şopandin</em> savı, kanıtı ve bağımlılıkları izler. <em>Rexne</em>
+ilgili eleştiriyi veya alternatifi kurar. <em>Nirxandin</em> ortaya
+çıkan gerekçeleri ve sınırları değerlendirir. <em>Sererastkirin</em>
+gerekçeli düzeltmeyi yapar ve denetler [3, §§4–8]. İşlevler tek
+araştırmada birlikte çalışabilir; sonucun beş bağımsız doğrulamasına
+dönüşmez.</p>
+<p>Burada doğrusal gelişim, kalibrasyon sorununu aritmetik hatadan
+ayırmak gibi araştırmanın kesinliğinde, kapsamında veya kapasitesinde
+gerçek kazanımdır. Dairesel gelişim gerekçeli düzeltmenin sava, bağımlı
+kullanımlarına ve sonraki değerlendirme çevrimine dönmesidir. Hiç
+okunmayan veya düzeltmesi uygulanmayan ikinci rapor bu çevrimi
+tamamlamaz. Değiştirilmiş dosya uygulamayı; sonraki uygun kontrol
+düzeltilmiş içeriği destekler. Kanıtları ayrı kalır.</p>
+<p>Önerilen kayıt iki yönde işler: savdan gerekçelerine ve değişen
+gerekçeden etkilenen savlara. Dönüşüm örneğinde gerçekten 1.200 mm’den
+hesaplanmış sonraki değer yeniden ele alınmalıdır. İlgisiz ölçüm aynı
+raporda yer aldığı için gerekçesini yitirmez. Sınırlı yayılım geçerli
+işi korur ve birikimli eleştiriye somut rol verir.</p>
+<h2 id="sınırlılıklar-ve-ileri-değerlendirme">5. Sınırlılıklar ve ileri
+değerlendirme</h2>
+<p>Argüman belirli kontrollerin hangi sorulara ilişkin olduğunu
+sınıflandırır ve bunu kurulmuş durumlarla örnekler. Tanı modeli sabit
+ilk kayıt ve işlem altında tek ikili hatayı ele alır. Birbirini
+etkileyen çoklu hatalar, belirsiz yürütme, tartışmalı referans
+etiketleri ve durum bileşiminin değişmesi daha zengin model veya
+dikkatle sınırlanmış nitel sonuç gerektirir. Kurulmuş örnekler
+örneklenmiş değerlendiriciler, fiziksel ölçüm kayıtları veya kestirilmiş
+tamamlanma, saptama, yanlış alarm ve yaygınlık oranları içermez.
+Yayımlanmış ampirik karşılaştırmalar kendi görevlerine ilişkindir; bu
+usule parametre kestirimi sağlamaz.</p>
+<p>İleri araştırma, inceleme öncesinde uygun sav sürümlerini ve hata
+ailelerini tanımlayabilir; yerleştirilmiş hataları referans yargıya
+ilişkin doğal uyuşmazlıklardan ayırabilir. İlk değerlendirmeyi, aynı
+kaynağın ek değerlendirmesini ve belirtilmiş alternatif kanıt kanalını
+karşılaştırabilir. Önceden maruz kalma, erişim zamanı ve ilişkili makale
+aileleri kaydedilmeli, tahsis ve çözümlemede ele alınmalıdır. Referans
+süreci ehil değerlendirici, sabit ölçüt, belgelenmiş bağımlılık ve
+gerekçeli karar gerektirir. Bu sürecin bir durumu açık bırakması da
+mümkün olmalıdır.</p>
+<p>Tamamlanmaya koşullu oranlar için tamamlanan kontroller kullanılır ve
+her uyarı ilgili referans hata veya hata yokluğu paydasında sayılır.
+Kapsama ve genel uyarı oranlarının paydaları uygun bütün durumları
+içerir. Sonuçlandırılamayan referans kararları ve bunların yürütme
+durumuna ve usule göre dağılımı bildirilir. Karara bağlanan olguların
+oranı, o alt grubu tanımlar. Oranı uygun bütün olgulara taşımak için
+seçici referans doğrulamasının nasıl ele alındığı gerekçelendirilir. Bu
+seçilim, ikinci işlemin seçici tamamlanmasından ayrıdır [15]. Hem atanan
+hem uygulanan usul kaydedilir. Süre, gerekçelerin niteliği ve uygulanan
+düzeltmeler ayrı ayrı işlemsel olarak tanımlanır. Bu tasarım ileriye
+dönük bir araştırmadır.</p>
+<h2 id="sonuç">6. Sonuç</h2>
+<p>Ek bir değerlendirici, belirli sava, hataya ve kanıta yönelen
+gerekçeli işlemle katkı sağlar. 12 cm’yi 120 mm olarak yeniden
+hesaplamak kayıtlı girdi altında dönüşümü çözer ve ölçümü açık bırakır.
+Olasılık güncellemesi kaydedilen sonuca ve karşılaştırma grubuna
+bağlıdır. Tamamlanmış uyarısız kontrol ile incelenmediği belgelenen
+durum farklı olabilirlikler taşır. Gerçekten yapılmış iki ilişkili
+kontrol de ilk güncellemenin sonucunu koruyabilir.</p>
+<p>Ontolojik muhataplık, insanın iradî sorumluluğu ve epistemik
+değerlendirme bağlı fakat ayrı kalır. Hedefi, fiilî işlemi, ortak
+bağımlılıkları, sonucu, gerekçeleri ve uygulanmış düzeltmeyi koruyan
+ikinci değerlendirme birikimli ve düzeltilebilir araştırmayı
+destekleyebilir. Gerçek değerlendirmeyi ne kadar iyileştirdiği ampirik
+sorudur.</p>
+<h2 id="kaynakça">7. Kaynakça</h2>
+<p>[1] Veysi yê MALA SAF. (2026). <em>Hebûn Ontology: Constitutive
+Source, Singularity and Layered Wholeness</em>. Araştırma metni.</p>
+<p>[2] Veysi yê MALA SAF. (2026). <em>Zanabûn Epistemology: Being,
+Knowing, Truth Counterparts and Responsible Knowledge</em>. Araştırma
+metni.</p>
+<p>[3] Veysi yê MALA SAF. (2026). <em>Rasterast in Science and Society:
+Verification, Truth and Responsible Correction</em>. Araştırma
+metni.</p>
+<p>[4] Veysi yê MALA SAF. (2026). <em>Six-plus-Tek: From Possibility to
+Responsibility</em>. Araştırma metni.</p>
+<p>[5] Veysi yê MALA SAF. (2026). <em>Centre–Periphery Relations and
+Inference across Domains</em>. Araştırma metni.</p>
+<p>[6] Veysi yê MALA SAF. (2026). <em>Being, Creative Production, and
+Inquiry about the Creator in Zanistarast</em>. Araştırma metni.</p>
+<p>[7] Dietrich, F. ve Spiekermann, K. (2013). Epistemic democracy with
+defensible premises. <em>Economics and Philosophy</em>, 29(1), 87–120.
+<a
+href="https://doi.org/10.1017/S0266267113000096">https://doi.org/10.1017/S0266267113000096</a>.</p>
+<p>[8] National Academies of Sciences, Engineering, and Medicine.
+(2019). <em>Reproducibility and Replicability in Science</em>. The
+National Academies Press, bölüm 3, ss. 45–46. <a
+href="https://doi.org/10.17226/25303">https://doi.org/10.17226/25303</a>.</p>
+<p>[9] Lorenz, J., Rauhut, H., Schweitzer, F. ve Helbing, D. (2011). How
+social influence can undermine the wisdom of crowd effect.
+<em>Proceedings of the National Academy of Sciences</em>, 108(22),
+9020–9025. <a
+href="https://doi.org/10.1073/pnas.1008636108">https://doi.org/10.1073/pnas.1008636108</a>.</p>
+<p>[10] Bertran, M., Fogliato, R. ve Wu, Z. S. (2026). Many AI analysts,
+one dataset: Navigating the agentic data science multiverse.
+<em>Proceedings of the National Academy of Sciences</em>, 123(29),
+e2606495123. <a
+href="https://doi.org/10.1073/pnas.2606495123">https://doi.org/10.1073/pnas.2606495123</a>.
+Yazar metni karşılaştırması: <a
+href="https://arxiv.org/html/2602.18710v2">arXiv:2602.18710v2</a>.</p>
+<p>[11] Eken, V. (t.y.). <em>Akıl ve Bilginin Kaynağı</em>. Bilme,
+ikinci özne ve bilginin doğasına ilişkin bölümler. <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/3297457ec00995740f9e2c226b3713edd43266ae/articles/makale-2.md">Kaynak
+metin</a>.</p>
+<p>[12] Veysi yê MALA SAF. (2026). <em>Öz, akıl, iki ahlak sistemi ve
+devamlılık</em>. §2. Kurucu kaynak metni.</p>
+<p>[13] Deeks, J. J. ve Altman, D. G. (2004). Diagnostic tests 4:
+likelihood ratios. <em>BMJ</em>, 329(7458), 168–169. <a
+href="https://doi.org/10.1136/bmj.329.7458.168">DOI</a>.</p>
+<p>[14] Godlee, F., Gale, C. R. ve Martyn, C. N. (1998). Effect on the
+quality of peer review of blinding reviewers and asking them to sign
+their reports: A randomized controlled trial. <em>JAMA</em>, 280(3),
+237–240. <a href="https://doi.org/10.1001/jama.280.3.237">DOI</a>.</p>
+<p>[15] Begg, C. B. ve Greenes, R. A. (1983). Assessment of diagnostic
+tests when disease verification is subject to selection bias.
+<em>Biometrics</em>, 39(1), 207–215. <a
+href="https://doi.org/10.2307/2530820">DOI</a>.</p>
+</body>
+</html>

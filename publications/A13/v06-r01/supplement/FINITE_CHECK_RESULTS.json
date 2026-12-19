@@ -1,0 +1,155 @@
+{
+  "article_id": "A13",
+  "version": "v06-r01",
+  "kind": "finite logical implementation check",
+  "situation_count": 4,
+  "binary_target_count": 16,
+  "nonempty_compatibility_set_count": 15,
+  "assessment_comparisons": 240,
+  "ordered_nonempty_inclusion_pairs_including_equality": 65,
+  "preservation_comparisons": 1040,
+  "determinate_larger_set_antecedents": 350,
+  "possible_open_assessments_after_restriction": [
+    -1,
+    0,
+    1
+  ],
+  "premise_order": [
+    "k",
+    "c",
+    "i",
+    "n"
+  ],
+  "worlds_k_c_i_n": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "q": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "trace": {
+    "visible_only": {
+      "evidence": {},
+      "compatible_situations": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ],
+      "assessment": 0
+    },
+    "knowledge_established": {
+      "evidence": {
+        "k": 1
+      },
+      "compatible_situations": [
+        "w1",
+        "w3",
+        "w4"
+      ],
+      "assessment": 0
+    },
+    "all_four_premises": {
+      "evidence": {
+        "k": 1,
+        "c": 1,
+        "i": 1,
+        "n": 1
+      },
+      "compatible_situations": [
+        "w1"
+      ],
+      "assessment": 1
+    },
+    "warning_control_disproved": {
+      "evidence": {
+        "c": 0
+      },
+      "compatible_situations": [
+        "w3"
+      ],
+      "assessment": -1
+    },
+    "control_evidence_retracted_intention_retained": {
+      "evidence": {
+        "k": 1,
+        "i": 1,
+        "n": 1
+      },
+      "compatible_situations": [
+        "w1"
+      ],
+      "assessment": 1
+    },
+    "control_and_intention_evidence_retracted": {
+      "evidence": {
+        "k": 1,
+        "n": 1
+      },
+      "compatible_situations": [
+        "w1",
+        "w3"
+      ],
+      "assessment": 0
+    }
+  },
+  "empty_compatibility_set": "ValueError; no assessment",
+  "empty_set_paths_checked": 3,
+  "countermodels": [
+    {
+      "nonentailment": "I and E do not entail T",
+      "assignment": {
+        "I": 1,
+        "E": 1,
+        "T": 0,
+        "P": 0
+      }
+    },
+    {
+      "nonentailment": "I and T do not entail E",
+      "assignment": {
+        "I": 1,
+        "E": 0,
+        "T": 1,
+        "P": 0
+      }
+    },
+    {
+      "nonentailment": "I, E and T do not entail P",
+      "assignment": {
+        "I": 1,
+        "E": 1,
+        "T": 1,
+        "P": 0
+      }
+    }
+  ],
+  "empirical_validation": false,
+  "independent_peer_review": false,
+  "result": "PASS"
+}

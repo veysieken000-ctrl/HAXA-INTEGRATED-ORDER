@@ -1,0 +1,12 @@
+case_id,kind,section,input,expected_result
+time_edges,constructed,3.2,-101|-100|-1|0|100|101|1000|1001 kyr,out|B|B|E|E|L|L|out
+rebound_below,constructed,3.2,B=2 E=1 L=log10(30),delta_E=-1 delta_L=-0.5229
+return_to_baseline,constructed,3.2,B=2 E=1 L=2,delta_E=-1 delta_L=0; outside strict prediction
+weighting,constructed,3.4,ten values at 1 in one assemblage and one at 3 in another,equal-assemblage=2 pooled=1
+joint_marginals,constructed,3.9,"B=[1.9,2.1] E=[0.9,1.1] L=[1.3,1.5] pair=(-1.2,-0.4)",d=0.8 excluded
+joint_attained,constructed,3.9,"B=[1.9,2.1] E=[0.9,1.1] L=[1.3,1.5] pair=(-1,-0.6)","witness (B,E,L)=(2,1,1.4)"
+noncoincident_evidence,constructed,5.1,"(-0.5,-0.2,1,0)|(-0.5,+0.1,1,1)",neither history supports all three conditions
+facies_shift,constructed,5.2,"raw medians 3,2; fixed coverage versus actual change","fixed-facies results 2.5,2.5 versus 2.5,2.25"
+weighted_scope,constructed,5.3,"w=(0.40,0.35,0.25); (1,0,?) and (0,1,?)","[0.40,0.65] and [0.35,0.60]"
+south_table_mountain,published_age_check,3.1,"DMNH 2387/UCM 77283: 108 or 66 kyr, Lyson S14",L or E
+west_bijou,published_age_check,3.1,"DMNH 2557: 120 or 74 kyr, Lyson S14",L or E

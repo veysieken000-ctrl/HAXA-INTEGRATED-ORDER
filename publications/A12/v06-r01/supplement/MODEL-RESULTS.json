@@ -1,0 +1,32 @@
+{
+  "schema": "zanistarast.a12.v05-r01.finite-model-results.v1",
+  "scope": "STIPULATED_FINITE_MODELS_NO_PARTICIPANT_DATA",
+  "states": 3,
+  "actions": 3,
+  "nonempty_action_assignments": 343,
+  "binary_maps": 8,
+  "baseline_policy_checks": 2744,
+  "single_question_policy_checks": 21952,
+  "minimal_conflict_equivalence_checks": 21952,
+  "strict_gains_in_availability_of_common_action": 3096,
+  "true_state_action_membership_checks": 54696,
+  "two_question_cost_problems": 21952,
+  "question_subsets_checked": 87808,
+  "infeasible_two_question_designs": 3720,
+  "all_direct_policy_and_conflict_solutions_agree": true,
+  "triangle_counterexample_verified": true,
+  "common_action_without_emotion_identification_verified": true,
+  "truth_omission_counterexample_verified": true,
+  "question_intervention_counterexample_verified": true,
+  "invalid_inputs_rejected": [
+    "empty_states",
+    "empty_action_set",
+    "misaligned",
+    "empty_compatibility_cell"
+  ],
+  "general_proofs_in_manuscript": true,
+  "finite_enumeration_is_not_general_proof": true,
+  "historical_priority_of_mathematical_results_established": false,
+  "empirical_or_clinical_effectiveness_established": false,
+  "ontological_truth_established_by_enumeration": false
+}

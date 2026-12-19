@@ -1,0 +1,252 @@
+{
+  "article_id": "VARLIK-TARIHI-01",
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "Dependence, Chronology, and Responsibility in a History of Being",
+  "titles": {
+    "en": "Dependence, Chronology, and Responsibility in a History of Being",
+    "tr": "Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk",
+    "kmr": "Di Dîroka Hebûnê de Girêdayîbûn, Kronolojî û Berpirsiyarî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25405433",
+  "doi_url": "https://doi.org/10.5281/zenodo.25405433",
+  "concept_doi": "10.5281/zenodo.24833497",
+  "zenodo_record_url": "https://zenodo.org/records/25405433",
+  "license": "CC-BY-4.0",
+  "schema": "zanistarast.publication.v2",
+  "code": "ZS-HIST-14",
+  "queue_position": 28,
+  "doi_link": "https://zenodo.org/records/25405433",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "doi_bearing_publication_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/VARLIK-TARIHI-01/v09-r01/index.html",
+  "readings": {
+    "en": "publications/VARLIK-TARIHI-01/v09-r01/en.html",
+    "tr": "publications/VARLIK-TARIHI-01/v09-r01/tr.html",
+    "kmr": "publications/VARLIK-TARIHI-01/v09-r01/ku.html"
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25405433",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/VARLIK-TARIHI-01/v09-r01/MACHINE-READABLE.json",
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "previous_version": {
+    "version": "v08",
+    "doi": null,
+    "reading": "../v08/index.html"
+  },
+  "source_verification": {
+    "english_and_kurmanji_showcase_files": 8,
+    "turkish_source_files": 3,
+    "sha256_verified": true
+  },
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/CITATION.bib",
+      "bytes": 243,
+      "sha256": "3e417624374bda78fafaa62c0e160c78cd962744b165fe9d02bcc42b518ad6bd",
+      "git_blob": "6533a34e01e72321702c27834ef4a18252d26c36"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-EN-v09-r01.md",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.md",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.md",
+      "bytes": 21325,
+      "sha256": "3af99716bc6ef710c056ff5100106e9e91e7f5ef4eb16b7dbc1304ec8d4088bd",
+      "git_blob": "3629ecca0e2db873df1f661ccfc102e91c8c080a"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-EN-v09-r01.docx",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.docx",
+      "bytes": 20918,
+      "sha256": "c5b98ecf942cfa3cb219285d3ca1372715e1e37801e3316036f04901a4240369",
+      "git_blob": "7b5c37c6577312ed4f265d869904cfab8fbb2ae9"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-EN-v09-r01.pdf",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.pdf",
+      "bytes": 161649,
+      "sha256": "1c9a3162f3a91e87298e6a0233f8731eaf5610d22a72b02be40f3678927d0cbc",
+      "git_blob": "19a2d40a7b66ad13ffccce2e77a3dc5a8e151e59"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-EN-v09-r01.html",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.html",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.html",
+      "bytes": 36140,
+      "sha256": "4762f33e9d137fb01aad9103ad7d1b1172c569abccb6c354708610863dc0e2c0",
+      "git_blob": "a13c62ab89041483541e60d1ed404ffdd636591b"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-EN-v09-r01.fulltext.json",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.fulltext.json",
+      "language": "en",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.fulltext.json",
+      "bytes": 22896,
+      "sha256": "6259e2fed74f90c85ff9bac6439a1692dce4ac6e3fd1ee9a7cfa94e170dfe2a7",
+      "git_blob": "138f02a6eea93500f79c1dab8a844366a76df448"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-KU-v09-r01.docx",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.docx",
+      "bytes": 20812,
+      "sha256": "47810534665d62d6523ef12637412ea5fb4ecc201dba1d80c75879fa2649159e",
+      "git_blob": "8659094018944705261e7200467a90236fdbb6dc"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-KU-v09-r01.md",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.md",
+      "bytes": 20953,
+      "sha256": "77dd20728834f98df96d60a9298582f65e3192a6c267df4c2dd8115fff554e8e",
+      "git_blob": "510ff73b0ecc3075433c44daf092db8962460311"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-KU-v09-r01.pdf",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.pdf",
+      "bytes": 165591,
+      "sha256": "2d469396bb8cdfd0687ed16f34eba88f1edfe3cc85648ebdc545aa2c1e6dbf3e",
+      "git_blob": "945245810879777a91b26fcee7b15647e9b3e920"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-TR-v09-r01.docx",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.docx",
+      "bytes": 21244,
+      "sha256": "692928095bcb41e78658d76c2cb764e86af99f27b3f31bd50c2ea9cfb89c8442",
+      "git_blob": "9ca3f424a09aa0946bf72df27637a3f41433ba5d"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-TR-v09-r01.md",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.md",
+      "language": "tr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.md",
+      "bytes": 22284,
+      "sha256": "b48ff05ef3199d625de4189f5fbe5aa67e3bf336ed91d847452861b9f604992c",
+      "git_blob": "a3efb4b03ccb624cb38349c17a1e0feb6d980b2e"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-TR-v09-r01.pdf",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.pdf",
+      "bytes": 162556,
+      "sha256": "5be3e4eeb02aab1ea546e9a80559c58f513b0b157bcb5bca963902a258bb3605",
+      "git_blob": "ce4a837307f9de0668fb55789d9d8891a770c569"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-TR-v09-r01.site.html",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.site.html",
+      "language": "tr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.site.html",
+      "bytes": 36917,
+      "sha256": "c72dd0e01bdeb1188f0c5817c3da6040a5ba78be586d8c15c6ec6af9b5abfbc0",
+      "git_blob": "7dccc451513cbc9d912ddd0bbbf45eb7daf7c888",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "b48ff05ef3199d625de4189f5fbe5aa67e3bf336ed91d847452861b9f604992c"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-TR-v09-r01.site.fulltext.json",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.site.fulltext.json",
+      "language": "tr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-TR-v09-r01.site.fulltext.json",
+      "bytes": 22906,
+      "sha256": "7beed8163877879ddd95a38c8581d2f07eb4d6bba93806e41d5f3c60b0027fe8",
+      "git_blob": "b7e8276d9a36f260bb592cd460c8557b130fd7f3",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "b48ff05ef3199d625de4189f5fbe5aa67e3bf336ed91d847452861b9f604992c"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-KU-v09-r01.site.html",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.site.html",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.site.html",
+      "bytes": 37938,
+      "sha256": "ed460076d415f99666c1928587cb67c3426665a0ac9d09a1c7c8c41f64eb1714",
+      "git_blob": "cf99ae4ecb49c24d834d254e775b12f202989a0b",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "77dd20728834f98df96d60a9298582f65e3192a6c267df4c2dd8115fff554e8e"
+    },
+    {
+      "file": "article/VARLIK-TARIHI-01-KU-v09-r01.site.fulltext.json",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.site.fulltext.json",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.site.fulltext.json",
+      "bytes": 21594,
+      "sha256": "5d449c5562f8c3900c933d90ade34cceedb3e8f4d48cd42655d2c55710805a44",
+      "git_blob": "2b4b4e0b66cd77feb24d7fe61d7362ac953a3d21",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "77dd20728834f98df96d60a9298582f65e3192a6c267df4c2dd8115fff554e8e"
+    },
+    {
+      "file": "supplement/VARLIK-TARIHI-01-v09-r01-cases.py",
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/supplement/VARLIK-TARIHI-01-v09-r01-cases.py",
+      "language": "und",
+      "format": "py",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/supplement/VARLIK-TARIHI-01-v09-r01-cases.py",
+      "bytes": 7073,
+      "sha256": "71880fb64b186e338f4dcc5e12163424a496ebd738223874cc91ec1aae3ffd5e",
+      "git_blob": "4a4a002f61c92e654eff27bc144acd17df69c491",
+      "zenodo_url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-v09-r01-cases.py?download=1"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "VARLIK-TARIHI-01-v09-r01-cases.py",
+      "url": "supplement/VARLIK-TARIHI-01-v09-r01-cases.py",
+      "bytes": 7073,
+      "sha256": "71880fb64b186e338f4dcc5e12163424a496ebd738223874cc91ec1aae3ffd5e"
+    }
+  ]
+}

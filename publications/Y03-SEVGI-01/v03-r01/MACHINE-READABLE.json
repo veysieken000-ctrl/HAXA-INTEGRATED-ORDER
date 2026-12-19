@@ -1,0 +1,212 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "Y03-SEVGI-01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25405358",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "title": "Love, the Orientation to Knowing, and Epistemic Warrant",
+      "html": "en.html",
+      "markdown": "article/Y03-SEVGI-01-EN-v03-r01.md",
+      "full_text_json": "article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25405358",
+      "separate_doi": null
+    },
+    {
+      "language": "tr",
+      "title": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
+      "html": "tr.html",
+      "markdown": "article/Y03-SEVGI-01-TR-v03-r01.md",
+      "full_text_json": "article/Y03-SEVGI-01-TR-v03-r01.site.fulltext.json",
+      "source_doi": "10.5281/zenodo.25405358",
+      "separate_doi": null
+    },
+    {
+      "language": "kmr",
+      "title": "Evîn, berê zanînê û piştgiriya epistemîk",
+      "html": "ku.html",
+      "markdown": "article/Y03-SEVGI-01-KU-v03-r01.md",
+      "full_text_json": "article/Y03-SEVGI-01-KU-v03-r01.site.fulltext.json",
+      "source_doi": "10.5281/zenodo.25405358",
+      "separate_doi": null
+    }
+  ],
+  "files": [
+    {
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.md",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.md",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.md",
+      "bytes": 29161,
+      "sha256": "4dcaddd1670442742de879c9f028b6a869ec1d447d611b8d89386243633b3b97",
+      "git_blob": "bdd2c06488a842e5de4f2ab3277bd38492a67fc6"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.docx",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.docx",
+      "bytes": 24496,
+      "sha256": "a725f047e3e990b84cb08e0c5304638d6e6105bcfc2d44712258134768aa14d9",
+      "git_blob": "488d31e47e57b195cb02c9018d51066dc87cfcc3"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.pdf",
+      "bytes": 178055,
+      "sha256": "7924a11c6b9bcabdc625aaf9f903c2e23170e0a792f6e73988cffb05771a9af7",
+      "git_blob": "cdee947f595bcf6904ecbb857a20884581c76185"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.html",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.html",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.html",
+      "bytes": 43106,
+      "sha256": "e81b53b499c07f6bf7aeb12bc0129137ee0d8950d65a89880af8b58a0794cdfb",
+      "git_blob": "805e11b7958963058c0d9b317f83407f16b0d451"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "language": "en",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "bytes": 29733,
+      "sha256": "8bb09b99e96dfde9dd8a9a8485bde86272dd163f21e789f19096011fb9436a35",
+      "git_blob": "5d73b3f2de76643253e96037e69d22c22b69eff2"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.md",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.md",
+      "bytes": 25775,
+      "sha256": "57c9b9d8ff3b1ebd38c5e112fa6dfc4d35b363b86e97eb68890f4e30f20d6394",
+      "git_blob": "fb9dce6d430407120580fd4b136b94da39400fcc"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.docx",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.docx",
+      "bytes": 22960,
+      "sha256": "0134ada8c16098a4a99baac7ae63e3a5dc3855518d6b2fe977180e751f2bc367",
+      "git_blob": "f93024fef72009e80eec8c54b26b335da9c745c3"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.pdf",
+      "bytes": 165419,
+      "sha256": "0eb0c1f23e3b2449cdfd8e0ffce4773e6bbba126cbe19a203a25a184f6c99333",
+      "git_blob": "a266f39243e6d2c9bcb7b747be0a70d15a339149"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-SEVGI-01/v03-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/CITATION.bib",
+      "bytes": 230,
+      "sha256": "1241b913adf0c259f452ed42b21157efe6a1ba5b5b16101c75a36ade69e85b60",
+      "git_blob": "bec4ab32d8f75a4b5470da904e411b104c1a0ffb"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-TR-v03-r01.docx",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.docx",
+      "bytes": 23576,
+      "sha256": "8d3382e0a50571a3c11c7b64881aa69cfd3b3d42d787b11da5cfcb328f691ff6",
+      "git_blob": "ea614dfae7e0404c0413ad8a010ecd2d5591cba7"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-TR-v03-r01.md",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.md",
+      "language": "tr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.md",
+      "bytes": 26651,
+      "sha256": "9450789c1d23d07ebe7c512bca54868669c15aa926bb2ee49b64161b5c546b20",
+      "git_blob": "c88d0c75c15c34b36ad0f43912ccf8ca02771a19"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.pdf",
+      "bytes": 171273,
+      "sha256": "2dcdd9c50d34a365cdd026d5bc8d00e9e7dd8ac751e14388c4705be21d0ff547",
+      "git_blob": "b95ab1fd552b3220ba7bb3ca18552b9833c882e4"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-TR-v03-r01.site.html",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.site.html",
+      "language": "tr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.site.html",
+      "bytes": 36971,
+      "sha256": "05689be458549c86b07b6e0db5a8d5ed490fcbc4ed6e105394d861c0059bb7c3",
+      "git_blob": "25dac12c30525eb797242e5bb43446454ed45f46",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "9450789c1d23d07ebe7c512bca54868669c15aa926bb2ee49b64161b5c546b20"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-TR-v03-r01.site.fulltext.json",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.site.fulltext.json",
+      "language": "tr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.site.fulltext.json",
+      "bytes": 27236,
+      "sha256": "a5c77367a34bc417b023e66d791c7fcda72e0f8129444264f0655a91d9f4ead9",
+      "git_blob": "e932831a3b9107564c57140fe011f45b67dda0e8",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "9450789c1d23d07ebe7c512bca54868669c15aa926bb2ee49b64161b5c546b20"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.site.html",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.site.html",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.site.html",
+      "bytes": 32687,
+      "sha256": "e59916e1b13b813fee4a3eb80428b216d9629ab37c375ba84cdef27d0ce9db3d",
+      "git_blob": "bf64473d633a135e84e452725c3a22498c12b425",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "57c9b9d8ff3b1ebd38c5e112fa6dfc4d35b363b86e97eb68890f4e30f20d6394"
+    },
+    {
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.site.fulltext.json",
+      "path": "publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.site.fulltext.json",
+      "language": "kmr",
+      "format": "json_fulltext",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.site.fulltext.json",
+      "bytes": 26359,
+      "sha256": "b930cbee3e553eb694172a983891fc837ece4e307798e7c4c8897c800e0e7c6a",
+      "git_blob": "224475c3a812e65774cbe2ce998d3a07a9734b0e",
+      "representation": "rendered_from_approved_markdown",
+      "source_sha256": "57c9b9d8ff3b1ebd38c5e112fa6dfc4d35b363b86e97eb68890f4e30f20d6394"
+    }
+  ],
+  "publication_metadata": "PUBLICATION.json",
+  "file_manifest": "FILE-MANIFEST.json"
+}

@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>İyi Nedir, Kötü Nedir?</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+
+<link rel="canonical" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/tr.html"><link rel="alternate" hreflang="en" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/en.html"><link rel="alternate" hreflang="tr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/tr.html"><link rel="alternate" hreflang="kmr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/ku.html"><link rel="alternate" hreflang="x-default" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/index.html">
+<meta name="DC.source" content="https://doi.org/10.5281/zenodo.25405219"><meta name="citation_title" content="İyi Nedir, Kötü Nedir?"><meta name="citation_author" content="Veysi yê MALA SAF"><meta name="citation_language" content="tr"><meta name="citation_pdf_url" content="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/article/A05-TR-v05-r01.pdf"><link rel="alternate" type="application/json" href="article/A05-TR-v05-r01.site.fulltext.json"><style>.publication-nav{display:flex;gap:.5rem 1rem;flex-wrap:wrap;border-bottom:1px solid #acbdc9;margin-bottom:1rem}.publication-nav a{min-height:44px;display:inline-flex;align-items:center}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "İyi Nedir, Kötü Nedir?", "author": {"@type": "Person", "name": "Veysi yê MALA SAF", "identifier": "https://orcid.org/0009-0000-8560-6826"}, "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/tr.html", "inLanguage": "tr", "license": "https://creativecommons.org/licenses/by/4.0/", "translationOfWork": {"@id": "https://doi.org/10.5281/zenodo.25405219"}}</script></head>
+<body><nav class="publication-nav" aria-label="Publication navigation"><a href="../../../makaleler/A05.html">Makale girişi</a><a href="index.html">Dosyalar / Files</a><a href="en.html" lang="en" hreflang="en">English</a><a href="tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a><a href="ku.html" lang="kmr" hreflang="kmr">Kurmancî</a><a href="https://zenodo.org/records/25405219">DOI 10.5281/zenodo.25405219</a></nav>
+<h1 id="iyi-nedir-kötü-nedir">İyi Nedir, Kötü Nedir?</h1>
+<h2
+id="zanistarast-sentezinde-varlık-sahası-mizaç-ve-emanet">Zanistarast
+sentezinde varlık sahası, mizaç ve emanet</h2>
+<p><strong>Veysi yê MALA SAF</strong><br />
+ORCID <a
+href="https://orcid.org/0009-0000-8560-6826">0009-0000-8560-6826</a></p>
+<h3 id="öz">Öz</h3>
+<p>İyi ve kötü ahlak, bir insanın ne kadar yumuşak konuştuğuna, hangi
+topluluğa mensup olduğuna veya görevini ne kadar ustalıkla tamamladığına
+bakılarak ayırt edilebilir mi? Bu çalışma, Zanistarast sentezinin Hebûn,
+Zanabûn ve Rasterast bileşenlerini, Kur’an, hadis ve Risale-i Nur
+okumalarıyla bir araya getirir. İyi, elindeki imkânı hakka uygun
+kullanarak canlıların ve insanların korunmaya değer varlık imkânlarını
+gözetmek, geliştirmek veya onarmaktır. Kötü, haksız bir amaç ya da
+araçla bu imkânları ihlal etmek, önlenebilir zararı yüklemek veya önleme
+yükümlülüğünü çiğnemektir. Bir bitkinin sağlıklı dalını keyfî olarak
+kırma örneği, gözlenebilir kayıptan sorumluluk değerlendirmesine hangi
+normatif öncülle geçildiğini gösterir. Mizaç, travma, bilişsel ve
+biyolojik işlevler kişinin fiilen erişebildiği seçenekleri
+etkileyebilir. Ahlak değerlendirmesi bu koşulları, eylemin amacını,
+kullanılan araçları, etkisini ve onarımını ayrı ayrı inceler. Doğrusal
+gelişim gerekçe, beceri ve sorumluluk birikimini, dairesel gelişim
+bakım, muhasebe ve onarımın tekrarını anlatır. Görev emanetinde yeterlik
+ile güvenilirliğin birlikte değerlendirilmesi, bu ayrımların kurumsal
+sonucudur.</p>
+<p><strong>Anahtar kelimeler</strong> İyi ve kötü, Zanistarast, varlık
+sahası, fıtrat, ahlaki sorumluluk, emanet, ahlaki gelişim.</p>
+<h3 id="iyi-nedir-kötü-nedir-1">1. İyi nedir, kötü nedir?</h3>
+<p>Birinin bahçedeki canlı bir dalı eğlenmek için kırdığını düşünelim.
+Kimse görmese, yapan kişi hoşnut kalsa ve bitkinin geri kalanı yaşasa da
+kopup kuruyan dalla birlikte bir imkân kaybolur. Dalın sürdürdüğü yaşam
+ve bitkinin o dal üzerinden taşıdığı gelişim imkânı kesilir. Failin haz
+duyması kaybın gerekçesi olamaz. Aynı insanın hastalığın yayılmasını
+önlemek için bir dalı ölçülü biçimde budaması halinde yine doku kesilir.
+Burada hangi zararın önlendiği, kesimin işe yarayıp yaramayacağı ve daha
+hafif bir müdahalenin mümkün olup olmadığı ahlaki değerlendirmeye girer.
+İki olay arasındaki ayrım, iyi ve kötü sorusunu gözlenebilir bir olay
+üzerinden açar.</p>
+<p><strong>İyi eylem, hakka uygun amaç ve araçlarla, etkilenenlerin
+korunmaya değer yaşama ve gelişme imkânlarını koruyan, geliştiren veya
+onaran eylemdir. Kötü eylem, bu imkânları haksız biçimde daraltan,
+başkasına gerekçesiz ve önlenebilir zarar yükleyen ya da eldeki önleme
+gücüne ilişkin bir yükümlülüğü çiğneyen eylemdir.</strong> Gerçekleşmiş
+kayıp kadar haksız risk yükleme, aldatma ve hakkın teslimini engelleme
+de bu kapsamdadır. Gücün haksız kullanımını durdurmak, birinin
+kullanabildiği seçenekleri daraltırken başkasının hakkını koruyabilir.
+Bu yüzden ahlaki ölçü, güç veya etki alanındaki artışın kim için, hangi
+yolla ve kimin pahasına gerçekleştiğini sorar.</p>
+<p>Bir yaşam imkânının kaybı, eylemin haksız oluşu ve kişinin o eylemden
+sorumlu tutulabilmesi ayrı yargılardır. Varlık imkânının ahlaki korunma
+gerekçesi, insan için güvenlik, söz hakkı veya ayrımcılığa uğramama,
+bitki için yaşamın sürmesine bağlı somut işlevler üzerinden
+açıklanabilir. Bu gerekçeler bağlam içinde tartılır. Fırtınada dalın
+kopması biyolojik kayıp yaratır. Bilerek aynı dalı keyfî kırmak iradî
+bir haksızlık olabilir. Kaçınabileceği bir zarar hakkında yeterli
+bilgisi ve önlem yükümlülüğü olan kişinin ihmali de ayrıca
+değerlendirilebilir. Bazen etkilenen kişiyi ya da canlıyı hemen korumak
+gerekirken, failin sorumluluğu hakkında henüz yeterli bilgi bulunmaz. Bu
+ayrım, zararı görünür tutarken sorumluluk değerlendirmesini delile
+bağlar.</p>
+<h3 id="varlık-sahası-fıtrat-ve-hüküm">2. Varlık sahası, fıtrat ve
+hüküm</h3>
+<p><em>Ahlakın Temelleri</em>, iyiyi varlık alanını genişletme, kötüyü
+etki alanının daralması üzerinden düşünür [Z1]. <em>Varlık Sistemi ve
+Boyutları</em>, bir canlının genişlemesinin diğerinin sahasını
+daraltabileceğini zaten kabul eder. <em>Adalet, Hak ve Ölçü</em> ise
+hakkı varlığın payıyla ilişkilendirir [Z2]. Bu üç hareket birlikte
+okunduğunda “genişleme” ahlaki bir övgüye tek başına yetmez. İnsanın,
+topluluğun veya kurumun nüfuzu büyürken diğerinin suya, güvenliğe veya
+söz hakkına erişimi haksızca azalabilir. Varlık sahası burada, bir
+varlığın belli ilişkiler ve koşullar içinde gerçekten kullanabildiği
+yaşama, gelişme ve etkide bulunma imkânlarını anlatır. İnsan hakkının
+ahlaki statüsü ile bitkinin biyolojik çıkarının ağırlığı ayrıca
+tartılır.</p>
+<p><em>Hayatın Varlığı ve Yaşamın Sosyolojisi</em>, “Hayat ve Yaşam”
+bölümünde iyilik için “Her var olanın razı olduğu sonuçtur” der [Z0]. Bu
+çalışmada söz konusu rıza, etkilenenlerin meşru çıkarlarının hesaba
+katılması ve kararın onlara karşı gerekçelendirilebilir oluşu şeklinde
+yorumlanır. Bitki sözlü rıza veremez. İnsan topluluğunda ise oybirliği
+haksızlığı haklı kılamaz ve haksız ayrıcalığı kaybeden bir tarafın
+hoşnutsuzluğu kararın doğruluğunu tek başına bozmaz. Kitabın “Şahsiyet
+Belirleme” bölümü, huzur ve güven amacıyla kurulan bir düzenin kişi ya
+da hizip çıkarına işlemesiyle bu amacı gerçekleştirmesi arasındaki farkı
+açıklar. Böylece gerekçelendirilebilirlik, failin kendini iyi görmesinin
+ötesinde, eylemin başkalarının varlık sahasına ulaşan etkilerini de
+kapsar.</p>
+<p>Kitabın “Varlık” bölümünde hüküm, varlığın tâbi olduğu düzeni
+açıklayan bir yazılım benzetmesiyle ele alınır. Ağacın tohuma, tohumun
+ağaca dönüşmesi düzen ile gerçekleşen eylem arasındaki ilişkiyi görünür
+kılar [Z0]. İnsana ilişkin “doğru yazılım” ifadesi burada, kararın hangi
+ilkeyi düzenli olarak izlediğini anlatan bir benzetmedir. Söylenen
+kural, kişinin etkili karar kuralı, erişebildiği seçim ve eylemin sonucu
+ayrı ayrı incelenir. İyi bir davranış dizisi, hakka yönelen bir ilkenin
+yerleştiğine dayanak sağlayabilir. Bu gözlem insanın pratik hükmüne,
+H6’ya, ilişkin sınırlı bir çıkarımı destekler. Kurucu ve nihai ilahî
+hüküm, D6, ile kişinin nihai değeri bu değerlendirmenin kapsamı
+dışındadır.</p>
+<p>Hebûn, kararın hangi varlıkları ve ilişkileri etkilediğini
+belirlemeye yardım eder. Zanabûn, bir gerekçenin hangi gözlem ve kıyasla
+bilinebildiğini sorar. Rasterast, gerekçe ile sonuç arasındaki geçişi
+karşı-örnek, rakip açıklama ve kanıtın sınırı üzerinden sınar [Z3–Z5].
+Hüküm–fıtrat ayrımında yaratılıştan gelen ve edinilen fiil koşulları ile
+insanın bilgi, niyet ve kontrolüne açık sorumluluk yeri ayrılır [Z6].
+Metnin yöntemi kaynak karşılaştırması, kavramsal çözümleme ve
+varsayımsal karşı-örneklerdir. Ayet ve hadislerin normatif anlamı,
+Risale-i Nur’un yorumu, Zanistarast’ın kavramsal önerisi ve ampirik
+çalışmaların bulguları kendi kanıt türleriyle ele alınır.</p>
+<h3 id="kuran-hadis-ve-risale-i-nurda-ahlaki-ayırt-etme">3. Kur’an,
+hadis ve Risale-i Nur’da ahlaki ayırt etme</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Kavram</th>
+<th style="text-align: left;">Metindeki dayanak</th>
+<th style="text-align: left;">Ahlaki değerlendirmeye karşılığı</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Birr ve hüsnü’l-huluk</td>
+<td style="text-align: left;">Bakara 2:177, Müslim 2553a</td>
+<td style="text-align: left;">İyilik inancı, paylaşmayı, ahde vefayı ve
+güçlükte sebatı bir araya getirir. Güzel ahlakın başkaları açısından
+görülen karşılığı vardır.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Adalet, kıst ve ihsan</td>
+<td style="text-align: left;">Nahl 16:90, Nisâ 4:135, Mâide 5:8</td>
+<td style="text-align: left;">Kendi ve yakınlarının aleyhine olduğunda
+ve karşı tarafa öfke duyulduğunda da hakkı gözetmek gerekir. İhsan
+başkalarının iyiliğine etkin katkıyı da kapsar.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Fesat ve zarar</td>
+<td style="text-align: left;">Bakara 2:204–207</td>
+<td style="text-align: left;">Etkileyici söz, ekin ve neslin tahribiyle
+birlikte görülebilir. Söylemin değeri, izleyen eylem ve etkilerine
+bakılarak sınanır.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Emanet, ehliyet ve güven</td>
+<td style="text-align: left;">Nisâ 4:58, Kasas 28:26</td>
+<td style="text-align: left;">Göreve ilişkin güç ve yeterlik, yetkinin
+emanet niteliği ve güvenilirlikle birlikte aranır.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Niyet, sıdk ve ihlâs</td>
+<td style="text-align: left;">Buhârî 1, Müslim 2564c, <em>Hutbe-i
+Şâmiye</em>, Üçüncü Kelime, <em>Lem’alar</em>, 21. Lem’a</td>
+<td style="text-align: left;">Amelin yönü önem taşır. Doğruyu söylemek,
+sözü fiille tutarlı kılmak ve kişisel itibarı hizmetin önüne geçirmemek
+bu yönün görülebilir işaretleridir.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Riyâ, nifak ve ıslah</td>
+<td style="text-align: left;">Mâûn 107:1–7, Münâfikûn 63:1–4, Nisâ
+4:145–146, Buhârî 33–34</td>
+<td style="text-align: left;">Gösteriş, yalan, söz bozma ve emanet
+ihlali ele alınabilir. Gizli inanç ve nihai hüküm hakkındaki iddia için
+ayrı bir sınır vardır. Nass, tövbe ve ıslahı da hesaba katar.</td>
+</tr>
+</tbody>
+</table>
+<p>Said Nursî, <em>Hutbe-i Şâmiye</em>’de sıdkı toplumsal güvenin bir
+şartı olarak tartışır ve riyanın fiil yoluyla yalan biçimi alabileceğini
+gösterir [R1]. <em>Yirmi Birinci Lem’a</em>’nın birinci düsturunda
+hizmetin yönünü rıza-yı İlâhî belirler. Üçüncü düstur, yanlış bir amaca
+bağlanan insanların samimiyetinin de etkili olabildiğine dikkat çeker
+[R2]. İçtenlik bu nedenle kişinin hangi amaca bağlandığı sorusuyla
+birlikte tartılır. <em>Yirminci Lem’a</em>’daki hakperestlik örneği,
+karşı taraf doğru bir görüş ortaya koyduğunda onu kabul edip kendi
+görüşünü düzeltebilmekle somutlaşır [R2]. Hakka hizmetin, haklı görünme
+arzusundan ayrıldığı yer burasıdır.</p>
+<p>Kur’an, ekin ve neslin tahribini sözüyle güven uyandıran kişinin
+fiiliyle aynı pasajda ele alır [K, Bakara 2:204–207]. Metnin ortaya
+koyduğu söz–fiil karşıtlığı bitki analojisine dayanak sağlar. Tek bir
+bitkiye yönelik yükümlülüğün sınırları aşağıda gerekçe, orantı ve
+seçenek analiziyle kurulmaktadır. Ağaç diken veya ekin eken birinin
+ürününden insan, kuş veya hayvanın yemesinin sadaka oluşu da iyiliğin
+görünür etkisini ortaya koyar [B, 2320]. Said Nursî’nin <em>Yirmi
+Dördüncü Söz</em>’de bitkinin gelişmesine, üremesine ve meyve vermesine
+yüklediği teolojik değer, insanın bu süreçle ilişkisinin de ahlaki
+dikkat konusu olabilmesini destekler [R5].</p>
+<h3 id="bir-davranış-kişiye-dair-neyi-kanıtlar">4. Bir davranış kişiye
+dair neyi kanıtlar?</h3>
+<p>Bir yardım görevinin tamamlanması, yardımın yapıldığını
+destekleyebilir. Aynı sonuç kendi çıkarından vazgeçerek, yaptırım
+kaygısıyla, örnek alınan bir alışkanlıkla ya da itibar toplamak için
+ortaya çıkabilir. Eğitmen, aile, meslektaş veya bir GPT aracı sonuca
+katkıda bulunabilir. Erişilebilir açıklama, hatırlatma veya dil desteği,
+kişinin ahlaki kararını kullanmasına yardım edebilir. Bir başkasının
+kararını sorgulamadan uygulamak ile gerekçeyi idrak edip sorumluluğunu
+üstlenerek destekten yararlanmak farklı performanslardır. Bir GPT’nin
+güçlü bir savunma yazması, savunmayı kullanan insanın gerekçeyi
+anladığına veya benzer bir karşı durumda adil davranacağına tek başına
+delil vermez. Önceki görev başarısı incelemesindeki aynı sonuca farklı
+yeterlik ve destek bileşimleriyle erişilebildiği yönündeki ayrım, burada
+ahlaki yönelim incelemesine uygulanır [Z7].</p>
+<p>Biçimsel olarak, mümkün durumları <code>W</code>, erişilebilir
+gözlemi <code>o(w)</code> ve incelenen niyeti <code>i(w)</code> ile
+gösterelim. İki mümkün durum <code>w₁</code> ve <code>w₂</code> için
+<code>o(w₁) = o(w₂)</code> iken <code>i(w₁) ≠ i(w₂)</code> ise yalnız o
+gözleme dayanan her deterministik sınıflandırma kuralı iki durumda aynı
+cevabı verir. Bu yüzden ikisinin de niyetini doğru belirleyemez.
+Örneğin, tanık varken aynı yardımı yapan iki kişiden biri tanıksızken de
+yardımı sürdürür, öteki sürdürmez. Tek gözlem iki olasılıkla uyumludur.
+Tanıksız davranışın güvenilir bir kaydı, çıkar çatışması karşısında
+verilen karar ve kişi hata yaptığında üstlendiği onarım gibi ek
+gözlemler bazı olasılıkları ayırabilir. Bu ek gözlemler, hakkı ve kendi
+itibarını birlikte gözeten bir kişiyle hakka belirleyici önceliği veren
+birini yine de ayıramayabilir. Çıkarımın gücü, gözlemlerin niteliğine ve
+karşılaştırılan durumların benzerliğine bağlıdır.</p>
+<p>Ahlaki yönelişin güçlü kanıtı, bağlam değiştiğinde gerekçeye
+bağlılığın sürmesi ve hata gösterildiğinde gerçek düzeltme yapılmasıdır.
+Bir yanlışı gizlemek kolayken bildirmek, kendi grubunun çıkarı ile hak
+çatıştığında hakkı savunmak, kendisine verilen avantajdan gerektiğinde
+vazgeçmek ve tanık yokken üstlendiği bakımı sürdürmek bu tür
+kanıtlardandır. Kamu önünde yapılan iyiliğin de gerçek değeri olabilir.
+Bir eylemin görünür olması, aileden öğrenilmiş olması veya uygulanırken
+destek alınması, niyetin ne olduğunu kendi başına belirlemez. Bu
+ölçütler kişiyi tuzağa düşürmek veya gizli kanaatini soruşturmak için
+kullanılmaz. Olağan bağlamlarda erişilebilen fiil, gerekçe ve sonuç
+kayıtları üzerinden sınırlı bir güven değerlendirmesi yapmaya yarar.</p>
+<h3 id="mizaç-travma-ve-kişinin-yapabilme-imkânı">5. Mizaç, travma ve
+kişinin yapabilme imkânı</h3>
+<p>Sert bir mizaçla konuşulan sözün ahlaki niteliği, tonundan fazlasını
+gerektirir. Bir iş güvenliği görevlisi, hareketli bir makineye yaklaşan
+kişiye sertçe durmasını söyleyebilir. Aynı ses yüksekliği, güvenlik
+ihtiyacı yokken astını küçük düşürmek için de kullanılabilir. Acil
+uyarının gerekli olduğu durumda ton, canı koruyan aracın bir parçasıdır.
+Aşağılama ise kişinin ilişki ve söz alanını haksızca daraltabilir.
+Yumuşak bir dille yürütülen kayırma da adil değildir. Buhârî 6114, gücü
+öfke sırasında özdenetimle ilişkilendirir [B]. Aristoteles de iyiye
+uygun işi yapmak, gerekçesini bilerek seçmek ve bu seçimi istikrarlı bir
+huyla sürdürmek arasında ayrım yapar [A]. Öfke duymak, öfkeyle zarar
+vermek ve zarar vermeyi önleyebilecek imkânı kullanmak farklı
+olaylardır.</p>
+<p>Fıtrat, bu çözümlemede kişinin başlangıçtaki yapısını ve hangi
+ilişkiler içinde gelişebileceğine ilişkin imkânlarını kapsar. Mizaç,
+aile ve toplumun etkileri, travma öyküsü, ruhsal güçlükler ile bilişsel
+veya nörolojik işlevlerdeki farklılıklar bu imkânların kullanılışını
+etkileyebilir. Benzer davranışlar farklı süreçlerden kaynaklanabilir.
+Travma sonrası stres bozukluğu üzerine bir meta-analiz, incelenen
+gruplar arasında bazı dikkat ve çalışma belleği görevlerinde, bilgi
+işleme hızında ve sözel öğrenmede ortalama farklılıklar bulmuştur [P1].
+Gelişimin erken döneminde belirli prefrontal bölgeleri zedelenmiş iki
+kişi üzerine bir vaka çalışması, sosyal muhakeme ve bazı deneysel
+görevlerde kararların gelecekteki sonuçlarını hesaba katma güçlüklerini
+belgeledi [P2]. Grup ortalamaları ve iki vaka, bir kişinin huyu,
+karakteri veya olay anındaki kontrolü hakkında doğrudan hüküm kurmak
+için yeterli değildir. Bu çalışmalar, fiil anındaki somut işlevin, tanı
+veya öyküden bağımsız olarak araştırılması gerektiğini gösteren sınırlı
+örneklerdir.</p>
+<p>Bakara 2:286 yükümlülüğü güç yetirebilme ile ilişkilendirir. Ahzâb
+33:5, kendi nesep ve hitap bağlamında yanılma ile bilerek yapmayı ayırır
+[K]. Buna göre bir sorumluluk incelemesi, kişinin o anda neyi
+anlayabildiğini veya makul olarak öğrenebileceğini, hangi seçenekleri
+fark ettiğini, hangi desteğe eriştiğini, davranışına müdahale edebilme
+gücünü ve görevin yüklediği özeni ayrı sorularla araştırır. Risk daha
+erken öngörülebiliyorsa hazırlık ve yardım isteme yükümlülükleri de
+incelenebilir. Zarar göreni koruma ve karar yetkisini geçici sınırlama
+ile kusurun derecesi için aynı bilgi eşiği aranmaz. Müdahale için
+güvenilir bir tehlike dayanağı gerekebilir. Kusur için ayrıca kişiye
+özgü bilgi, kontrol ve yükümlülük delili aranır.</p>
+<p>Aile ve çevre kişiye iyi alışkanlıkları öğretebileceği gibi, belli
+ortamlarda onay almak için bunların görünümünü sürdürmeyi de
+öğretebilir. Aileden öğrenilmiş bir iyilik, kişi onun gerekçesini
+benimseyip destekle veya desteksiz sürdürebildiğinde kendi ahlaki
+gelişiminin parçası olur. Öğrenmenin toplumsal olması, seçimin değerini
+ortadan kaldırmaz. Birinin güvenle konuşması için işaret dili desteği,
+daha çok zaman yahut açık yazılı talimat gerekiyorsa bu erişim
+sağlanmadan gözlenen başarısızlık, ilgili seçimin mümkün olduğunu
+göstermeyebilir. Benzer biçimde elverişli koşul sağlanmış olması,
+sonucun niyeti hakkında kesin hüküm vermez [Z0, Z6–Z7, R4].</p>
+<h3 id="emanet-görev-başarısı-ve-ahlaki-yöneliş">6. Emanet, görev
+başarısı ve ahlaki yöneliş</h3>
+<p>Görev başarısı bir sonucu ve bazen sınırlı bir teknik yeterliği
+kanıtlar. Güvenilir emanet için ayrıca amacın ve aracın hakka
+uygunluğuna, yetkinin nasıl kullanıldığına ve hatayı düzeltme isteğine
+bakılır. Kur’an’da emanetin ehline verilmesi ve adaletle hükmedilmesi
+birlikte anılır. Kasas 28:26’daki iki nitelik, güce ve güvenilirliğe
+ayrı yer verir [K, Nisâ 4:58 ve Kasas 28:26]. <em>Hayatın Varlığı ve
+Yaşamın Sosyolojisi</em>, “Var Olmak İçin Yönetim Sistemi” bölümünde
+meslek ehliyeti ile bilme ve iyilik yapabilme kapasitesini bir arada ele
+alır [Z0]. <em>Münâzarât</em> da bir zanaatın iyi icrası ile kişinin
+diğer vasıflarına ilişkin hükmü ayırır [R6].</p>
+<p>İnancını kararına sahiden taşıyan kişi, menfaatiyle hak çatıştığında
+hakka bağlı kalabilir. Böyle bir yöneliş, yeterliği gerçek, görev amacı
+meşru, araç denetlenebilir ve sorumluluğu üstlenme iradesi görünür
+olduğunda, eldeki görevin emanet edilebilirliği için en kapsamlı
+dayanağı sağlar. İhlas, yanlışı kabul etme ve zarar görenin hakkını
+gözetmeyle somutlaşır. İnanca ait bir beyanın, yakın çevrenin veya
+yüksek zekânın görünmesi tek başına görevin doğru yürütüleceğine yetmez.
+Kişinin meşru ihtiyaçlarını savunması ile kamu gücünü veya emanet
+yetkisini kendi çıkarına çevirmesi de ayrı değerlendirilir.</p>
+<p>Teknik güce sahip biri bir işi doğru yapabilir ve başka bir kararında
+zarar verebilir. Yetkinin, uzmanlığın ve içeriden güvenin birlikte
+bulunması, kötüye kullanımın erişimini büyütebilir. Bu mekanizma, güveni
+kötüye kullanan bir yetkilinin kuruma erişimi sınırlı bir dışarıdakinden
+daha fazla zarar verebileceğini açıklar. Karşılaştırmanın dayanağı fiil,
+etki, erişim ve denetimdir. Müslüman olarak görünmek, başka bir dine
+mensup olmak veya hiçbir dine mensup olmamak, söz konusu kişiye ilişkin
+zarar çıkarımı vermez. Mümtahine 60:8–9, dinî farklılık bağlamında
+saldırı ve yerinden etme fiillerini ayrı tutar, bunlara katılmayanlara
+iyilik ve adaleti gözetir [K].</p>
+<p>Münâfikûn 63:1–4, ikna edici görünüşün ve yeminin aldatmayla
+birlikteliğini işler. Tevbe 9:101, gizli tutumun bilgisinin sınırını
+gösterir. Buhârî 33–34 yalan, söz bozma ve emanete ihanet gibi
+sakınılacak fiilleri belirtir. Nisâ 4:145–146, nifakla ilgili ilahî
+hükmü tövbe ve ıslah imkânıyla birlikte ele alır [K, B]. Bir inanç
+topluluğunda gözlenebilir aldatma ve emanet ihlali araştırılabilir,
+yetkiyle bağlantısı değerlendirilebilir ve benzer zararın önüne
+geçilebilir. Kişiye “münafık” ya da “zındık” diye bir iç inanç hükmü
+vermek, bu fiil incelemesinden çıkarılamaz. Risale-i Nur’un <em>Uhuvvet
+Risalesi</em>’nde bir kişinin kusurunun başkalarına yüklenmemesi ve
+zarar değerlendirmesinde adalet, bu sınırla uyumludur [R3].</p>
+<p>Kur’an’da Firavun ailesinden imanını gizleyen bir kişi, Mûsâ’nın
+haksız yere öldürülmesine itiraz eder [K, Mü’min 40:28–29]. Kanaati
+gizlemek, bu vakada baskı altındaki birinin kendisini koruyarak
+haksızlığa itiraz etmesinin parçasıdır. Bu örnek, adil bir insanın
+aidiyet ve makamın sağladığı imkânla içeriden direnebileceğini
+somutlaştırır [Z2]. Böyle bir itiraz, haksız düzeni işleten çıkar ve
+sessizlik ilişkilerini zorlayabilir. İtirazın mümkün olup olmaması,
+kişinin bilgi ve yetkisine, yaptırımın ağırlığına ve zarar görebilecek
+kişilerin güvenliğine bağlıdır. Dolayısıyla bir topluluğa bağlılık,
+ahlaki yöneliş bakımından hem itirazın hem uyumun mümkün olduğu bir
+bağlamdır.</p>
+<h3 id="bitkiye-sebepsiz-zarar-ve-varlık-sahasının-daralması">7. Bitkiye
+sebepsiz zarar ve varlık sahasının daralması</h3>
+<p>Bitki ışık, su, toprak, kök ve çevresindeki ilişkiler sayesinde
+yaşamını sürdürür. Sağlıklı bir fidanın köklendiği, büyüdüğü ve aynı
+koşullar sürdüğünde ileride sürgün verebildiği bir durum düşünelim. O
+fidanın keyfî olarak ezilmesi, varsayılan olayda aynı canlının bu
+imkânlarından birini ya da birkaçını ortadan kaldırır. Buradaki
+“sebepsiz”, olayın fiziksel nedensizliğini değil, zarar vermeyi haklı
+gösterecek bir amacın bulunmamasını anlatır. Fail merak etmiş, kızmış
+veya eğlenmiş olabilir. Bunlar davranışın nasıl doğduğunu açıklayabilir.
+Sağlıklı fidanın yaşamını daraltmaya kendi başlarına yeterli ahlaki
+gerekçe vermez.</p>
+<p>Karşılaştırmanın ölçüsü aynı fidan ve önceden belirlenen işlevlerdir.
+İlgili koşullarda gerçekleşebilir işlevlerin kümesi <code>F</code> ile
+gösterildiğinde, belirlenen vakada ezilen fidan için
+<code>F(zarar) ⊊ F(koruma)</code> olabilir. Bir işlevin yitirilmesi,
+korunma durumunda bulunmayan bir işlevin de eklenmemesi bu sıkı alt küme
+ilişkisinin şartıdır. Bu biçim, her budamanın zararlı olduğu, başka
+canlılar açısından ekolojik sonucun azaldığı ya da tüm yaşam sahasının
+tek ölçekle ölçülebildiği iddialarına geçiş sağlamaz. Örnekte biyolojik
+işlevler için insan duygusu atfetmeye de gerek yoktur. Paul W. Taylor,
+canlının kendi yaşamı açısından iyi olanın, o canlının bunu bilmesi veya
+istemesi şartına bağlı olmadığını tartışır [E].</p>
+<p>Ahlaki çıkarımın öncülü, irademizin etkilediği yaşam koşullarına
+yönelik ciddi ve önlenebilir zararın yeterli gerekçe olmadan
+yüklenmemesi gerektiğidir. Bu öncülle biyolojik gözlem birleştiğinde,
+keyfî tahribin yanlışlığı açıklanabilir. <em>Duygular</em> metnindeki
+bitkiye su verme örneği ve kitabın bitkinin güneş, su, toprak ve tohumla
+ilişkisini ele alan bölümleri, bakımın hangi varlık imkânına ulaştığını
+somutlaştırır [Z0–Z1]. İhtiyaç, bakım, beslenme ve güvenlik gibi meşru
+amaçlar çatıştığında, eylemin gerekli ve orantılı olup olmadığı, daha az
+zarar veren ulaşılabilir bir seçeneğin bulunup bulunmadığı ve kalan
+etkinin nasıl karşılanacağı araştırılır. Hastalıklı bir dalı uygun
+zamanda budamak ancak bu koşullar ışığında iyi bakım sayılabilir.
+Bitkiye sahip olmak, yaşayan ilişkiler üzerindeki her müdahaleyi
+meşrulaştırmaz.</p>
+<p>Failin kendi varlık sahasındaki sonuç da ayrıca ele alınabilir.
+Bahçedeki canlıyı keyfî olarak tahrip eden kişi, o canlıyla bakım, gölge
+veya öğrenme gibi kurulabilir ilişkilerin bir bölümünü yitirebilir. Aynı
+örnekte failin hiç pratik kaybı olmasa da bitki üzerindeki gerekçesiz
+tahrip itirazı geçerlidir. Analojinin insana uzanan yanı, bir eylemin
+başka bir varlık için hangi gerçek imkânı açtığını veya kapattığını
+sormasıdır. İnsanların irade, onur ve haklarına ilişkin hükümler, bu
+ortak soruya ek ve özgül gerekçeler gerektirir.</p>
+<h3 id="doğrusal-ve-dairesel-ahlaki-gelişim">8. Doğrusal ve dairesel
+ahlaki gelişim</h3>
+<p>Kitabın “Âlemler Felsefesi” içindeki “İnsan Hayatı” bölümü, gelişimin
+doğrusal ve dairesel yönlerini birlikte ele alır. “Hüküm Meclisi” ile
+“Ahlak Meclisi”ne ilişkin bölümlerde doğrusal gelişimle izlenen yön, bu
+yönü yaşatan dairesel işleyişten ayrılır [Z0]. Hebûn ve Zanabûn
+metinlerinde farklı koşullarda yeni bir imkânın açılması, o imkânın
+başka yerde bakım veya erişim kaybıyla birlikte gerçekleşebileceği
+düşüncesiyle okunur [Z3–Z4, Z8]. Bu makalede doğrusal gelişim, kişinin
+daha iyi gerekçe kurma, daha çok durumun etkisini görme ve artan
+yetkinliği üstlenme kapasitesindeki birikimdir. Dairesel gelişim,
+kararın etkisini görme, gerekçeyi yeniden tartma, onarma ve değişen
+koşulda yeniden uygulama döngüsüdür. Aynı sorun geri geldiğinde daha
+uygun karşılık vermek, döngüyü birikime bağlar.</p>
+<p>Bahçede doğrusal yön, hangi bitkinin nerede ve nasıl büyüyebildiğini
+öğrenmek, sulama ve koruma imkânını genişletmektir. Dairesel yön, mevsim
+ve bitkinin durumu değiştikçe suyu, toprağı ve bakım kararını yeniden
+gözden geçirmektir. İnsanda doğrusal yön, bir çocuğun aileden öğrendiği
+paylaşmayı gerekçesiyle anlayıp benzer bir hakkı tanımadığı başka birine
+de teslim edebilmesidir. Dairesel yön, çıkar veya baskı değiştiğinde
+davranışı sürdürmesi, yanıldığında bunu kabul etmesi, kaybı mümkün
+olduğu ölçüde onarması ve sonraki adımda yeniden denetlenebilmesidir.
+Bir kurumun karar alma hızı artarken şikâyet yolunu daraltması, teknik
+doğrusal kazanımın ahlaki ilerleme ile özdeş olamayacağını gösterir.
+Etkiyi incelemeksizin her defasında aynı sözü tekrarlamak ise ahlaki
+döngünün tamamlandığını göstermez.</p>
+<p>Onarım, failin kendini yeniden iyi ilan etmesinden daha fazlasını
+ister. Zarar durmuş, etkilenenin erişimi mümkün olduğu ölçüde geri
+verilmiş, kalan kayıp kabul edilmiş ve tekrar riskine karşı davranış
+veya düzen değişmiş olmalıdır. Bazı kayıplar geri döndürülemez.
+İyileştirme, geriye kalan yükü azaltabilir ve sonraki seçimlere yeni yön
+verebilir. Nursî, <em>Yirmi Üçüncü Söz</em>’de inşa ile tahrip
+arasındaki etki farkını ve yön değiştirmenin önemini, ardından tohum ile
+ağaç arasındaki gelişimi işler [R4]. Şems 91:7–10 ile Nisâ 4:145–146 da
+ahlaki yönelişin ıslah boyutunu temellendirir [K].</p>
+<h3 id="sınanabilir-değerlendirme-ve-sonuç">9. Sınanabilir değerlendirme
+ve sonuç</h3>
+<p>Kurumsal bir vakada önce etkilenen hak, yaşam koşulu ve kanıtlanan
+zarar veya risk belirlenir. İkinci aşamada amacın meşruluğu, aracın
+gerekliliği ve daha az zarar veren seçenekler kayda alınır. Üçüncü
+aşamada kişinin o anda eriştiği bilgi, destek, seçim ve denetim imkânı
+incelenir. Son aşamada farklı zamanlardaki kararlar, itirazın nasıl
+karşılandığı ve gerçekleşmiş onarım ayrı delillerle karşılaştırılır.
+Yargı, eylem ve görev kapsamına bağlı ifade edilir. “Bu koşullarda
+ilgili emanet için güvenilirliğe dair güçlü kanıt var” ifadesi,
+incelenmiş kayıtlarla doğrulanabilir. Kişi hakkında sınırsız ve nihai
+bir ahlak hükmü, aynı kayıtların bildirdiğinden fazlasını iddia
+eder.</p>
+<p>Bu yöntemin sınanabilir yönü, inceleyenlerin aynı kanıt dosyasında
+gerekçeyi izleyebilmesi, bilinmeyeni görünür tutabilmesi ve karşı-örnek
+karşısında çıkarımını düzeltebilmesidir. Bir karşılaştırma çalışmasında
+değerlendiricilere aynı olaylar ve kaynaklar verilebilir.
+Yapılandırılmış kayıt kullananlarla serbest değerlendirme yapanların,
+gerekçeyi geri bulabilme, yetersiz delilde hükmü erteleme, sert uyarıyı
+aşağılamadan ve kazayı ihmalden ayırma başarıları karşılaştırılabilir.
+Kurgusal vakalarda puanlama ölçütleri, erişilebilir seçenek, bilgi ve
+yükümlülük gibi önceden belirtilmiş özelliklere dayanır. Gerçek kişiler
+için gizli niyete dair bir doğruluk etiketi varsayılmaz. Eşit kanıt
+altında yapılandırılmış kayıt, gerekçenin izlenmesini iyileştirmez veya
+dayanaksız hükümleri azaltmazsa yöntemin üstünlüğü desteklenmez.
+Biçimsel örnek, gözlemden niyete geçişin sınırını kanıtlar. Bitki
+örneği, bir biyolojik gözlemin hangi normatif öncülle ahlaki gerekçeye
+dönüştüğünü gösterir.</p>
+<p>İyi, elindeki imkânla hakka uygun biçimde yaşatmak, korumak,
+geliştirmek ve onarmaktır. Kötü, bu imkânı haksız tahakküm, aldatma ve
+önlenebilir tahrip için kullanmak veya gereken özeni göstermemektir.
+Sağlıklı bitkiye sebepsiz zarar vermenin yanlışlığı, canlının kendi
+hayatına ait gerçek imkânı ortadan kaldırmaktan gelir. İnsanlar söz
+konusu olduğunda aynı dikkat, hak, niyet, denetim ve fiilî seçimler
+hakkında ayrı gerekçelerle derinleşir. Emanetin büyüklüğü arttıkça, onu
+alacak kişinin mahareti kadar kendi çıkarına karşı da hakkı koruyup
+koruyamadığının delili önem kazanır.</p>
+<h3 id="kaynaklar">Kaynaklar</h3>
+<ul>
+<li><strong>[K]</strong> Kur’an-ı Kerim. Başvurulan ayetlerin sûre ve
+numaraları metinde belirtilmiştir. <a
+href="https://kuran.diyanet.gov.tr/">Diyanet Kur’an Yolu</a> · <a
+href="https://kuran.diyanet.gov.tr/tefsir/Bakara-suresi/211/204-207-ayet-tefsiri">Bakara
+2:204–207</a> · <a
+href="https://kuran.diyanet.gov.tr/tefsir/Kasas-suresi/3277/25-28-ayet-tefsiri">Kasas
+28:25–28</a> · <a
+href="https://kuran.diyanet.gov.tr/tefsir/M%C3%BC%27min-suresi/4161/28-29-ayet-tefsiri">Mü’min
+40:28–29</a></li>
+<li><strong>[B]</strong> Buhârî. <em>el-Câmiʿu’ṣ-ṣaḥîḥ</em>. <a
+href="https://sunnah.com/bukhari:1">1</a>, <a
+href="https://sunnah.com/bukhari:33">33</a>, <a
+href="https://sunnah.com/bukhari:34">34</a>, <a
+href="https://sunnah.com/bukhari:2320">2320</a>, <a
+href="https://sunnah.com/bukhari:6114">6114</a>.</li>
+<li><strong>[M]</strong> Müslim. <em>el-Câmiʿu’ṣ-ṣaḥîḥ</em>. <a
+href="https://sunnah.com/muslim:2553a">2553a</a>, <a
+href="https://sunnah.com/muslim:2564c">2564c</a>.</li>
+<li><strong>[R1]</strong> Nursî, Said. <em>Hutbe-i Şâmiye</em>, Üçüncü
+Kelime. <a
+href="https://www.erisale.com/?bookId=15&amp;locale=tr&amp;pageNo=551">eRisale</a></li>
+<li><strong>[R2]</strong> Nursî, Said. <em>Lem’alar</em>, Yirminci
+Lem’a, Yedinci Sebep, ve Yirmi Birinci Lem’a, Birinci ve Üçüncü Düstur.
+<a
+href="https://www.erisale.com/tr/lemalar/yirminci-lema-ihlas-hakkinda">Yirminci
+Lem’a</a> · <a
+href="https://www.erisale.com/tr/lemalar/yirmibirinci-lema-ihlas-hakkinda">Yirmi
+Birinci Lem’a</a></li>
+<li><strong>[R3]</strong> Nursî, Said. <em>Mektubat</em>, Yirmi İkinci
+Mektup, Birinci Mebhas, Birinci, Üçüncü ve Dördüncü Vecih. <a
+href="https://www.erisale.com/tr/mektubat/yirmiikinci-mektub-birinci-mebhas">eRisale</a></li>
+<li><strong>[R4]</strong> Nursî, Said. <em>Sözler</em>, Yirmi Üçüncü
+Söz, Birinci Mebhas, Dördüncü Nokta, ve İkinci Mebhas, Birinci ve İkinci
+Nükte. <a
+href="https://www.erisale.com/tr/sozler/yirmiucuncu-soz-birinci-mebhas">Birinci
+Mebhas</a> · <a
+href="https://www.erisale.com/tr/sozler/yirmiucuncu-soz-ikinci-mebhas">İkinci
+Mebhas</a></li>
+<li><strong>[R5]</strong> Nursî, Said. <em>Sözler</em>, Yirmi Dördüncü
+Söz, Dördüncü Dal, özellikle s. 474 ve 477. <a
+href="https://www.erisale.com/tr/sozler/yirmidorduncu-soz-dorduncu-dal">eRisale</a></li>
+<li><strong>[R6]</strong> Nursî, Said. <em>Münâzarât</em>, Sualler ve
+Cevaplar, özellikle s. 455 ve 463. <a
+href="https://www.erisale.com/tr/ilk-donem-eserleri/munazarat-siz-sual-ediniz-ben-de-ona-gore-cevab-vereyim">eRisale</a></li>
+<li><strong>[Z0]</strong> Veysi yê MALA SAF’a atfedilen, <em>Hayatın
+Varlığı ve Yaşamın Sosyolojisi</em>. Tarihsiz Türkçe kitap elyazması.
+“Hayat ve Yaşam”, “Şahsiyet Belirleme”, “Varlık”, “İlk Ahlak Oluşumu ve
+Zamanların Başlaması”, “Âlemler Felsefesi”, “Var Olmak İçin Yönetim
+Sistemi”, “Hüküm Meclisi” ve “Ahlak ‘İnsanlık’ Meclisi” bölümleri.</li>
+<li><strong>[Z1]</strong> Veysi yê MALA SAF. <em>Ahlakın Temelleri</em>
+ve <em>Duygular</em>. Hebûn–Zanabûn, özgün makaleler arşivi. <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/ab71ac71c3cf3dd947655b32bcc8e282c8e587d3/archive/2026-11-28/snapshot/articles/makale-04.md#L109-L119">Ahlakın
+Temelleri</a> · <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/ab71ac71c3cf3dd947655b32bcc8e282c8e587d3/archive/2026-11-28/snapshot/articles/makale-05.md#L91">Duygular</a></li>
+<li><strong>[Z2]</strong> Veysi yê MALA SAF. <em>Varlık Sistemi ve
+Boyutları</em>, <em>Adalet, Hak ve Ölçü</em> ve <em>Ahlaki Direniş ve
+İstikamet</em>. Hebûn–Zanabûn, özgün makaleler arşivi. <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/ab71ac71c3cf3dd947655b32bcc8e282c8e587d3/archive/2026-11-28/snapshot/articles/makale-01.md#L203-L208">Varlık
+Sistemi ve Boyutları</a> · <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/ab71ac71c3cf3dd947655b32bcc8e282c8e587d3/archive/2026-11-28/snapshot/makaleler/03_aksiyoloji/09_adalet_hak_ve_olcu.md#L15-L59">Adalet,
+Hak ve Ölçü</a> · <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/ab71ac71c3cf3dd947655b32bcc8e282c8e587d3/archive/2026-11-28/snapshot/makaleler/03_aksiyoloji/13_ahlaki_direnis_ve_istikamet.md#L17-L39">Ahlaki
+Direniş ve İstikamet</a></li>
+<li><strong>[Z3]</strong> Veysi yê MALA SAF. <em>Hebûn Ontolojisi:
+Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük</em>. Zanistarast araştırma
+metni, H01. Özellikle §6.</li>
+<li><strong>[Z4]</strong> Veysi yê MALA SAF. <em>Zanabûn Epistemolojisi:
+Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi</em>. Zanistarast
+araştırma metni, H02. Doğrusal ve dairesel gelişim tartışması.</li>
+<li><strong>[Z5]</strong> Veysi yê MALA SAF. <em>Rasterast</em>.
+Zanistarast araştırma metni, H03. Xwendin, Şopandin, Rexne, Nirxandin ve
+Sererastkirin işlevleri.</li>
+<li><strong>[Z6]</strong> Veysi yê MALA SAF. <em>6+Tek: İmkândan
+Sorumluluğa</em> ve <em>Bütünleşik insanda öz, duygu, akıl ve etik</em>.
+Zanistarast araştırma metinleri, H04 ve A13. Fıtrat, iradî sorumluluk ve
+fiilî imkân ayrımları.</li>
+<li><strong>[Z7]</strong> Veysi yê MALA SAF. <em>From Task Success to
+Capacity: Warrants for Interpreting Knowledge Production</em>.
+Zanistarast araştırma metni, A05. §§4.2, 7, 10.2.</li>
+<li><strong>[Z8]</strong> Veysi yê MALA SAF. <em>Birey ve Toplumun Doğal
+Düzene Uyumu</em> ve <em>Birey, Toplum ve Doğallık İlişkisi</em>.
+Hebûn–Zanabûn özgün arşivi ve Zanistarast araştırma metni A21. <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/ab71ac71c3cf3dd947655b32bcc8e282c8e587d3/archive/2026-11-28/snapshot/articles/makale-08.md#L147-L159">Birey
+ve Toplumun Doğal Düzene Uyumu</a></li>
+<li><strong>[A]</strong> Aristoteles. <em>Nikomakhos’a Etik</em>,
+II.4–5, 1105a–1106a. <a
+href="https://home.csulb.edu/~cwallis/382/readings/160/Nicomachean%20Ethics/chapter2.html">Metin</a></li>
+<li><strong>[E]</strong> Taylor, Paul W. (1981). The ethics of respect
+for nature. <em>Environmental Ethics</em>, 3(3), 197–218. <a
+href="https://doi.org/10.5840/enviroethics19813321">DOI</a></li>
+<li><strong>[P1]</strong> Scott, J. C., Matt, G. E., Wrocklage, K. M.,
+Crnich, C., Jordan, J., Southwick, S. M., Krystal, J. H. ve
+Schweinsburg, B. C. (2015). A quantitative meta-analysis of
+neurocognitive functioning in posttraumatic stress disorder.
+<em>Psychological Bulletin</em>, 141(1), 105–140. <a
+href="https://doi.org/10.1037/a0038039">DOI</a></li>
+<li><strong>[P2]</strong> Anderson, S. W., Bechara, A., Damasio, H.,
+Tranel, D. ve Damasio, A. R. (1999). Impairment of social and moral
+behavior related to early damage in human prefrontal cortex. <em>Nature
+Neuroscience</em>, 2, 1032–1037. <a
+href="https://doi.org/10.1038/14833">DOI</a></li>
+</ul>
+</body></html>

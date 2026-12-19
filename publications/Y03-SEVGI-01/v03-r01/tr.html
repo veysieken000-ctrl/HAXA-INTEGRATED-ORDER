@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Sevgi, Bilme Yönelimi ve Epistemik Gerekçe</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+
+<link rel="canonical" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/tr.html"><link rel="alternate" hreflang="en" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/en.html"><link rel="alternate" hreflang="tr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/tr.html"><link rel="alternate" hreflang="kmr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/ku.html"><link rel="alternate" hreflang="x-default" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/index.html">
+<meta name="DC.source" content="https://doi.org/10.5281/zenodo.25405358"><meta name="citation_title" content="Sevgi, Bilme Yönelimi ve Epistemik Gerekçe"><meta name="citation_author" content="Veysi yê MALA SAF"><meta name="citation_language" content="tr"><meta name="citation_pdf_url" content="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-TR-v03-r01.pdf"><link rel="alternate" type="application/json" href="article/Y03-SEVGI-01-TR-v03-r01.site.fulltext.json"><style>.publication-nav{display:flex;gap:.5rem 1rem;flex-wrap:wrap;border-bottom:1px solid #acbdc9;margin-bottom:1rem}.publication-nav a{min-height:44px;display:inline-flex;align-items:center}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe", "author": {"@type": "Person", "name": "Veysi yê MALA SAF", "identifier": "https://orcid.org/0009-0000-8560-6826"}, "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/tr.html", "inLanguage": "tr", "license": "https://creativecommons.org/licenses/by/4.0/", "translationOfWork": {"@id": "https://doi.org/10.5281/zenodo.25405358"}}</script></head>
+<body><nav class="publication-nav" aria-label="Publication navigation"><a href="../../../makaleler/Y03-SEVGI-01.html">Makale girişi</a><a href="index.html">Dosyalar / Files</a><a href="en.html" lang="en" hreflang="en">English</a><a href="tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a><a href="ku.html" lang="kmr" hreflang="kmr">Kurmancî</a><a href="https://zenodo.org/records/25405358">DOI 10.5281/zenodo.25405358</a></nav>
+<h1 id="sevgi-bilme-yönelimi-ve-epistemik-gerekçe">Sevgi, Bilme Yönelimi
+ve Epistemik Gerekçe</h1>
+<p><strong>Veysi yê MALA SAF</strong><br />
+ORCID: <a
+href="https://orcid.org/0009-0000-8560-6826">0009-0000-8560-6826</a></p>
+<h2 id="öz">Öz</h2>
+<p>Sevgi, insanın kime kulak verdiğini, neyi bilmek için emek
+harcadığını ve bildiğini nasıl kullandığını değiştirebilir. Bu makale,
+Sahîh-i Müslim’in Îmân kitabında karşılıklı muhabbeti imanla ve selâmı
+yaymayı muhabbetle ilişkilendiren rivayeti Nevevî’nin şerhi, seçilmiş
+Kur’an tefsirleri ve Risale-i Nur ışığında inceler. Zanistarast’ta
+sevginin ontolojik bağ, öğrenme güdüsü ve ahlaki yöneliş olarak
+işlevlerini ayırır. <strong>Varlık sahasının genişlemesi</strong>,
+yaratılmış kişinin veya ilişki içindeki kişilerin bilgi, bakım ve
+sorumlu eylem için gerçekten erişebildiği imkânların gelişmesi olarak
+açıklanır. Kozmik boyutlar, insan katmanları ve araştırma üretim
+düzeyleri ayrı tutulur. Bir karşı değerleme, iman ile imanın kemâli
+ayrımının bireysel uhrevî hükme çevrilemeyeceğini gösterir. Kurulmuş bir
+öğrenme örneği de açılan güvenli soru yolunu, görünür yakınlığı ve
+baskıyla değişen katılımı birbirinden ayırır. Yeni ve gerekçeli katkı
+doğrusal gelişimi, katkının sonuçlarının yeniden incelenip onarılması
+dairesel devamlılığı taşır.</p>
+<p><strong>Anahtar kelimeler</strong> Sevgi, muhabbet, selâm, iman,
+varlık sahası, Zanabûn, Rasterast</p>
+<h2 id="araştırma-sorusu-ve-yöntem">1. Araştırma sorusu ve yöntem</h2>
+<p>Sevilen bir kişinin acısına tanık olmak, onun neye ihtiyacı olduğunu
+öğrenmeye yöneltebilir. Muhatabın konuşabileceği şartları kurmak çabanın
+bir parçasıdır. İhtiyacın doğru anlaşıldığına karar vermek ise ayrı bir
+gerekçe ister. Bu makalenin sorusu, sevginin bilmeye yöneliş, gerekçeli
+bilgi ve sorumlu eylem arasındaki ilişkiyi hangi koşullarda
+geliştirdiğidir. Bir başka soru da bu gelişmenin ne zaman kişinin
+<strong>varlık sahasını genişlettiğidir</strong>. Genişleme savı, kimin
+imkânının açıldığı, hangi koşullarda kullanılabildiği ve kimin bu
+değişimin bedelini taşıdığı belirtilerek kurulur.</p>
+<p>Sevgi üç işlevde ele alınır. Ontolojik işlev, yaratılmışların
+başkalarıyla anlamlı ilişkiler içinde gelişmesini konu edinir. Güdüsel
+işlev, insanın öğrenmeye dikkat ve emek ayırmasını açıklar. Ahlaki
+işlev, edinilen bilginin muhatabın hakkını gözeterek kullanılmasını
+yönlendirir. İlişki öğrenmeyi taşıyabilir. Öğrenme sevgiyi daha isabetli
+kılabilir. Adil eylem için bilgiye ek olarak muhatabın hakkı, niyet,
+araç ve sonuç hakkında hüküm gerekir. Bir insanın içtenlikle yanlış
+bilgi vermesi ile başka birinin doğru bilgiyi aldatıcı amaçla
+kullanması, doğruluk, dürüstlük ve iyi kullanımın farklı dayanaklarını
+açığa çıkarır.</p>
+<p>Yöntem, rivayet metni ve şerhinin yakın okumasını, ilgili ayetlerin
+tefsirlerini, Nursî’nin seçilmiş pasajlarını ve Zanistarast’ın
+kavramlarını bir araya getirir. Önce her kaynağın kendi sorusu
+belirlenir. Ardından çıkarımın ulaşabileceği yer bir karşı değerleme ve
+bir öğrenme örneğiyle sınanır. Çalışmanın katkısı, manevî bir yönelişin
+gündelik ilişkilerde ne zaman gerçek ve gerekçelendirilebilir imkâna
+dönüştüğünü açıklamaktır. Empirik karşılaştırmalar yalnız kendi
+araştırma koşullarını aydınlatır.</p>
+<h2 id="hadis-ve-kuranın-yorum-ufku">2. Hadis ve Kur’an’ın yorum
+ufku</h2>
+<p>Ebû Hüreyre’nin naklettiği Sahîh-i Müslim rivayetinde Hz. Peygamber
+iman olmadıkça cennete girilemeyeceğini ve birbirini sevmedikçe iman
+edilmiş olmayacağını bildirir. Ardından birbirini sevmeye vesile olacak
+bir amel gösterir ve topluluk içinde selâmı yaymayı öğütler [H1].
+Cümlelerin ilki cennete girişin imanla ilişkisini kurar. İkincisi
+karşılıklı muhabbeti imanın yaşanışına bağlar. Sonuncusu insanların
+yapabileceği somut bir eylem belirler. Selâm muhatabı fark etmeyi, ona
+güvenlik dileğiyle hitap etmeyi ve konuşma ihtimalini açık tutmayı
+içerir.</p>
+<p>Nevevî, imanla ilgili ilk cümleyi kendi şartı içinde okur. Birbirini
+sevme hakkındaki ikinci cümleyi ise imanın kemâli ve iman hâlinin
+düzelmesiyle açıklar. Selâmı tanınan ve tanınmayan müminler arasında
+yaymayı ülfete vesile, tevazuyu geliştiren ve dargınlığı gidermeye
+yardım eden davranış olarak ele alır [H2]. Bu okuma muhabbeti yükümlülük
+ve gelişim bağlamına yerleştirir. Bir selâmı, kalpteki imanı veya bir
+kimsenin cennete girip girmeyeceğini ölçen gözleme dönüştürmek için
+metin bir yetki vermez. Muhabbetin eksikliğini fark etmek, kişinin
+ilişkiyi onarmaya nereden başlayabileceğine dair bir sorudur.</p>
+<p>Hucurât 49:6, doğrulanmamış haberle bir topluluğa zarar verme
+ihtimalini görünür kılar. Taberî’nin ele aldığı araştırma ve sağlamasını
+yapma okumaları, acele hükümden önce haberi inceleme yükünde buluşur.
+Aynı sûrenin 9. ve 10. ayetleri çatışmanın ortasında adaletle
+barıştırmayı ve iman kardeşliğini birlikte düşünür [Q1] [T1]. Kurtubî,
+kardeşliği din ve karşılıklı dokunulmazlık bakımından açıklar. Bağ devam
+ederken ihtilaf ve haksızlık ortaya çıkabilir. Böyle bir durumda
+kardeşlik, küçümsemeyi veya zulmü sürdürme imtiyazı yerine ıslah
+sorumluluğu doğurur [T2]. Sevilen kişinin de yanılabileceğini hesaba
+katmak, 49:6’nın doğrudan muhatabını genişletme iddiasına gerek
+kalmadan, Zanabûn açısından soruşturma ilkesine dönüşür.</p>
+<p>Haşr 59:9, sahip oldukları imkânlar sınırlıyken muhacirleri sevip
+onlara öncelik veren ensarı konu edinir [Q2] [T3]. Bu tarihsel örnek,
+muhabbetin söz ve yakınlığın yanında bir kaynağın adil kullanımında da
+görülebileceğini gösterir. Mâide 5:8’de düşmanlık adil hükümden sapmaya
+gerekçe olamaz. Mümtehine 60:8’de ise din sebebiyle savaşmamış ve
+insanları yurtlarından çıkarmamış olanlara iyilik ve adalet yolu açıktır
+[Q3] [T4]. Hadisin iman kardeşliğine dönük doğrudan hitabı kendi
+bağlamını korur. Kur’an’ın adalet ve iyiliğe dair daha geniş hükmü,
+muhatabın hakkını aynı grubun üyesi olup olmamasına bağlamaz.</p>
+<h2 id="risale-i-nurda-muhabbet-ve-genişleyen-ilişki-sahası">3. Risale-i
+Nur’da muhabbet ve genişleyen ilişki sahası</h2>
+<p>Nursî, Yirmi Dördüncü Söz’ün Beşinci Dalındaki Birinci Meyvede
+muhabbeti kâinatın varlık sebeplerinden ve bağlarından biri olarak ele
+alır. İnsan, kalbine verilen muhabbet kabiliyetiyle ilgisini kendisinden
+başka varlıklara ve nihayet onların yaratıcısına yöneltebilir. Geçici
+bir varlığı sevmek, onu kendi başına nihai dayanak sayma yükü taşımaz.
+İkinci Meyve, bedeni itibarıyla sınırlı insanın hayat, insaniyet, iman,
+marifet ve muhabbet yoluyla daha geniş ilişki sahalarına açılmasını
+işler. Muhabbetin imanın nuru, cennetin de ilahî ihsan bağlamında ele
+alınması, bu genişlemeyi salt insan başarısı olarak yorumlamayı engeller
+[R1].</p>
+<p>İkinci Şuâ’nın Birinci Makamındaki Üçüncü Meyve, tevhit ışığında
+muhabbetin küçük insanı kâinatla daha geniş bir ilgi ve anlam ilişkisine
+sokmasını anlatır [R2]. Beden aynı sınırlı bedendir. Değişen, kişinin
+varlıkları birbirinden kopuk ve kendisine yabancı bir toplam gibi
+görmesi yerine onların hayatını, emanetini ve kaybını daha geniş bir
+bağlam içinde anlamasıdır. Yirmi Dokuzuncu Söz’de dağ, arı ve insan
+üzerinden geliştirilen karşılaştırma da hayat ve şuurla açılan farklı
+ilişki biçimlerini düşünmeye yardım eder [R4]. Bu metinlerde kullanılan
+genişlik dili, nicel bir fizik ölçüsü veya Zanistarast’ın boyut
+dizisinin tarihsel kaynağı olarak alınmaz. Karşılaştırmanın ortak
+noktası, sınırlı bir varlığın ilişkisinin kapsamlı olabilmesidir.</p>
+<p>Yirmi İkinci Mektup’un Birinci Mebhası Hucurât 49:10, Fussilet 41:34
+ve Âl-i İmrân 3:134’ü kardeşlik, kötülüğe iyilikle karşılık, öfkeyi
+tutma ve bağışlama bağlamında birlikte açar [Q4] [R3]. Nursî’nin kişi ve
+kusur ayrımı, tek bir yanlışın kişinin bütün varlığını tanımlamasını
+önler. Yanlış davranışın düzeltilmesi de kardeşliği ciddiye almanın bir
+parçasıdır. Bağışlama, zararın giderilmesi ve kişinin güvenliğini
+sağlama farklı eylemlerdir. Bunların gerekçeleri aynı anda
+değerlendirilir. Bu makale söz konusu pasajları Müslim 54a ile birlikte
+okur. Nursî’nin bu rivayetin o lafzını doğrudan şerh ettiği yönünde bir
+atıf kurmaz.</p>
+<p>Bu okumada iman muhabbetin kaynağını ve yönünü aydınlatır. Selâm,
+bakım ve adil onarım ise muhabbetin hayatta serpilmesini sağlayabilen
+eylemlerdir. Kaynak ile gelişimin şartları farklı olduğundan, iman ve
+muhabbetin birbirini beslemesi bir kısır döngüye dönüşmez. Bir insanın
+muhatabını daha iyi tanıması, eski sevgi anlayışını da düzeltebilir.
+Şefkat acıya cevap verir, yakınlık dikkati canlı tutar, muhabbet ise bu
+ilişkiyi hakikat ve iyilik doğrultusunda taşıyabilir. Üçünün işleyişi
+tek bir duygu yoğunluğu hesabına indirgenemez.</p>
+<h2 id="varlık-sahasının-ontolojisi-ve-epistemolojisi">4. Varlık
+sahasının ontolojisi ve epistemolojisi</h2>
+<p>Hebûn’da Ehad yaratılmamış kurucu kaynaktır. Yaratılmış bireyin
+<strong>Öz</strong>’ü onun kuruluşuna aittir. <strong>Tek</strong>
+bireyin tekilliğini, <strong>Yek</strong> o bireyin katmanlarıyla
+bütünlüğünü belirtir. Birden fazla Yek’in <strong>Komel</strong>
+içindeki ilişkisi, bireylerin tekilliğini ve ayrı sorumluluklarını korur
+[Z1] [Z2]. Var olmak, yaratılmış kişinin kendi Öz’ü ve katmanlarıyla
+hayat sürmesidir. Sevginin genişlettiği saha, bu kişinin fiilen kurduğu
+ve geliştirdiği ilişkiler, sürdürebildiği hayat ve yerine getirebildiği
+eylemlerdir. İnsan bir başkasını yoktan var etme yetisine sahip
+değildir. Yaratılmış birinin bakımına katılarak, hakkını koruyarak veya
+öğrenme yolunu açarak onun gelişebileceği koşulları kurabilir. Bir
+ilişki bu anlamda varoluşa katkıda bulunur.</p>
+<p><strong>Tablo 1. Kozmik boyutlar ve insan katmanları</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sıra</th>
+<th>Kozmik boyut</th>
+<th>İnsan katmanı</th>
+<th>Sevgi ve bilme açısından soru</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>D1 Fizik</td>
+<td>H1 Fizik</td>
+<td>Beden, erişim, ortam ve temas için hangi fiziksel imkân vardır?</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>D2 Biyoloji</td>
+<td>H2 Biyoloji</td>
+<td>Beslenme, güvenlik ve bakım canlının yaşayabilmesini nasıl
+destekler?</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>D3 Zihin</td>
+<td>H3 Zihin</td>
+<td>Dikkat, hafıza, soru ve denetlenen tanıklık hangi bilgiyi mümkün
+kılar?</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>D4 Fıtrat ve ruh ilişkisi</td>
+<td>H4 Bireysel ruh/fıtrat katmanı</td>
+<td>Kişinin verilmiş kuruluşu, birlik ve bağımlılıklarıyla nasıl
+anlaşılır?</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>D5 Ahlak</td>
+<td>H5 Fıtrî ahlak</td>
+<td>Fiziksel, biyolojik ve zihinsel kuruluşun işleyişi bakım imkânını
+nasıl taşır?</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>D6 Nihai ilahî hüküm</td>
+<td>H6 İradî ahlak</td>
+<td>İnsan öz–duygu–akıl ile nasıl hükmeder ve eylemin sorumluluğunu
+nasıl taşır?</td>
+</tr>
+</tbody>
+</table>
+<p>Sıra numaralarının yan yana yazılması özdeşlik kurmaz. D4 fıtratın ve
+ruh ilişkisinin kozmik bağlamıdır. H4 kişinin bu bağlamda ele alınan
+katmanıdır. H5 fıtrî ahlak, verilmiş kuruluşun işleyişine ilişkindir. H5
+ve H6, D5’in doğal ve iradî yönleriyle bağlantılıdır. H6 insanın iradî
+hükmüdür ve D6’nın nihai ilahî hükmüyle bir tutulamaz. Zihin, bilgi ve
+güç kişinin neyi kavradığını, hangi dayanağa sahip olduğunu ve fiilen ne
+yapabildiğini açıklayan işleyiş terimleridir. L1–L6 ise araştırmanın
+kavramsal açıklamadan bütüncül ve karşılaştırmalı senteze uzanan üretim
+düzeyleridir. Aynı numaraların kullanılması bunları varlık boyutları
+veya insan katmanlarıyla birleştirmez [Z1] [Z2] [Z5].</p>
+<p>Katmanlar birbirinin yerine geçmeden birlikte işler. Aç bir
+öğrencinin derse devam edebilmesi, biyolojik bir ihtiyacın karşılanması
+ve fiziksel erişim gibi koşullara bağlı olabilir. Öğrencinin derse
+katılması kavrayışına yardım eder. Fakat öğrendiği bir önermenin
+doğruluğu, o önerme için uygun gerekçe ister. Yardımın kişinin onurunu
+koruyup korumadığı ise yardımın nasıl düzenlendiği, neyi zorunlu kıldığı
+ve fiilî sonuçlarıyla açıklanır. Aynı olayın biyolojik, epistemik ve
+ahlaki boyutları için farklı kanıtlar gerekir. Beden, zihin ve irade, bu
+farklı gerekçeler altında aynı bütünleşik kişiye aittir.</p>
+<p>Zanabûn’da <strong>ikinci bilen</strong>, sonucun kurulmuş hakikat
+karşılığını ve o karşılığa dayanan kabulü belirtir. Bir araştırıcı,
+öğretmen veya bağımsız değerlendirici bu karşılığın hangi kanıtla
+kurulabileceğini inceleyebilir [Z3]. Sevgi, bir tanığın sözünü kesmeden
+dinlememizi ve kendi ilk hükmümüzü yeniden açmamızı sağlayabilir.
+Tanığın erişimi, ifadenin kapsamı ve ortak hata ihtimali ayrıca
+denetlenir. Rasterast bu geçişleri kaynağın açıklığı, gerekçenin
+izlenebilirliği ve düzeltmenin gerçek sonuçları açısından değerlendirir
+[Z4]. Duyulan yakınlığın şiddetinden dış olgunun doğruluğuna veya ilahî
+hükme hükmedilmez.</p>
+<h2 id="çıkarım-sınırı-ve-genişleme-ölçütü">5. Çıkarım sınırı ve
+genişleme ölçütü</h2>
+<p>Nevevî’nin yorumunda cennete girişi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>,
+imanı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>,
+imanın kemâlini
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+ve karşılıklı sevgiyi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+ile gösterebiliriz. Rivayetin şerhini sınamak için bu dar yeniden
+kurulum kullanılır.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>⇒</mo><mi>F</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>K</mi><mo>⇒</mo><mi>F</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>K</mi><mo>⇒</mo><mi>M</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+C \Rightarrow F,\qquad K \Rightarrow F,\qquad K \Rightarrow M. \tag{1}
+</annotation></semantics></math></p>
+<p>Dört ikili değişkenin 16 değerlemesinin sekizi bu üç koşulu birlikte
+sağlar.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>C</mi><mo>,</mo><mi>F</mi><mo>,</mo><mi>K</mi><mo>,</mo><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(C,F,K,M)=(1,1,0,0)</annotation></semantics></math>
+bunlardan biridir ve tek başına bu öncüllerden
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>⇒</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">C\Rightarrow M</annotation></semantics></math>
+çıkarılamayacağını gösterir. Bu, sembollerin biçimsel bir
+değerlemesidir. Hiçbir kişinin iman hâli veya uhrevî akıbeti hakkında
+hüküm içermez. Selâm, bu dört değişkene bir kurtuluş şartı eklemek
+yerine rivayetin önerdiği fiilî gelişme yolu olarak kalır. Selâmı
+vermek, alışkanlık veya nezaketle açıklanabileceği gibi bilinçli bir
+onarım çabasının başlangıcı da olabilir. Hangi durumun gerçekleştiğini
+belirlemek için sonraki ilişkiyi incelemek gerekir.</p>
+<p>İkinci çözümleme, gözlenebilir ve sınanabilir genişlemeye ilişkindir.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">S_i(t)</annotation></semantics></math>,
+belirtilen koşullarda
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+kişisinin erişebildiği, gönüllü olarak kullanabildiği, sürdürülebilir ve
+haklarla bağdaşan imkânların gerekçesi gösterilmiş kümesi olsun. Önceki
+imkânlar korunup yeni bir imkân fiilen açıldığında güçlü bir yerel ölçüt
+elde edilir.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>⊊</mo><msub><mi>S</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+S_i(t_0) \subsetneq S_i(t_1). \tag{2}
+</annotation></semantics></math></p>
+<p>Küme ilgilenilen koşullarla sınırlıdır. İmkân ile fiilî kullanım
+arasında fark vardır. Kullanım ile devamlılığı göstermek de ayrı zaman
+ve gözlem gerektirir. Bir kişinin yeni bir hakkı kullanması, başka
+birinin ulaşım, geçim veya dinlenme imkânını zayıflatabilir. Böyle
+durumlarda her iki kişinin kazanımı, kaybı ve yükü ayrı yazılır.
+Nicelikleri tek bir artış puanında toplayıp hak ihlalini görünmez
+kılmak, ölçütün açıklama amacını bozar. Bu kural kâinatın geometrisi
+hakkında bir iddia içermez. Gerçek bir ilişkide hangi imkânın kim için
+açıldığını sorgulamak için kullanılır.</p>
+<h2 id="öğrenme-topluluğunda-kurulan-örnek-ve-karşılaştırmalar">6.
+Öğrenme topluluğunda kurulan örnek ve karşılaştırmalar</h2>
+<p>Bir öğrenme topluluğunda bir tartışmanın ardından bir öğrenci soru
+sormayı bırakmış olsun. Evde bireysel çalışma imkânı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+korunmaktadır. Grup içinde güvenli soru sorma, yanıt isteme ve
+gerektiğinde kararı bağımsız biçimde gözden geçirtme imkânı
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+henüz açık değildir. Bu örnekte bir selâm ve anlaşılma isteğinin dile
+getirilmesi, öğrenciyi yeniden konuşmaya davet eder. Yeni imkânı asıl
+kuran şey, öğrencinin reddetme hakkı, bildirilen kuralların herkes için
+geçerliliği ve itirazın bağımsız biçimde incelenebilir olmasıdır.</p>
+<p><strong>Tablo 2. Öğrenme topluluğunda dört karşılaştırma</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Durum</th>
+<th>Temas ve kanıt</th>
+<th>İmkân üzerindeki etki</th>
+<th>Çıkarım sınırı</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. İhtilaf sonrası başlangıç</td>
+<td>Bireysel çalışma açık, grupta güvenli soru yolu kapalı</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>a</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">S_i(t_0)=\{a\}</annotation></semantics></math></td>
+<td>Kaygının veya uzaklaşmanın nedeni ayrıca araştırılır</td>
+</tr>
+<tr class="even">
+<td>B. Gönüllü ve denetlenebilir onarım</td>
+<td>Selâm, onay, açık itiraz usulü ve bağımsız denetim</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>a</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">S_i(t_1)=\{a,q\}</annotation></semantics></math></td>
+<td>Genişleme kurulan koşulların işlemesine bağlıdır</td>
+</tr>
+<tr class="odd">
+<td>C. Görünür yakınlık</td>
+<td>Sıcak temas sürer, yanlış sav veya itiraz engeli yerinde kalır</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+gerekçeli olarak eklenemez</td>
+<td>Yakınlık bilgi doğrulaması ya da adil kullanım sayılmaz</td>
+</tr>
+<tr class="even">
+<td>D. Zorunlu geri dönüş</td>
+<td>Buluşma artar ama önceki güvenli çalışma yolu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+kaldırılır</td>
+<td>Eski kümenin kapsanması gösterilemez</td>
+<td>Kayıp, yeni buluşma sayısıyla telafi edilmiş varsayılamaz</td>
+</tr>
+</tbody>
+</table>
+<p>B durumunda bağımsız gözden geçirme önceki bir hatayı düzeltebilir.
+Öğrencinin kendini daha iyi ifade etmesi tek başına hatanın düzeldiğini
+göstermez. Eski iddia, değişen gerekçe ve yeni karar kayda geçirilirse
+ilgili gelişme izlenebilir. C durumunda aynı iddianın farklı kişilerce
+tekrarlanması kaynakların ortak oluşunu değiştirmez. D durumunda eylemi
+iyilik olarak adlandırmak bile özerklik ve güvenlik kaybını ortadan
+kaldırmaz. Böylece model, öğrenmeye destek, tanıklığın gerekçesi ve
+adaletin uygulanmasını birlikte inceleyebilir.</p>
+<p>Mesnevî’de Musa ile Çoban anlatısı, sözün muhatabın dili ve yaşayışı
+gözetilerek değerlendirilmesini düşündürür. Temsilin öğretici işlevi,
+her benzetmenin olgu olarak kabul edilmesini gerektirmez [L1]. Yunus
+Emre’nin kendini bilme ve gönül gözetme vurgusu da öğrenenin kendi
+hükmünü, kibir ve incitmenin etkilerini incelemesi için bir çerçeve
+sunar [L2]. Öğretmenin sevgisi, öğrencinin yanlışına susarak değil, onu
+utandırmadan gerekçe isteyebildiğinde işe yarar. Aynı şekilde bir
+tanığın iyiliğini istemek, tanıklığı denetlemeyi gereksiz kılmaz.</p>
+<p>Gruber ve çalışma arkadaşlarının merak ve bellek deneyleri, belirli
+görevlerde merak durumunun hatırlamayla nasıl ilişkili olabileceğini
+inceler [E1]. Weng ve çalışma arkadaşları ise kısa süreli şefkat
+eğitiminin belirli bir fedakârlık görevindeki etkisini sınar [E2]. Bu
+araştırmalar güdü ile öğrenme veya yardım davranışı arasındaki belirli
+mekanizmaların ölçülebileceğini gösterir. Hadisteki iman veya Nursî’nin
+ontolojik muhabbet yorumu bu görevlerle ölçülmez. Bu makaledeki öğrenme
+topluluğu bir düşünce durumudur. İleri bir gözlemsel çalışma güvenli
+soru yolunun açık kalmasını, yanlış gerekçelerin gerçekten düzelip
+düzelmediğini ve yükün kime taşındığını önceden belirlenen aralıklarla
+inceleyebilir.</p>
+<h2 id="doğrusal-gelişim-ve-dairesel-devamlılık">7. Doğrusal gelişim ve
+dairesel devamlılık</h2>
+<p>Doğrusal gelişim, muhatabın önceden ifade edemediği bir soruyu
+gündeme getirebilmesi, yeni ve güvenilir bir gerekçeye ulaşılması veya
+daha önce kullanılamayan bir hakka erişilmesi gibi belirli bir katkıdır.
+Dairesel gelişim, bu katkının doğurduğu sonuçlara yeniden dönerek
+ilişkiyi düzeltme ve sürdürme sürecidir. Selâm ilk karşılaşmayı
+açabilir. İhtiyacın doğru anlaşılması yeni bir adım getirir. Uygulanan
+bakımın etkisine geri dönmek, yararlı olanı korumaya ve zarar vereni
+değiştirmeye imkân verir. Sürekli selâm verilmesine rağmen yeni sorular
+susturuluyorsa tekrar, doğrusal bir kazanım veya sağlıklı bir devamlılık
+sağlamaz [Z1] [Z5].</p>
+<p>Rasterast’ın <strong>Xwendin</strong> işlevi rivayetin, tanıklığın ve
+durumun bağlamını okumaya karşılık gelir. <strong>Şopandin</strong>
+iddianın kaynağını, ilişkinin değişimini ve varsa ortak hata yolunu
+izler. <strong>Rexne</strong> sevdiğimiz kişi hakkında kurduğumuz
+elverişli açıklamaya karşı delili araştırır. <strong>Nirxandin</strong>
+hükmün doğruluğunu ve kullanımın adilliğini ilgili dayanaklarla
+değerlendirir. <strong>Sererastkirin</strong> yanlış hükmü veya haksız
+uygulamayı düzeltir ve düzeltmenin fiilî etkisini yeniden kontrol eder
+[Z4]. Bir kişi için açılan yeni imkânın diğer kişiyi susturması, sürecin
+yeniden açılması için yeterli sebeptir.</p>
+<p>Bereket, adalet temelinde ilişkinin birliğinin, üretkenliğinin ve
+devamlılığının birlikte gelişmesi olarak anlaşılabilir. Ailede veya
+toplulukta daha çok kişinin bakım verebilmesi ve bilgiyi paylaşabilmesi,
+ancak emeğin kime yüklendiği ve hangi hakların korunduğu bilindiğinde
+anlamlı bir genişlemedir. Aynı düzen bir kişiyi desteklerken diğerinin
+yorgunluğunu görünmez kılabilir. Zanistarast’ta <strong>Delal</strong>,
+fıtrî işleyişle iradî iyi yönelişin bütünleşmesiyle ilgilidir. İman
+adına gösterilen sevginin güzel ahlaka dönüşmesi, muhatabın hayatını
+gözetmeyi, hakkına saygı duymayı ve etkisi ortaya çıktığında kendi
+kararını düzeltmeyi gerektirir. İnsan bu sorumluluğun kendi eylemine
+bakan kısmını araştırabilir. Nihai hüküm Ehad’a aittir [Z1] [Z2]
+[Z5].</p>
+<h2 id="sonuç">8. Sonuç</h2>
+<p>Sahîh-i Müslim rivayeti, karşılıklı muhabbeti iman hayatında ele alır
+ve selâmı yaymayı uygulanabilir bir başlangıç olarak gösterir.
+Nevevî’nin iman ile kemâli arasındaki ayrımı, rivayetin bireyler
+hakkında sınırsız hükme çevrilmesini önler. Risale-i Nur, muhabbetin
+tevhit içinde insana nasıl daha geniş bir ilişki ufku açabildiğini
+açıklar. Zanistarast bu ufku, yaratılmış kişinin bütünlüğünü koruyarak
+daha çok öğrenebildiği, bakım verebildiği ve kendi sorumluluğuyla adil
+eyleme geçebildiği somut imkânlar üzerinden inceler.</p>
+<p>Sevginin epistemik değeri, tanımayı başlatması, güvenli bir soru
+açması ve yanlış karşısında düzeltmeye dayanmasıyla belirginleşir.
+Ahlaki değeri, kazanımın muhatabın hakkı ve iradesiyle bağdaşmasına
+bağlıdır. Ontolojik yorum, ilişkinin anlam ve imkân sahasını konu alır.
+Kanıtlanmış yeni bir gerekçe doğrusal gelişim, bu gerekçenin eylemdeki
+sonuçlarını izleyip onarmak dairesel devamlılıktır. Gerçek topluluklarda
+bu değişimlerin hangi koşullarda sürdürülebileceği, açık ölçüt ve
+doğrudan gözlem gerektiren bir araştırma sorusu olarak kalır.</p>
+<h2 id="kaynakça">Kaynakça</h2>
+<p>[H1] Muslim ibn al-Ḥajjāj. <em>Ṣaḥīḥ Muslim</em>, Kitāb al-Īmān, 54a,
+in-book 1:101, Abū Hurayra. <a
+href="https://sunnah.com/muslim/1/101">Arapça metin</a></p>
+<p>[H2] Yaḥyā ibn Sharaf al-Nawawī. <em>Al-Minhāj sharḥ Ṣaḥīḥ Muslim ibn
+al-Ḥajjāj</em>, Kitāb al-Īmān, 2:227–228, commentary on Muslim 54. <a
+href="https://www.islamweb.net/ar/library/content/53/31/?idfrom=217&amp;idto=218">Arapça
+metin</a> · <a
+href="https://justicecouncil.org/commentary/sharh-muslim/54">Diğer
+Arapça nüsha</a></p>
+<p>[Q1] <em>Al-Qurʾān</em>, al-Ḥujurāt 49:6, 9–10. <a
+href="https://quran.com/49/6">49:6</a> · <a
+href="https://quran.com/49/9">49:9</a> · <a
+href="https://quran.com/49/10">49:10</a></p>
+<p>[Q2] <em>Al-Qurʾān</em>, al-Ḥashr 59:9. <a
+href="https://quran.com/59/9">59:9</a></p>
+<p>[Q3] <em>Al-Qurʾān</em>, al-Māʾida 5:8 and al-Mumtaḥana 60:8. <a
+href="https://quran.com/5/8">5:8</a> · <a
+href="https://quran.com/60/8">60:8</a></p>
+<p>[Q4] <em>Al-Qurʾān</em>, Fuṣṣilat 41:34 and Āl ʿImrān 3:134. <a
+href="https://quran.com/41/34">41:34</a> · <a
+href="https://quran.com/3/134">3:134</a></p>
+<p>[T1] Muḥammad ibn Jarīr al-Ṭabarī. <em>Jāmiʿ al-bayān</em>,
+al-Ḥujurāt 49:6, 9–10. <a
+href="https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya6.html">49:6</a>
+· <a
+href="https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya9.html">49:9</a>
+· <a
+href="https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya10.html">49:10</a></p>
+<p>[T2] Muḥammad ibn Aḥmad al-Qurṭubī. <em>Al-Jāmiʿ li-aḥkām
+al-Qurʾān</em>, al-Ḥujurāt 49:10. <a
+href="https://quran.ksu.edu.sa/tafseer/qortobi/sura49-aya10.html">Arapça
+metin</a></p>
+<p>[T3] Muḥammad ibn Jarīr al-Ṭabarī. <em>Jāmiʿ al-bayān</em>, al-Ḥashr
+59:9. <a
+href="https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya9.html">Arapça
+metin</a></p>
+<p>[T4] Muḥammad ibn Jarīr al-Ṭabarī. <em>Jāmiʿ al-bayān</em>, al-Māʾida
+5:8 and al-Mumtaḥana 60:8. <a
+href="https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya8.html">5:8</a> ·
+<a
+href="https://quran.ksu.edu.sa/tafseer/tabary/sura60-aya8.html">60:8</a></p>
+<p>[R1] Bediüzzaman Said Nursî. <em>Sözler</em>, Yirmi Dördüncü Söz,
+Beşinci Dal, Birinci ve İkinci Meyve. <a
+href="https://iikv.org/tr/kulliyat/sozler/348">Birinci Meyve, İİKV, s.
+348</a> · <a
+href="https://risalekulliyati.com/kulliyat/sozler/yirmi-doruncu-soz/398">İkinci
+Meyve, Risale Külliyatı, s. 398</a></p>
+<p>[R2] Bediüzzaman Said Nursî. <em>Şuâlar</em>, İkinci Şuâ, Birinci
+Makam, Üçüncü Meyve. Yeni Asya Neşriyat, 2025, s. 28. <a
+href="https://www.risaleinurenstitusu.org/kulliyat/sualar/28/">Metin</a></p>
+<p>[R3] Bediüzzaman Said Nursî. <em>Mektubat</em>, Yirmi İkinci Mektup,
+Birinci Mebhas. Yeni Asya Neşriyat, 2025, ss. 309–310. <a
+href="https://www.risaleinurenstitusu.org/kulliyat/mektubat/309/">s.
+309</a> · <a
+href="https://www.risaleinurenstitusu.org/kulliyat/mektubat/310/">s.
+310</a></p>
+<p>[R4] Bediüzzaman Said Nursî. <em>Sözler</em>, Yirmi Dokuzuncu Söz,
+Birinci Maksat, Birinci Esas. Yeni Asya Neşriyat, 2024, s. 572. <a
+href="https://www.risaleinurenstitusu.org/kulliyat/sozler/572/">Metin</a></p>
+<p>[Z1] Veysi yê MALA SAF. <em>Zanistarast Sentezi</em>. §§2.3, 3, 5.1,
+7.</p>
+<p>[Z2] Veysi yê MALA SAF. <em>Hebûn Ontology: Constitutive Source,
+Singularity and Layered Wholeness</em>. §§2, 4.3–4.4.</p>
+<p>[Z3] Veysi yê MALA SAF. <em>Zanabûn Epistemology: Being, Knowing,
+Truth Counterparts and Responsible Knowledge</em>. §§3.2–3.3, 5.2, 6.3,
+11.1.</p>
+<p>[Z4] Veysi yê MALA SAF. <em>Rasterast in Science and Society:
+Verification, Truth and Responsible Correction</em>. §§1.4, 6.2, 7.4,
+8.3.</p>
+<p>[Z5] Veysi yê MALA SAF. <em>Six-plus-Tek: From Possibility to
+Responsibility</em>. §§2.2–2.3, 4.5.</p>
+<p>[L1] Jalāl al-Dīn Rūmī. <em>Mathnawī</em>, II:1720–1771. Ibrahim
+Gamard, translation and notes. <a
+href="https://www.dar-al-masnavi.org/n.a-II-1720.html">1720–1749</a> ·
+<a href="https://www.dar-al-masnavi.org/n.a-II-1750.html">1750–1764</a>
+· <a
+href="https://www.dar-al-masnavi.org/n.a-II-1765.html">1765–1771</a></p>
+<p>[L2] Yunus Emre. <em>Dîvân–Seçmeler</em>. Mustafa Tatcı (haz.). 6.
+bs., Ankara, Diyanet İşleri Başkanlığı, 2021. Şiir 49, s. 144; şiir 94,
+s. 180; şiir 102, ss. 186–187. <a
+href="https://kadinhanicumhuriyet.meb.k12.tr/meb_iys_dosyalar/42/17/729367/dosyalar/2023_12/07103923_yunusemredivani.pdf">Diyanet
+baskısı</a></p>
+<p>[E1] Gruber, M. J., Gelman, B. D., &amp; Ranganath, C. (2014). States
+of curiosity modulate hippocampus-dependent learning via the
+dopaminergic circuit. <em>Neuron, 84</em>(2), 486–496. <a
+href="https://doi.org/10.1016/j.neuron.2014.08.060">DOI</a></p>
+<p>[E2] Weng, H. Y., Fox, A. S., Shackman, A. J., Stodola, D. E.,
+Caldwell, J. Z. K., Olson, M. C., Rogers, G. M., &amp; Davidson, R. J.
+(2013). Compassion training alters altruism and neural responses to
+suffering. <em>Psychological Science, 24</em>(7), 1171–1180. <a
+href="https://doi.org/10.1177/0956797612469537">DOI</a></p>
+</body></html>

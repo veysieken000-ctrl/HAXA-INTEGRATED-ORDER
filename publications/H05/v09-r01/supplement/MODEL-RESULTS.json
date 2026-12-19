@@ -1,0 +1,141 @@
+{
+  "article_id": "H05",
+  "scientific_version": "v09-r01",
+  "manuscript_sections": [
+    "6.3",
+    "6.4"
+  ],
+  "scope": "Exact checks of a dimensionless, symmetric discrete linear model with synthetic rational inputs.",
+  "arithmetic": "fractions.Fraction",
+  "computed_without_external_inputs": true,
+  "empirical_validation": false,
+  "proof_basis": "Use the two modal eigenvectors for full-state evolution and the common left eigenvector (1,1) for aggregate evolution. The finite grid checks the implementation.",
+  "time_step_range_inclusive": [
+    0,
+    20
+  ],
+  "initial_coordinate_grid": [
+    "-1",
+    "-1/2",
+    "0",
+    "1/2",
+    "1"
+  ],
+  "article_matrices": {
+    "M": [
+      [
+        "1/2",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "1/2"
+      ]
+    ],
+    "N": [
+      [
+        "3/5",
+        "0"
+      ],
+      [
+        "0",
+        "3/5"
+      ]
+    ],
+    "unstable_example": [
+      [
+        "11/10",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "11/10"
+      ]
+    ]
+  },
+  "stable_M_eigenpairs": [
+    {
+      "vector": [
+        "1",
+        "1"
+      ],
+      "eigenvalue": "3/5"
+    },
+    {
+      "vector": [
+        "1",
+        "-1"
+      ],
+      "eigenvalue": "2/5"
+    }
+  ],
+  "unstable_example_eigenpairs": [
+    {
+      "vector": [
+        "1",
+        "1"
+      ],
+      "eigenvalue": "6/5"
+    },
+    {
+      "vector": [
+        "1",
+        "-1"
+      ],
+      "eigenvalue": "1"
+    }
+  ],
+  "formula_2_exact_time_samples": 21,
+  "M_and_N_article_grid": {
+    "coefficient_pairs": 1,
+    "initial_states_per_pair": 25,
+    "time_samples_per_state": 21,
+    "tuples_checked": 525,
+    "full_states_equal": 125,
+    "full_states_distinct": 400,
+    "exact_aggregate_equality_for_all_tuples": true,
+    "exact_modal_equality_for_all_tuples": true
+  },
+  "symmetric_matrix_grid": {
+    "diagonal_grid": [
+      "1/2",
+      "3/5",
+      "11/10"
+    ],
+    "cross_coefficient_grid": [
+      "0",
+      "1/10",
+      "1/5"
+    ],
+    "M_form": "[[a,b],[b,a]]",
+    "N_form": "(a+b) I_2",
+    "coefficient_pairs": 9,
+    "initial_states_per_pair": 25,
+    "time_samples_per_state": 21,
+    "tuples_checked": 4725,
+    "full_states_equal": 2325,
+    "full_states_distinct": 2400,
+    "exact_aggregate_equality_for_all_tuples": true,
+    "exact_modal_equality_for_all_tuples": true
+  },
+  "distinguishing_prediction_example": {
+    "initial_state": [
+      "1",
+      "0"
+    ],
+    "M_first_state": [
+      "1/2",
+      "1/10"
+    ],
+    "M_second_state": [
+      "13/50",
+      "1/10"
+    ],
+    "N_first_state": [
+      "3/5",
+      "0"
+    ],
+    "first_aggregate_under_both": "3/5",
+    "second_coordinate_distinguishes_at_first_step": true
+  }
+}

@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının
+Sınırları</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+
+<link rel="canonical" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/tr.html"><link rel="alternate" hreflang="en" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/en.html"><link rel="alternate" hreflang="tr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/tr.html"><link rel="alternate" hreflang="kmr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/ku.html"><link rel="alternate" hreflang="x-default" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/index.html">
+<meta name="DC.source" content="https://doi.org/10.5281/zenodo.25405459"><meta name="citation_title" content="Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları"><meta name="citation_author" content="Veysi yê MALA SAF"><meta name="citation_language" content="tr"><meta name="citation_pdf_url" content="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.pdf"><link rel="alternate" type="application/json" href="article/JEOLOJI-01-TR-v10-r01.site.fulltext.json"><style>.publication-nav{display:flex;gap:.5rem 1rem;flex-wrap:wrap;border-bottom:1px solid #acbdc9;margin-bottom:1rem}.publication-nav a{min-height:44px;display:inline-flex;align-items:center}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları", "author": {"@type": "Person", "name": "Veysi yê MALA SAF", "identifier": "https://orcid.org/0009-0000-8560-6826"}, "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/tr.html", "inLanguage": "tr", "license": "https://creativecommons.org/licenses/by/4.0/", "translationOfWork": {"@id": "https://doi.org/10.5281/zenodo.25405459"}}</script></head>
+<body><nav class="publication-nav" aria-label="Publication navigation"><a href="../../../makaleler/JEOLOJI-01.html">Makale girişi</a><a href="index.html">Dosyalar / Files</a><a href="en.html" lang="en" hreflang="en">English</a><a href="tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a><a href="ku.html" lang="kmr" hreflang="kmr">Kurmancî</a><a href="https://zenodo.org/records/25405459">DOI 10.5281/zenodo.25405459</a></nav>
+<h1
+id="jeolojik-hazırlık-biyolojik-işlev-ve-sıfırlama-açıklamalarının-sınırları">Jeolojik
+Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları</h1>
+<p><strong>Veysi yê MALA SAF</strong><br />
+<a href="https://orcid.org/0009-0000-8560-6826">ORCID
+0009-0000-8560-6826</a></p>
+<h2 id="öz">Öz</h2>
+<p>Bu makale, kozmolojik başlangıçtan insanın iradeli eylemine kadar
+uzanan altı gün önerisini jeolojik hazırlık ve biyolojik işlevin
+kanıtlarıyla sınar. Toprak gününün başlangıcı sıcak Büyük Patlama’ya
+yerleştirilir. Biyoloji devrinin ilk evresi için yaklaşık 3,4–3,5 milyar
+yıllık mikrobiyal izler, ikinci evresi için yaklaşık 1,635 milyar yıllık
+çok hücreli ökaryot yorumu ve başka tarihli örnekler kullanılır.
+Zihinliler devrindeki yumurtlama ve canlı doğum, bilişsel kapasiteyle
+birlikte incelenebilen üreme biçimleridir. Fiziksel, biyolojik ve
+zihinsel işlevlerin aynı bedende ilk kez hangi soyda birlikte
+doğrulanabileceği ve canlı doğuran soyların dünya çapındaki dağılımında
+bu birleşimin hangi koşullarda belirdiği açık araştırma sorularıdır.
+Fıtrî işleyiş ile iradeli değerlendirme ayrı dayanaklara bağlanır. Hüküm
+devri, Kambriyen ve Karniyen dahil jeolojik kayıp ve doğuşları teolojik
+yoruma konu eder. Nûh, Âd, Semûd ve Lût kıssaları uyarı, tercih ve
+akıbet üzerinden insan sorumluluğunu aydınlatır. Jeolojik bir öncülü
+biyolojik işleve bağlamak için kaynak, taşınım, alıcı ortam ve süre
+koşulları ortak tarihler üzerinde birlikte sınanır.</p>
+<p><strong>Anahtar kelimeler</strong> jeolojik hazırlık, ilk yaşam, çok
+hücrelilik, zihin, fıtrat, hüküm, Zanistarast</p>
+<h2 id="altı-gün-önerisinin-kapsamı">1. Altı gün önerisinin kapsamı</h2>
+<p>Bir işlevin ortaya çıkabilmesi onu hazırlayan ortamla, başlangıcının
+tarihlenmesi ise yeri ve yaşı gerekçelendirilmiş kanıtla ilgilidir. Bu
+ayrımı kozmolojik oluşumdan biyolojik işlevlere, zihinsel örgütlenmeden
+insan sorumluluğuna kadar kullanıyorum. “Gün” ve “devir”, başlangıçları
+ve geçişleri soruşturmak için kullanılan, süreleri eşit olmak zorunda
+olmayan adlardır. Fiziksel koşullar hayat ortaya çıktığında sürer. Tek
+hücreliler çok hücreli soylarla, farklı üreme biçimleri de aynı jeolojik
+zamanda birlikte var olabilir.</p>
+<p>Hebûn’da Ehad yaratılmamış kurucu dayanaktır. Öz yaratılmış varlığın
+kendine özgü ontolojik zeminini, Tek tekilliğini, Yek katmanlar ve
+ilişkiler içinde gerçekleşen bütünlüğünü ifade eder [Z1].
+Altı-artı-Tek’te fizik, biyoloji, zihin, fıtrat ve ruh, ahlâk ve hüküm
+boyutları insan katmanlarıyla ayrı ilişkiler kurar [Z2]. Buradaki
+araştırma günleri, 6+Tek’teki boyutlar, insan katmanları ve mevcut
+teolojik altı devir sıralamasıyla bire bir eşleştirilmez. Örneğin
+oradaki ruh ve melekler bahsi, dördüncü günün beden ve soy
+araştırmasının verisi olarak kullanılmaz. Araştırma önerisi, jeolojik
+arşivden ve gözlenebilir özelliklerden hangi tür sonuca varılabileceğini
+sorgular. Bir ilk iz, o tarihe kadar bir varlık veya işlevin mevcut
+olduğunu destekleyebilir. Gerçek başlangıcın tarihi ve olayları bağlayan
+mekanizma ek kanıt gerektirir [Z3] [Z4].</p>
+<p><strong>Tablo 1. Altı günün soruları ve dayanakları</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gün</th>
+<th>Konu ve evre</th>
+<th>Tarihsel veya kavramsal dayanak</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Toprak, fiziksel kuruluş</td>
+<td>Kozmolojik yaş ve Güneş Sistemi katılarının tarihi. Süre
+koşullu.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Biyoloji, tek hücreliler ve çok hücreliler</td>
+<td>Erken mikrobiyal izler ve sonraki çok hücreli fosiller. İlk kökenler
+açık.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Zihinliler, yumurtlayanlar ve canlı doğuranlar</td>
+<td>Üreme biçimi ve biliş için ayrı göstergeler.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Aynı bedende fizik, biyoloji, zihin ve canlı doğuran soylar</td>
+<td>Q4.1 ilk birleşim ve Q4.2 coğrafi karşılaştırma açık araştırma
+soruları.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Fıtrat canlıları ve iradeli insan, zekâ ve akıl alt evreleri</td>
+<td>Bazı kapasiteler için gözlemsel izler. Fıtrat ve irade ontolojik ve
+ahlâki kapsamda.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Jeolojik zamanlarda kayıp ve doğuş, insan çağı önerisi</td>
+<td>Stratigrafik kronoloji ve insan sorumluluğu yorumu.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="birinci-gün-toprak-zamanı">2. Birinci gün — Toprak zamanı</h2>
+<p>Toprak zamanı, öneride en erken ve en uzun fiziksel kuruluş günüdür.
+Başlangıcı sıcak Büyük Patlama’ya, yaklaşık 13.700 milyon yıl öncesine
+yerleştirilir. WMAP’ın ilk yıl verilerini başka ölçümlerle birleştiren
+çözümlemesi 13,7 ± 0,2 milyar yıl vermiştir. Planck’ın düz temel ΛCDM
+modelindeki referans tahmini 13,797 ± 0,023 milyar yıldır [P1]. Bu
+tahminler bugünden itibaren geriye ölçülen kozmolojik yaştır. Toprak
+gününün süresini hesaplamak için ayrıca sonlanma ölçütü gerekir. Ad,
+fiziksel kuruluşu ifade eder. Güneş Sistemi’nin 4.567,30 ± 0,16 milyon
+yıllık en eski tarihli katı maddeleri çok daha geç bir karşılaştırma
+noktasıdır [P2]. Yerkabuğu ve pedolojik toprak daha dar araştırma
+nesneleridir.</p>
+<p>Geçmişi örnek olarak çakışmayan dönemlere ayırır, geçiş ölçüsü olarak
+Dresser’daki 3.480 milyon yıllık mikrobiyal izleri alırsak, ilk aralık
+yaklaşık 10.220 milyon yıl olur. Ölçütten bugüne kadar kalan süre
+yaklaşık 3.480 milyon yıldır. Bu takvim kurulumunda birinci gün, sonraki
+aralıkların toplamından uzundur. Mikrobiyal arşivin gerçek kökeni daha
+eski olabilir [B1]. Fiziksel desteğin sonraki günlerde sürmesi ve hükmün
+geleceğe açık teolojik kapsamı düşünüldüğünde süre hesabının
+varsayımları yeniden belirtilmelidir.</p>
+<h2 id="ikinci-gün-biyoloji-devri">3. İkinci gün — Biyoloji devri</h2>
+<p>Birinci evre tek hücreli yaşama ayrılır. Batı Avustralya’daki
+yaklaşık 3.480 milyon yıllık Dresser Oluşumu’nda çökelme bağlamı ve
+gözlenen yapılar birlikte değerlendirilerek mikrobiyal etkinlik
+yorumlanmıştır [B1]. Yaklaşık 3.430 milyon yıllık Strelley Pool
+stromatolitlerinin dağılımı ve farklı çevrelerdeki biçimleri de erken
+biyolojik kökeni destekler [B2]. Bu dayanaklarla tek hücreli ve
+mikrobiyal yaşamın en az yaklaşık 3,4–3,5 milyar yıl önce mevcut olduğu
+söylenebilir. Grönland’ın Isua kuşağındaki yaklaşık 3.700 milyon yıllık
+yapıların stromatolit yorumu, yapısal yeniden incelemede deformasyonla
+da açıklanabilmiştir [B3]. Yaşamın gerçek başlangıcını belirlemek için
+biyojenik yapı, bağlam, tarihlendirme ve alternatif fiziksel açıklama
+aynı örnekte sınanır.</p>
+<p>İkinci evre çok hücreliliği konu edinir. Kuzey Çin’de yaklaşık 1.635
+milyon yıllık <em>Qingshania magnifica</em>, basit çok hücreli bir
+ökaryot olarak yorumlanmıştır. Soy içindeki kesin konumu henüz
+belirlenmemiştir [B4]. Kırmızı alg olarak yorumlanan <em>Bangiomorpha
+pubescens</em> için tarih 1.047 milyon yıl, +13/−17 milyon yıl
+belirsizlikle verilmiştir [B5]. Bunlar belirli bir örgütlenme ölçeğinin
+o zamana kadar erişilebilir olduğunu gösteren ayrı kanıtlardır.
+Hücrelerin bir araya gelmesi ile çok hücreli bir bütünün üremesi,
+sürmesi veya iş bölümüne ulaşması ayrı ölçütlerdir. Çok hücreliliğin
+farklı soylarda belirebilmesi ve tek hücrelilerin sürmesi, biyoloji
+devrindeki iki evrenin bütün canlılar için eşzamanlı bir geçiş olarak
+kullanılmasına izin vermez.</p>
+<p>Jeolojik hazırlığın rolü iki problemde değişir. Yaşamın kökeni
+araştırılırken önceden işleyen bir biyosfer varsayılamaz. Yaşayan
+ekosistemlerde yeni bir işlevin ortaya çıkışında, çevreye önceki
+canlıların katkısı ayrıca sınanabilir [Z3]. Aynı kayacın yaşı her iki
+problem için de bir koşul sağlar. Yaşamın ortaya çıkış yolu veya yeni
+işlevin mekanizması kendi kaynak dizisini gerektirir.</p>
+<h2 id="üçüncü-gün-zihinliler-yumurtlayanlar-ve-canlı-doğuranlar">4.
+Üçüncü gün — Zihinliler, yumurtlayanlar ve canlı doğuranlar</h2>
+<p>Birinci evre yumurtlayanları, ikinci evre canlı doğuranları
+karşılaştırır. İki evrenin araştırma işlevi, zihinsel örgütlenmeyle
+ilişkili kanıtları üreme biçimleri üzerinde karşılaştırmaktır. Duyu
+girdilerinin birlikte işlenmesi, deneyimden öğrenme ve yeni koşula esnek
+tepki, farklı göstergelerle değerlendirilir. Yaklaşık 520 milyon yıllık
+<em>Fuxianhuia</em> örneğinde araştırmacılar beyin ve optik merkezlere
+ait yapılar tanımlamıştır [B6]. Bu anatomik yorum, belirli bir
+duyu-sinir örgütlenmesinin yaşını sınırlar. Evrensel bir zihin
+başlangıcını veya öznel deneyimin ne zaman belirdiğini tarihlendirecek
+kayıt henüz kurulmamıştır.</p>
+<p>Yaklaşık 380 milyon yıllık Devoniyen <em>Materpiscis</em> örneğinde
+embriyo ve bağlantı dokusu, omurgalılarda erken canlı doğum kanıtıdır
+[B7]. Karşılaştırmalı filogenetik incelemeler, canlı doğumun farklı
+omurgalı soylarında bağımsız ortaya çıktığını gösterir [B8]. Bir yumurta
+veya embriyonun korunma olasılığı çevre ve doku özelliklerine bağlıdır.
+Bu nedenle korunmuş iki kayıt, her üreme biçiminin ilk ortaya çıkışının
+sırasını tek başına vermez. Üreme biçimiyle bilişi eşitlemeye karşı
+doğrudan bir gözlem de vardır. Yumurtlayan Yeni Kaledonya kargaları
+deneyde bir aracı başka bir aracı elde etmek için kullanabilmiştir [B9].
+Canlı doğuran ve yumurtlayan soylarda bilişsel özelliklerin hangi
+koşullarda geliştiği, üreme biçiminden bağımsız sınanabilir bir
+sorudur.</p>
+<h2 id="dördüncü-gün-aynı-bedende-fizik-biyoloji-ve-zihin">5. Dördüncü
+gün — Aynı bedende fizik, biyoloji ve zihin</h2>
+<p><strong>Birinci evre — Q4.1, başlangıcı bilinmeyen tez
+sorusu.</strong> Fiziksel mekanizma, canlı biyolojik örgütlenme ve
+zihinsel işlev, aynı bedende ve aynı gelişim bağlamında güvenilir
+göstergelerle ilk kez hangi soyda ve ne zaman birlikte saptanabilir?
+Araştırmanın birinci koşulu aynı örnekte maddi yapının tanınmasıdır.
+İkinci koşul bu yapının yaşamını sürdüren bir organizmaya ve belirli bir
+işleve ait olduğunun gösterilmesidir. Üçüncü koşul zihinsel işlev için
+hangi gözlemin alternatif açıklamaları ayırt edeceğinin belirtilmesidir.
+Yaşayan hayvanda esnek bir davranış deneyle incelenebilir. Fosil
+örneğinde bir işlevin ancak sınırlı bir anatomik veya davranışsal
+göstergesi kullanılabilir. Günümüzdeki örnekler birleşimin mümkün ve
+yaygın olduğunu araştırmaya açar. Tarihteki ilk birleşime ilişkin eşiği
+belirlemez.</p>
+<p><strong>İkinci evre — Q4.2, canlı doğuranlar arasında küresel
+karşılaştırma.</strong> Fizik, biyoloji ve zihnin birlikte işleyişine
+ilişkin belirli özellikler, farklı coğrafyalardaki canlı doğuran soylar
+arasında hangi koşullarda tekrarlanır? Burada “küresel” farklı
+bölgelerden soyların karşılaştırılmasıdır. İnceleme bir soyun bütün
+gezegene yayıldığını varsaymaz. Eşleştirilmiş yumurtlayan gruplar,
+akrabalık, beden ölçeği, yaşam öyküsü ve çevre koşulları dikkate
+alınarak karşılaştırılır. Aynı bulgu farklı filogenetik modellerde de
+korunuyorsa öneri güçlenir. Yalnız örnekleme veya ortak atayla
+açıklanıyorsa ayrı bir canlı doğum etkisi ileri sürülemez. Bu iki soru,
+H04’teki ruh ve fıtratın ontolojik dayanağını tarihlendirmeye değil,
+birlikte gözlenebilen işlevlere bağlanır [Z2].</p>
+<h2 id="beşinci-gün-fıtrat-canlıları-ve-iradeli-insan">6. Beşinci gün —
+Fıtrat canlıları ve iradeli insan</h2>
+<p>Birinci evre fıtrat canlılarının yaratılmış kuruluşu ve olağan
+işleyişidir. İkinci evre, insanın kendisine verilen imkânlar içinde
+iradeli davranması ve eylemlerinin gerekçesini değerlendirmesidir. H3
+zihni, H4 bireysel fıtrat ve ruhu, H5 fıtrî işleyişi, H6 iradeli
+değerlendirme ve ahlâkı ifade eder. H5 ve H6 üzerinden vurgulanan fıtrî
+ve iradî işlev ayrımı, D4’teki kuruluş ve D5’teki ahlâki yönelişle
+ilişkilidir. D6 kurucu ve nihai hüküm alanında ele alınır [Z1] [Z2].</p>
+<p>İnsan evresi iki analitik alt evreyle araştırılabilir. <strong>Zekâ
+zamanı</strong>, öğrenme, uyum, problem çözme ve araç-amaç ilişkisi
+kurma kapasitesini inceler. Bu kapasitelerin belirli biçimleri insan
+dışı canlılarda da sınanır [B9]. <strong>Akıl zamanı</strong>, bilgiden
+yeni bilgi üretme, bir iddianın dayanağını tartma, çatışan kurallar
+arasında gerekçeli karar verme ve davranışı bu karara göre yönlendirme
+kapasitesini inceler. Bir alet üretimi veya sembolik iz yalnız ilgili
+davranış hakkında belirli bir çıkarım taşır. Toplumsal normu
+değerlendirme ve sorumluluk üstlenme ayrı bir kanıt bileşimi gerektirir.
+Jebel Irhoud’da <em>Homo sapiens</em> kalıntılarıyla ilişkili ısıtılmış
+taşlar 315 ± 34 bin yıl öncesine tarihlenmiştir [G4]. Bu buluntu türün
+biyolojik tarihine dayanak sağlar. Zekâ, akıl ve iradenin ilk tarihleri
+bu yaştan türetilmez.</p>
+<h2 id="altıncı-gün-jeolojik-yok-oluşlar-doğuşlar-ve-insan-çağı">7.
+Altıncı gün — Jeolojik yok oluşlar, doğuşlar ve insan çağı</h2>
+<p>Birinci evre, jeolojik kayıpları ve yeni örgütlenmeleri Zemanê Hukum
+kapsamında düşünme önerisidir. Kambriyen dahil bütün jeolojik dönemler
+bu okumaya konu olabilir. Tabakaların yaşı, hangi soyların kaybolduğu,
+hangilerinin varlığını sürdürdüğü ve yeni çeşitlenmenin ne zaman görünür
+olduğu stratigrafik kanıtla sınanır. Hüküm, bu araştırma programında
+jeolojik tabaka belirleyen bir ölçü olarak kullanılmaz. Hadeyan ve
+Arkeen ayrı eonlardır. Arkeen’in Eoarkeen, Paleoarkeen, Mezoarkeen ve
+Neoarkeen adları era düzeyindedir. Tablo 2, adlandırılmış Proterozoyik
+ve Fanerozoyik dönemlerin başlangıçlarını milyon yıl önce olarak verir.
+Ediyakara ve Fanerozoyik’te onaylanan sınır stratotipi ilgili resmî
+sınırı tanımlar. Sayısal yaş tahminleri yeni ölçümlerle değişebilir
+[G1].</p>
+<p><strong>Tablo 2. Jeolojik dönemlerin başlangıç yaşları, milyon yıl
+önce [G1]</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Eon ve era</th>
+<th>Adlandırılmış dönemler ve taban yaşları (Ma)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Proterozoyik, Paleoproterozoyik</td>
+<td>Sideriyen 2500, Riyasiyen 2300, Orosiriyen 2050, Stateriyen
+1800</td>
+</tr>
+<tr class="even">
+<td>Proterozoyik, Mezoproterozoyik</td>
+<td>Kalimiyen 1600, Ektasiyen 1400, Steniyen 1200</td>
+</tr>
+<tr class="odd">
+<td>Proterozoyik, Neoproterozoyik</td>
+<td>Toniyen 1000, Kriyojeniyen yaklaşık 720, Ediyakara yaklaşık 635</td>
+</tr>
+<tr class="even">
+<td>Fanerozoyik, Paleozoyik</td>
+<td>Kambriyen 538,8, Ordovisiyen 486,85, Silüriyen 443,1, Devoniyen
+419,62, Karbonifer 358,86, Permiyen 298,9</td>
+</tr>
+<tr class="odd">
+<td>Fanerozoyik, Mesozoyik</td>
+<td>Triyas 251,902, Jura 201,4, Kretase 143,1</td>
+</tr>
+<tr class="even">
+<td>Fanerozoyik, Senozoyik</td>
+<td>Paleojen 66,00, Neojen 23,04, Kuvaterner 2,58</td>
+</tr>
+</tbody>
+</table>
+<p>Kambriyen bir dönemdir ve alt sınırı 538,8 ± 0,6 milyon yıldır.
+Karniyen ise Geç Triyas’ın yaklaşık 237–227,3 milyon yıl arasındaki bir
+katıdır [G1]. Karniyen Yağış Olayı’yla ilişkili yaklaşık 234–232 milyon
+yıllık iklim ve ekolojik değişimlerin araştırılması, belirli grupların
+çeşitlenmesini fosil kayıtları üzerinden sınamaya imkân verir [G6].
+Ortak yaş aralığı, bütün bölgelerde aynı yağış yanıtının veya tek bir
+yok oluş örüntüsünün kanıtı sayılmaz. Bir adın benzerliği veya suya
+ilişkin bir bulgu, Kambriyen’i, Karniyen’i ve insan tarihine ait bir
+tufan anlatısını eşleştirmek için yeterli değildir.</p>
+<p>Permiyen–Triyas sınırının çizelge yaşı 251,902 ± 0,024 milyon yıldır.
+Meishan ölçümleri büyük yok oluşu yaklaşık 251,941 ± 0,037 ile 251,880 ±
+0,031 milyon yıl arasına yerleştirir [G1] [G2]. Sınır yaşı ve bir yerde
+tarihlenen olayın süresi ayrı ölçülerdir. Kretase–Paleojen sınırı
+yaklaşık 66,00 milyon yıl önceye tarihlenir. Chicxulub çarpmasının
+zamanlaması ile yok oluş sınırı yakın eşzamanlıdır. Colorado’daki
+tarihli kara istifi, sonraki toparlanmada bazı memeli gruplarının zaman
+içinde çeşitlendiğini gösterir [G3]. Bir grubun kaybolmasıyla yeni yaşam
+alanı açılabilir. Bu olanağın hangi soy için gerçekleştiği, fosil
+kayıtları ve bağımsız tarihlerle sınanır.</p>
+<p>İkinci evrenin insan çağıyla başlaması bir tezdir. Biyolojik bir
+ölçüt seçilirse Jebel Irhoud benzeri tarihli insan izleri karşılaştırma
+sağlar. Ahlâki bir ölçüt seçilirse iradeli tercihe, başkalarına karşı
+yükümlülüğe ve hesap verebilirliğe ilişkin farklı deliller gerekir.
+Önerilen insan çağı, resmî stratigrafik birim olarak kabul edilmemiş
+Antroposen önerisinden ayrı bir kullanım taşır [G5]. Bu ayrım, insanın
+tarih sahnesindeki yerini teolojik hükümle ilişkilendirmeye izin
+verirken tarihli bir fosilin ahlâki iradenin ölçüsü sayılmasını
+önler.</p>
+<h2 id="nûh-tufanı-ve-helâk-kıssalarında-hüküm">8. Nûh tufanı ve helâk
+kıssalarında hüküm</h2>
+<p>A‘râf 7:54, Hûd 11:7 ve Hadîd 57:4 yaratılışı altı günle ifade eder
+[R1]. <em>Kur’an Yolu</em>, yevmi mutlaka 24 saatlik bir süreye
+bağlamayan ve yaratılış günlerini farklı uzunluklarda devirler olarak
+anlayan okumayı aktarır [R3]. Said Nursî <em>On Dördüncü Söz</em>’de
+mevsim ve asırların dönüşümlerini farklı ölçülerde günlere misal verir
+[R2]. İlk bölümdeki araştırma tablosu bu yorum imkânından hareket eder.
+Sayısal yaşları astronomi, jeoloji ve paleontoloji çalışmalarından
+alır.</p>
+<p>Hûd 11:36–49’da Nûh’a bildirim, gemi, sular, kurtuluş ve kıssanın
+aktarılması yer alır. Özellikle 11:40–44 olayın anlatım sırasını verir.
+Ankebût 29:14–15, Nûh’un kavmi arasındaki uzun kalışını, zulüm, tufan ve
+kurtuluşla birlikte anlatır. 950 yıllık ifade tek başına bir takvim
+tarihi vermez. <em>Kur’an Yolu</em> tufanın coğrafi kapsamına ilişkin
+kesin nas bulunmadığını belirtir [R3]. Zanistarast’ın Nûh incelemesi
+kıssayı insan devri içinde okur [Z5]. Altıncı günün insan evresinde
+burada incelenen bağlantı, kıssanın uyarı ve hüküm boyutudur. Bu
+bağlantı olayın yaşını veya fiziksel izini ayrıca belirlemez.</p>
+<p>Hâkka 69:4–8’de Âd için kasırga, Semûd için şiddetli sarsıntı
+anlatılır. Hûd 11:81–83’te Lût kavminin akıbeti, Ankebût 29:38–40’ta
+farklı kavimlerin ve kişilerin başına gelenler topluca anılır.
+Kıssalarda uyarı karşısında tutum ve eylemin akıbeti, yıkım biçimlerinin
+farklılığıyla birlikte okunur. İsrâ 17:15’in kişisel yük ve uyarı
+ilkesi, bir afetin mağdurlarına kanıtsız kusur yüklenmesini engelleyen
+bir ölçü sağlar. İnfitâr 82:17–19’daki nihai hesap, tarihsel
+felaketlerden geniş bir teolojik kapsama sahiptir [R1] [R3]. Bir tufan
+anlatısını belirli bir çökel ile karşılaştırmak için yer, yaş, olay
+süreci, insan yerleşimiyle bağ ve metinsel eşleştirmenin dayanağı ayrı
+ayrı gösterilmelidir. Tarih yakınlığı araştırma başlangıcı olabilir.
+Ortak kimliği kanıtlamak için bağımsız dayanak gerekir.</p>
+<h2 id="hazırlık-işlev-ve-sıfırlama-sınaması">9. Hazırlık, işlev ve
+sıfırlama sınaması</h2>
+<p>Jeolojik kayıt bir malzemenin kaynağı, taşınması veya tutulması
+hakkında ayrı kanıtlar verir. Biyolojik işlev iddiası, bu maddi girdinin
+alıcı ortamda kullanılabildiğini de gerektirir. Yeniden besleme olmadan,
+izlenen maddenin sonunda kullanılabilir miktarı başlangıç stokuyla her
+basamağın tutunma oranlarının çarpımını aşamaz. Oranların her biri
+kendisine gerçekten ulaşan girdiye bağlıdır [Z3]. Bu bağımlılık, farklı
+ortamlardan elde edilen en elverişli koşulları aynı olayda gerçekleşmiş
+saymanın önüne geçer.</p>
+<p>Kurulmuş taşıma modelinde, 4 µM giriş gerektiren alıcıya bir saatlik
+geçişle tam sınırda ulaşılır. O varışta işlem serbest süreye
+bırakıldığında yaklaşık 0,6781–1 saat aralığı uygundur. Ürün kotası 1,25
+nmol olursa süre en az 1,4150 saat olmalıdır. Alıcının tutunma sınırı
+aşıldığı için aynı koşullarda ortak pencere kapanır. İki ayrı kabul
+edilebilir tarih, ilkinde 8 µM başlangıç ve iki saat taşınma,
+ikincisinde 2 µM başlangıç ve anlık taşınma içeriyorsa, ikisinin alıcı
+girişi de 2 µM olabilir. Birincinin girdisini ikincinin anlık
+taşınmasıyla birleştirmek 8 µM görünümü verir ve her iki tarihin
+koşullarını bozar. En az bir tutarlı tarihte çalışan varış ile her
+tarihte çalışan ortak varış böylece farklı koşullardır [Z3] [Z4]. Bunlar
+kurulmuş senaryolardır. Erken yaşamın deneysel üretimi veya yeni saha
+gözlemi ileri sürülmez.</p>
+<p>Yok oluş sonrası kalıcı küçülme iddiası için sınırdan önce −100’den 0
+hariç, sonra 0’dan 100 dahil ve 100’den büyük değerlerden 1000 dahil bin
+yıla uzanan pencereler karşılaştırılabilir. Erişkin beden kütlelerinin
+bir grama oranının on tabanında logaritması alınır, her topluluğun
+ortancası hesaplanır ve her penceredeki topluluk ortancalarının
+ortancası kullanılır. Kalıcı küçülme için her iki sonraki pencerenin
+önceki pencereye göre farkı negatiftir. Lyson ve çalışma arkadaşlarının
+yayımladığı azami kütle serisi üst ucu gösterir. Bu istatistik, aynı
+örneklem için gerekli ortancaların çıkarılmasına tek başına yetmez [G3]
+[Z3]. Yerel örtülme, göç, sağ kalan soy veya eksik örnekleme hesaba
+katılmadan küresel sıfırlama savı sınanmış olmaz. Rasterast, kaynağın
+neyi belirlediğini izlemeyi, rakip açıklamaları denemeyi ve yeni kanıtın
+hükmü nasıl değiştirdiğini açıklamayı gerektirir [Z4].</p>
+<h2 id="sonuç">10. Sonuç</h2>
+<p>Toprak gününün kozmolojik başlangıcı ve koşullu süresi
+hesaplanabilir. Biyoloji devri için yaklaşık 3,4–3,5 milyar yıl öncesine
+uzanan mikrobiyal izler ve daha sonraki çok hücreli örgütlenmeler ayrı
+dayanak sağlar. Zihinliler devrinde yumurtlama ve canlı doğum araştırma
+gruplarıdır. Aynı bedende fizik, biyoloji ve zihnin ilk kez hangi soyda
+birlikte doğrulanabileceği ve canlı doğuran soylar arasında hangi
+koşullarda tekrarlandığı açık kalır. Fıtrî işleyişin, zekânın, aklın ve
+iradeli eylemin değerlendirilmesi farklı türde gözlem ister. Altıncı
+gün, jeolojik yok oluş ve doğuşların üstünde bir hüküm okuması ve
+insanın hesap verebilirliği üzerine ikinci bir evre önerir. Nûh ve diğer
+kavimlerin kıssaları, bu insan evresindeki uyarı ve akıbeti yorumlamaya
+dayanak sağlar. Jeolojik sıfırlama veya biyolojik ortaya çıkış
+iddiasının doğrulanması ise tarih, mekanizma, bağlamsal eşleşme ve
+bağımsız kaynak gerektirir.</p>
+<h2 id="kaynakça">Kaynakça</h2>
+<p>[Z1] Veysi yê MALA SAF. <em>Hebûn Ontology: Constitutive Source,
+Singularity and Layered Wholeness</em>. §§2–4. <a
+href="https://doi.org/10.5281/zenodo.25207847">DOI
+10.5281/zenodo.25207847</a></p>
+<p>[Z2] Veysi yê MALA SAF. <em>Six-plus-Tek: From Possibility to
+Responsibility</em>. §§2.2, 4.6–4.8. <a
+href="https://doi.org/10.5281/zenodo.25229369">DOI
+10.5281/zenodo.25229369</a></p>
+<p>[Z3] Veysi yê MALA SAF. <em>Geological Preparation, Biological
+Function, and the Limits of Reset Explanations</em>. Yazarın araştırma
+metni, §§2–4.</p>
+<p>[Z4] Veysi yê MALA SAF. <em>Dependence, Chronology, and
+Responsibility in a History of Being</em>. §§3–4. <a
+href="https://doi.org/10.5281/zenodo.24833498">DOI
+10.5281/zenodo.24833498</a></p>
+<p>[Z5] Veysi yê MALA SAF. <em>Noah’s Flood and Time Deviation</em>.
+Yazarın araştırma metni, §2.</p>
+<p>[P1] Spergel, D. N., et al. (2003). First-year Wilkinson Microwave
+Anisotropy Probe (WMAP) observations. Determination of cosmological
+parameters. <em>Astrophysical Journal Supplement Series</em>, 148,
+175–194. <a href="https://doi.org/10.1086/377226">DOI
+10.1086/377226</a>. Planck Collaboration. (2020). Planck 2018 results.
+VI. Cosmological parameters. <em>Astronomy &amp; Astrophysics</em>, 641,
+A6, Tablo 1. <a href="https://doi.org/10.1051/0004-6361/201833910">DOI
+10.1051/0004-6361/201833910</a></p>
+<p>[P2] Connelly, J. N., et al. (2012). The absolute chronology and
+thermal processing of solids in the solar protoplanetary disk.
+<em>Science</em>, 338, 651–655. <a
+href="https://doi.org/10.1126/science.1226919">DOI
+10.1126/science.1226919</a></p>
+<p>[B1] Djokic, T., Van Kranendonk, M. J., Campbell, K. A., Walter, M.
+R., &amp; Ward, C. R. (2017). Earliest signs of life on land preserved
+in ca. 3.5 Ga hot spring deposits. <em>Nature Communications</em>, 8,
+15263. <a href="https://doi.org/10.1038/ncomms15263">DOI
+10.1038/ncomms15263</a></p>
+<p>[B2] Allwood, A. C., Walter, M. R., Kamber, B. S., Marshall, C. P.,
+&amp; Burch, I. W. (2006). Stromatolite reef from the Early Archaean era
+of Australia. <em>Nature</em>, 441, 714–718. <a
+href="https://doi.org/10.1038/nature04764">DOI
+10.1038/nature04764</a></p>
+<p>[B3] Nutman, A. P., et al. (2016). Rapid emergence of life shown by
+discovery of 3,700-million-year-old microbial structures.
+<em>Nature</em>, 537, 535–538. <a
+href="https://doi.org/10.1038/nature19355">DOI 10.1038/nature19355</a>.
+Allwood, A. C., et al. (2018). Reassessing evidence of life in
+3,700-million-year-old rocks of Greenland. <em>Nature</em>, 563,
+241–244. <a href="https://doi.org/10.1038/s41586-018-0610-4">DOI
+10.1038/s41586-018-0610-4</a></p>
+<p>[B4] Miao, L., et al. (2024). 1.63-billion-year-old multicellular
+eukaryotes from the Chuanlinggou Formation in North China. <em>Science
+Advances</em>, 10, eadk3208. <a
+href="https://doi.org/10.1126/sciadv.adk3208">DOI
+10.1126/sciadv.adk3208</a></p>
+<p>[B5] Gibson, T. M., et al. (2018). Precise age of Bangiomorpha
+pubescens dates the origin of eukaryotic photosynthesis.
+<em>Geology</em>, 46, 135–138. <a
+href="https://doi.org/10.1130/G39829.1">DOI 10.1130/G39829.1</a></p>
+<p>[B6] Ma, X., Hou, X., Edgecombe, G. D., &amp; Strausfeld, N. J.
+(2012). Complex brain and optic lobes in an early Cambrian arthropod.
+<em>Nature</em>, 490, 258–261. <a
+href="https://doi.org/10.1038/nature11495">DOI
+10.1038/nature11495</a></p>
+<p>[B7] Long, J. A., Trinajstic, K., Young, G. C., &amp; Senden, T.
+(2008). Live birth in the Devonian period. <em>Nature</em>, 453,
+650–652. <a href="https://doi.org/10.1038/nature06966">DOI
+10.1038/nature06966</a></p>
+<p>[B8] Recknagel, H., Kamenos, N. A., &amp; Elmer, K. R. (2021).
+Evolutionary origins of viviparity consistent with palaeoclimate and
+lineage diversification. <em>Journal of Evolutionary Biology</em>, 34,
+1167–1176. <a href="https://doi.org/10.1111/jeb.13886">DOI
+10.1111/jeb.13886</a></p>
+<p>[B9] Taylor, A. H., Hunt, G. R., Holzhaider, J. C., &amp; Gray, R. D.
+(2007). Spontaneous metatool use by New Caledonian crows. <em>Current
+Biology</em>, 17, 1504–1507. <a
+href="https://doi.org/10.1016/j.cub.2007.07.057">DOI
+10.1016/j.cub.2007.07.057</a></p>
+<p>[G1] International Commission on Stratigraphy. (2026).
+<em>International Chronostratigraphic Chart</em>, 2026/06. <a
+href="https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf">Çizelge</a></p>
+<p>[G2] Burgess, S. D., Bowring, S., &amp; Shen, S.-Z. (2014).
+High-precision timeline for Earth’s most severe extinction.
+<em>Proceedings of the National Academy of Sciences</em>, 111,
+3316–3321. <a href="https://doi.org/10.1073/pnas.1317692111">DOI
+10.1073/pnas.1317692111</a></p>
+<p>[G3] Renne, P. R., et al. (2013). Time scales of critical events
+around the Cretaceous-Paleogene boundary. <em>Science</em>, 339,
+684–687. <a href="https://doi.org/10.1126/science.1230492">DOI
+10.1126/science.1230492</a>. Lyson, T. R., et al. (2019). Exceptional
+continental record of biotic recovery after the Cretaceous-Paleogene
+mass extinction. <em>Science</em>, 366, 977–983. <a
+href="https://doi.org/10.1126/science.aay2268">DOI
+10.1126/science.aay2268</a></p>
+<p>[G4] Richter, D., et al. (2017). The age of the hominin fossils from
+Jebel Irhoud, Morocco, and the origins of the Middle Stone Age.
+<em>Nature</em>, 546, 293–296. <a
+href="https://doi.org/10.1038/nature22335">DOI 10.1038/nature22335</a>.
+Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and
+the pan-African origin of Homo sapiens. <em>Nature</em>, 546, 289–292.
+<a href="https://doi.org/10.1038/nature22336">DOI
+10.1038/nature22336</a></p>
+<p>[G5] International Union of Geological Sciences &amp; International
+Commission on Stratigraphy. (2024). Joint statement on the proposal for
+the Anthropocene as a formal unit of the Geologic Time Scale. <a
+href="https://quaternary.stratigraphy.org/working-groups/anthropocene">Ortak
+açıklama</a></p>
+<p>[G6] Bernardi, M., Gianolla, P., Petti, F. M., Mietto, P., &amp;
+Benton, M. J. (2018). Dinosaur diversification linked with the Carnian
+Pluvial Episode. <em>Nature Communications</em>, 9, 1499. <a
+href="https://doi.org/10.1038/s41467-018-03996-1">DOI
+10.1038/s41467-018-03996-1</a></p>
+<p>[R1] <em>Al-Qurʾān</em>. <a href="https://quran.com/7/54">Al-Aʿrāf
+7:54</a>, <a href="https://quran.com/11/7">Hūd 11:7</a>, <a
+href="https://quran.com/57/4">Al-Ḥadīd 57:4</a>, <a
+href="https://quran.com/11/36-49">Hūd 11:36–49</a>, <a
+href="https://quran.com/11/81-83">Hūd 11:81–83</a>, <a
+href="https://quran.com/17/15">Al-Isrāʾ 17:15</a>, <a
+href="https://quran.com/29/14-15">Al-ʿAnkabūt 29:14–15</a>, <a
+href="https://quran.com/29/38-40">29:38–40</a>, <a
+href="https://quran.com/69/4-8">Al-Ḥāqqah 69:4–8</a>, <a
+href="https://quran.com/82/17-19">Al-Infiṭār 82:17–19</a>.</p>
+<p>[R2] Nursî, S. <em>Sözler</em>. On Dördüncü Söz, Birincisi. <a
+href="https://www.risaleinurenstitusu.org/kulliyat/sozler/189/">Risale-i
+Nur Enstitüsü, s. 189</a>.</p>
+<p>[R3] Diyanet İşleri Başkanlığı. <em>Kur’an Yolu Tefsiri</em>. <a
+href="https://kuran.diyanet.gov.tr/kuran?ayet=54&amp;mode=tefsir&amp;sure=7">A‘râf
+7:54</a> ve <a
+href="https://kuran.diyanet.gov.tr/mushaf/kuran-tefsir-1/H%C3%BBd-S%C3%BBresi-11/ayet-38/diyanet-isleri-baskanligi-meali-1">Hûd
+11:42–43</a>.</p>
+</body></html>
