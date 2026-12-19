@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-19",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 72,
@@ -1791,27 +1791,38 @@
       "related_topics": [],
       "science_order": 32,
       "science_section": 6,
-      "title": "Arkeolojik dönem göstergeleri ve ahlaki faillik",
-      "title_en": "Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility",
-      "question": "Arkeolojik tarihlemeyle ahlaki faillik hakkında ne söylenebilir?",
+      "title": "Faillik ve Sorumluluk",
+      "title_en": "Agency and Responsibility",
+      "question": "Faillik bir olayda nasıl kurulur ve sorumluluk nasıl bilinir?",
       "route": "makaleler/L2-K03.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-K03/v09/en.html"
+          "path": "publications/L2-K03/v10-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/L2-K03/v10-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-K03/v09/ku.html"
+          "path": "publications/L2-K03/v10-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-K03/v09/index.html",
-      "machine_path": "publications/L2-K03/v09/MACHINE-READABLE.json",
+      "files_path": "publications/L2-K03/v10-r01/index.html",
+      "machine_path": "publications/L2-K03/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "title_ku": "Kirdekarî û Berpirsiyarî",
+      "doi": "10.5281/zenodo.25416085",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25416085",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-FORMAL-01",
@@ -1825,19 +1836,39 @@
       ],
       "science_order": 33,
       "science_section": 7,
-      "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
+      "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
       "title_en": "Composition, Revisable Verification and Termination in Zanistarast Operators",
       "question": "Düzeltilebilir doğrulama hangi koşullarda sonlanır?",
       "route": "makaleler/Y03-FORMAL-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-FORMAL-01/v04-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-FORMAL-01/v04-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-FORMAL-01/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-FORMAL-01/v04-r01/index.html",
+      "machine_path": "publications/Y03-FORMAL-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "title_ku": "Pêkvekirin, Piştrastkirina Sererastbar û Bidawîbûn di Operatorên Zanistarastê de",
+      "doi": "10.5281/zenodo.25424330",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25424330",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-BILIM-DIN-01",
@@ -1851,19 +1882,39 @@
       ],
       "science_order": 34,
       "science_section": 7,
-      "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
+      "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
       "title_en": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
       "question": "Bilimsel ve dinî yorumlar hangi koşullarda birbirini sınar?",
       "route": "makaleler/Y03-BILIM-DIN-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-BILIM-DIN-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-BILIM-DIN-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-BILIM-DIN-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-BILIM-DIN-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "title_ku": "Zanist û Dîn: Qadên Ravekirinê, Pirên Şîrovekirinê û Ceribandina Du Alî",
+      "doi": "10.5281/zenodo.25424393",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25424393",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "L2-ENF",
@@ -1878,19 +1929,39 @@
       ],
       "science_order": 35,
       "science_section": 7,
-      "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
+      "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
       "title_en": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
       "question": "Aktarım hatası ile savın yanlışlığı nasıl ayrılır?",
       "route": "makaleler/L2-ENF.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/L2-ENF/v08-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/L2-ENF/v08-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/L2-ENF/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/L2-ENF/v08-r01/index.html",
+      "machine_path": "publications/L2-ENF/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "title_ku": "Qebûlkirina Îdîayê û Rêya Veguhastina Wê: Çewtiyên Çavkanî, Tomar û Kodê",
+      "doi": "10.5281/zenodo.25424429",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25424429",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-KANIT-KABUL-01",
@@ -1904,19 +1975,39 @@
       ],
       "science_order": 36,
       "science_section": 7,
-      "title": "Bilimsel kanıttan sorumlu kabule",
+      "title": "Bilimsel Kanıttan Sorumlu Kabule",
       "title_en": "From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast",
       "question": "Kanıttan sorumlu kabule hangi gerekçelerle geçilir?",
       "route": "makaleler/Y03-KANIT-KABUL-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-KANIT-KABUL-01/v04-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-KANIT-KABUL-01/v04-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-KANIT-KABUL-01/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-KANIT-KABUL-01/v04-r01/index.html",
+      "machine_path": "publications/Y03-KANIT-KABUL-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "title_ku": "Ji Delîla Zanistî Ber bi Pejirandina Berpirsiyar ve: Rastî, Sererastkirin û Desthilat di Zanistarastê de",
+      "doi": "10.5281/zenodo.25424465",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25424465",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "NEWROZA-KAWA-01",

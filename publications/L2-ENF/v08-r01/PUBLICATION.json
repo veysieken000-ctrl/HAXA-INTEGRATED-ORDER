@@ -1,0 +1,248 @@
+{
+  "article_id": "L2-ENF",
+  "scientific_version": "v08-r01",
+  "doi": "10.5281/zenodo.25424429",
+  "title": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
+  "titles": {
+    "en": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
+    "tr": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
+    "kmr": "Qebûlkirina Îdîayê û Rêya Veguhastina Wê: Çewtiyên Çavkanî, Tomar û Kodê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "concept_doi": "10.5281/zenodo.25424428",
+  "zenodo_record_url": "https://zenodo.org/records/25424429",
+  "license": "CC-BY-4.0",
+  "scientific_original_language": "en",
+  "schema": "zanistarast.publication.v2",
+  "version": "v08-r01",
+  "code": "ZS-METHOD-32",
+  "queue_position": 35,
+  "doi_url": "https://doi.org/10.5281/zenodo.25424429",
+  "doi_link": "https://zenodo.org/records/25424429",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "doi_bearing_publication_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/L2-ENF/v08-r01/index.html",
+  "readings": {
+    "en": "publications/L2-ENF/v08-r01/en.html",
+    "tr": "publications/L2-ENF/v08-r01/tr.html",
+    "kmr": "publications/L2-ENF/v08-r01/ku.html"
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25424429",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/L2-ENF/v08-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "article/L2-ENF-EN-v08-r01.md",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 18436,
+      "sha256": "b7b5bf9d2911fd6dba5ea81205ff1bea8e7ca62bd2f4ef41253a7eda9a966562",
+      "git_blob": "8c603b01d1216ae8aaca0a3092628845f8853eba"
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.docx",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 20397,
+      "sha256": "0485d41947999512b0eb88680c5b01d807f60f019c183bcc4e19644455e91ca6",
+      "git_blob": "f35f057971a65bd4b37278a757d54658bd8b3f7d"
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.pdf",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 185136,
+      "sha256": "3e3bccfa5537634860e536f97f8e487ce6378d924b6de81d7f652175ff9659dc",
+      "git_blob": "47706220c160e5015d660ea26bae2250229c8775"
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.html",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 42181,
+      "sha256": "aa8a0098963e1c0ec95219f43a7b15b4e3d06f602f2f3dbcb25a6caf0535ee1b",
+      "git_blob": "1b36930a593bf5f9e153caa04259abb6ea7dd20e"
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.fulltext.json",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 18971,
+      "sha256": "d2d1489b32235cfdba7e08b5d9c32bc526b10056f6e4d4ee83bf3356567bf9b3",
+      "git_blob": "b050c97dd710d2938a09177c809f52c0efad4082"
+    },
+    {
+      "file": "article/L2-ENF-TR-v08-r01.md",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 15992,
+      "sha256": "0d58ad78da562540b6097ecdbb9756b0c1cacfdf9e06de584038c942b4dbe3fc",
+      "git_blob": "1da71f92dc82357889e5ee3d64e1f051870749ab"
+    },
+    {
+      "file": "article/L2-ENF-TR-v08-r01.docx",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 19300,
+      "sha256": "7e5346f0bc5ef51119cb298eb43e8652f021aa0e821d52e80c8e1a2ae085977a",
+      "git_blob": "7de1c1fb10d56dc0a72bcc010d493f144f81281a"
+    },
+    {
+      "file": "article/L2-ENF-TR-v08-r01.pdf",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 179798,
+      "sha256": "97888e7bf7e97664e16a2b3eac0f1c86a27823881fd82b54fcdc83ce7230093e",
+      "git_blob": "951e3dbfd11137c3dfc3e25a7834ba30a8cb6048"
+    },
+    {
+      "file": "article/L2-ENF-TR-v08-r01.html",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 35934,
+      "sha256": "3272cb807d7e1f7bf7b0a65455534443e9050d0982229c12b1070b09c0bc94f3",
+      "git_blob": "30188bfdfe4b7e9acf6e3815ba2b5f57f9c080ca"
+    },
+    {
+      "file": "article/L2-ENF-TR-v08-r01.fulltext.json",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-TR-v08-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 16490,
+      "sha256": "299a361431931b4c6b996814421d4e7fb6fdcdf878e89b9dcc1ada3010aa6c6b",
+      "git_blob": "9da65bd99616ce87fdf293c3da5df1a0718b89c7"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.md",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 18461,
+      "sha256": "03af4e5b4afd26b22b04defae788223b7dd72fa1ad11fbc89ba852fef2b484ff",
+      "git_blob": "d7752ced9354a5476022e016d2578c897d79774f"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.docx",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 20336,
+      "sha256": "f33f5de7e19b175be06d2d9376a3b79e6b08b9c23f4ce63027d17c82ca197868",
+      "git_blob": "ec68ff18c1a308d9d918b0ea9dc28890f3256981"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.pdf",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 196647,
+      "sha256": "bf13991174b2eb05f1c0e177c654fbaf5457487917dfbef66f5cd249bc1795d4",
+      "git_blob": "e248591a8780f597239f61e873eee17d8227aaae"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.html",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 50011,
+      "sha256": "480f7f7209bd46f352593d3e7e510bd6cbbcf0ec806bcf104c68b05d0857d990",
+      "git_blob": "1319782f36a9d92f1096960e562fef2534e8b893"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.fulltext.json",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 18981,
+      "sha256": "cac81d4a4ecfd7b7f2f09e4d8ecd7e6274cc9eb69cb87cd927b2e09be319cbbe",
+      "git_blob": "7a1c8387eb33752229d17c7e47de4c8c25a83de2"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/L2-ENF/v08-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 293,
+      "sha256": "53ab7db9b1cf4b8cb28c7351339279852b444831688c7446ca55cd85ecf690be",
+      "git_blob": "5659aed81d27e2402688d8ba3565080b589b64cd"
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.metadata.json",
+      "path": "publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.metadata.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.metadata.json",
+      "language": "en",
+      "format": "metadata.json",
+      "bytes": 1642,
+      "sha256": "daac769474998f9f637d23f3d3e6edd2b232ac03b31da09b42f40cc42e5f44fe",
+      "git_blob": "868ae96ace85c45cba1e9d2272587365ebb58fe2"
+    },
+    {
+      "file": "supplement/L2-ENF-v08-r01-checks.py",
+      "path": "publications/L2-ENF/v08-r01/supplement/L2-ENF-v08-r01-checks.py",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/supplement/L2-ENF-v08-r01-checks.py",
+      "language": "und",
+      "format": "py",
+      "bytes": 8308,
+      "sha256": "c972afd2e52b7d1d9ceafa984dfe8e5e08ff46bf881f19d24a8f40dc40bddf5b",
+      "git_blob": "35228517fb523a5a610c2b09749cb2bb52e1c3fc"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "L2-ENF-v08-r01-checks.py",
+      "url": "supplement/L2-ENF-v08-r01-checks.py",
+      "bytes": 8308,
+      "sha256": "c972afd2e52b7d1d9ceafa984dfe8e5e08ff46bf881f19d24a8f40dc40bddf5b"
+    }
+  ],
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "source_verification": {
+    "english_and_kurmanji_showcase_files": 11,
+    "turkish_source_files": 5,
+    "sha256_verified": true
+  }
+}

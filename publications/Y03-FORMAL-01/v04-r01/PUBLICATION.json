@@ -1,0 +1,248 @@
+{
+  "article_id": "Y03-FORMAL-01",
+  "scientific_version": "v04-r01",
+  "doi": "10.5281/zenodo.25424330",
+  "title": "Composition, Revisable Verification and Termination in Zanistarast Operators",
+  "titles": {
+    "en": "Composition, Revisable Verification and Termination in Zanistarast Operators",
+    "tr": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
+    "kmr": "Pêkvekirin, Piştrastkirina Sererastbar û Bidawîbûn di Operatorên Zanistarastê de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "concept_doi": "10.5281/zenodo.25424329",
+  "zenodo_record_url": "https://zenodo.org/records/25424330",
+  "license": "CC-BY-4.0",
+  "scientific_original_language": "en",
+  "schema": "zanistarast.publication.v2",
+  "version": "v04-r01",
+  "code": "ZS-METHOD-52",
+  "queue_position": 33,
+  "doi_url": "https://doi.org/10.5281/zenodo.25424330",
+  "doi_link": "https://zenodo.org/records/25424330",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "doi_bearing_publication_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/Y03-FORMAL-01/v04-r01/index.html",
+  "readings": {
+    "en": "publications/Y03-FORMAL-01/v04-r01/en.html",
+    "tr": "publications/Y03-FORMAL-01/v04-r01/tr.html",
+    "kmr": "publications/Y03-FORMAL-01/v04-r01/ku.html"
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25424330",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/Y03-FORMAL-01/v04-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "article/Y03-FORMAL-01-EN-v04-r01.md",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 22995,
+      "sha256": "268926e71ee8d1f78f91700f31405651ad96a4fe17a0528f3de5ba08361000ef",
+      "git_blob": "e3dda086acf9bc6aa833bb9877c05b312506a8d1"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-EN-v04-r01.docx",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 21813,
+      "sha256": "7e5aa4ba8f3a5fcfbc040941e0a8aba04894e026f5a2d460d881bb1ffd8d0b53",
+      "git_blob": "3dc40a24953595e7999fedc26e458e4b79791166"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-EN-v04-r01.pdf",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 179727,
+      "sha256": "b8e2e2d2726a5ab9e4e6ca0aa5daae1e63064903429046ad6e20a91381422568",
+      "git_blob": "638e2ed3eb1a0ae7289ccd19a8634ff5f1e94353"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-EN-v04-r01.html",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 40709,
+      "sha256": "f043be1606c8e42180b79c865de46160fade5a07318f8f31cfe1b17cc891e9b9",
+      "git_blob": "d84c21cc1e54f8fd2c8c65c8691b52fedde74580"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-EN-v04-r01.fulltext.json",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 23554,
+      "sha256": "80705fa6bc7982df40bd37a59c1058f679ef1db733f12fec02c67329e74749f5",
+      "git_blob": "1599e541581bd9cf49d02b57f17b16ae7a06d872"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-TR-v04-r01.md",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 18663,
+      "sha256": "3bca1733e1e67089db436d2ba6dff8300037e32c628df5287255f906375bd9d6",
+      "git_blob": "fa62a0b7dc39635e92d6beb3805281691d31c467"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-TR-v04-r01.docx",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 20770,
+      "sha256": "b868390d1dde3a10e5ba3b94a19a9d47e8f31a316d4d56e2f4efd622fb5fed95",
+      "git_blob": "283c6516fd7f298434b9ffbd2ecc1739b05ef7a1"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-TR-v04-r01.pdf",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 184475,
+      "sha256": "9aa75b4717052f9d647667604fe27bf9e0f9a98e29eec0b21291ffa43c042e99",
+      "git_blob": "fcae74d30c5ed40cf803e06497340225008215bb"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-TR-v04-r01.html",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 46938,
+      "sha256": "56cfb41d0759962824c585e8deea2f9e7f31338b089aff1ddd8d7ed7a95f86ea",
+      "git_blob": "4d429759996ed499cb6f9502f7c6051da1bda39c"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-TR-v04-r01.fulltext.json",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-TR-v04-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 19190,
+      "sha256": "be28d45c57885330d222bc3fd4f333c4e6f9ecc2d56282bd6e8eb511e80f656e",
+      "git_blob": "118e13814ddff523545208aad85bc23ecdc35a4d"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-KU-v04-r01.md",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 20494,
+      "sha256": "8a3ed9d372eabc28e58b1d4b25208703d1f9bae05b76479d541911e7275bb24c",
+      "git_blob": "da70bfc5ab4c9ae105be232a9efe60f3f6d571cc"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-KU-v04-r01.docx",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 20342,
+      "sha256": "72769d5eeb9ad1bcb396ba54f4989e251ecb974758174d9a92375b3224a19253",
+      "git_blob": "004db4a7571237dfe59bb0783dca21347c06c127"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-KU-v04-r01.pdf",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 165103,
+      "sha256": "3d42119ea02835cf5d5dc2a24f0313d3341647f02b8b39e73b4128f56500e0be",
+      "git_blob": "ca4c517f590706f7d42481e3707a9e96510e3eaa"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-KU-v04-r01.html",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 33425,
+      "sha256": "78218f92df9d56a9981d995a49b8f6f4a39a9b0a8da3bcdd22a632b7664a0219",
+      "git_blob": "fa0c9f8ad40a8401057c8478344c4649ad70ed25"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-KU-v04-r01.fulltext.json",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-KU-v04-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 21016,
+      "sha256": "773e76e42ef4716a7e9cd65fc2f5bd39e1f0be41e184425d819d12a36fd78923",
+      "git_blob": "81587d0060ab41db3be9d03345125ac125c1a2fa"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-FORMAL-01/v04-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 301,
+      "sha256": "2df228556e122139448ad5262976bcfd87c7c23d4217e3d73d689e55dda1406d",
+      "git_blob": "c4665cef06710a692542311c046bfa1e0c53ae4d"
+    },
+    {
+      "file": "article/Y03-FORMAL-01-EN-v04-r01.metadata.json",
+      "path": "publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.metadata.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/article/Y03-FORMAL-01-EN-v04-r01.metadata.json",
+      "language": "en",
+      "format": "metadata.json",
+      "bytes": 1803,
+      "sha256": "4aff5003cea6778718643bd8815ec7d59af68492a8143300d96b4792cb19a4ac",
+      "git_blob": "400bcbb5af66ecbd7b115d4d6669c3ea8450e649"
+    },
+    {
+      "file": "supplement/Y03-FORMAL-01-v04-r01-checks.py",
+      "path": "publications/Y03-FORMAL-01/v04-r01/supplement/Y03-FORMAL-01-v04-r01-checks.py",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/supplement/Y03-FORMAL-01-v04-r01-checks.py",
+      "language": "und",
+      "format": "py",
+      "bytes": 9274,
+      "sha256": "bfd5c1d7df4cf1b7807400b9146039376dc23819820ee41bb76c113361184c16",
+      "git_blob": "62b5083c80ddd8e98dcd629acb51d5c725b96c78"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "Y03-FORMAL-01-v04-r01-checks.py",
+      "url": "supplement/Y03-FORMAL-01-v04-r01-checks.py",
+      "bytes": 9274,
+      "sha256": "bfd5c1d7df4cf1b7807400b9146039376dc23819820ee41bb76c113361184c16"
+    }
+  ],
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "source_verification": {
+    "english_and_kurmanji_showcase_files": 11,
+    "turkish_source_files": 5,
+    "sha256_verified": true
+  }
+}

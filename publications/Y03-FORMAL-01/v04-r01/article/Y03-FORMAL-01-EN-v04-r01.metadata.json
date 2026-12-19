@@ -1,0 +1,22 @@
+{
+  "schema": "zanistarast.manuscript.publication-metadata.v1",
+  "article_id": "Y03-FORMAL-01",
+  "code": "ZS-METHOD-52",
+  "version": "v04-r01",
+  "language": "en",
+  "title": "Composition, Revisable Verification and Termination in Zanistarast Operators",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "0009-0000-8560-6826",
+  "abstract": "A research assessment can combine checks on what a record describes, the grounds of a claim, the use of resources, the authority to act and the appraisal of results. This article specifies typed composition for the corresponding Hebûn, Zanabûn, Mabûn, Rabûn and Rasterast operations. A stage returns success, reasoned failure or an unresolved result, together with an ordered report. Composition is associative and has identities among finitely returning operations that obey the interface. A chain of successes preserves a stated property when each stage supplies a local contract and each transition meets the next precondition. An append-only assessment record lets the current decision reopen while the earlier appraisal remains recoverable. A finite positive support calculus derives the least closure from warranted roots and bounds the claims to review after a root is withdrawn. Finite return requires local termination or a bounded interpreter whose steps and final reporting terminate. Fuel exhaustion produces an unresolved result, while a completed result at the budget boundary is retained. The proofs and finite checks specify an inspectable interface for a particular methodological use of Zanistarast.",
+  "keywords": [
+    "Zanistarast",
+    "typed composition",
+    "Rasterast",
+    "revisable verification",
+    "positive support",
+    "termination"
+  ],
+  "resource_type": "publication-article",
+  "license": "CC-BY-4.0",
+  "doi": null
+}

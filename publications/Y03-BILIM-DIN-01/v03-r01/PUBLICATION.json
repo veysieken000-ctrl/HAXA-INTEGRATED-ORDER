@@ -1,0 +1,231 @@
+{
+  "article_id": "Y03-BILIM-DIN-01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25424393",
+  "title": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
+  "titles": {
+    "en": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
+    "tr": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
+    "kmr": "Zanist û Dîn: Qadên Ravekirinê, Pirên Şîrovekirinê û Ceribandina Du Alî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "concept_doi": "10.5281/zenodo.25424392",
+  "zenodo_record_url": "https://zenodo.org/records/25424393",
+  "license": "CC-BY-4.0",
+  "scientific_original_language": "en",
+  "schema": "zanistarast.publication.v2",
+  "version": "v03-r01",
+  "code": "ZS-METHOD-47",
+  "queue_position": 34,
+  "doi_url": "https://doi.org/10.5281/zenodo.25424393",
+  "doi_link": "https://zenodo.org/records/25424393",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "doi_bearing_publication_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+  "readings": {
+    "en": "publications/Y03-BILIM-DIN-01/v03-r01/en.html",
+    "tr": "publications/Y03-BILIM-DIN-01/v03-r01/tr.html",
+    "kmr": "publications/Y03-BILIM-DIN-01/v03-r01/ku.html"
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25424393",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/Y03-BILIM-DIN-01/v03-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.md",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 23539,
+      "sha256": "c9090f97a0aecfb622b6576f4147111253bb9e0a6389135bc9915c444dc9d088",
+      "git_blob": "54a9f7729200ccb741a54a9fb2a952401f994afa"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.docx",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 21919,
+      "sha256": "117954832e3f663f5ada4f43d22ee8a37b1a4ffb5254661808f3a49fe478697a",
+      "git_blob": "643c9d8f34beacb6d70b96ff551fafedc80cd1ed"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 141779,
+      "sha256": "a371651cd5915c856dddc0ec32bb8705339412be466b26d3a594b05e6e93c6c1",
+      "git_blob": "9c66db9fe3fdbd4081faa617cec540ac1685b0ef"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.html",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 28720,
+      "sha256": "aaaff9191d47d2b773a397dcf584db3ff1d795bef911afe039d13a08bbdd9616",
+      "git_blob": "4e95cf20357db4eb0528e6f0da0f6740cb46313f"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 24027,
+      "sha256": "5cbc1d57e14db1d97fdf47804712f5241122a1b45771916937aa1748369a3464",
+      "git_blob": "65edf0ac7c1a847f39e6c8a97be566a671a93386"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-TR-v03-r01.md",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 24261,
+      "sha256": "b2fedf91a439e9950316edb557c165efeecf649553b820eb61fe8657e093f8cb",
+      "git_blob": "4bd4ab13150e26569aeda14a6316b328404055c9"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-TR-v03-r01.docx",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 22141,
+      "sha256": "bc5aa0242aecd93fbae10de3d52c3417348be6076b4fc666962bb6991ab49789",
+      "git_blob": "7b7bbdc2cff889048dff70785132b08eacb23260"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 173038,
+      "sha256": "325b073015d4648511d195ef7afd59f1b99bea16a6c5f4f41653bc40e9156e84",
+      "git_blob": "3cd037adab9112cad4c9161ab3555b2facadfdd1"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-TR-v03-r01.html",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 32153,
+      "sha256": "0f765c9e6b834cd7c57da4dd477f000bdb251c811c3925a4d8688399cfb4c3eb",
+      "git_blob": "2bb0d54918b00fddf20dbbff5e7b3513ebfd722c"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-TR-v03-r01.fulltext.json",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-TR-v03-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 24729,
+      "sha256": "26248c30258442de069004c3137dda3795a4b959dfe387249c215f520a274495",
+      "git_blob": "69e30ea27ae356f261687e94afff9418d89676e5"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.md",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 20960,
+      "sha256": "a14b092f6ee8734c1d90fd02c9b68b937eaf3e8f6811a188e004e45f2458a263",
+      "git_blob": "eac7489a6aba2cd11e606eeed23cea079f7118ee"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.docx",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 20812,
+      "sha256": "a11830bd9f65a4de8dbd913cd4cdf84a2c2fc58cee167e1fccd2229dd149ea74",
+      "git_blob": "051d629fa3361c73ad33fa54df646ff3dcad5b82"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 137544,
+      "sha256": "20e5ce5a1fd4c402970eff753dbd1b65b2b1ed8437692eacb42d077d125b8818",
+      "git_blob": "e70628fef2fbac3f29d1b2f091b11100cf8f6cab"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.html",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 26029,
+      "sha256": "731391bf402632f703e57481346bd2adaa7ff2e0e7b53517751c78f9a53e2731",
+      "git_blob": "b17a16e212f7a5b1ba74792b3312b31d3a756cc5"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 21433,
+      "sha256": "761fe5852ba9e33b4db5dbdc19ceae2335da4ece538f4a903d536bcef70032e2",
+      "git_blob": "b60ae831f66d4b4ffa39add100f23fcc97740d5d"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 315,
+      "sha256": "804f92188423d32003ece26225136f1258844fcb93ef9de462ac6363ff7060fe",
+      "git_blob": "9613e3994ea3e743456369e4e039b78f03624e56"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+      "language": "en",
+      "format": "metadata.json",
+      "bytes": 1733,
+      "sha256": "4472473ff3ed9d48a8f8c41b0b35c2120adac8d6a9a97e7b55b50edf6e8383b5",
+      "git_blob": "6fa6e96a92276dd1078fb1303252c2f43c81dcdb"
+    }
+  ],
+  "reproducibility_supplements": [],
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false,
+  "source_verification": {
+    "english_and_kurmanji_showcase_files": 11,
+    "turkish_source_files": 5,
+    "sha256_verified": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "zanistarast.manuscript.publication-metadata.v1",
+  "article_id": "Y03-KANIT-KABUL-01",
+  "code": "ZS-METHOD-27",
+  "version": "v04-r01",
+  "language": "en",
+  "title": "From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "0009-0000-8560-6826",
+  "abstract": "Scientific evidence can justify a proposition, while a person's assent, a joint decision, an actor's authority, and verified implementation each have additional grounds. This article connects those stages in Zanistarast and gives exact conditions for unanimous acceptance and unanimous rejection in a finite community with heterogeneous priors, positive updating weights, and personal thresholds. A common evidence score at or above the largest acceptance bound yields unanimous acceptance. A score at or below the smallest rejection bound yields unanimous rejection. The interval between them leaves the collective verdict open. When evidence changes, a decision can be revised with its earlier grounds still available for inspection. Exact rational checks cover 2,340 individual and 73,125 ordered two-person comparisons for the acceptance model, and 1,215 and 164,025 respectively for the two-threshold extension. The model concerns specified assumptions and synthetic examples. Its institutional counterpart requires that a decision, its mandate, available means, and an outcome check refer to the same action and scope. This connects scientific criticism and responsible assent through correction while preserving the distinct grounds of truth, voluntary action, and authority.",
+  "keywords": [
+    "scientific evidence",
+    "responsible assent",
+    "Zanabûn",
+    "Rasterast",
+    "Rabûn",
+    "adverse evidence",
+    "implementation authority"
+  ],
+  "resource_type": "publication-article",
+  "license": "CC-BY-4.0",
+  "doi": null
+}

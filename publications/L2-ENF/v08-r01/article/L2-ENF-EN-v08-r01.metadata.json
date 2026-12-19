@@ -1,0 +1,23 @@
+{
+  "schema": "zanistarast.manuscript.publication-metadata.v1",
+  "article_id": "L2-ENF",
+  "code": "ZS-METHOD-32",
+  "version": "v08-r01",
+  "language": "en",
+  "title": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
+  "author": "Veysi yê MALA SAF",
+  "orcid": "0009-0000-8560-6826",
+  "abstract": "A correct conclusion can be reached through a defective path, and an accurate transmission can preserve a false report. I distinguish a claim’s correspondence with an event, the fidelity of its transmission, and the grounds for accepting it. A fixed-code binary model separates source, channel and decoding deviations. Eight of its sixteen assignments have correct outputs, including six in which two deviations cancel. A single intermediate value leaves fidelity unresolved even when both endpoints are given. Matching both boundaries of one attempt, or independently establishing the result of comparing them, identifies the channel deviation under the stated recording premises. When boundary records may err, the channel is identified exactly when all compatible recording errors have the same parity. An uncertain event reference can leave source and endpoint accuracy open while a warranted channel comparison still settles fidelity. I also derive sharp bounds on defect detection when component references are missing in a proposed review comparison.",
+  "keywords": [
+    "testimony",
+    "provenance",
+    "transmission fidelity",
+    "recording parity",
+    "epistemic luck",
+    "Zanabûn",
+    "Rasterast"
+  ],
+  "resource_type": "publication-article",
+  "license": "CC-BY-4.0",
+  "doi": null
+}
