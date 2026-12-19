@@ -62,15 +62,21 @@
   },
   "files": [
     {
-      "file": "article/H05-EN-v09-r01.md.txt",
-      "path": "publications/H05/v09-r01/article/H05-EN-v09-r01.md.txt",
+      "file": "article/H05-EN-v09-r01.md.gz",
+      "path": "publications/H05/v09-r01/article/H05-EN-v09-r01.md.gz",
       "language": "en",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-EN-v09-r01.md.txt",
-      "bytes": 41705,
-      "sha256": "0ef6200eb89edeadbdbba9baecaa33d2483048ab51c6db46605fac75a3020959",
-      "git_blob": "ee796bf07886fb06432076fd84878dbb6dd921ba",
-      "download_name": "H05-EN-v09-r01.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-EN-v09-r01.md.gz",
+      "bytes": 15274,
+      "sha256": "8f3b07269e3dad6f4c666c237112a3e6e1e386938788dace361b33fa538df490",
+      "git_blob": "c2814a6ae17e3b0c679a91163020e4d4b57ae51e",
+      "download_name": "H05-EN-v09-r01.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 41705,
+        "sha256": "0ef6200eb89edeadbdbba9baecaa33d2483048ab51c6db46605fac75a3020959",
+        "git_blob": "ee796bf07886fb06432076fd84878dbb6dd921ba"
+      }
     },
     {
       "file": "article/H05-EN-v09-r01.docx",
@@ -113,15 +119,21 @@
       "git_blob": "6ebba92566b43b87d392103bee1ad4285ac258c1"
     },
     {
-      "file": "article/H05-KU-v09-r01.md.txt",
-      "path": "publications/H05/v09-r01/article/H05-KU-v09-r01.md.txt",
+      "file": "article/H05-KU-v09-r01.md.gz",
+      "path": "publications/H05/v09-r01/article/H05-KU-v09-r01.md.gz",
       "language": "kmr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-KU-v09-r01.md.txt",
-      "bytes": 44299,
-      "sha256": "555315ddb15bf519edde7ce3fe755c761c26c4ec2cb441bf483c6f140226f8cb",
-      "git_blob": "5c511703465fd7ecac75d91089093026a73955af",
-      "download_name": "H05-KU-v09-r01.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-KU-v09-r01.md.gz",
+      "bytes": 15480,
+      "sha256": "62271f4afa2fc67b648b8aebee9a802fb2315e1fde0ecafa54a6287f01e852cc",
+      "git_blob": "d30b2717b633bfcec7b2007ef3e43c32fc8361ab",
+      "download_name": "H05-KU-v09-r01.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 44299,
+        "sha256": "555315ddb15bf519edde7ce3fe755c761c26c4ec2cb441bf483c6f140226f8cb",
+        "git_blob": "5c511703465fd7ecac75d91089093026a73955af"
+      }
     },
     {
       "file": "article/H05-KU-v09-r01.docx",
@@ -164,15 +176,21 @@
       "git_blob": "e7165c3c763a5593c664e5d3b98522e094fe778b"
     },
     {
-      "file": "article/H05-TR-v09-r01.md.txt",
-      "path": "publications/H05/v09-r01/article/H05-TR-v09-r01.md.txt",
+      "file": "article/H05-TR-v09-r01.md.gz",
+      "path": "publications/H05/v09-r01/article/H05-TR-v09-r01.md.gz",
       "language": "tr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-TR-v09-r01.md.txt",
-      "bytes": 42977,
-      "sha256": "f8b20dcae5d8fa85a932d71a332cdb207f95373907dd6bf4a742b92a8719f517",
-      "git_blob": "4904aac81c5048eb7ae7e9face00260d69fac02c",
-      "download_name": "H05-TR-v09-r01.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/article/H05-TR-v09-r01.md.gz",
+      "bytes": 15608,
+      "sha256": "6b682721b3d9863ed502368b9f80f72a8e9ba23dd15b46ab17c33c848229b63d",
+      "git_blob": "999e7ee53e2157f1aeec6ebfa2fbbde08f275941",
+      "download_name": "H05-TR-v09-r01.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 42977,
+        "sha256": "f8b20dcae5d8fa85a932d71a332cdb207f95373907dd6bf4a742b92a8719f517",
+        "git_blob": "4904aac81c5048eb7ae7e9face00260d69fac02c"
+      }
     },
     {
       "file": "article/H05-TR-v09-r01.pdf",

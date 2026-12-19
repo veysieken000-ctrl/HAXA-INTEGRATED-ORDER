@@ -62,15 +62,21 @@
   },
   "files": [
     {
-      "file": "article/A13-EN-v06-r01.md.txt",
-      "path": "publications/A13/v06-r01/article/A13-EN-v06-r01.md.txt",
+      "file": "article/A13-EN-v06-r01.md.gz",
+      "path": "publications/A13/v06-r01/article/A13-EN-v06-r01.md.gz",
       "language": "en",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-EN-v06-r01.md.txt",
-      "bytes": 64017,
-      "sha256": "f7861b5f701a4b742529b8dea2068c38f140cc4f760d36327e1df89a4745f573",
-      "git_blob": "62393f30671ac223af500b4f5557e63cc219ee74",
-      "download_name": "A13-EN-v06-r01.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-EN-v06-r01.md.gz",
+      "bytes": 22686,
+      "sha256": "725e76c97cf353f619f35f4481a1eaf814500052492f8535b2caaa2580df3ac8",
+      "git_blob": "4f99f172016dfaad477c01370fa98e5c50d178a3",
+      "download_name": "A13-EN-v06-r01.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 64017,
+        "sha256": "f7861b5f701a4b742529b8dea2068c38f140cc4f760d36327e1df89a4745f573",
+        "git_blob": "62393f30671ac223af500b4f5557e63cc219ee74"
+      }
     },
     {
       "file": "article/A13-EN-v06-r01.docx",
@@ -113,15 +119,21 @@
       "git_blob": "a94389ce9f5e40d2b97b439811e9c1a6adf46dd8"
     },
     {
-      "file": "article/A13-KU-v06-r01.md.txt",
-      "path": "publications/A13/v06-r01/article/A13-KU-v06-r01.md.txt",
+      "file": "article/A13-KU-v06-r01.md.gz",
+      "path": "publications/A13/v06-r01/article/A13-KU-v06-r01.md.gz",
       "language": "kmr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-KU-v06-r01.md.txt",
-      "bytes": 66635,
-      "sha256": "dbca3d6c83e34e63c425a0357ab6a337296180e3288d72074a660f10ca10acfa",
-      "git_blob": "336c688e44aa50f20ab7b858af69dc24cf9d0818",
-      "download_name": "A13-KU-v06-r01.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-KU-v06-r01.md.gz",
+      "bytes": 23114,
+      "sha256": "c42c56aa5df5e2e139dd044ea71e1436b0ac1d351e6626dadd6e2d5d177595c5",
+      "git_blob": "806e898298d9e3fccca36b77d7e4eccd07365735",
+      "download_name": "A13-KU-v06-r01.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 66635,
+        "sha256": "dbca3d6c83e34e63c425a0357ab6a337296180e3288d72074a660f10ca10acfa",
+        "git_blob": "336c688e44aa50f20ab7b858af69dc24cf9d0818"
+      }
     },
     {
       "file": "article/A13-KU-v06-r01.docx",
@@ -174,15 +186,21 @@
       "git_blob": "30d6b1afff2082856f89bbe19e4d5b729f321e71"
     },
     {
-      "file": "article/A13-TR-v06-r01.md.txt",
-      "path": "publications/A13/v06-r01/article/A13-TR-v06-r01.md.txt",
+      "file": "article/A13-TR-v06-r01.md.gz",
+      "path": "publications/A13/v06-r01/article/A13-TR-v06-r01.md.gz",
       "language": "tr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-TR-v06-r01.md.txt",
-      "bytes": 65481,
-      "sha256": "575a2f85bdc43f845bf568094b39606a4f01dac1bdcad15d2b29942e8c0ab260",
-      "git_blob": "45cf8425f5e5314c65fce0d734f4c3ad6e2a3950",
-      "download_name": "A13-TR-v06-r01.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/article/A13-TR-v06-r01.md.gz",
+      "bytes": 22883,
+      "sha256": "16cff1b6dcf3130f1d2433157c3fdd8ca6f4b2dc880472e1eeb2642bf137d802",
+      "git_blob": "75ec94186620fc8215f2b17ddab8b2ae4aea7679",
+      "download_name": "A13-TR-v06-r01.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 65481,
+        "sha256": "575a2f85bdc43f845bf568094b39606a4f01dac1bdcad15d2b29942e8c0ab260",
+        "git_blob": "45cf8425f5e5314c65fce0d734f4c3ad6e2a3950"
+      }
     },
     {
       "file": "article/A13-TR-v06-r01.docx",

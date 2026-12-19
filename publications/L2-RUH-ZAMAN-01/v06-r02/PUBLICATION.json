@@ -62,15 +62,21 @@
   },
   "files": [
     {
-      "file": "article/L2-RUH-ZAMAN-01-EN-v06-r02.md.txt",
-      "path": "publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-EN-v06-r02.md.txt",
+      "file": "article/L2-RUH-ZAMAN-01-EN-v06-r02.md.gz",
+      "path": "publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-EN-v06-r02.md.gz",
       "language": "en",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-EN-v06-r02.md.txt",
-      "bytes": 54533,
-      "sha256": "5291bf8dcff705e6f41f4d5173eca150a4e01c311b9af7400cad724fc88a34dc",
-      "git_blob": "8143c9e742e3c0099f9cbabc1cc6a487a333d18c",
-      "download_name": "L2-RUH-ZAMAN-01-EN-v06-r02.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-EN-v06-r02.md.gz",
+      "bytes": 19596,
+      "sha256": "5bfaa5c6d9709bccf16c706a631f0a67cdb831b54771957c0c551549b6fd042d",
+      "git_blob": "0d320c9773134169e9ddf1f87962a87f0f23585f",
+      "download_name": "L2-RUH-ZAMAN-01-EN-v06-r02.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 54533,
+        "sha256": "5291bf8dcff705e6f41f4d5173eca150a4e01c311b9af7400cad724fc88a34dc",
+        "git_blob": "8143c9e742e3c0099f9cbabc1cc6a487a333d18c"
+      }
     },
     {
       "file": "article/L2-RUH-ZAMAN-01-EN-v06-r02.docx",
@@ -113,15 +119,21 @@
       "git_blob": "58749aab0b6386c599fd2d9bd86cfebcff79d312"
     },
     {
-      "file": "article/L2-RUH-ZAMAN-01-KU-v06-r02.md.txt",
-      "path": "publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-KU-v06-r02.md.txt",
+      "file": "article/L2-RUH-ZAMAN-01-KU-v06-r02.md.gz",
+      "path": "publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-KU-v06-r02.md.gz",
       "language": "kmr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-KU-v06-r02.md.txt",
-      "bytes": 55852,
-      "sha256": "5c4a4438d68cdc5a9a4093480d9035763a3f1164f0ee9c1b2f564f0e4144870b",
-      "git_blob": "9affbb3c52b085e369b94c3cba662c9086e3b3bb",
-      "download_name": "L2-RUH-ZAMAN-01-KU-v06-r02.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-KU-v06-r02.md.gz",
+      "bytes": 19983,
+      "sha256": "54d0c590f17673d1408a1297c7025fbb6ac855793583ae27dedd6bee68503044",
+      "git_blob": "675b2fb903e2212bf472109bc920f4ed0ef41986",
+      "download_name": "L2-RUH-ZAMAN-01-KU-v06-r02.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 55852,
+        "sha256": "5c4a4438d68cdc5a9a4093480d9035763a3f1164f0ee9c1b2f564f0e4144870b",
+        "git_blob": "9affbb3c52b085e369b94c3cba662c9086e3b3bb"
+      }
     },
     {
       "file": "article/L2-RUH-ZAMAN-01-KU-v06-r02.docx",
@@ -174,15 +186,21 @@
       "git_blob": "e498e9b566f4af2785152e3a114f5468f79686a1"
     },
     {
-      "file": "article/L2-RUH-ZAMAN-01-TR-v06-r02.md.txt",
-      "path": "publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-TR-v06-r02.md.txt",
+      "file": "article/L2-RUH-ZAMAN-01-TR-v06-r02.md.gz",
+      "path": "publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-TR-v06-r02.md.gz",
       "language": "tr",
       "format": "md",
-      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-TR-v06-r02.md.txt",
-      "bytes": 55009,
-      "sha256": "3c3e8d5055ea112257d9f50d2cbf3da8abfc093bf46a812f8eab583a8f53bedb",
-      "git_blob": "5ce91d77d934d6e82e76883d8ec95bd03fe87cd1",
-      "download_name": "L2-RUH-ZAMAN-01-TR-v06-r02.md"
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/article/L2-RUH-ZAMAN-01-TR-v06-r02.md.gz",
+      "bytes": 19579,
+      "sha256": "f7b7906193cb146674024ba93ad12db3003c19979953dd25576d3140218227d0",
+      "git_blob": "5e77bc1c0fe90366c4904ab31ff2bfd569f85e6b",
+      "download_name": "L2-RUH-ZAMAN-01-TR-v06-r02.md.gz",
+      "compression": "gzip",
+      "uncompressed": {
+        "bytes": 55009,
+        "sha256": "3c3e8d5055ea112257d9f50d2cbf3da8abfc093bf46a812f8eab583a8f53bedb",
+        "git_blob": "5ce91d77d934d6e82e76883d8ec95bd03fe87cd1"
+      }
     },
     {
       "file": "article/L2-RUH-ZAMAN-01-TR-v06-r02.docx",
