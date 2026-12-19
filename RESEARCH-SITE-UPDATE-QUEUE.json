@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "NEWROZA-KAWA-01@UNVERSIONED",
-  "next_item": "NEWROZA-KAWA-01@UNVERSIONED",
+  "next_queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+  "next_item": "EKOSISTEM-TOPARLANMA-01@v01-r01",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 36,
-    "unchecked": 36
+    "completed": 35,
+    "unchecked": 37
   },
   "ordered_items": [
     {
@@ -3207,34 +3207,297 @@
     {
       "queue_position": 20,
       "execution_order": 20,
-      "article_id": "ZAMAN-SAPMASI-NUH-01",
-      "code": "ZS-TIME-06",
+      "article_id": "EKOSISTEM-TOPARLANMA-01",
+      "code": "ZS-ECO-01",
       "legacy_number": 6,
       "phase": "ZS",
-      "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
-      "scientific_version": "v04-r01",
-      "queue_key": "ZAMAN-SAPMASI-NUH-01@v04-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "title": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
+      "scientific_version": "v01-r01",
+      "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+      "checked": false,
+      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
       "claim": null,
-      "article_route": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
+      "article_route": "makaleler/EKOSISTEM-TOPARLANMA-01.html",
       "required_languages": [
         "en",
         "tr",
         "kmr"
       ],
-      "published_version_doi": "10.5281/zenodo.25182045",
-      "current_public_version": "v04-r01",
-      "current_reading_route": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
-      "completion_evidence": {
-        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-        "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
-        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
-        "published_version_doi": "10.5281/zenodo.25182045",
-        "checked_at": "2026-12-14T23:18:56.731361+00:00"
+      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "published_version_doi": "10.5281/zenodo.25427857",
+      "zenodo_record_url": "https://zenodo.org/records/25427857",
+      "source_repository": "veysieken000-ctrl/hebun-zanabun",
+      "source_commit": "2274267d72529986b4e8246645a864d567044c75",
+      "source_publication_record": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/PUBLICATION.json",
+      "target_version": "v01-r01",
+      "target_reading_route": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+      "showcase_stage_complete": true,
+      "upstream_checked": true,
+      "public_files": [
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+          "bytes": 13312,
+          "sha256": "73da3efc2135b20370e1d310a84427aea4525e3d834c74fb79e4381d3287df23",
+          "git_blob": "0fa1a37a974642355ed8fcaa7c06acec4900fa7c",
+          "language": "en",
+          "format": "md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+          "bytes": 18244,
+          "sha256": "04b53c7cd4814a2b58e68f42dc0d1703d4f27fd6de19662e2e9ed1f08fbb6d7e",
+          "git_blob": "cae7428bb03af3b0481229abbfdc506322cdc965",
+          "language": "en",
+          "format": "docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+          "bytes": 133886,
+          "sha256": "9ca72dcad6ad887595a2e221e32907866df5d15bf3f33627c5c692ffa80c9093",
+          "git_blob": "04e138491b1380f8e6f18de571deff1dfe8ca21a",
+          "language": "en",
+          "format": "pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+          "bytes": 31259,
+          "sha256": "049c88f69a693a42aebf7f91772ca25b05b7a5f6d204ddbf208b349123f2506c",
+          "git_blob": "67277147749453b08011fe3e0eac625903e5cd92",
+          "language": "en",
+          "format": "html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.metadata.json",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.metadata.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.metadata.json",
+          "bytes": 1328,
+          "sha256": "a80527102c40bf156331cac47c248c4f96f40aedf309ec2d2d90e09b7b8a88cb",
+          "git_blob": "11b2e2315aecc57b10c08079a189627c836dac7a",
+          "language": "en",
+          "format": "json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+          "bytes": 43008,
+          "sha256": "347927b233e079b2af5d3248cd726f0729d25084a1d356efb1f764a92448385c",
+          "git_blob": "eb416742903f5058111df5958c5cedfefb564bfe",
+          "language": "en",
+          "format": "json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+          "bytes": 13643,
+          "sha256": "fa714d1e229132252fe6222a4db783f9bfd621e72a07f4ef04f989eb767f6501",
+          "git_blob": "2d421924c84ac0658071b7805a18c3b1d9b1ec79",
+          "language": "kmr",
+          "format": "md",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+          "bytes": 18748,
+          "sha256": "d78938c263a9a272a8e93906103a5891ecf6cb2c3cfb1bef812e6054b9e9b5be",
+          "git_blob": "4d6a4e62619322a2145edbded7cea85c7b8bc4ac",
+          "language": "kmr",
+          "format": "docx",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+          "bytes": 160924,
+          "sha256": "8443dd8d173e4080759db74d5ffc35bdc6cc34e62218645cc8ad70fcaca4be6e",
+          "git_blob": "a34c3614c870f41ff529b9e9f84044974feccb15",
+          "language": "kmr",
+          "format": "pdf",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+          "bytes": 34853,
+          "sha256": "3d8fa44792b84c327732857abfd7993ec13e51d2825f458768cf1cf4f40d726d",
+          "git_blob": "c3b7e75e443433b6c537acc4c88938785fbbf513",
+          "language": "kmr",
+          "format": "html",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+          "bytes": 47322,
+          "sha256": "c6249ff292dc3a8518cb002e019baf1eaf8d4bc52853978126136ef613f84233",
+          "git_blob": "c49aa7a2fa7168def21a906999e9ab088f4ae3af",
+          "language": "kmr",
+          "format": "json",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "CITATION.bib",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.bib",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.bib",
+          "bytes": 290,
+          "sha256": "c40ef9e7142a09c31b69d634cb575ec523fc497a699334105a40de4a4577d0bc",
+          "git_blob": "37eae9f0b99f06180be6dbb9c835194f9ed59d60",
+          "language": "und",
+          "format": "bib",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        },
+        {
+          "file": "CITATION.cff",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.cff",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.cff",
+          "bytes": 376,
+          "sha256": "815eac4e2e7e7c5187efa642cd9ab8ec69c77273d78e86b6ea7a1f239255cbe4",
+          "git_blob": "1d21075549003fb4f0a4fd7217d8392efca89b91",
+          "language": "und",
+          "format": "cff",
+          "repository": "veysieken000-ctrl/hebun-zanabun",
+          "source_commit": "2274267d72529986b4e8246645a864d567044c75"
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "file": "model/relaxation_model.py",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/model/relaxation_model.py",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/model/relaxation_model.py",
+          "language": "und",
+          "format": "py",
+          "bytes": 4510,
+          "sha256": "e599683cdec7a977b9cadebb41dc7d545e8cac21faed5302896fb858d61b9cdc",
+          "git_blob": "5e5d64bbd2b63231ba48a40d144233081e2e1f6e"
+        },
+        {
+          "file": "model/model_results.json",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/model/model_results.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/model/model_results.json",
+          "language": "und",
+          "format": "json",
+          "bytes": 1791,
+          "sha256": "5fd9798ddd3fa602033589325791338d5beb6352edffdf2fa2d88cfe072e463c",
+          "git_blob": "3a1c95d2153e7cb0b7b582b86fdc52a462b108ef"
+        },
+        {
+          "file": "data/README.md",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/README.md",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/README.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 3600,
+          "sha256": "e4e5d3e36dcfb4625b12e0f683ef6621654832d73da053333abbc857bd68159d",
+          "git_blob": "15327f285ee617c784a3a58e46add382a94a9a71"
+        },
+        {
+          "file": "data/lake_226_secchi.csv",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/lake_226_secchi.csv",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/lake_226_secchi.csv",
+          "language": "und",
+          "format": "csv",
+          "bytes": 866,
+          "sha256": "0398e33242c4b93b48fab0951c95be69c0d87492126cd2796568b43c3f89f30c",
+          "git_blob": "30568f1ffccb6b61aa0e1a6fd49cbf781ecc5079"
+        },
+        {
+          "file": "data/lake_226_secchi.py",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/lake_226_secchi.py",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/lake_226_secchi.py",
+          "language": "und",
+          "format": "py",
+          "bytes": 1357,
+          "sha256": "1cd8b34607836b8947ff2ad84216bf0576203226894041346d99505ccf588d0d",
+          "git_blob": "f6c99b77aa1bc0da098f9b8830c31af5f9ef6dd5"
+        },
+        {
+          "file": "data/lake_226_secchi_results.json",
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/lake_226_secchi_results.json",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/data/lake_226_secchi_results.json",
+          "language": "und",
+          "format": "json",
+          "bytes": 2654,
+          "sha256": "566fc26926ca8467f66ed3e7bd23a64f507bbc5146d8b8e33d94b87a4e03e316",
+          "git_blob": "a5a39fe1dd940585469a0faae27b2472f0daa7db"
+        }
+      ],
+      "showcase_completion_evidence": {
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "2274267d72529986b4e8246645a864d567044c75",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25427857",
+        "zenodo_record_url": "https://zenodo.org/records/25427857",
+        "pages_workflow": "success",
+        "verified_showcase_queue_commit": "14b2fc7750b445d7a9669fc6d054a1b247296807"
       },
-      "handoff_state": "TERMINAL_STAGE",
-      "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
+      "doi_bearing_publication_language": "en",
+      "matching_turkish_source_verified": false,
+      "history": [
+        {
+          "queue_position": 20,
+          "execution_order": 20,
+          "article_id": "ZAMAN-SAPMASI-NUH-01",
+          "code": "ZS-TIME-06",
+          "legacy_number": 6,
+          "phase": "ZS",
+          "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
+          "scientific_version": "v04-r01",
+          "queue_key": "ZAMAN-SAPMASI-NUH-01@v04-r01",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "article_route": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
+          "required_languages": [
+            "en",
+            "tr",
+            "kmr"
+          ],
+          "published_version_doi": "10.5281/zenodo.25182045",
+          "current_public_version": "v04-r01",
+          "current_reading_route": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+          "completion_evidence": {
+            "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+            "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+            "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+            "published_version_doi": "10.5281/zenodo.25182045",
+            "checked_at": "2026-12-14T23:18:56.731361+00:00"
+          },
+          "handoff_state": "TERMINAL_STAGE",
+          "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
+        }
+      ]
     },
     {
       "queue_position": 21,
@@ -7187,7 +7450,37 @@
       "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
     }
   ],
-  "pending_items": [],
+  "pending_items": [
+    {
+      "queue_position": 20,
+      "article_id": "EKOSISTEM-TOPARLANMA-01",
+      "code": "ZS-ECO-01",
+      "scientific_version": "v01-r01",
+      "target_version": "v01-r01",
+      "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+      "title": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
+      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": false,
+      "claim": null,
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "showcase_stage_complete": true,
+      "source_repository": "veysieken000-ctrl/hebun-zanabun",
+      "source_commit": "2274267d72529986b4e8246645a864d567044c75",
+      "source_publication_record": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/PUBLICATION.json",
+      "published_version_doi": "10.5281/zenodo.25427857",
+      "zenodo_record_url": "https://zenodo.org/records/25427857",
+      "matching_turkish_source_verified": false,
+      "public_files_reference": {
+        "collection": "ordered_items",
+        "queue_position": 20
+      }
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 5,
@@ -7411,18 +7704,6 @@
         "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
         "published_version_doi": "10.5281/zenodo.25178829",
         "checked_at": "2026-12-14T23:18:56.628387+00:00"
-      }
-    },
-    {
-      "queue_position": 20,
-      "article_id": "ZAMAN-SAPMASI-NUH-01",
-      "scientific_version": "v04-r01",
-      "version": "v04-r01",
-      "queue_key": "ZAMAN-SAPMASI-NUH-01@v04-r01",
-      "checked": true,
-      "completion_evidence_reference": {
-        "collection": "ordered_items",
-        "queue_position": 20
       }
     },
     {
@@ -7763,5 +8044,55 @@
     "receipt_path": "publications/Y03-KANIT-KABUL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
     "receipt_git_blob": "db708b995662d716bb16ef4aeaa6def1a4bd7fa2",
     "checked_on": "2026-12-19"
-  }
+  },
+  "historical_slot_publications": [
+    {
+      "ordered_item": {
+        "queue_position": 20,
+        "execution_order": 20,
+        "article_id": "ZAMAN-SAPMASI-NUH-01",
+        "code": "ZS-TIME-06",
+        "legacy_number": 6,
+        "phase": "ZS",
+        "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
+        "scientific_version": "v04-r01",
+        "queue_key": "ZAMAN-SAPMASI-NUH-01@v04-r01",
+        "checked": true,
+        "status": "LIVE_PUBLICATION_VERIFIED",
+        "claim": null,
+        "article_route": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
+        "required_languages": [
+          "en",
+          "tr",
+          "kmr"
+        ],
+        "published_version_doi": "10.5281/zenodo.25182045",
+        "current_public_version": "v04-r01",
+        "current_reading_route": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+        "completion_evidence": {
+          "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+          "commit": "c8e604a12c39b441eb791d00fb81290cffd38692",
+          "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
+          "published_version_doi": "10.5281/zenodo.25182045",
+          "checked_at": "2026-12-14T23:18:56.731361+00:00"
+        },
+        "handoff_state": "TERMINAL_STAGE",
+        "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
+      },
+      "completed_items": [
+        {
+          "queue_position": 20,
+          "article_id": "ZAMAN-SAPMASI-NUH-01",
+          "scientific_version": "v04-r01",
+          "version": "v04-r01",
+          "queue_key": "ZAMAN-SAPMASI-NUH-01@v04-r01",
+          "checked": true,
+          "completion_evidence_reference": {
+            "collection": "ordered_items",
+            "queue_position": 20
+          }
+        }
+      ]
+    }
+  ]
 }
