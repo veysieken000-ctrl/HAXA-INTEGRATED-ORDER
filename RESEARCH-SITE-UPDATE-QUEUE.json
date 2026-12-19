@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "L2-K03@v10-r01",
-  "next_item": "L2-K03@v10-r01",
+  "next_queue_key": "NEWROZA-KAWA-01@UNVERSIONED",
+  "next_item": "NEWROZA-KAWA-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 31,
-    "unchecked": 41
+    "completed": 36,
+    "unchecked": 36
   },
   "ordered_items": [
     {
@@ -5369,8 +5369,8 @@
       "title": "Faillik ve Sorumluluk",
       "scientific_version": "v10-r01",
       "queue_key": "L2-K03@v10-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/L2-K03.html",
       "required_languages": [
@@ -5378,7 +5378,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25416085",
       "zenodo_record_url": "https://zenodo.org/records/25416085",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -5546,7 +5546,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v10-r01",
+      "current_reading_route": "publications/L2-K03/v10-r01/index.html",
+      "site_publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v10-r01/index.html",
+        "files": 36,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 0,
+        "published_version_doi": "10.5281/zenodo.25416085",
+        "checked_at": "2026-12-19T19:10:19.056317+00:00",
+        "receipt_path": "publications/L2-K03/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K03/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "6b3b5d1b59b178a163dff6a9f89b5de0c35c87e7",
+        "receipt_sha256": "86fa49a90567a3816fefabea98a9c51fb92f4a734b3588a88309ee791698ebb7",
+        "pages_run_id": 50527809078,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 33,
@@ -5558,8 +5579,8 @@
       "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
       "scientific_version": "v04-r01",
       "queue_key": "Y03-FORMAL-01@v04-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-FORMAL-01.html",
       "required_languages": [
@@ -5567,7 +5588,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25424330",
       "zenodo_record_url": "https://zenodo.org/records/25424330",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -5742,7 +5763,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v04-r01",
+      "current_reading_route": "publications/Y03-FORMAL-01/v04-r01/index.html",
+      "site_publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/index.html",
+        "files": 37,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25424330",
+        "checked_at": "2026-12-19T19:10:19.056317+00:00",
+        "receipt_path": "publications/Y03-FORMAL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-FORMAL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "e4a46930e3c73d32ab85cf95a101a33a9151e688",
+        "receipt_sha256": "4e6ee7814a8bb2d1fab593c049e88478d54b54627cb8585de46ca43d1bab2bd7",
+        "pages_run_id": 50527809078,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 34,
@@ -5754,8 +5796,8 @@
       "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-BILIM-DIN-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-BILIM-DIN-01.html",
       "required_languages": [
@@ -5763,7 +5805,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25424393",
       "zenodo_record_url": "https://zenodo.org/records/25424393",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -5931,7 +5973,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+      "site_publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+        "files": 36,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 0,
+        "published_version_doi": "10.5281/zenodo.25424393",
+        "checked_at": "2026-12-19T19:10:19.056317+00:00",
+        "receipt_path": "publications/Y03-BILIM-DIN-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-BILIM-DIN-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "858e3242449cf1c5ade877fd397e0460c0551ab0",
+        "receipt_sha256": "a4f54dbac342dd01f720990015c088f66e3efc47375e45a800e29f858c65407d",
+        "pages_run_id": 50527809078,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 35,
@@ -5943,8 +6006,8 @@
       "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
       "scientific_version": "v08-r01",
       "queue_key": "L2-ENF@v08-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/L2-ENF.html",
       "required_languages": [
@@ -5952,7 +6015,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25424429",
       "zenodo_record_url": "https://zenodo.org/records/25424429",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -6127,7 +6190,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v08-r01",
+      "current_reading_route": "publications/L2-ENF/v08-r01/index.html",
+      "site_publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/index.html",
+        "files": 37,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25424429",
+        "checked_at": "2026-12-19T19:10:19.056317+00:00",
+        "receipt_path": "publications/L2-ENF/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-ENF/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "c59e7d911e7f122c8e3406b448ee827db6465b90",
+        "receipt_sha256": "afeee8f09594a290bf2c2d18b11d2d8e510e127782bf5af1faba2928ddbc468c",
+        "pages_run_id": 50527809078,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 36,
@@ -6139,8 +6223,8 @@
       "title": "Bilimsel Kanıttan Sorumlu Kabule",
       "scientific_version": "v04-r01",
       "queue_key": "Y03-KANIT-KABUL-01@v04-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-KANIT-KABUL-01.html",
       "required_languages": [
@@ -6148,7 +6232,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25424465",
       "zenodo_record_url": "https://zenodo.org/records/25424465",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -6323,7 +6407,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v04-r01",
+      "current_reading_route": "publications/Y03-KANIT-KABUL-01/v04-r01/index.html",
+      "site_publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KANIT-KABUL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KANIT-KABUL-01/v04-r01/index.html",
+        "files": 37,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25424465",
+        "checked_at": "2026-12-19T19:10:19.056317+00:00",
+        "receipt_path": "publications/Y03-KANIT-KABUL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KANIT-KABUL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "db708b995662d716bb16ef4aeaa6def1a4bd7fa2",
+        "receipt_sha256": "8f43c0d24b87d07585cfe4701587d2a1f15a28753ed2539819eaed15d6b7b788",
+        "pages_run_id": 50527809078,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 37,
@@ -7082,153 +7187,7 @@
       "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
     }
   ],
-  "pending_items": [
-    {
-      "queue_position": 32,
-      "article_id": "L2-K03",
-      "code": "ZS-HIST-10",
-      "scientific_version": "v10-r01",
-      "target_version": "v10-r01",
-      "queue_key": "L2-K03@v10-r01",
-      "title": "Faillik ve Sorumluluk",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "5cffc852ec485dde6c1a774baec63462c92c674f",
-      "source_publication_record": "publications/L2-K03/v10-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25416085",
-      "zenodo_record_url": "https://zenodo.org/records/25416085",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 32
-      }
-    },
-    {
-      "queue_position": 33,
-      "article_id": "Y03-FORMAL-01",
-      "code": "ZS-METHOD-52",
-      "scientific_version": "v04-r01",
-      "target_version": "v04-r01",
-      "queue_key": "Y03-FORMAL-01@v04-r01",
-      "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "16ac7be1c2599a01b4b552a7cf91e7802f246f1e",
-      "source_publication_record": "publications/Y03-FORMAL-01/v04-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25424330",
-      "zenodo_record_url": "https://zenodo.org/records/25424330",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 33
-      }
-    },
-    {
-      "queue_position": 34,
-      "article_id": "Y03-BILIM-DIN-01",
-      "code": "ZS-METHOD-47",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-BILIM-DIN-01@v03-r01",
-      "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "16ac7be1c2599a01b4b552a7cf91e7802f246f1e",
-      "source_publication_record": "publications/Y03-BILIM-DIN-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25424393",
-      "zenodo_record_url": "https://zenodo.org/records/25424393",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 34
-      }
-    },
-    {
-      "queue_position": 35,
-      "article_id": "L2-ENF",
-      "code": "ZS-METHOD-32",
-      "scientific_version": "v08-r01",
-      "target_version": "v08-r01",
-      "queue_key": "L2-ENF@v08-r01",
-      "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "16ac7be1c2599a01b4b552a7cf91e7802f246f1e",
-      "source_publication_record": "publications/L2-ENF/v08-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25424429",
-      "zenodo_record_url": "https://zenodo.org/records/25424429",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 35
-      }
-    },
-    {
-      "queue_position": 36,
-      "article_id": "Y03-KANIT-KABUL-01",
-      "code": "ZS-METHOD-27",
-      "scientific_version": "v04-r01",
-      "target_version": "v04-r01",
-      "queue_key": "Y03-KANIT-KABUL-01@v04-r01",
-      "title": "Bilimsel Kanıttan Sorumlu Kabule",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "16ac7be1c2599a01b4b552a7cf91e7802f246f1e",
-      "source_publication_record": "publications/Y03-KANIT-KABUL-01/v04-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25424465",
-      "zenodo_record_url": "https://zenodo.org/records/25424465",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 36
-      }
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -7734,15 +7693,75 @@
         "collection": "ordered_items",
         "queue_position": 31
       }
+    },
+    {
+      "queue_position": 32,
+      "article_id": "L2-K03",
+      "scientific_version": "v10-r01",
+      "version": "v10-r01",
+      "queue_key": "L2-K03@v10-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 32
+      }
+    },
+    {
+      "queue_position": 33,
+      "article_id": "Y03-FORMAL-01",
+      "scientific_version": "v04-r01",
+      "version": "v04-r01",
+      "queue_key": "Y03-FORMAL-01@v04-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 33
+      }
+    },
+    {
+      "queue_position": 34,
+      "article_id": "Y03-BILIM-DIN-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-BILIM-DIN-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 34
+      }
+    },
+    {
+      "queue_position": 35,
+      "article_id": "L2-ENF",
+      "scientific_version": "v08-r01",
+      "version": "v08-r01",
+      "queue_key": "L2-ENF@v08-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 35
+      }
+    },
+    {
+      "queue_position": 36,
+      "article_id": "Y03-KANIT-KABUL-01",
+      "scientific_version": "v04-r01",
+      "version": "v04-r01",
+      "queue_key": "Y03-KANIT-KABUL-01@v04-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 36
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "L2-K02",
-    "scientific_version": "v09-r05",
-    "queue_position": 31,
-    "publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
-    "receipt_path": "publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "7e3b410a59a33089353b72ad7f289bf79aa53e73",
+    "article_id": "Y03-KANIT-KABUL-01",
+    "scientific_version": "v04-r01",
+    "queue_position": 36,
+    "publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
+    "receipt_path": "publications/Y03-KANIT-KABUL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "db708b995662d716bb16ef4aeaa6def1a4bd7fa2",
     "checked_on": "2026-12-19"
   }
 }
