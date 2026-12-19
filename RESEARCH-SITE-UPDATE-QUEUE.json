@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
-  "next_item": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+  "next_queue_key": "NEWROZA-KAWA-01@UNVERSIONED",
+  "next_item": "NEWROZA-KAWA-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 35,
-    "unchecked": 37
+    "completed": 36,
+    "unchecked": 36
   },
   "ordered_items": [
     {
@@ -3214,8 +3214,8 @@
       "title": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
       "scientific_version": "v01-r01",
       "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/EKOSISTEM-TOPARLANMA-01.html",
       "required_languages": [
@@ -3223,7 +3223,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25427857",
       "zenodo_record_url": "https://zenodo.org/records/25427857",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -3463,7 +3463,7 @@
         "verified_showcase_queue_commit": "14b2fc7750b445d7a9669fc6d054a1b247296807"
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false,
+      "matching_turkish_source_verified": true,
       "history": [
         {
           "queue_position": 20,
@@ -3497,7 +3497,26 @@
           "handoff_state": "TERMINAL_STAGE",
           "site_publication_commit": "c8e604a12c39b441eb791d00fb81290cffd38692"
         }
-      ]
+      ],
+      "current_public_version": "v01-r01",
+      "current_reading_route": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+      "site_publication_commit": "167e27e85fd67efb701cf708a88244976c1aff8a",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "167e27e85fd67efb701cf708a88244976c1aff8a",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+        "files": 37,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25427857",
+        "checked_at": "2026-12-19T20:18:17.822668+00:00",
+        "receipt_path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "8c53d5da4f9031d0cbb6b3fefdb894e168d2373b",
+        "receipt_sha256": "77ef34704932c071e1d62816706fb45d7e9ad9d1083d045368f0710c51907cfa",
+        "pages_run_id": 50534702677,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 21,
@@ -7450,37 +7469,7 @@
       "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
     }
   ],
-  "pending_items": [
-    {
-      "queue_position": 20,
-      "article_id": "EKOSISTEM-TOPARLANMA-01",
-      "code": "ZS-ECO-01",
-      "scientific_version": "v01-r01",
-      "target_version": "v01-r01",
-      "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
-      "title": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "2274267d72529986b4e8246645a864d567044c75",
-      "source_publication_record": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25427857",
-      "zenodo_record_url": "https://zenodo.org/records/25427857",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 20
-      }
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -8034,15 +8023,27 @@
         "collection": "ordered_items",
         "queue_position": 36
       }
+    },
+    {
+      "queue_position": 20,
+      "article_id": "EKOSISTEM-TOPARLANMA-01",
+      "scientific_version": "v01-r01",
+      "version": "v01-r01",
+      "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 20
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "Y03-KANIT-KABUL-01",
-    "scientific_version": "v04-r01",
-    "queue_position": 36,
-    "publication_commit": "c64742dc8be77feabc457588bdd7e25343b9b9ce",
-    "receipt_path": "publications/Y03-KANIT-KABUL-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "db708b995662d716bb16ef4aeaa6def1a4bd7fa2",
+    "article_id": "EKOSISTEM-TOPARLANMA-01",
+    "scientific_version": "v01-r01",
+    "queue_position": 20,
+    "publication_commit": "167e27e85fd67efb701cf708a88244976c1aff8a",
+    "receipt_path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "8c53d5da4f9031d0cbb6b3fefdb894e168d2373b",
     "checked_on": "2026-12-19"
   },
   "historical_slot_publications": [
