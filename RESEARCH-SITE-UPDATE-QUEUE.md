@@ -58,6 +58,14 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 
 32. L2-K03 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html). Araştırma sitesinin bu sürümü Türkçe tam metin doğrulamasını bekliyor.
 
+33. Y03-FORMAL-01 v04-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/index.html). Araştırma sitesinin bu sürümü Türkçe tam metin doğrulamasını bekliyor.
+
+34. Y03-BILIM-DIN-01 v03-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/index.html). Araştırma sitesinin bu sürümü Türkçe tam metin doğrulamasını bekliyor.
+
+35. L2-ENF v08-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/index.html). Araştırma sitesinin bu sürümü Türkçe tam metin doğrulamasını bekliyor.
+
+36. Y03-KANIT-KABUL-01 v04-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/index.html). Araştırma sitesinin bu sürümü Türkçe tam metin doğrulamasını bekliyor.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -90,10 +98,10 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 30. [x] **INSAN-TARIHI-01 — İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk** · v09-r01 · [DOI](https://zenodo.org/records/25405486) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/INSAN-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json)
 31. [x] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://zenodo.org/records/25405510) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json)
 32. [ ] **L2-K03 — Faillik ve Sorumluluk** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25416085) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
-33. [ ] **Y03-FORMAL-01 — Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma** · v03 · `AWAITING_SHOWCASE_HANDOFF`
-34. [ ] **Y03-BILIM-DIN-01 — Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama** · v02 · `AWAITING_SHOWCASE_HANDOFF`
-35. [ ] **L2-ENF — Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları** · v07 · `AWAITING_SHOWCASE_HANDOFF`
-36. [ ] **Y03-KANIT-KABUL-01 — Bilimsel kanıttan sorumlu kabule** · v03-r01 · `AWAITING_SHOWCASE_HANDOFF`
+33. [ ] **Y03-FORMAL-01 — Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424330) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+34. [ ] **Y03-BILIM-DIN-01 — Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25424393) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+35. [ ] **L2-ENF — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25424429) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
+36. [ ] **Y03-KANIT-KABUL-01 — Bilimsel Kanıttan Sorumlu Kabule** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424465) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 37. [ ] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 38. [ ] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 39. [ ] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · v09 · `AWAITING_SHOWCASE_HANDOFF`
