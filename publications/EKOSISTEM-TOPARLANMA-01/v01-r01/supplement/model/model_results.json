@@ -1,0 +1,61 @@
+{
+  "inputs_are_illustrative": true,
+  "indicator_unit": "dimensionless",
+  "initial_measured_gap": 0.4,
+  "error_bound_per_reading": 0.02,
+  "max_restoration_time_constant_days": 5.0,
+  "positive_true_gap_resolution_floor": 0.04,
+  "comparisons": [
+    {
+      "scenario": "compatible",
+      "elapsed_days": 10.0,
+      "illustrative_measured_gap": 0.08,
+      "max_driving_rate_mismatch_per_day": 0.0,
+      "measured_gap_ceiling": 0.0995475246241096,
+      "comparison": "compatible_with_bounded_relaxation"
+    },
+    {
+      "scenario": "conditional_rejection",
+      "elapsed_days": 10.0,
+      "illustrative_measured_gap": 0.16,
+      "max_driving_rate_mismatch_per_day": 0.0,
+      "measured_gap_ceiling": 0.0995475246241096,
+      "comparison": "exceeds_bounded_relaxation_ceiling"
+    },
+    {
+      "scenario": "true_gap_unresolved",
+      "elapsed_days": 20.0,
+      "illustrative_measured_gap": 0.038,
+      "max_driving_rate_mismatch_per_day": 0.0,
+      "measured_gap_ceiling": 0.04805888111104304,
+      "comparison": "positive_true_gap_unresolved_at_measurement_floor"
+    },
+    {
+      "scenario": "optional_mismatch_sensitivity",
+      "elapsed_days": 10.0,
+      "illustrative_measured_gap": 0.12,
+      "max_driving_rate_mismatch_per_day": 0.01,
+      "measured_gap_ceiling": 0.14278076046227897,
+      "comparison": "compatible_with_bounded_relaxation"
+    }
+  ],
+  "optional_mismatch_addition_at_day_10": 0.043233235838169376,
+  "bistable_comparison": {
+    "state_domain": [
+      -1.0,
+      1.0
+    ],
+    "rate_per_day": 0.2,
+    "initial_states": [
+      -0.2,
+      0.2
+    ],
+    "gaps": {
+      "0": 0.4,
+      "5": 0.9703655046121041,
+      "10": 1.6669124772115047,
+      "20": 1.9919971882354524
+    }
+  },
+  "endpoint_perturbation_checks_passed": 2916
+}

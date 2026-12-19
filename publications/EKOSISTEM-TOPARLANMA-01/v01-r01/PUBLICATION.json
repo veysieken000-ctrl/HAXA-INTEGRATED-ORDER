@@ -1,0 +1,326 @@
+{
+  "article_id": "EKOSISTEM-TOPARLANMA-01",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25427857",
+  "schema": "zanistarast.publication.v2",
+  "version": "v01-r01",
+  "code": "ZS-ECO-01",
+  "queue_position": 20,
+  "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes",
+  "titles": {
+    "en": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes",
+    "tr": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
+    "kmr": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "concept_doi": "10.5281/zenodo.25427855",
+  "concept_doi_url": "https://doi.org/10.5281/zenodo.25427855",
+  "zenodo_record_url": "https://zenodo.org/records/25427857",
+  "doi_url": "https://doi.org/10.5281/zenodo.25427857",
+  "doi_link": "https://zenodo.org/records/25427857",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "license": "CC-BY-4.0",
+  "scientific_original_language": "en",
+  "doi_bearing_publication_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+  "readings": {
+    "en": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/en.html",
+    "tr": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/tr.html",
+    "kmr": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/ku.html"
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25427857",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/MACHINE-READABLE.json",
+  "file_manifest": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/FILE-MANIFEST.json",
+  "peer_reviewed": false,
+  "independent_language_review_complete": false,
+  "files": [
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 13312,
+      "sha256": "73da3efc2135b20370e1d310a84427aea4525e3d834c74fb79e4381d3287df23",
+      "git_blob": "0fa1a37a974642355ed8fcaa7c06acec4900fa7c"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 18244,
+      "sha256": "04b53c7cd4814a2b58e68f42dc0d1703d4f27fd6de19662e2e9ed1f08fbb6d7e",
+      "git_blob": "cae7428bb03af3b0481229abbfdc506322cdc965"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 133886,
+      "sha256": "9ca72dcad6ad887595a2e221e32907866df5d15bf3f33627c5c692ffa80c9093",
+      "git_blob": "04e138491b1380f8e6f18de571deff1dfe8ca21a"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 31363,
+      "sha256": "1292168ee4f1887839eec0f70ec8a8d61846c42edd5c34e632bbb17e629a8d4a",
+      "git_blob": "c294513ea2010054ce226b16ceb6c8d1c3436476"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 31381,
+      "sha256": "afe56e034cfbf96ac22672e31295a12f7b532285623892da2e902a3aa35fa03c",
+      "git_blob": "874cdd90701ba450ecb6609636f5399876f8e5cb"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 14669,
+      "sha256": "a4a7fb2dc8507c5147b6ab24a2fbcb4486098c63e7b4190294832de9f827ebfd",
+      "git_blob": "ecee4c06fc7faf55ce5df5d0bac9cbc15890b524"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.md",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 14312,
+      "sha256": "50b6f34a1629abb4097cfc8b050f5d515e09b993e0c0ab2132e319153ceefb65",
+      "git_blob": "c982bcda5c5802c7b5a05c38495408d98db725ad"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.docx",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 18631,
+      "sha256": "70e2242db4f9c9d4515a0a8823c6f6d5ef009ed9725d0729a10ac04fc543e867",
+      "git_blob": "67f31cfb8e63b9c6401d37951bba2ba1749d8abc"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.pdf",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 135136,
+      "sha256": "9c651f9d54ed5f3d555d3c03da12be993045be889e137a77d65cff6c896a47f4",
+      "git_blob": "62121cc2f24c452ebdf6646b96c5ca97a7baa121"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 32211,
+      "sha256": "b7c57d9b880415999b965eea91cd34e1ccd0946a455e7b33af12faab713a01ea",
+      "git_blob": "cac2c4ae26131b62accc807df9817f8d32b6c82f"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 32229,
+      "sha256": "f4f96925e27d2417ea19a7096016c59d7f3eaff3eaa2c896adbc8cfe8e967821",
+      "git_blob": "cf73e306cffb3e2f9ee9f59a98e1e33e324346a2"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.fulltext.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-TR-v01-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 15744,
+      "sha256": "fb5f209f77685851a3c2440c8845b63970168da69b114a82aa662f5aa924feb3",
+      "git_blob": "7495311f3e0f5d0343eaf37a016c3afb2efdacab"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 13643,
+      "sha256": "fa714d1e229132252fe6222a4db783f9bfd621e72a07f4ef04f989eb767f6501",
+      "git_blob": "2d421924c84ac0658071b7805a18c3b1d9b1ec79"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 18748,
+      "sha256": "d78938c263a9a272a8e93906103a5891ecf6cb2c3cfb1bef812e6054b9e9b5be",
+      "git_blob": "4d6a4e62619322a2145edbded7cea85c7b8bc4ac"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 160924,
+      "sha256": "8443dd8d173e4080759db74d5ffc35bdc6cc34e62218645cc8ad70fcaca4be6e",
+      "git_blob": "a34c3614c870f41ff529b9e9f84044974feccb15"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 35459,
+      "sha256": "ea03511dd73da4ea5295b768751eeefdd64585794bb6dc2b3d86d9a809e91cdf",
+      "git_blob": "ec0a06f12f1ab2bebf5dd38e6502f45dc3260690"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 35477,
+      "sha256": "deb08723145ae4738714f4725b268c48282d32971c58287ddddb275ee96c8d01",
+      "git_blob": "611217dacaf264018783b5bb06348d554abef905"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 15140,
+      "sha256": "c13ed50a2a72df0528add31786a2685c1d847775097694b454e9ae42d682f7d7",
+      "git_blob": "f35cba941ac2bc4dffb5a6b7d418f9bdd8b3694e"
+    },
+    {
+      "file": "supplement/model/relaxation_model.py",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/model/relaxation_model.py",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/model/relaxation_model.py",
+      "language": "und",
+      "format": "py",
+      "bytes": 4510,
+      "sha256": "e599683cdec7a977b9cadebb41dc7d545e8cac21faed5302896fb858d61b9cdc",
+      "git_blob": "5e5d64bbd2b63231ba48a40d144233081e2e1f6e"
+    },
+    {
+      "file": "supplement/model/model_results.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/model/model_results.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/model/model_results.json",
+      "language": "und",
+      "format": "json",
+      "bytes": 1791,
+      "sha256": "5fd9798ddd3fa602033589325791338d5beb6352edffdf2fa2d88cfe072e463c",
+      "git_blob": "3a1c95d2153e7cb0b7b582b86fdc52a462b108ef"
+    },
+    {
+      "file": "supplement/data/README.md",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/README.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/README.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 3600,
+      "sha256": "e4e5d3e36dcfb4625b12e0f683ef6621654832d73da053333abbc857bd68159d",
+      "git_blob": "15327f285ee617c784a3a58e46add382a94a9a71"
+    },
+    {
+      "file": "supplement/data/lake_226_secchi.csv",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/lake_226_secchi.csv",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/lake_226_secchi.csv",
+      "language": "und",
+      "format": "csv",
+      "bytes": 866,
+      "sha256": "0398e33242c4b93b48fab0951c95be69c0d87492126cd2796568b43c3f89f30c",
+      "git_blob": "30568f1ffccb6b61aa0e1a6fd49cbf781ecc5079"
+    },
+    {
+      "file": "supplement/data/lake_226_secchi.py",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/lake_226_secchi.py",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/lake_226_secchi.py",
+      "language": "und",
+      "format": "py",
+      "bytes": 1357,
+      "sha256": "1cd8b34607836b8947ff2ad84216bf0576203226894041346d99505ccf588d0d",
+      "git_blob": "f6c99b77aa1bc0da098f9b8830c31af5f9ef6dd5"
+    },
+    {
+      "file": "supplement/data/lake_226_secchi_results.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/lake_226_secchi_results.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/supplement/data/lake_226_secchi_results.json",
+      "language": "und",
+      "format": "json",
+      "bytes": 2654,
+      "sha256": "566fc26926ca8467f66ed3e7bd23a64f507bbc5146d8b8e33d94b87a4e03e316",
+      "git_blob": "a5a39fe1dd940585469a0faae27b2472f0daa7db"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 985,
+      "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+      "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 4767,
+      "sha256": "29609eb9cc290facdb219e9c47b98990f6ad7f3b4a9a8b7f2d32afd2243d51a2",
+      "git_blob": "2068d9326e841e7cf909547d8789fe2017482f55"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 333,
+      "sha256": "a0fbb2a9945cf7fcdf157d0eee1b3b12db193e49de64b0cdcee85a60cbc11a8a",
+      "git_blob": "9a793f38106175249df38a6636d71581877d66dc"
+    }
+  ]
+}
