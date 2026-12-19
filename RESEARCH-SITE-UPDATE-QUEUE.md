@@ -6,7 +6,7 @@ Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **31/72**.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** L2-K03@UNVERSIONED.
+**Sıradaki açık kayıt:** L2-K03@v10-r01.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -56,6 +56,8 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 
 31. L2-K02 v09-r05 [araştırma sitesinde üç dilde yayımlandı](publications/L2-K02/v09-r05/index.html). Canlı yayındaki 29 dosyanın doğrulaması [yayın alındısında](publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
 
+32. L2-K03 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html). Araştırma sitesinin bu sürümü Türkçe tam metin doğrulamasını bekliyor.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -87,7 +89,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 29. [x] **JEOLOJI-01 — Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları** · v10-r01 · [DOI](https://zenodo.org/records/25405459) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/JEOLOJI-01/v10-r01/SITE-PUBLICATION-RECEIPT.json)
 30. [x] **INSAN-TARIHI-01 — İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk** · v09-r01 · [DOI](https://zenodo.org/records/25405486) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/INSAN-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json)
 31. [x] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://zenodo.org/records/25405510) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json)
-32. [ ] **L2-K03 — Arkeolojik dönem göstergeleri ve ahlaki faillik** · v09 · `AWAITING_SHOWCASE_HANDOFF`
+32. [ ] **L2-K03 — Faillik ve Sorumluluk** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25416085) · `AWAITING_TURKISH_SOURCE_VERIFICATION`
 33. [ ] **Y03-FORMAL-01 — Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma** · v03 · `AWAITING_SHOWCASE_HANDOFF`
 34. [ ] **Y03-BILIM-DIN-01 — Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama** · v02 · `AWAITING_SHOWCASE_HANDOFF`
 35. [ ] **L2-ENF — Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları** · v07 · `AWAITING_SHOWCASE_HANDOFF`
