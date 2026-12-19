@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "L2-RUH-ZAMAN-01@v06-r02",
-  "next_item": "L2-RUH-ZAMAN-01@v06-r02",
+  "next_queue_key": "L2-K03@UNVERSIONED",
+  "next_item": "L2-K03@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "completed": 19,
-    "unchecked": 53
+    "completed": 31,
+    "unchecked": 41
   },
   "ordered_items": [
     {
@@ -2979,8 +2979,8 @@
       "title": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman",
       "scientific_version": "v06-r02",
       "queue_key": "L2-RUH-ZAMAN-01@v06-r02",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/L2-RUH-ZAMAN-01.html",
       "required_languages": [
@@ -2989,9 +2989,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25339788",
-      "current_public_version": "v03-r01",
-      "current_reading_route": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v06-r02",
+      "current_reading_route": "publications/L2-RUH-ZAMAN-01/v06-r02/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -3183,7 +3183,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/index.html",
+        "files": 28,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 0,
+        "published_version_doi": "10.5281/zenodo.25339788",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/L2-RUH-ZAMAN-01/v06-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-RUH-ZAMAN-01/v06-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "e76b29a8268efa311036750c758b4d9aeb0cac40",
+        "receipt_sha256": "cda689bb2b5acb2c2ec64334bb010338456824fcc4ab9984b5f513ad14b6baf8",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 20,
@@ -3227,8 +3246,8 @@
       "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
       "scientific_version": "v06-r01",
       "queue_key": "A13@v06-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A13.html",
       "required_languages": [
@@ -3236,7 +3255,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25343525",
       "zenodo_record_url": "https://zenodo.org/records/25343525",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -3405,7 +3424,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v06-r01",
+      "current_reading_route": "publications/A13/v06-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/index.html",
+        "files": 30,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 2,
+        "published_version_doi": "10.5281/zenodo.25343525",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/A13/v06-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A13/v06-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "181632f8920eeebdc0c1c9e5533bc3547f9064eb",
+        "receipt_sha256": "1c109946cff089c58d287b89e0e00cd94a5c672247e37ed1d5df21f2bd73df1d",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 22,
@@ -3417,8 +3457,8 @@
       "title": "Duygunun oluşumu ve ölçümü",
       "scientific_version": "v06-r01",
       "queue_key": "A12@v06-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A12.html",
       "required_languages": [
@@ -3427,9 +3467,9 @@
         "kmr"
       ],
       "published_version_doi": "10.5281/zenodo.25354062",
-      "current_public_version": "v05-r01",
-      "current_reading_route": "publications/A12/v05-r01/index.html",
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "current_public_version": "v06-r01",
+      "current_reading_route": "publications/A12/v06-r01/index.html",
+      "handoff_state": "TERMINAL_STAGE",
       "history": [
         {
           "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
@@ -3646,7 +3686,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v06-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v06-r01/index.html",
+        "files": 32,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 4,
+        "published_version_doi": "10.5281/zenodo.25354062",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/A12/v06-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A12/v06-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "26f62474db502b5ce78511b7d0e5156877a2ebe6",
+        "receipt_sha256": "47a79c8ceaad60a1d66c953610c8a47d7fba3caa6175610ab9e1f9a6df170eef",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 23,
@@ -3658,8 +3717,8 @@
       "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
       "scientific_version": "v09-r01",
       "queue_key": "H05@v09-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/H05.html",
       "required_languages": [
@@ -3667,7 +3726,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25368687",
       "zenodo_record_url": "https://zenodo.org/records/25368687",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -3812,7 +3871,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r01",
+      "current_reading_route": "publications/H05/v09-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/index.html",
+        "files": 30,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 2,
+        "published_version_doi": "10.5281/zenodo.25368687",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/H05/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "67de2814dc9b284f1a7c36eb96735c469a893270",
+        "receipt_sha256": "f8ea87ac8966b6643c517773a8a0dc26f7558173b7eb6cd14f740b9f4349e55b",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 24,
@@ -3824,8 +3904,8 @@
       "title": "İyi Nedir, Kötü Nedir?",
       "scientific_version": "v05-r01",
       "queue_key": "A05@v05-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A05.html",
       "required_languages": [
@@ -3833,7 +3913,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405219",
       "zenodo_record_url": "https://zenodo.org/records/25405219",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -3972,7 +4052,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v05-r01",
+      "current_reading_route": "publications/A05/v05-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405219",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/A05/v05-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A05/v05-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "27f47e0013585c40a240980d490f25c27c26c903",
+        "receipt_sha256": "36df2b9b3b926628449f36ca4cab3964d475c1f57ecd1d70408c2e22801d8a84",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 25,
@@ -3984,8 +4085,8 @@
       "title": "İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe",
       "scientific_version": "v11-r01",
       "queue_key": "A06@v11-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A06.html",
       "required_languages": [
@@ -3993,7 +4094,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405295",
       "zenodo_record_url": "https://zenodo.org/records/25405295",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4132,7 +4233,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v11-r01",
+      "current_reading_route": "publications/A06/v11-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A06/v11-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A06/v11-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405295",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/A06/v11-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A06/v11-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "e1b2859cc7b3071fc5cdb414f508eafbad62b7f6",
+        "receipt_sha256": "a847d48b61fc33705ff1337f0082d1dca083d9fb0c2ae82f63f0b493c54e426a",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 26,
@@ -4144,8 +4266,8 @@
       "title": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-SEVGI-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-SEVGI-01.html",
       "required_languages": [
@@ -4153,7 +4275,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405358",
       "zenodo_record_url": "https://zenodo.org/records/25405358",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4285,7 +4407,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-SEVGI-01/v03-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/index.html",
+        "files": 28,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 0,
+        "published_version_doi": "10.5281/zenodo.25405358",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/Y03-SEVGI-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-SEVGI-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "2451e83a3b9fae2c543007b1f946e60200b91fe6",
+        "receipt_sha256": "05ead566d77c92b9f358460e40e000a927a7b9c61dd29623607de9c43d62e2d7",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 27,
@@ -4297,8 +4440,8 @@
       "title": "Zihin, Zekâ ve Akıl",
       "scientific_version": "v01-r01",
       "queue_key": "ZS-MIND-C05@v01-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/ZS-MIND-C05.html",
       "required_languages": [
@@ -4306,7 +4449,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405403",
       "zenodo_record_url": "https://zenodo.org/records/25405403",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4445,7 +4588,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v01-r01",
+      "current_reading_route": "publications/ZS-MIND-C05/v01-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405403",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/ZS-MIND-C05/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-MIND-C05/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "2ea45f5822f35c9815df9c3bd838e74969cb84fa",
+        "receipt_sha256": "7c0e0d12df4b0b31edd2288e0756bc446af9d254a035626f5208c76bc6743963",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 28,
@@ -4457,8 +4621,8 @@
       "title": "Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk",
       "scientific_version": "v09-r01",
       "queue_key": "VARLIK-TARIHI-01@v09-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/VARLIK-TARIHI-01.html",
       "required_languages": [
@@ -4466,7 +4630,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405433",
       "zenodo_record_url": "https://zenodo.org/records/25405433",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4605,7 +4769,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r01",
+      "current_reading_route": "publications/VARLIK-TARIHI-01/v09-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405433",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/VARLIK-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/VARLIK-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "44600b7b93a338d81a0730c3e8748e40a8386ab5",
+        "receipt_sha256": "1a321f23cb541a5281a1e304d2a4b4cd8d7921c54b44f66c45669656d5c2aaed",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 29,
@@ -4617,8 +4802,8 @@
       "title": "Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları",
       "scientific_version": "v10-r01",
       "queue_key": "JEOLOJI-01@v10-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/JEOLOJI-01.html",
       "required_languages": [
@@ -4626,7 +4811,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405459",
       "zenodo_record_url": "https://zenodo.org/records/25405459",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4765,7 +4950,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v10-r01",
+      "current_reading_route": "publications/JEOLOJI-01/v10-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405459",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/JEOLOJI-01/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "8dd916bc6583344bbd8fbb299ccdef77085f2ff1",
+        "receipt_sha256": "c64e2dfa1d3a25bf81040fcfe9f781e465db8c40f259c4b2681ebc577d937e74",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 30,
@@ -4777,8 +4983,8 @@
       "title": "İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk",
       "scientific_version": "v09-r01",
       "queue_key": "INSAN-TARIHI-01@v09-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/INSAN-TARIHI-01.html",
       "required_languages": [
@@ -4786,7 +4992,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405486",
       "zenodo_record_url": "https://zenodo.org/records/25405486",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -4925,7 +5131,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r01",
+      "current_reading_route": "publications/INSAN-TARIHI-01/v09-r01/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405486",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/INSAN-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/INSAN-TARIHI-01/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "5ec9f3afb1cff73e8a8e7d97c0e72edd4d476445",
+        "receipt_sha256": "09ed315eb31c4aa089b444e507069df4901872c708c5ba5c9b4d30cf3f539883",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 31,
@@ -4937,8 +5164,8 @@
       "title": "Jeolojik Devirler ve Gelişimin Yönü",
       "scientific_version": "v09-r05",
       "queue_key": "L2-K02@v09-r05",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/L2-K02.html",
       "required_languages": [
@@ -4946,7 +5173,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25405510",
       "zenodo_record_url": "https://zenodo.org/records/25405510",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -5109,7 +5336,28 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r05",
+      "current_reading_route": "publications/L2-K02/v09-r05/index.html",
+      "site_publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8c71d527a3f272205808ed52183349dea33bc825",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K02/v09-r05/index.html",
+        "files": 29,
+        "downloads": 15,
+        "figures": 0,
+        "model_supplements": 1,
+        "published_version_doi": "10.5281/zenodo.25405510",
+        "checked_at": "2026-12-19T10:50:25.422103+00:00",
+        "receipt_path": "publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "7e3b410a59a33089353b72ad7f289bf79aa53e73",
+        "receipt_sha256": "deee178edd1cff4e9dac4296cce95a4de4478b97d0000de2fbae3feda0764712",
+        "pages_run_id": 50478089042,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 32,
@@ -5973,356 +6221,7 @@
       "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
     }
   ],
-  "pending_items": [
-    {
-      "queue_position": 19,
-      "article_id": "L2-RUH-ZAMAN-01",
-      "code": "ZS-TIME-57",
-      "scientific_version": "v06-r02",
-      "target_version": "v06-r02",
-      "queue_key": "L2-RUH-ZAMAN-01@v06-r02",
-      "title": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/L2-RUH-ZAMAN-01/v06-r02/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25339788",
-      "zenodo_record_url": "https://zenodo.org/records/25339788",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 19
-      }
-    },
-    {
-      "queue_position": 21,
-      "article_id": "A13",
-      "code": "ZS-MIND-17",
-      "scientific_version": "v06-r01",
-      "target_version": "v06-r01",
-      "queue_key": "A13@v06-r01",
-      "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/A13/v06-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25343525",
-      "zenodo_record_url": "https://zenodo.org/records/25343525",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 21
-      }
-    },
-    {
-      "queue_position": 22,
-      "article_id": "A12",
-      "code": "ZS-MIND-24",
-      "scientific_version": "v06-r01",
-      "target_version": "v06-r01",
-      "queue_key": "A12@v06-r01",
-      "title": "Duygunun oluşumu ve ölçümü",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/A12/v06-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25354062",
-      "zenodo_record_url": "https://zenodo.org/records/25354062",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 22
-      }
-    },
-    {
-      "queue_position": 23,
-      "article_id": "H05",
-      "code": "ZS-MIND-16",
-      "scientific_version": "v09-r01",
-      "target_version": "v09-r01",
-      "queue_key": "H05@v09-r01",
-      "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/H05/v09-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25368687",
-      "zenodo_record_url": "https://zenodo.org/records/25368687",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 23
-      }
-    },
-    {
-      "queue_position": 24,
-      "article_id": "A05",
-      "code": "ZS-MIND-43",
-      "scientific_version": "v05-r01",
-      "target_version": "v05-r01",
-      "queue_key": "A05@v05-r01",
-      "title": "İyi Nedir, Kötü Nedir?",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/A05/v05-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405219",
-      "zenodo_record_url": "https://zenodo.org/records/25405219",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 24
-      }
-    },
-    {
-      "queue_position": 25,
-      "article_id": "A06",
-      "code": "ZS-MIND-36",
-      "scientific_version": "v11-r01",
-      "target_version": "v11-r01",
-      "queue_key": "A06@v11-r01",
-      "title": "İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/A06/v11-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405295",
-      "zenodo_record_url": "https://zenodo.org/records/25405295",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 25
-      }
-    },
-    {
-      "queue_position": 26,
-      "article_id": "Y03-SEVGI-01",
-      "code": "ZS-MIND-19",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-SEVGI-01@v03-r01",
-      "title": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/Y03-SEVGI-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405358",
-      "zenodo_record_url": "https://zenodo.org/records/25405358",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 26
-      }
-    },
-    {
-      "queue_position": 27,
-      "article_id": "ZS-MIND-C05",
-      "code": "ZS-MIND-C05",
-      "scientific_version": "v01-r01",
-      "target_version": "v01-r01",
-      "queue_key": "ZS-MIND-C05@v01-r01",
-      "title": "Zihin, Zekâ ve Akıl",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/ZS-MIND-C05/v01-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405403",
-      "zenodo_record_url": "https://zenodo.org/records/25405403",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 27
-      }
-    },
-    {
-      "queue_position": 28,
-      "article_id": "VARLIK-TARIHI-01",
-      "code": "ZS-HIST-14",
-      "scientific_version": "v09-r01",
-      "target_version": "v09-r01",
-      "queue_key": "VARLIK-TARIHI-01@v09-r01",
-      "title": "Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/VARLIK-TARIHI-01/v09-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405433",
-      "zenodo_record_url": "https://zenodo.org/records/25405433",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 28
-      }
-    },
-    {
-      "queue_position": 29,
-      "article_id": "JEOLOJI-01",
-      "code": "ZS-HIST-30",
-      "scientific_version": "v10-r01",
-      "target_version": "v10-r01",
-      "queue_key": "JEOLOJI-01@v10-r01",
-      "title": "Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/JEOLOJI-01/v10-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405459",
-      "zenodo_record_url": "https://zenodo.org/records/25405459",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 29
-      }
-    },
-    {
-      "queue_position": 30,
-      "article_id": "INSAN-TARIHI-01",
-      "code": "ZS-HIST-29",
-      "scientific_version": "v09-r01",
-      "target_version": "v09-r01",
-      "queue_key": "INSAN-TARIHI-01@v09-r01",
-      "title": "İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/INSAN-TARIHI-01/v09-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405486",
-      "zenodo_record_url": "https://zenodo.org/records/25405486",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 30
-      }
-    },
-    {
-      "queue_position": 31,
-      "article_id": "L2-K02",
-      "code": "ZS-HIST-35",
-      "scientific_version": "v09-r05",
-      "target_version": "v09-r05",
-      "queue_key": "L2-K02@v09-r05",
-      "title": "Jeolojik Devirler ve Gelişimin Yönü",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "aab7b51dea53653655ff812a210eeb4af3db22af",
-      "source_publication_record": "publications/L2-K02/v09-r05/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25405510",
-      "zenodo_record_url": "https://zenodo.org/records/25405510",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 31
-      }
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -6684,15 +6583,159 @@
         "collection": "ordered_items",
         "queue_position": 18
       }
+    },
+    {
+      "queue_position": 19,
+      "article_id": "L2-RUH-ZAMAN-01",
+      "scientific_version": "v06-r02",
+      "version": "v06-r02",
+      "queue_key": "L2-RUH-ZAMAN-01@v06-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 19
+      }
+    },
+    {
+      "queue_position": 21,
+      "article_id": "A13",
+      "scientific_version": "v06-r01",
+      "version": "v06-r01",
+      "queue_key": "A13@v06-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 21
+      }
+    },
+    {
+      "queue_position": 22,
+      "article_id": "A12",
+      "scientific_version": "v06-r01",
+      "version": "v06-r01",
+      "queue_key": "A12@v06-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 22
+      }
+    },
+    {
+      "queue_position": 23,
+      "article_id": "H05",
+      "scientific_version": "v09-r01",
+      "version": "v09-r01",
+      "queue_key": "H05@v09-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 23
+      }
+    },
+    {
+      "queue_position": 24,
+      "article_id": "A05",
+      "scientific_version": "v05-r01",
+      "version": "v05-r01",
+      "queue_key": "A05@v05-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 24
+      }
+    },
+    {
+      "queue_position": 25,
+      "article_id": "A06",
+      "scientific_version": "v11-r01",
+      "version": "v11-r01",
+      "queue_key": "A06@v11-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 25
+      }
+    },
+    {
+      "queue_position": 26,
+      "article_id": "Y03-SEVGI-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-SEVGI-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 26
+      }
+    },
+    {
+      "queue_position": 27,
+      "article_id": "ZS-MIND-C05",
+      "scientific_version": "v01-r01",
+      "version": "v01-r01",
+      "queue_key": "ZS-MIND-C05@v01-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 27
+      }
+    },
+    {
+      "queue_position": 28,
+      "article_id": "VARLIK-TARIHI-01",
+      "scientific_version": "v09-r01",
+      "version": "v09-r01",
+      "queue_key": "VARLIK-TARIHI-01@v09-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 28
+      }
+    },
+    {
+      "queue_position": 29,
+      "article_id": "JEOLOJI-01",
+      "scientific_version": "v10-r01",
+      "version": "v10-r01",
+      "queue_key": "JEOLOJI-01@v10-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 29
+      }
+    },
+    {
+      "queue_position": 30,
+      "article_id": "INSAN-TARIHI-01",
+      "scientific_version": "v09-r01",
+      "version": "v09-r01",
+      "queue_key": "INSAN-TARIHI-01@v09-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 30
+      }
+    },
+    {
+      "queue_position": 31,
+      "article_id": "L2-K02",
+      "scientific_version": "v09-r05",
+      "version": "v09-r05",
+      "queue_key": "L2-K02@v09-r05",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 31
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "L2-K04",
-    "scientific_version": "v16-r01",
-    "queue_position": 18,
-    "publication_commit": "0dcf6ded37ce8b9d422754104bfc314ffe89a755",
-    "receipt_path": "publications/L2-K04/v16-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "6c910bf3937df2725ce1a65011eb26165c05bf91",
-    "checked_on": "2026-12-17"
+    "article_id": "L2-K02",
+    "scientific_version": "v09-r05",
+    "queue_position": 31,
+    "publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+    "receipt_path": "publications/L2-K02/v09-r05/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "7e3b410a59a33089353b72ad7f289bf79aa53e73",
+    "checked_on": "2026-12-19"
   }
 }

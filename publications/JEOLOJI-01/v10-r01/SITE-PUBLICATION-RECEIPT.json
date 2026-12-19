@@ -1,0 +1,284 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "JEOLOJI-01",
+  "code": "ZS-HIST-30",
+  "queue_position": 29,
+  "scientific_version": "v10-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-19T10:50:25.422103+00:00",
+  "publication_commit": "8c71d527a3f272205808ed52183349dea33bc825",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/8c71d527a3f272205808ed52183349dea33bc825",
+  "deployment": {
+    "id": 50478089042,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50478089042",
+    "head_sha": "8c71d527a3f272205808ed52183349dea33bc825",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25405459",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25405459",
+  "doi_link": "https://zenodo.org/records/25405459",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/JEOLOJI-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": 15,
+  "matching_turkish_files_verified": 3,
+  "showcase_english_and_kurmanji_files_verified": 8,
+  "figures": 0,
+  "model_supplements": 1,
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "llms.txt",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/llms.txt",
+        "http_status": 200,
+        "bytes": 55876,
+        "sha256": "513e41fb44cebc140007cafef186f1a0d91ca7049e470213674a3bbb970a9d2d",
+        "git_blob": "3ab806450115b19a99b907b71ad5f7e33cc9ff99"
+      },
+      {
+        "path": "makaleler/JEOLOJI-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/JEOLOJI-01.html",
+        "http_status": 200,
+        "bytes": 3563,
+        "sha256": "f07f233aaddf38ca5b55800634531ba2ae8a53c08ce98d66140286d0eba3e3fa",
+        "git_blob": "170846a89d3121848d3f948faaa6177fdca3810d"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 97718,
+        "sha256": "cce74c296209f5144158811e3d13c42b7a00ba170b27a7b84666e7ad22215843",
+        "git_blob": "5320b22ce80dc642f66995f17e1cac8bc20c2ec9"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 254,
+        "sha256": "9a969a6dd771fd3f8488b5ec4474dcd0ad2dbeab35b65296a90bac082c4f9789",
+        "git_blob": "d632f351c8f34880e0318b62b9e71d1f6a710ee9"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 9662,
+        "sha256": "b5164f7dc944619f7fe11980d08416942b625793fdb6a132d493f2873c3a74db",
+        "git_blob": "16345b0f1e22bd693fd460213c698af3c6b81fd6"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 10946,
+        "sha256": "47264140c94b9d7c2ce8de721216b115e3cc7446fbf09862a5ccfc978b37c7bd",
+        "git_blob": "e584e5f5e0c664803c6f5505ab4598f8d2e2c396"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 11790,
+        "sha256": "a856f23875c61311bd9401d8f9c6b59d47c6e48355e2379a41be3ffaa6b77315",
+        "git_blob": "b4419b331345d3d9ff185d3742c176a76c36edee"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 1743,
+        "sha256": "46e2b7ed2f1fa1f49b2b81068cbc0b42f995e6cb3a4b8a248163bc408f04b3d2",
+        "git_blob": "a614fbdbd1cc8b8c4cf823c3a5397a4460d02e6e"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.docx",
+        "http_status": 200,
+        "bytes": 24549,
+        "sha256": "ccaefbf145865662594c7621493339b5a58b5678e56743f32d855f4369e9bac4",
+        "git_blob": "7a27830725ffbc7dbd570293c0f112aaa1f483c0"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 28472,
+        "sha256": "f750edd418d2a42c3a2f9a617f241bba1476adf128653c79cb23d3c18084d119",
+        "git_blob": "9cca264ce60ef1de1694f5c1658f756dbb023926"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.html",
+        "http_status": 200,
+        "bytes": 34739,
+        "sha256": "4be85f350775a1a29725c4b63f814338ae1d72c0edf4360caae2642b12d6a65f",
+        "git_blob": "53ddbbe22339ce378cb9af6b54bc094bc0b4a551"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.md",
+        "http_status": 200,
+        "bytes": 27879,
+        "sha256": "ea574696a2750412f5b0915dab7efc4eb7360684d11ba2f9c2c56bacaa398f74",
+        "git_blob": "6cfb05da101245287d3a39ce0754207b299d42c3"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.pdf",
+        "http_status": 200,
+        "bytes": 185802,
+        "sha256": "241fd16f0619a6fad55af0d520301c6c610fb6ad7472a8f6b56a8625f7054543",
+        "git_blob": "ec199d7ee98e54a78c160d29a422abbddb732372"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.docx",
+        "http_status": 200,
+        "bytes": 24116,
+        "sha256": "dd6ebdb1fc6d6e6c6fb97057ea42b110a811c4318efcfb0b7a9ea58afad07752",
+        "git_blob": "801d9c9152c64ddd593350e2b9ee6c293cba4f02"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.md",
+        "http_status": 200,
+        "bytes": 26655,
+        "sha256": "8ef0587a92049c1191fe6da5b6bdf3eb856cb99cd95ed0c50a7be5e2b85bcebc",
+        "git_blob": "39564111426eb22ecc7bddfd83ecda82da130c74"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.pdf",
+        "http_status": 200,
+        "bytes": 180690,
+        "sha256": "e44ad8f765b10eab11679048ebd5c9330c33dd07f2a137bf3612d3adc6eab204",
+        "git_blob": "2691b4fe6ae93def3c175067b40d0c542a080870"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.site.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.site.fulltext.json",
+        "http_status": 200,
+        "bytes": 27271,
+        "sha256": "21edfd0cecd5d2437d7122cfb01e4a06515611f4287c6cc9a8a5224bb2c44503",
+        "git_blob": "fa20dfb758ded1a647ff46b074a23a4f70c6b404"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.site.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.site.html",
+        "http_status": 200,
+        "bytes": 32947,
+        "sha256": "c7ddce81fc44cc566b80bc02fb4eaa09da981125b4fee694771c520a88540493",
+        "git_blob": "f7d69ccb08ee4674cf0897d0f3ea81d9adc85053"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.docx",
+        "http_status": 200,
+        "bytes": 24902,
+        "sha256": "01ab0ae5904c5809072ffd864b44a128ee75bc1f4069449b45c72f478c8e0198",
+        "git_blob": "576665387d97068218298c245a91f13b2f0ed452"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.md",
+        "http_status": 200,
+        "bytes": 28562,
+        "sha256": "fc1df91a163d37e98de66dce137f29e845f6c1a29d90aeb74ea1deec3580e992",
+        "git_blob": "36259a17d784482a71d986e59a7d7ced88d642dc"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.pdf",
+        "http_status": 200,
+        "bytes": 187869,
+        "sha256": "d2530cd5c31fd85230acefed77a722f67b4dd5b2f843a624092e13de99fde9d5",
+        "git_blob": "8ab1adf6698ab5fd751fea861e57c80637e51a55"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.site.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.site.fulltext.json",
+        "http_status": 200,
+        "bytes": 29168,
+        "sha256": "146243d9cf63b1c315fedb345887df87f9149cba76e49e37da53fb407b04095a",
+        "git_blob": "787ebe9cbc5dd58f3c913197ee09bb0a48d0d7ab"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.site.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-TR-v10-r01.site.html",
+        "http_status": 200,
+        "bytes": 34917,
+        "sha256": "d5e5fa323a5b46fb31b726cc1b305a3cae5869f4b8f7b09c4b16fb602adae86b",
+        "git_blob": "622aa29ea2a168493ba93dbc4bbf14c62bb64026"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/en.html",
+        "http_status": 200,
+        "bytes": 37272,
+        "sha256": "b00cb09a3fb476c96408213ce751e38ccda4d3531c626d254405f2dea4c52ad8",
+        "git_blob": "11f59a4ad2725c0fef7701064af124226626b805"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/index.html",
+        "http_status": 200,
+        "bytes": 3836,
+        "sha256": "cf54737c1821971baba3ead70497f4b2af00548986a4341e29e7d238711ad392",
+        "git_blob": "4aaa898c33ddad69d5251116b4ecf9f7ebf10ce5"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/ku.html",
+        "http_status": 200,
+        "bytes": 35482,
+        "sha256": "8366418cbcd9a2658d4dfe7aef90d2ffb088536e2909019356493d3362c6fe24",
+        "git_blob": "8b0cc4387624eb20411c6d43b4f6b8a940fed305"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/style.css",
+        "http_status": 200,
+        "bytes": 624,
+        "sha256": "c8a5b9d644ea302821060355755b2b9854aca02685e521f1e9d1cb6ae41c7cf2",
+        "git_blob": "90cda42aec0bb616cc6063a2d1216298590e22bf"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/supplement/JEOLOJI-01-v10-r01-chronology.csv",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/supplement/JEOLOJI-01-v10-r01-chronology.csv",
+        "http_status": 200,
+        "bytes": 3930,
+        "sha256": "6fccc7ef1a9ad1ce5df73c76eafdcdbbde4845fdcb0a977984ba2f9a1dbbcfc9",
+        "git_blob": "dfeec137ea01a72c2c07b21b062a3770a31bdf9e"
+      },
+      {
+        "path": "publications/JEOLOJI-01/v10-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/tr.html",
+        "http_status": 200,
+        "bytes": 37435,
+        "sha256": "4925f91be17eb1ac0fff3b3533b102505d0eda64297f0d73118bdb88b4bef732",
+        "git_blob": "c6c9246e45892caabe7eaa97bad1a49d363cf814"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/JEOLOJI-01/v10-r01/FILE-MANIFEST.json"
+}
