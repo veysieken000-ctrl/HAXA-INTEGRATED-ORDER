@@ -1,0 +1,411 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "NEWROZA-KAWA-01",
+  "code": "NK-C07",
+  "queue_position": 37,
+  "scientific_version": "v02-r03",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-20T16:27:38.628377+00:00",
+  "publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/52272d273267abfb54e17d2d66dcb7831faeb7bd",
+  "deployment": {
+    "id": 50649927890,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50649927890",
+    "head_sha": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25454869",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25454869",
+  "doi_link": "https://zenodo.org/records/25454869",
+  "zenodo_version_doi_verification": {
+    "doi": "10.5281/zenodo.25454869",
+    "version": "v02-r03",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25454869"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NEWROZA-KAWA-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
+  "published_downloads": 12,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+      "bytes": 58253,
+      "sha256": "b222e6d37e062adb7e7c31d1e21d62c3ede29347ad48b8d79714d6dbbd338575",
+      "git_blob": "d4fdeec9384cfbf19d4e557be7e706541a00cd9b",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+      "bytes": 34520,
+      "sha256": "8d244009cbed4b896e96a7109def8e7bfc1341beee3a8c926fce1eb4060c56b5",
+      "git_blob": "ee755082cb17866b1f00921ab3728554c2b6f373",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.md",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.md",
+      "bytes": 32772,
+      "sha256": "724334573038d46a611c8fddd7b3a1f7605392ddfd6d6783dae9e4318f93b918",
+      "git_blob": "003d874c542de42586bf5db0b2e0d02781a7aa39",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+      "bytes": 208681,
+      "sha256": "d77abfefbf409139bcdc9f2c9af268c37e9050bd4c3655ae32204dc23584b628",
+      "git_blob": "083b746ea4dd9a0646d5bf593f64fb381343e8d9",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+      "bytes": 58123,
+      "sha256": "709c3c7cc9faeaab63626e91dff7013384d10766717417032e15a16324bf12ac",
+      "git_blob": "753fd9bc6dea9b966ee2004edae4dd8604a1a140",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+      "bytes": 34982,
+      "sha256": "eddae5dcc56842cb61577dd120392dfa9a93b7065da148ee3be8b825cefa4c5a",
+      "git_blob": "df2f47fd3d27a0614e6dd17aa05235b57c56c993",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.md",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.md",
+      "bytes": 33154,
+      "sha256": "1984eaa4c94bb2885d17095af8e34e28c6828a01dfbc58a639de9f2db9ac8e14",
+      "git_blob": "cbd9f3066d4cf4a1f50f49e9fc5c1c942f298cf8",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+      "bytes": 222496,
+      "sha256": "66ea352807e0c5416c039a344052ce515c617ca643de0b3b655e2b2fee75d5c4",
+      "git_blob": "87762e4bee80ac812b1ca2bbd3430ac9ecc500e4",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-TR-v02-r03.docx",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.docx",
+      "bytes": 57375,
+      "sha256": "89d25d40704da254da85737d9af43a8456c0c5896adec0076b537cd0e10c4fb1",
+      "git_blob": "9b1faf80354ffe597c71778584c39ecd33955532",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-TR-v02-r03.fulltext.json",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.fulltext.json",
+      "bytes": 33754,
+      "sha256": "5463a7187eb08ac13440598277172eeb8b77a60683519d33650e78346eb2e8f1",
+      "git_blob": "87c12d97cb7a941cc2881c3a2b528459157db650",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-TR-v02-r03.md",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.md",
+      "bytes": 31997,
+      "sha256": "41e75165f5fe5f3cc4f88116e61c5032d82d631098e5902c481927f116e9a5ca",
+      "git_blob": "6c3a04591a6904e9142801aeda7f347a5879d923",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-TR-v02-r03.pdf",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.pdf",
+      "bytes": 219516,
+      "sha256": "c8b0f07338cc114d676abd5092a9740de352aea0d52011ed03c9f8c534069cba",
+      "git_blob": "4a27376cba8336fb2068edbf813683d76222cd18",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "konular/uygarligin-temeli.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/uygarligin-temeli.html",
+        "http_status": 200,
+        "bytes": 3025,
+        "sha256": "61dd39c0cf55ad8ed949e404a675f106741f67dae648f6bf5ba347255e8a0e08",
+        "git_blob": "ebdebd0ea6862bb710e468e0696729377ea5e809"
+      },
+      {
+        "path": "makaleler/NEWROZA-KAWA-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NEWROZA-KAWA-01.html",
+        "http_status": 200,
+        "bytes": 3959,
+        "sha256": "aa605f4d987e5d439799a1c9e3641251862e465bb5a1a5665dc5a42941e2e9e5",
+        "git_blob": "58bcd619b712b9179b1b3cc8ada013a49eccc902"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 43199,
+        "sha256": "35530e53764ce7d4ac08b2deb61108cdae05503e60dbdd650fc232f099f3272c",
+        "git_blob": "2a7709785b8c33f82e745794d299d7390749d8ea"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 114013,
+        "sha256": "4eff02c5fda8fa74177d55b437c02f09f2d01bcf0e298f5e24202c640ee8c211",
+        "git_blob": "5b08b11a51e448945cc635f0771d1b901dcc0f55"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/CITATION.bib",
+        "http_status": 200,
+        "bytes": 207,
+        "sha256": "a24992c09b6a94d2d680855612dc86ba1735634dc821f0bbfbfae8ae78ddde93",
+        "git_blob": "4608bfa435351cf8740471735f531e27befbbe62"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 9360,
+        "sha256": "0506a9153ee7f180498cba0813e1870a45bff53dcf7e8b50d8d071256f1cee73",
+        "git_blob": "528a7769249cd8bc1c74bde7dcf0220c3f59d046"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 10378,
+        "sha256": "bffa16e39dc53c81c6957977e42f342126fe2e04a65eca826a605c218298fa60",
+        "git_blob": "81838a6d1b30367c8c53782511ecc6335bc3803d"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 14673,
+        "sha256": "fe59872711c8a2ee3132671a243e8dd0a0b6f6b349477d689bd82fb90cf6799e",
+        "git_blob": "a12a46b4c136f4c3dfaf41590437e51be1c94621"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2318,
+        "sha256": "3fa4d788212ec963760e53b0ff919c102ecf03d437b44ad79aca775387bccef9",
+        "git_blob": "ea7d393977d7c14553fcdd4650c4fcc05c5f339f"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+        "http_status": 200,
+        "bytes": 58253,
+        "sha256": "b222e6d37e062adb7e7c31d1e21d62c3ede29347ad48b8d79714d6dbbd338575",
+        "git_blob": "d4fdeec9384cfbf19d4e557be7e706541a00cd9b"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+        "http_status": 200,
+        "bytes": 34520,
+        "sha256": "8d244009cbed4b896e96a7109def8e7bfc1341beee3a8c926fce1eb4060c56b5",
+        "git_blob": "ee755082cb17866b1f00921ab3728554c2b6f373"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.html",
+        "http_status": 200,
+        "bytes": 38195,
+        "sha256": "27279974e9abae9897e49dba443c1c125d0cb1cd34982d810b63bb2fa7827e77",
+        "git_blob": "23c254a6a72a8615ef578078cf4b765a6ed7924c"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.md",
+        "http_status": 200,
+        "bytes": 32772,
+        "sha256": "724334573038d46a611c8fddd7b3a1f7605392ddfd6d6783dae9e4318f93b918",
+        "git_blob": "003d874c542de42586bf5db0b2e0d02781a7aa39"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+        "http_status": 200,
+        "bytes": 208681,
+        "sha256": "d77abfefbf409139bcdc9f2c9af268c37e9050bd4c3655ae32204dc23584b628",
+        "git_blob": "083b746ea4dd9a0646d5bf593f64fb381343e8d9"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+        "http_status": 200,
+        "bytes": 58123,
+        "sha256": "709c3c7cc9faeaab63626e91dff7013384d10766717417032e15a16324bf12ac",
+        "git_blob": "753fd9bc6dea9b966ee2004edae4dd8604a1a140"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+        "http_status": 200,
+        "bytes": 34982,
+        "sha256": "eddae5dcc56842cb61577dd120392dfa9a93b7065da148ee3be8b825cefa4c5a",
+        "git_blob": "df2f47fd3d27a0614e6dd17aa05235b57c56c993"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.html",
+        "http_status": 200,
+        "bytes": 38633,
+        "sha256": "3818b4fe16f8e2f5447792a41eb160a7b825e353988639df964721aee5a48304",
+        "git_blob": "90083364dafa277b02d675ce36e8e220606775d9"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.md",
+        "http_status": 200,
+        "bytes": 33154,
+        "sha256": "1984eaa4c94bb2885d17095af8e34e28c6828a01dfbc58a639de9f2db9ac8e14",
+        "git_blob": "cbd9f3066d4cf4a1f50f49e9fc5c1c942f298cf8"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+        "http_status": 200,
+        "bytes": 222496,
+        "sha256": "66ea352807e0c5416c039a344052ce515c617ca643de0b3b655e2b2fee75d5c4",
+        "git_blob": "87762e4bee80ac812b1ca2bbd3430ac9ecc500e4"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.docx",
+        "http_status": 200,
+        "bytes": 57375,
+        "sha256": "89d25d40704da254da85737d9af43a8456c0c5896adec0076b537cd0e10c4fb1",
+        "git_blob": "9b1faf80354ffe597c71778584c39ecd33955532"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.fulltext.json",
+        "http_status": 200,
+        "bytes": 33754,
+        "sha256": "5463a7187eb08ac13440598277172eeb8b77a60683519d33650e78346eb2e8f1",
+        "git_blob": "87c12d97cb7a941cc2881c3a2b528459157db650"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.html",
+        "http_status": 200,
+        "bytes": 37329,
+        "sha256": "1270ef5a0ffa7ed46f3bda9fdc4bef4617634dd51b979543f6758e7db5ebd498",
+        "git_blob": "48a33bb06ccc1240c97c7fd4b26f0829decff22d"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.md",
+        "http_status": 200,
+        "bytes": 31997,
+        "sha256": "41e75165f5fe5f3cc4f88116e61c5032d82d631098e5902c481927f116e9a5ca",
+        "git_blob": "6c3a04591a6904e9142801aeda7f347a5879d923"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-TR-v02-r03.pdf",
+        "http_status": 200,
+        "bytes": 219516,
+        "sha256": "c8b0f07338cc114d676abd5092a9740de352aea0d52011ed03c9f8c534069cba",
+        "git_blob": "4a27376cba8336fb2068edbf813683d76222cd18"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/en.html",
+        "http_status": 200,
+        "bytes": 38174,
+        "sha256": "c98897eb044ef5f2366967157a1eb73b9ca4b388e5e7fa19e101c2d8e0ec0656",
+        "git_blob": "4b113c309d32613e176d14a9bc2b43c227279505"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/index.html",
+        "http_status": 200,
+        "bytes": 3583,
+        "sha256": "e694876844b1e53c94c7679f0a222ef9e85b8c33932d5719c10d645d25f746ad",
+        "git_blob": "56152e8e26e1751f9e517f05536af7175d27532c"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/ku.html",
+        "http_status": 200,
+        "bytes": 38612,
+        "sha256": "2e51f4b595d1848307a41b2591faadbb2e427d04a131d4a614041464a42eb18f",
+        "git_blob": "4973d1d8a43d6161bfe18c209a9cf6098a4b7824"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/NEWROZA-KAWA-01/v02-r03/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/tr.html",
+        "http_status": 200,
+        "bytes": 37308,
+        "sha256": "d4c92879202a0b5550353190771fdbf27a94f5989b1a19fc89d2d253eeb99e62",
+        "git_blob": "8aed4e654172ca67ea0c5dbbce2bd8824f3b334e"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/FILE-MANIFEST.json"
+}

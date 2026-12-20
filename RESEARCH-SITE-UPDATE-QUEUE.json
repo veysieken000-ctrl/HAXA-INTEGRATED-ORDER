@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "NEWROZA-KAWA-01@v02-r03",
-  "next_item": "NEWROZA-KAWA-01@v02-r03",
+  "next_queue_key": "Y03-RABUN-HOLDING-01@UNVERSIONED",
+  "next_item": "Y03-RABUN-HOLDING-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "completed": 36,
-    "unchecked": 37
+    "completed": 44,
+    "unchecked": 29
   },
   "ordered_items": [
     {
@@ -6722,8 +6722,8 @@
       "title": "Newroza Kawa Uygarlığı",
       "scientific_version": "v02-r03",
       "queue_key": "NEWROZA-KAWA-01@v02-r03",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/NEWROZA-KAWA-01.html",
       "required_languages": [
@@ -6731,7 +6731,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25454869",
       "zenodo_record_url": "https://zenodo.org/records/25454869",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -6921,7 +6921,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v02-r03",
+      "current_reading_route": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25454869",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/NEWROZA-KAWA-01/v02-r03/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NEWROZA-KAWA-01/v02-r03/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "2432900a19ee583df5f73f347639fb7a3d23c969",
+        "receipt_sha256": "8dca893437d0a38369d5cb649ad7d06c381f244d097ccc06819de7456794fab1",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 38,
@@ -6933,8 +6952,8 @@
       "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
       "scientific_version": "v09-r02",
       "queue_key": "A11@v09-r02",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A11.html",
       "required_languages": [
@@ -6942,7 +6961,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25455015",
       "zenodo_record_url": "https://zenodo.org/records/25455015",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -7108,7 +7127,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r02",
+      "current_reading_route": "publications/A11/v09-r02/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v09-r02/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v09-r02/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25455015",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/A11/v09-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A11/v09-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "95ff43950257a8d23c3b0e65abf0b104672ae80d",
+        "receipt_sha256": "db4f85e06a969c976221bf7a275dc9a9e0627bd5361a00b8f39ddbf5533dc33a",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 39,
@@ -7120,8 +7158,8 @@
       "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
       "scientific_version": "v10-r02",
       "queue_key": "A22@v10-r02",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A22.html",
       "required_languages": [
@@ -7129,7 +7167,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25455020",
       "zenodo_record_url": "https://zenodo.org/records/25455020",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -7295,7 +7333,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v10-r02",
+      "current_reading_route": "publications/A22/v10-r02/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v10-r02/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25455020",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/A22/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A22/v10-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "686670fdd69fe010d91ef2af12ec556ae7b29d0c",
+        "receipt_sha256": "ce29d86e66ec598e51bfab5f0c234db801d52c803b680b38e7a0679a4e0bf645",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 40,
@@ -7328,8 +7385,8 @@
       "title": "Rabûn Yönetim Modeli",
       "scientific_version": "v11-r03",
       "queue_key": "A10@v11-r03",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A10.html",
       "required_languages": [
@@ -7337,7 +7394,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25454975",
       "zenodo_record_url": "https://zenodo.org/records/25454975",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -7527,7 +7584,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v11-r03",
+      "current_reading_route": "publications/A10/v11-r03/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A10/v11-r03/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A10/v11-r03/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25454975",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/A10/v11-r03/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A10/v11-r03/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "5637bad9a6f9223eb163522c2b87715718ef951b",
+        "receipt_sha256": "854e79f87884054dae0ff1c266de10295a66bbb59f5729f93fa670eb1ebb967b",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 42,
@@ -7938,8 +8014,8 @@
       "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
       "scientific_version": "v08-r01",
       "queue_key": "A20@v08-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A20.html",
       "required_languages": [
@@ -7947,7 +8023,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25455079",
       "zenodo_record_url": "https://zenodo.org/records/25455079",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8113,7 +8189,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v08-r01",
+      "current_reading_route": "publications/A20/v08-r01/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A20/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A20/v08-r01/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25455079",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/A20/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A20/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "8a0b4461758cdb1c904b959aa57cfdb1af9f66a1",
+        "receipt_sha256": "5d1cc693e19ee987a19157b874fde1866b205ec2d69c8aa5a0145dd94d58d716",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 62,
@@ -8125,8 +8220,8 @@
       "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
       "scientific_version": "v08-r01",
       "queue_key": "A18@v08-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A18.html",
       "required_languages": [
@@ -8134,7 +8229,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25455077",
       "zenodo_record_url": "https://zenodo.org/records/25455077",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8300,7 +8395,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v08-r01",
+      "current_reading_route": "publications/A18/v08-r01/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A18/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A18/v08-r01/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25455077",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/A18/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A18/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "5faafb8cc0ec0df95a5f135a542b763c2a4df62b",
+        "receipt_sha256": "9506beea4caaca7902bfcb4e94913e9d727b12e8521a4390eab213fe49751695",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 63,
@@ -8312,8 +8426,8 @@
       "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
       "scientific_version": "v09-r01",
       "queue_key": "A19@v09-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A19.html",
       "required_languages": [
@@ -8321,7 +8435,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25455081",
       "zenodo_record_url": "https://zenodo.org/records/25455081",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8487,7 +8601,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r01",
+      "current_reading_route": "publications/A19/v09-r01/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A19/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A19/v09-r01/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25455081",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/A19/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A19/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "4023f8ce98235d2044c0bbe68a5486aa9faef2a4",
+        "receipt_sha256": "7472f87c3a2c4c90e886f2e1f6675c51f5f6ea42fcbfb6f834eb8e1a07f152cf",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 64,
@@ -8688,8 +8821,8 @@
       "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
       "scientific_version": "v01-r02",
       "queue_key": "NK-RAB-C14@v01-r02",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/NK-RAB-C14.html",
       "required_languages": [
@@ -8697,7 +8830,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25455293",
       "zenodo_record_url": "https://zenodo.org/records/25455293",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8863,243 +8996,29 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
-    }
-  ],
-  "pending_items": [
-    {
-      "queue_position": 37,
-      "article_id": "NEWROZA-KAWA-01",
-      "code": "NK-C07",
-      "scientific_version": "v02-r03",
-      "target_version": "v02-r03",
-      "queue_key": "NEWROZA-KAWA-01@v02-r03",
-      "title": "Newroza Kawa Uygarlığı",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/NEWROZA-KAWA-01/v02-r03/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25454869",
-      "zenodo_record_url": "https://zenodo.org/records/25454869",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 37
-      }
-    },
-    {
-      "queue_position": 38,
-      "article_id": "A11",
-      "code": "NK-RAB-05",
-      "scientific_version": "v09-r02",
-      "target_version": "v09-r02",
-      "queue_key": "A11@v09-r02",
-      "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/A11/v09-r02/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25455015",
-      "zenodo_record_url": "https://zenodo.org/records/25455015",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 38
-      }
-    },
-    {
-      "queue_position": 39,
-      "article_id": "A22",
-      "code": "NK-RAB-15",
-      "scientific_version": "v10-r02",
-      "target_version": "v10-r02",
-      "queue_key": "A22@v10-r02",
-      "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/A22/v10-r02/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25455020",
-      "zenodo_record_url": "https://zenodo.org/records/25455020",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 39
-      }
-    },
-    {
-      "queue_position": 41,
-      "article_id": "A10",
-      "code": "NK-RAB-49",
-      "scientific_version": "v11-r03",
-      "target_version": "v11-r03",
-      "queue_key": "A10@v11-r03",
-      "title": "Rabûn Yönetim Modeli",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/A10/v11-r03/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25454975",
-      "zenodo_record_url": "https://zenodo.org/records/25454975",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 41
-      }
-    },
-    {
-      "queue_position": 61,
-      "article_id": "A20",
-      "code": "NK-LAW-50",
-      "scientific_version": "v08-r01",
-      "target_version": "v08-r01",
-      "queue_key": "A20@v08-r01",
-      "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/A20/v08-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25455079",
-      "zenodo_record_url": "https://zenodo.org/records/25455079",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 61
-      }
-    },
-    {
-      "queue_position": 62,
-      "article_id": "A18",
-      "code": "NK-LAW-51",
-      "scientific_version": "v08-r01",
-      "target_version": "v08-r01",
-      "queue_key": "A18@v08-r01",
-      "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/A18/v08-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25455077",
-      "zenodo_record_url": "https://zenodo.org/records/25455077",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 62
-      }
-    },
-    {
-      "queue_position": 63,
-      "article_id": "A19",
-      "code": "NK-LAW-56",
-      "scientific_version": "v09-r01",
-      "target_version": "v09-r01",
-      "queue_key": "A19@v09-r01",
-      "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/A19/v09-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25455081",
-      "zenodo_record_url": "https://zenodo.org/records/25455081",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 63
-      }
-    },
-    {
-      "queue_position": 73,
-      "article_id": "NK-RAB-C14",
-      "code": "NK-RAB-C14",
-      "scientific_version": "v01-r02",
-      "target_version": "v01-r02",
-      "queue_key": "NK-RAB-C14@v01-r02",
-      "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2",
-      "source_publication_record": "publications/NK-RAB-C14/v01-r02/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25455293",
-      "zenodo_record_url": "https://zenodo.org/records/25455293",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 73
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v01-r02",
+      "current_reading_route": "publications/NK-RAB-C14/v01-r02/index.html",
+      "site_publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/index.html",
+        "files": 29,
+        "downloads": 12,
+        "published_version_doi": "10.5281/zenodo.25455293",
+        "checked_at": "2026-12-20T16:27:38.628377+00:00",
+        "receipt_path": "publications/NK-RAB-C14/v01-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "5b9389ec78fcb9d7165db8865af12e44a2b48b9d",
+        "receipt_sha256": "a1b46af806c4f029325de76c5f38fc272ba8092d23a7f0cbd50b9b0c9555f07a",
+        "pages_run_id": 50649927890,
+        "pages_conclusion": "success"
       }
     }
   ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -9665,16 +9584,112 @@
         "collection": "ordered_items",
         "queue_position": 20
       }
+    },
+    {
+      "queue_position": 37,
+      "article_id": "NEWROZA-KAWA-01",
+      "scientific_version": "v02-r03",
+      "version": "v02-r03",
+      "queue_key": "NEWROZA-KAWA-01@v02-r03",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 37
+      }
+    },
+    {
+      "queue_position": 41,
+      "article_id": "A10",
+      "scientific_version": "v11-r03",
+      "version": "v11-r03",
+      "queue_key": "A10@v11-r03",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 41
+      }
+    },
+    {
+      "queue_position": 38,
+      "article_id": "A11",
+      "scientific_version": "v09-r02",
+      "version": "v09-r02",
+      "queue_key": "A11@v09-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 38
+      }
+    },
+    {
+      "queue_position": 39,
+      "article_id": "A22",
+      "scientific_version": "v10-r02",
+      "version": "v10-r02",
+      "queue_key": "A22@v10-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 39
+      }
+    },
+    {
+      "queue_position": 62,
+      "article_id": "A18",
+      "scientific_version": "v08-r01",
+      "version": "v08-r01",
+      "queue_key": "A18@v08-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 62
+      }
+    },
+    {
+      "queue_position": 61,
+      "article_id": "A20",
+      "scientific_version": "v08-r01",
+      "version": "v08-r01",
+      "queue_key": "A20@v08-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 61
+      }
+    },
+    {
+      "queue_position": 63,
+      "article_id": "A19",
+      "scientific_version": "v09-r01",
+      "version": "v09-r01",
+      "queue_key": "A19@v09-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 63
+      }
+    },
+    {
+      "queue_position": 73,
+      "article_id": "NK-RAB-C14",
+      "scientific_version": "v01-r02",
+      "version": "v01-r02",
+      "queue_key": "NK-RAB-C14@v01-r02",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 73
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "EKOSISTEM-TOPARLANMA-01",
-    "scientific_version": "v01-r01",
-    "queue_position": 20,
-    "publication_commit": "167e27e85fd67efb701cf708a88244976c1aff8a",
-    "receipt_path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "8c53d5da4f9031d0cbb6b3fefdb894e168d2373b",
-    "checked_on": "2026-12-19"
+    "article_id": "NK-RAB-C14",
+    "scientific_version": "v01-r02",
+    "queue_position": 73,
+    "publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
+    "receipt_path": "publications/NK-RAB-C14/v01-r02/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "5b9389ec78fcb9d7165db8865af12e44a2b48b9d",
+    "checked_on": "2026-12-20"
   },
   "historical_slot_publications": [
     {
