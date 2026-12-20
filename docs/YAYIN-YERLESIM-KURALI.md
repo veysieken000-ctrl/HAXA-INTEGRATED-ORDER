@@ -1,8 +1,14 @@
-## Güncel sıra kararı · 13 Aralık 2026
+## Güncel site dizini · 20 Aralık 2026
 
-Kurucu yeni 16. Evrenin Genişlemesi konusunu ekledi. Güncel sayım 72: 36 Zanistarast ve 36 Newroza Kawa. ZS 16–35 sırası 17–36 oldu; özgün kimlikler ve NK kayıtları değişmedi. 12–15 dergiye gönderilmeyen açık araştırma kaynaklarıdır. Yeni 16 yalnız konu ve 18 soru programıdır. Eski sayımlar aşağıda tarihçedir. Güncel üretici 72 kaydı, ZS 1–36 sırasını ve 36 NK kaydını denetler.
+Ana sayfa ve [makale dizini](../makaleler.html), [tek katalogdan](../publication-catalog.json) üretilen açılır konu başlıklarını kullanır. Dizinde **75 kalıcı HTML giriş** vardır. **Zanistarast 1–36**, **Newroza Kawa Uygarlığı 37–75** sırasını izler. Konu sayfaları ilişkili çalışmalara erişim sağlar. Yayıma açık tam metinlere aynı kalıcı girişten dil bağlantılarıyla ulaşılır. Paper içindeki [Arşiv](../paper.html#arsiv) önceki site yayınına erişim sağlar.
 
-## 13 Aralık 2026 — güncel kurucu sırası
+`python3 scripts/build-publication-navigation.py --check` sıra, benzersiz kimlikler, bölüm sayıları ve yerel bağlantı hedeflerini denetler. Ana sayfadaki katalog, üreticinin işaretlediği iki yorum arasında güncellenir.
+
+## Önceki sıra kararı · 13 Aralık 2026
+
+Kurucu 16. sıraya Evrenin Genişlemesi konusunu ekledi. O tarihteki sayım 72 idi. ZS 16–35 sırası 17–36 oldu. Özgün kimlikler ve NK kayıtları korundu. 12–15 dergiye gönderilmeyen açık araştırma kaynaklarıdır.
+
+## 13 Aralık 2026 — önceki kurucu sırası
 
 Toplam 72 çalışma: 36 Zanistarast ve 36 Newroza Kawa. EVREN-GENISLEME-01, bilimsel sırada 16. Önceki 16–35 sıraları 17–36 oldu; kalıcı kodlar, özgün 1–58 numaraları ve eski sürümler değişmedi. 12–15 dergiye gönderilmeyecek araştırma kaynaklarıdır. Aşağıdaki tarihsel 71/35/36 ifadeleri bu güncellemeden önceki durumu kaydeder.
 
@@ -30,4 +36,3 @@ python3 scripts/build-publication-navigation.py
 python3 scripts/build-publication-navigation.py --check
 ```
 
-Denetim 71 benzersiz girişi, 35/36 ayrımını, Zanistarast sırasını, konu ve sürüm bağlantılarını, HTML yerleşimini ve yerel bağlantı hedeflerini kontrol eder. Bu denetim bilimsel hakemlik veya makalelerin ampirik doğrulaması değildir.

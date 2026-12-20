@@ -1,6 +1,6 @@
-## Konuya göre 71 çalışma
+## Konuya göre 75 çalışma
 
-[35 Zanistarast](zanistarast.html) · [36 Newroza Kawa](newroza-kawa.html) · [Hebûn](hebun.html) · [Zanabûn](zanabun.html) · [Rasterast](ontology-rasterast.html) · [Tüm makale girişleri](makaleler.html)
+[36 Zanistarast](zanistarast.html) · [39 Newroza Kawa Uygarlığı](newroza-kawa.html) · [Hebûn](hebun.html) · [Zanabûn](zanabun.html) · [Rasterast](ontology-rasterast.html) · [Tüm makale girişleri](makaleler.html)
 
 Yerleşim [kalıcı kurala](docs/YAYIN-YERLESIM-KURALI.md) ve [tek kataloğa](publication-catalog.json) bağlıdır. Yayımlanmış HTML metinler dil bağlantılarıyla açılır; diğer çalışmaların tam metin durumu kendi girişinde belirtilir.
 

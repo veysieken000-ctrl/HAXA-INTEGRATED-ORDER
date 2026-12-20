@@ -15,36 +15,10 @@ content="Structured paper page for the Zanistarast Scientific Synthesis."
 
 </head>
 <body>
-<aside id="current-publication-entry" style="margin:1rem;padding:1rem;border:1px solid #718096;border-radius:.5rem"><strong>Güncel yayın girişi</strong> · <a href="current-publication.html">Son sürüm, yazar ve arşiv kaydı</a> · <a href="https://orcid.org/0009-0000-8560-6826">Veysi yê MALA SAF</a><br>Önceki okuma sayfaları tarihsel sürüm bağlantılarıdır; yeni makalelerin dergiye önce gönderim sırası korunur.</aside>
   <div id="navbar"></div>
-
- <script>
-  fetch("components/navbar.html")
-    .then(function (res) {
-      return res.text();
-    })
-    .then(function (data) {
-      const navbar = document.getElementById("navbar");
-      navbar.innerHTML = data;
-
-      const scripts = navbar.querySelectorAll("script");
-
-      scripts.forEach(function (oldScript) {
-        const newScript = document.createElement("script");
-
-        if (oldScript.src) {
-          newScript.src = oldScript.src;
-        } else {
-          newScript.textContent = oldScript.textContent;
-        }
-
-        document.body.appendChild(newScript);
-        oldScript.remove();
-      });
-    });
-</script>
+  <script src="components/load-navbar.js" defer></script>
   <main class="container">
-  <a href="paper.html" data-i18n="nav.paper">Paper</a>
+  <a href="paper.html" data-i18n="nav.paper">Paper</a> · <a href="#arsiv" lang="tr">Arşiv</a>
 
   <section class="hero">
 
@@ -134,9 +108,24 @@ Varlık, bilgi, doğrulama ve düzenin bütüncül bilimsel modeli.
 </div>
   
 </div>
+</div>
 
 </section>
-<section class="hero-card" id="kalici-makale-dizini"><h2>Konu ve makale dizini</h2><p>Her çalışma ilgili konu başlığının içindedir.</p><nav class="tag-bar"><a class="tag-btn" href="zanistarast.html">Zanistarast · 35</a><a class="tag-btn" href="newroza-kawa.html">Newroza Kawa · 36</a><a class="tag-btn" href="makaleler.html">Tüm çalışmalar · 71</a></nav></section>
+<section class="hero-card" id="kalici-makale-dizini" lang="tr">
+  <h2>Güncel makale dizini</h2>
+  <nav class="tag-bar" aria-label="Makale dizini">
+    <a class="tag-btn" href="zanistarast.html">Zanistarast</a>
+    <a class="tag-btn" href="newroza-kawa.html">Newroza Kawa Uygarlığı</a>
+    <a class="tag-btn" href="makaleler.html">Tüm çalışmalar</a>
+  </nav>
+</section>
+<section class="hero-card" id="arsiv" lang="tr">
+  <h2>Arşiv</h2>
+  <ul>
+    <li><a href="archive/2026-11-28/snapshot/paper.html">Önceki Paper sayfası ve okuma bağlantıları</a></li>
+    <li id="current-publication-entry"><a href="current-publication.html">Yayın sürümleri ve atıf kayıtları</a> · <a href="https://orcid.org/0009-0000-8560-6826">Yazarın ORCID kaydı</a></li>
+  </ul>
+</section>
   </main>
 
   <footer>

@@ -1,0 +1,230 @@
+.publication-home {
+  margin: 0 0 1.5rem;
+}
+
+.publication-directory {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+
+.publication-phase,
+.publication-topic {
+  min-width: 0;
+  border: 1px solid #36506f;
+  border-radius: 1rem;
+  background: #101b2b;
+  color: #f4f8ff;
+}
+
+.publication-phase > summary,
+.publication-topic > summary,
+.catalog-site-menu > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  min-height: 48px;
+  padding: .65rem .85rem;
+  border-radius: inherit;
+  list-style: none;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.publication-phase > summary::-webkit-details-marker,
+.publication-topic > summary::-webkit-details-marker,
+.catalog-site-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.publication-phase > summary {
+  min-height: 80px;
+  padding: .85rem 1rem;
+  background: linear-gradient(135deg, #13658f, #204eae);
+  color: #fff;
+  font-size: clamp(1.12rem, 2.5vw, 1.45rem);
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.publication-phase > summary::after,
+.publication-topic > summary::after {
+  content: "";
+  width: .52rem;
+  height: .52rem;
+  margin-right: .2rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+  flex: none;
+}
+
+.publication-phase[open] > summary::after,
+.publication-topic[open] > summary::after {
+  transform: rotate(45deg);
+}
+
+.publication-phase[open] > summary,
+.publication-topic[open] > summary,
+.catalog-site-menu[open] > summary {
+  margin-bottom: 0;
+}
+
+.publication-phase > summary small {
+  display: block;
+  margin-top: .3rem;
+  color: #e4f3ff;
+  font-size: .87rem;
+  font-weight: 600;
+}
+
+.publication-topics {
+  display: grid;
+  gap: .55rem;
+}
+
+.publication-phase .publication-topics {
+  padding: .7rem;
+}
+
+.publication-topic {
+  border-radius: .72rem;
+  background: #142540;
+}
+
+.publication-topic > summary {
+  background: #17365a;
+  color: #f1f8ff;
+  font-weight: 700;
+}
+
+.publication-rows {
+  display: grid;
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.publication-topic .publication-rows {
+  padding: .45rem .48rem 0;
+}
+
+.publication-row {
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .45rem;
+  min-height: 48px;
+  padding: .5rem .65rem;
+  border: 1px solid #364b65;
+  border-radius: .55rem;
+  background: #101b2b;
+  color: #f4f8ff;
+  text-decoration: none;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.publication-row small {
+  display: block;
+  color: #c0cce0;
+  font-size: .82rem;
+}
+
+.publication-number,
+.publication-row > span:last-child {
+  color: #b6e3ff;
+}
+
+.publication-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.publication-row:hover,
+.publication-row:active,
+.publication-topic > summary:hover,
+.publication-topic > summary:active {
+  background: #24466b;
+  color: #fff;
+}
+
+.publication-home a:focus-visible,
+.publication-row:focus-visible,
+.publication-topic > summary:focus-visible,
+.publication-phase > summary:focus-visible,
+.catalog-site-menu summary:focus-visible,
+.catalog-site-menu a:focus-visible {
+  outline: 2px solid #95dcff;
+  outline-offset: 2px;
+}
+
+.publication-topic-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0 .75rem;
+  color: #b6e3ff;
+  font-size: .87rem;
+}
+
+.publication-rows[id],
+.publication-rows li[id] {
+  scroll-margin-top: 1rem;
+}
+
+.catalog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.catalog-site-menu {
+  position: relative;
+  z-index: 2;
+}
+
+.catalog-site-menu > summary {
+  min-width: 48px;
+  justify-content: center;
+  border: 1px solid #75bce9;
+  border-radius: .7rem;
+  background: #1d559d;
+  color: #fff;
+  font-size: 1.15rem;
+}
+
+.catalog-header .catalog-site-menu > nav {
+  position: absolute;
+  right: 0;
+  top: calc(100% + .4rem);
+  display: grid;
+  width: min(16rem, calc(100vw - 2rem));
+  max-height: min(70vh, 22rem);
+  overflow-y: auto;
+  gap: .35rem;
+  padding: .55rem;
+  border: 1px solid #36506f;
+  border-radius: .7rem;
+  background: #101b2b;
+}
+
+.catalog-site-menu nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .4rem .65rem;
+  border-radius: .45rem;
+  background: #17365a;
+  color: #f4f8ff;
+  text-decoration: none;
+}
+
+@media (max-width: 680px) {
+  .publication-directory {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

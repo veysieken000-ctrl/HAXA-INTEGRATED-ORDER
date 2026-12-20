@@ -1,14 +1,14 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
-  "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-19",
+  "version": "publication-navigation-2026-12-20-v3",
+  "updated_on": "2026-12-20",
   "author": "Veysi yê MALA SAF",
   "counts": {
-    "total": 72,
+    "total": 75,
     "ZS": 36,
-    "NK": 36
+    "NK": 39
   },
-  "ordering_note": "Founder-authorized insertion of Universe Expansion at ZS order 16 on 13 December 2026. ZS orders 16–35 shift to 17–36; permanent IDs, legacy numbers and NK records are preserved.",
+  "ordering_note": "Zanistarast 1–36 ve Newroza Kawa Uygarlığı 37–75 Corpus bilimsel sırasını izler. Kalıcı kimlikler, özgün katalog numaraları ve açık okuma sürümleri korunur.",
   "homepage_topics": [
     "hebun",
     "zanabun",
@@ -296,7 +296,8 @@
       "files_path": "publications/ANA-SENTEZ-01/v07-r01/index.html",
       "machine_path": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
       "related_articles": [],
-      "doi": "10.5281/zenodo.25201252"
+      "doi": "10.5281/zenodo.25201252",
+      "corpus_order": 1
     },
     {
       "key": "H01",
@@ -340,7 +341,8 @@
       "doi": "10.5281/zenodo.25207847",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html",
+      "corpus_order": 2
     },
     {
       "key": "H02",
@@ -382,7 +384,8 @@
       "title_ku": "Epîstemolojiya Zanabûnê: Hebûn, Zanîn, Berambera Rastiyê û Zanîna Berpirsiyar",
       "doi": "10.5281/zenodo.25213436",
       "doi_state": "PUBLISHED",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 3
     },
     {
       "key": "H03",
@@ -427,7 +430,8 @@
       "doi": "10.5281/zenodo.25215323",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v14-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v14-r01/index.html",
+      "corpus_order": 4
     },
     {
       "key": "VAROLMA-DUZEN-SISTEM-01",
@@ -471,7 +475,8 @@
       "doi": "10.5281/zenodo.25268674",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+      "corpus_order": 5
     },
     {
       "key": "H04",
@@ -516,7 +521,8 @@
       "doi": "10.5281/zenodo.25229369",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H04/v15-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H04/v15-r01/index.html",
+      "corpus_order": 6
     },
     {
       "key": "A03",
@@ -560,7 +566,8 @@
       "doi": "10.5281/zenodo.25233519",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A03/v14-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A03/v14-r01/index.html",
+      "corpus_order": 7
     },
     {
       "key": "Y03-GECIS-01",
@@ -604,7 +611,8 @@
       "doi": "10.5281/zenodo.25267499",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/Y03-GECIS-01/v03-r01/index.html",
+      "corpus_order": 8
     },
     {
       "key": "A15",
@@ -652,7 +660,8 @@
       "doi": "10.5281/zenodo.25270061",
       "doi_state": "PUBLISHED",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/A15/v10-r02/index.html",
+      "corpus_order": 9
     },
     {
       "key": "L2-VARLIK",
@@ -708,7 +717,8 @@
       "zenodo_status": "published",
       "title_ku": "Pêşketin û Gihîştin di Hebûnê de: Zelal–Delal, Astengkirin û Sererastkirin",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v09-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v09-r01/index.html",
+      "corpus_order": 10
     },
     {
       "key": "ZS-HEB-C06",
@@ -755,7 +765,8 @@
       "zenodo_url": "https://zenodo.org/records/25283230",
       "zenodo_status": "published",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v02-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v02-r01/index.html",
+      "corpus_order": 11
     },
     {
       "key": "ZS-PHY-C01",
@@ -811,7 +822,8 @@
       "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
       "title_ku": "Fîzîka Kuantûmê û Bingehên Fîzîkî yên Hebûnê",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-PHY-C01/v02-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-PHY-C01/v02-r01/index.html",
+      "corpus_order": 12
     },
     {
       "key": "ZS-COS-C02",
@@ -873,7 +885,8 @@
       "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
       "title_ku": "Kozmolojî: Pêkhatin û Pêşketina Fîzîkî ya Gerdûnê",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v02-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v02-r01/index.html",
+      "corpus_order": 13
     },
     {
       "key": "ZS-CHEM-C03",
@@ -935,7 +948,8 @@
       "markdown_source_on_site": true,
       "title_ku": "Kîmya û Pergalên Hebûna Molekuler",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-CHEM-C03/v02-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-CHEM-C03/v02-r01/index.html",
+      "corpus_order": 14
     },
     {
       "key": "ZS-BIO-C04",
@@ -1000,7 +1014,8 @@
       "zenodo_url": "https://zenodo.org/records/25304806",
       "zenodo_status": "published",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-BIO-C04/v02-r02/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-BIO-C04/v02-r02/index.html",
+      "corpus_order": 15
     },
     {
       "key": "EVREN-GENISLEME-01",
@@ -1075,7 +1090,8 @@
       "journal_submission_reported": false,
       "title_ku": "Berfirehbûna Gerdûnê",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v02-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/EVREN-GENISLEME-01/v02-r01/index.html",
+      "corpus_order": 16
     },
     {
       "key": "ZAMAN-01",
@@ -1130,7 +1146,8 @@
       "zenodo_url": "https://zenodo.org/records/25330035",
       "zenodo_status": "published",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v18-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v18-r01/index.html",
+      "corpus_order": 17
     },
     {
       "key": "L2-K04",
@@ -1183,7 +1200,8 @@
       "zenodo_url": "https://zenodo.org/records/25336772",
       "zenodo_status": "published",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v16-r01/index.html"
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-K04/v16-r01/index.html",
+      "corpus_order": 18
     },
     {
       "key": "L2-RUH-ZAMAN-01",
@@ -1226,7 +1244,8 @@
       "title_ku": "Ruh, Madeya Tarî, Enerjiya Tarî û Zeman di Fîzîka Kuantumê de",
       "doi_language": "en",
       "zenodo_url": "https://zenodo.org/records/25339788",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 19
     },
     {
       "key": "EKOSISTEM-TOPARLANMA-01",
@@ -1278,7 +1297,8 @@
       "zenodo_url": "https://zenodo.org/records/25427857",
       "zenodo_status": "published",
       "zenodo_file_count": 9,
-      "zenodo_uploaded_file_count": 9
+      "zenodo_uploaded_file_count": 9,
+      "corpus_order": 20
     },
     {
       "key": "A13",
@@ -1325,7 +1345,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25343525",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 21
     },
     {
       "key": "A12",
@@ -1377,7 +1398,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25354062",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 22
     },
     {
       "key": "H05",
@@ -1423,7 +1445,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25368687",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 23
     },
     {
       "key": "A05",
@@ -1470,7 +1493,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405219",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 24
     },
     {
       "key": "A06",
@@ -1516,7 +1540,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405295",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 25
     },
     {
       "key": "Y03-SEVGI-01",
@@ -1562,7 +1587,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405358",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 26
     },
     {
       "key": "ZS-MIND-C05",
@@ -1609,7 +1635,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405403",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 27
     },
     {
       "key": "VARLIK-TARIHI-01",
@@ -1652,7 +1679,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405433",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 28
     },
     {
       "key": "JEOLOJI-01",
@@ -1695,7 +1723,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405459",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 29
     },
     {
       "key": "INSAN-TARIHI-01",
@@ -1738,7 +1767,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405486",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 30
     },
     {
       "key": "L2-K02",
@@ -1781,7 +1811,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25405510",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 31
     },
     {
       "key": "L2-K03",
@@ -1824,7 +1855,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25416085",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 32
     },
     {
       "key": "Y03-FORMAL-01",
@@ -1870,7 +1902,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25424330",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 33
     },
     {
       "key": "Y03-BILIM-DIN-01",
@@ -1916,7 +1949,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25424393",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 34
     },
     {
       "key": "L2-ENF",
@@ -1963,7 +1997,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25424429",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 35
     },
     {
       "key": "Y03-KANIT-KABUL-01",
@@ -2009,7 +2044,8 @@
       "doi_state": "REGISTERED",
       "zenodo_state": "published",
       "zenodo_url": "https://zenodo.org/records/25424465",
-      "publication_status": "AUTHOR_PREPRINT"
+      "publication_status": "AUTHOR_PREPRINT",
+      "corpus_order": 36
     },
     {
       "key": "NEWROZA-KAWA-01",
@@ -2036,7 +2072,32 @@
         "A26",
         "A27",
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "corpus_order": 37
+    },
+    {
+      "key": "A10",
+      "code": "NK-RAB-49",
+      "legacy_number": 49,
+      "phase": "NK",
+      "component": "NK-RAB",
+      "primary_topic": "rabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Rabûn Yönetim Modeli",
+      "title_en": "Rabûn Governance Model",
+      "question": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
+      "route": "makaleler/A10.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 38
     },
     {
       "key": "A11",
@@ -2071,7 +2132,8 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "corpus_order": 39
     },
     {
       "key": "A22",
@@ -2104,7 +2166,240 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "corpus_order": 40
+    },
+    {
+      "key": "A18",
+      "code": "NK-LAW-51",
+      "legacy_number": 51,
+      "phase": "NK",
+      "component": "NK-LAW",
+      "primary_topic": "hukuk",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
+      "title_en": "Legal Validity, Authority and Legitimacy in Zanistarast",
+      "question": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
+      "route": "makaleler/A18.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A10"
+      ],
+      "corpus_order": 41
+    },
+    {
+      "key": "A20",
+      "code": "NK-LAW-50",
+      "legacy_number": 50,
+      "phase": "NK",
+      "component": "NK-LAW",
+      "primary_topic": "hukuk",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
+      "title_en": "When Moral and Legal Demands Conflict in Zanistarast",
+      "question": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
+      "route": "makaleler/A20.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A10"
+      ],
+      "corpus_order": 42
+    },
+    {
+      "key": "A19",
+      "code": "NK-LAW-56",
+      "legacy_number": 56,
+      "phase": "NK",
+      "component": "NK-LAW",
+      "primary_topic": "hukuk",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
+      "title_en": "Proportionality after Responsibility in Zanistarast",
+      "question": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
+      "route": "makaleler/A19.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A10"
+      ],
+      "corpus_order": 43
+    },
+    {
+      "key": "NK-RAB-C14",
+      "code": "NK-RAB-C14",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "Newroza Kawa Uygarlığı",
+      "primary_topic": "rabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+      "title_en": null,
+      "question": "Newroza Kawa, komşu toplumlarla su, göç ve ticaret konularında hangi anlaşma ve uyuşmazlık çözümü usullerini benimser?",
+      "route": "makaleler/NK-RAB-C14.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [],
+      "corpus_order": 44
+    },
+    {
+      "key": "A25",
+      "code": "NK-MAB-18",
+      "legacy_number": 18,
+      "phase": "NK",
+      "component": "NK-MAB",
+      "primary_topic": "mabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
+      "title_en": "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity",
+      "question": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
+      "route": "makaleler/A25.html",
+      "reading_status": "public_full_text",
+      "public_version": "v04",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A25/v04/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A25/v04/ku.html"
+        }
+      ],
+      "files_path": "publications/A25/v04/index.html",
+      "machine_path": "publications/A25/v04/MACHINE-READABLE.json",
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 45
+    },
+    {
+      "key": "A21",
+      "code": "NK-MAB-45",
+      "legacy_number": 45,
+      "phase": "NK",
+      "component": "NK-MAB",
+      "primary_topic": "mabun",
+      "related_topics": [
+        "toplum"
+      ],
+      "science_order": null,
+      "science_section": null,
+      "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
+      "title_en": "Needs and the Reciprocal Development of Person and Society",
+      "question": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
+      "route": "makaleler/A21.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A25"
+      ],
+      "corpus_order": 46
+    },
+    {
+      "key": "Y03-EMEK-EMANET-01",
+      "code": "NK-MAB-58",
+      "legacy_number": 58,
+      "phase": "NK",
+      "component": "NK-MAB",
+      "primary_topic": "mabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
+      "title_en": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
+      "question": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
+      "route": "makaleler/Y03-EMEK-EMANET-01.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A25"
+      ],
+      "corpus_order": 47
+    },
+    {
+      "key": "A27",
+      "code": "NK-MAB-53",
+      "legacy_number": 53,
+      "phase": "NK",
+      "component": "NK-MAB",
+      "primary_topic": "mabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
+      "title_en": "The Mabûn Economy Council: Expertise, Participation and Responsibility",
+      "question": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
+      "route": "makaleler/A27.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A25"
+      ],
+      "corpus_order": 48
+    },
+    {
+      "key": "Y03-OPTIMALLIK-01",
+      "code": "NK-MAB-48",
+      "legacy_number": 48,
+      "phase": "NK",
+      "component": "NK-MAB",
+      "primary_topic": "mabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
+      "title_en": "Admissibility, Pareto Efficiency and Fair Choice in Mabûn",
+      "question": "Pareto etkinliği adil tercih için ne sağlar?",
+      "route": "makaleler/Y03-OPTIMALLIK-01.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A25"
+      ],
+      "corpus_order": 49
     },
     {
       "key": "Y03-RABUN-HOLDING-01",
@@ -2128,30 +2423,8 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
-    },
-    {
-      "key": "A10",
-      "code": "NK-RAB-49",
-      "legacy_number": 49,
-      "phase": "NK",
-      "component": "NK-RAB",
-      "primary_topic": "rabun",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Rabûn Yönetim Modeli",
-      "title_en": "Rabûn Governance Model",
-      "question": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
-      "route": "makaleler/A10.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 50
     },
     {
       "key": "Y03-MABUN-FIN-01",
@@ -2184,39 +2457,8 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
-    },
-    {
-      "key": "A25",
-      "code": "NK-MAB-18",
-      "legacy_number": 18,
-      "phase": "NK",
-      "component": "NK-MAB",
-      "primary_topic": "mabun",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
-      "title_en": "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity",
-      "question": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
-      "route": "makaleler/A25.html",
-      "reading_status": "public_full_text",
-      "public_version": "v04",
-      "full_text": [
-        {
-          "language": "en",
-          "path": "publications/A25/v04/en.html"
-        },
-        {
-          "language": "ku",
-          "path": "publications/A25/v04/ku.html"
-        }
       ],
-      "files_path": "publications/A25/v04/index.html",
-      "machine_path": "publications/A25/v04/MACHINE-READABLE.json",
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
+      "corpus_order": 51
     },
     {
       "key": "A26",
@@ -2240,169 +2482,36 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
-    },
-    {
-      "key": "A21",
-      "code": "NK-MAB-45",
-      "legacy_number": 45,
-      "phase": "NK",
-      "component": "NK-MAB",
-      "primary_topic": "mabun",
-      "related_topics": [
-        "toplum"
       ],
-      "science_order": null,
-      "science_section": null,
-      "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
-      "title_en": "Needs and the Reciprocal Development of Person and Society",
-      "question": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
-      "route": "makaleler/A21.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A25"
-      ]
+      "corpus_order": 52
     },
     {
-      "key": "Y03-OPTIMALLIK-01",
-      "code": "NK-MAB-48",
-      "legacy_number": 48,
-      "phase": "NK",
-      "component": "NK-MAB",
-      "primary_topic": "mabun",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
-      "title_en": "Admissibility, Pareto Efficiency and Fair Choice in Mabûn",
-      "question": "Pareto etkinliği adil tercih için ne sağlar?",
-      "route": "makaleler/Y03-OPTIMALLIK-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A25"
-      ]
-    },
-    {
-      "key": "A27",
-      "code": "NK-MAB-53",
-      "legacy_number": 53,
-      "phase": "NK",
-      "component": "NK-MAB",
-      "primary_topic": "mabun",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
-      "title_en": "The Mabûn Economy Council: Expertise, Participation and Responsibility",
-      "question": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
-      "route": "makaleler/A27.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A25"
-      ]
-    },
-    {
-      "key": "Y03-EMEK-EMANET-01",
-      "code": "NK-MAB-58",
-      "legacy_number": 58,
-      "phase": "NK",
-      "component": "NK-MAB",
-      "primary_topic": "mabun",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
-      "title_en": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
-      "question": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
-      "route": "makaleler/Y03-EMEK-EMANET-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A25"
-      ]
-    },
-    {
-      "key": "Y03-KOTULUK-01",
-      "code": "NK-AXIO-07",
-      "legacy_number": 7,
+      "key": "NK-AXIO-C08",
+      "code": "NK-AXIO-C08",
+      "legacy_number": null,
       "phase": "NK",
       "component": "NK-AXIO",
       "primary_topic": "ahlak",
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Kötülük, faillik ve varlığın daralması",
-      "title_en": "Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm",
-      "question": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
-      "route": "makaleler/Y03-KOTULUK-01.html",
-      "reading_status": "public_full_text",
-      "public_version": "v02",
-      "full_text": [
-        {
-          "language": "en",
-          "path": "publications/Y03-KOTULUK-01/v02/en.html"
-        },
-        {
-          "language": "ku",
-          "path": "publications/Y03-KOTULUK-01/v02/ku.html"
-        }
-      ],
-      "files_path": "publications/Y03-KOTULUK-01/v02/index.html",
-      "machine_path": "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json",
+      "title": "Newroza Kawa Aksiyolojisi",
+      "title_en": "The Axiology of Newroza Kawa",
+      "question": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
+      "route": "makaleler/NK-AXIO-C08.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
       "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
-    },
-    {
-      "key": "Y03-KULTUR-DEGER-01",
-      "code": "NK-AXIO-11",
-      "legacy_number": 11,
-      "phase": "NK",
-      "component": "NK-AXIO",
-      "primary_topic": "ahlak",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Kültürler arası değer değerlendirmesi",
-      "title_en": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
-      "question": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
-      "route": "makaleler/Y03-KULTUR-DEGER-01.html",
-      "reading_status": "public_full_text",
-      "public_version": "v03",
-      "full_text": [
-        {
-          "language": "en",
-          "path": "publications/Y03-KULTUR-DEGER-01/v03/en.html"
-        },
-        {
-          "language": "ku",
-          "path": "publications/Y03-KULTUR-DEGER-01/v03/ku.html"
-        }
+        "Y03-KULTUR-DEGER-01",
+        "A07",
+        "A08",
+        "A20",
+        "Y03-OPTIMALLIK-01"
       ],
-      "files_path": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
-      "machine_path": "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json",
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
+      "corpus_order": 53
     },
     {
       "key": "A07",
@@ -2436,7 +2545,8 @@
       "machine_path": "publications/A07/v09/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 54
     },
     {
       "key": "A08",
@@ -2468,30 +2578,41 @@
       "machine_path": "publications/A08/v09/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 55
     },
     {
-      "key": "A09",
-      "code": "NK-AXIO-31",
-      "legacy_number": 31,
+      "key": "Y03-KOTULUK-01",
+      "code": "NK-AXIO-07",
+      "legacy_number": 7,
       "phase": "NK",
       "component": "NK-AXIO",
       "primary_topic": "ahlak",
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
-      "title_en": "Judgment, Ethics and Final Accountability in Zanistarast",
-      "question": "Nihai hesap verme etik hükmü nasıl etkiler?",
-      "route": "makaleler/A09.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "title": "Kötülük, faillik ve varlığın daralması",
+      "title_en": "Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm",
+      "question": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
+      "route": "makaleler/Y03-KOTULUK-01.html",
+      "reading_status": "public_full_text",
+      "public_version": "v02",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-KOTULUK-01/v02/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-KOTULUK-01/v02/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-KOTULUK-01/v02/index.html",
+      "machine_path": "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 56
     },
     {
       "key": "Y03-AHLAKI-DIKKAT-01",
@@ -2514,7 +2635,199 @@
       "machine_path": null,
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 57
+    },
+    {
+      "key": "Y03-KULTUR-DEGER-01",
+      "code": "NK-AXIO-11",
+      "legacy_number": 11,
+      "phase": "NK",
+      "component": "NK-AXIO",
+      "primary_topic": "ahlak",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Kültürler arası değer değerlendirmesi",
+      "title_en": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+      "question": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
+      "route": "makaleler/Y03-KULTUR-DEGER-01.html",
+      "reading_status": "public_full_text",
+      "public_version": "v03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-KULTUR-DEGER-01/v03/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-KULTUR-DEGER-01/v03/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
+      "machine_path": "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json",
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 58
+    },
+    {
+      "key": "Y03-ORNEKLIK-01",
+      "code": "NK-AXIO-46",
+      "legacy_number": 46,
+      "phase": "NK",
+      "component": "NK-AXIO",
+      "primary_topic": "ahlak",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Kurucu örneklikten kurumsal ölçütlere",
+      "title_en": "From Foundational Exemplarity to Institutional Criteria: Sīra, Principle, and Context of Application",
+      "question": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
+      "route": "makaleler/Y03-ORNEKLIK-01.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 59
+    },
+    {
+      "key": "A09",
+      "code": "NK-AXIO-31",
+      "legacy_number": 31,
+      "phase": "NK",
+      "component": "NK-AXIO",
+      "primary_topic": "ahlak",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
+      "title_en": "Judgment, Ethics and Final Accountability in Zanistarast",
+      "question": "Nihai hesap verme etik hükmü nasıl etkiler?",
+      "route": "makaleler/A09.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 60
+    },
+    {
+      "key": "A23",
+      "code": "NK-EDU-55",
+      "legacy_number": 55,
+      "phase": "NK",
+      "component": "NK-EDU",
+      "primary_topic": "egitim",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
+      "title_en": "Integrated Education: Ethical Aims, Accessible Activities and Evidence of Learning",
+      "question": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
+      "route": "makaleler/A23.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 61
+    },
+    {
+      "key": "A24",
+      "code": "NK-EDU-26",
+      "legacy_number": 26,
+      "phase": "NK",
+      "component": "NK-EDU",
+      "primary_topic": "egitim",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
+      "title_en": "After the Answer: Assistance History and the Next Teaching Decision",
+      "question": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
+      "route": "makaleler/A24.html",
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A24/v08-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A24/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A24/v08-r01/index.html",
+      "machine_path": "publications/A24/v08-r01/MACHINE-READABLE.json",
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 62
+    },
+    {
+      "key": "NK-HEALTH-C12",
+      "code": "NK-HEALTH-C12",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "NK-HEALTH",
+      "primary_topic": "saglik",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Sağlık ve İnsan Bütünlüğü",
+      "title_en": "Health and Human Wholeness",
+      "question": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
+      "route": "makaleler/NK-HEALTH-C12.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "A13",
+        "A12",
+        "Y03-TASIYICI-OZERKLIK-01",
+        "A26"
+      ],
+      "corpus_order": 63
+    },
+    {
+      "key": "NK-SOC-C10",
+      "code": "NK-SOC-C10",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "NK-SOC",
+      "primary_topic": "toplum",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Aile ve Toplumsal Gelişim",
+      "title_en": "Family and Social Development",
+      "question": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
+      "route": "makaleler/NK-SOC-C10.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "Y03-TASIYICI-OZERKLIK-01",
+        "A21",
+        "A23"
+      ],
+      "corpus_order": 64
     },
     {
       "key": "Y03-TASIYICI-OZERKLIK-01",
@@ -2539,22 +2852,23 @@
       "machine_path": null,
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 65
     },
     {
-      "key": "Y03-ORNEKLIK-01",
-      "code": "NK-AXIO-46",
-      "legacy_number": 46,
+      "key": "A16",
+      "code": "NK-ART-41",
+      "legacy_number": 41,
       "phase": "NK",
-      "component": "NK-AXIO",
-      "primary_topic": "ahlak",
+      "component": "NK-ART",
+      "primary_topic": "sanat",
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Kurucu örneklikten kurumsal ölçütlere",
-      "title_en": "From Foundational Exemplarity to Institutional Criteria: Sīra, Principle, and Context of Application",
-      "question": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
-      "route": "makaleler/Y03-ORNEKLIK-01.html",
+      "title": "Estetik deneyim, sanatsal üretim ve güzellik",
+      "title_en": "Aesthetic Experience, Artistic Production, and Beauty in Zanistarast",
+      "question": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?",
+      "route": "makaleler/A16.html",
       "reading_status": "not_yet_published",
       "public_version": null,
       "full_text": [],
@@ -2562,34 +2876,154 @@
       "machine_path": null,
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "corpus_order": 66
     },
     {
-      "key": "NK-AXIO-C08",
-      "code": "NK-AXIO-C08",
-      "legacy_number": null,
+      "key": "A17",
+      "code": "NK-ART-37",
+      "legacy_number": 37,
       "phase": "NK",
-      "component": "NK-AXIO",
-      "primary_topic": "ahlak",
+      "component": "NK-ART",
+      "primary_topic": "sanat",
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Newroza Kawa Aksiyolojisi",
-      "title_en": "The Axiology of Newroza Kawa",
-      "question": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
-      "route": "makaleler/NK-AXIO-C08.html",
+      "title": "İkinci estetik değerlendirme ne ekler?",
+      "title_en": "What a Second Aesthetic Assessment Adds",
+      "question": "İkinci değerlendirme estetik yargıya ne ekler?",
+      "route": "makaleler/A17.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 67
+    },
+    {
+      "key": "NK-ART-C15",
+      "code": "NK-ART-C15",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "Newroza Kawa Uygarlığı",
+      "primary_topic": "sanat",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
+      "title_en": null,
+      "question": "Sanatın özgürce üretilmesini, bağımsız ölçütlerle desteklenmesini ve farklı dillerde kamusal erişimi hangi kurumlar sağlar?",
+      "route": "makaleler/NK-ART-C15.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [],
+      "corpus_order": 68
+    },
+    {
+      "key": "ANADOLU-MILLET-01",
+      "code": "NK-SOC-39",
+      "legacy_number": 39,
+      "phase": "NK",
+      "component": "NK-SOC",
+      "primary_topic": "toplum",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet",
+      "title_en": "Anadolu Milleti: Historical Plurality, Language Rights and Institutional Legitimacy",
+      "question": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?",
+      "route": "makaleler/ANADOLU-MILLET-01.html",
+      "reading_status": "not_yet_published",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "NEWROZA-KAWA-01"
+      ],
+      "corpus_order": 69
+    },
+    {
+      "key": "NK-ECO-C11",
+      "code": "NK-ECO-C11",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "NK-ECO",
+      "primary_topic": "ekoloji",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Ekoloji ve Uygarlık",
+      "title_en": "Ecology and Civilization",
+      "question": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
+      "route": "makaleler/NK-ECO-C11.html",
       "reading_status": "candidate",
       "public_version": null,
       "full_text": [],
       "files_path": null,
       "machine_path": null,
       "related_articles": [
-        "Y03-KULTUR-DEGER-01",
-        "A07",
-        "A08",
-        "A20",
-        "Y03-OPTIMALLIK-01"
-      ]
+        "A25",
+        "Y03-OPTIMALLIK-01",
+        "Y03-EMEK-EMANET-01",
+        "JEOLOJI-01"
+      ],
+      "corpus_order": 70
+    },
+    {
+      "key": "NK-ECO-C16",
+      "code": "NK-ECO-C16",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "Newroza Kawa Uygarlığı",
+      "primary_topic": "ekoloji",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Temel Altyapı ve Afet Dayanıklılığı",
+      "title_en": null,
+      "question": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?",
+      "route": "makaleler/NK-ECO-C16.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [],
+      "corpus_order": 71
+    },
+    {
+      "key": "NK-RAS-C09",
+      "code": "NK-RAS-C09",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "NK-RAS",
+      "primary_topic": "rasterast-toplum",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Rasterast Toplumsal Yaklaşımı",
+      "title_en": "The Rasterast Social Approach",
+      "question": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
+      "route": "makaleler/NK-RAS-C09.html",
+      "reading_status": "candidate",
+      "public_version": null,
+      "full_text": [],
+      "files_path": null,
+      "machine_path": null,
+      "related_articles": [
+        "H03",
+        "L2-K01",
+        "L3-01",
+        "A11"
+      ],
+      "corpus_order": 72
     },
     {
       "key": "L2-K01",
@@ -2622,7 +3056,8 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "H03"
-      ]
+      ],
+      "corpus_order": 73
     },
     {
       "key": "L3-01",
@@ -2646,306 +3081,8 @@
       "related_articles": [
         "NEWROZA-KAWA-01",
         "H03"
-      ]
-    },
-    {
-      "key": "NK-RAS-C09",
-      "code": "NK-RAS-C09",
-      "legacy_number": null,
-      "phase": "NK",
-      "component": "NK-RAS",
-      "primary_topic": "rasterast-toplum",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Rasterast Toplumsal Yaklaşımı",
-      "title_en": "The Rasterast Social Approach",
-      "question": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
-      "route": "makaleler/NK-RAS-C09.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "H03",
-        "L2-K01",
-        "L3-01",
-        "A11"
-      ]
-    },
-    {
-      "key": "A20",
-      "code": "NK-LAW-50",
-      "legacy_number": 50,
-      "phase": "NK",
-      "component": "NK-LAW",
-      "primary_topic": "hukuk",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
-      "title_en": "When Moral and Legal Demands Conflict in Zanistarast",
-      "question": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
-      "route": "makaleler/A20.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A10"
-      ]
-    },
-    {
-      "key": "A18",
-      "code": "NK-LAW-51",
-      "legacy_number": 51,
-      "phase": "NK",
-      "component": "NK-LAW",
-      "primary_topic": "hukuk",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
-      "title_en": "Legal Validity, Authority and Legitimacy in Zanistarast",
-      "question": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
-      "route": "makaleler/A18.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A10"
-      ]
-    },
-    {
-      "key": "A19",
-      "code": "NK-LAW-56",
-      "legacy_number": 56,
-      "phase": "NK",
-      "component": "NK-LAW",
-      "primary_topic": "hukuk",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
-      "title_en": "Proportionality after Responsibility in Zanistarast",
-      "question": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
-      "route": "makaleler/A19.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01",
-        "A10"
-      ]
-    },
-    {
-      "key": "A24",
-      "code": "NK-EDU-26",
-      "legacy_number": 26,
-      "phase": "NK",
-      "component": "NK-EDU",
-      "primary_topic": "egitim",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
-      "title_en": "After the Answer: Assistance History and the Next Teaching Decision",
-      "question": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
-      "route": "makaleler/A24.html",
-      "reading_status": "public_full_text",
-      "public_version": "v08-r01",
-      "full_text": [
-        {
-          "language": "en",
-          "path": "publications/A24/v08-r01/en.html"
-        },
-        {
-          "language": "ku",
-          "path": "publications/A24/v08-r01/ku.html"
-        }
       ],
-      "files_path": "publications/A24/v08-r01/index.html",
-      "machine_path": "publications/A24/v08-r01/MACHINE-READABLE.json",
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
-    },
-    {
-      "key": "A23",
-      "code": "NK-EDU-55",
-      "legacy_number": 55,
-      "phase": "NK",
-      "component": "NK-EDU",
-      "primary_topic": "egitim",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
-      "title_en": "Integrated Education: Ethical Aims, Accessible Activities and Evidence of Learning",
-      "question": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
-      "route": "makaleler/A23.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
-    },
-    {
-      "key": "A17",
-      "code": "NK-ART-37",
-      "legacy_number": 37,
-      "phase": "NK",
-      "component": "NK-ART",
-      "primary_topic": "sanat",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "İkinci estetik değerlendirme ne ekler?",
-      "title_en": "What a Second Aesthetic Assessment Adds",
-      "question": "İkinci değerlendirme estetik yargıya ne ekler?",
-      "route": "makaleler/A17.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
-    },
-    {
-      "key": "A16",
-      "code": "NK-ART-41",
-      "legacy_number": 41,
-      "phase": "NK",
-      "component": "NK-ART",
-      "primary_topic": "sanat",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Estetik deneyim, sanatsal üretim ve güzellik",
-      "title_en": "Aesthetic Experience, Artistic Production, and Beauty in Zanistarast",
-      "question": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?",
-      "route": "makaleler/A16.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
-    },
-    {
-      "key": "ANADOLU-MILLET-01",
-      "code": "NK-SOC-39",
-      "legacy_number": 39,
-      "phase": "NK",
-      "component": "NK-SOC",
-      "primary_topic": "toplum",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet",
-      "title_en": "Anadolu Milleti: Historical Plurality, Language Rights and Institutional Legitimacy",
-      "question": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?",
-      "route": "makaleler/ANADOLU-MILLET-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "NEWROZA-KAWA-01"
-      ]
-    },
-    {
-      "key": "NK-SOC-C10",
-      "code": "NK-SOC-C10",
-      "legacy_number": null,
-      "phase": "NK",
-      "component": "NK-SOC",
-      "primary_topic": "toplum",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Aile ve Toplumsal Gelişim",
-      "title_en": "Family and Social Development",
-      "question": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
-      "route": "makaleler/NK-SOC-C10.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "Y03-TASIYICI-OZERKLIK-01",
-        "A21",
-        "A23"
-      ]
-    },
-    {
-      "key": "NK-ECO-C11",
-      "code": "NK-ECO-C11",
-      "legacy_number": null,
-      "phase": "NK",
-      "component": "NK-ECO",
-      "primary_topic": "ekoloji",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Ekoloji ve Uygarlık",
-      "title_en": "Ecology and Civilization",
-      "question": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
-      "route": "makaleler/NK-ECO-C11.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "A25",
-        "Y03-OPTIMALLIK-01",
-        "Y03-EMEK-EMANET-01",
-        "JEOLOJI-01"
-      ]
-    },
-    {
-      "key": "NK-HEALTH-C12",
-      "code": "NK-HEALTH-C12",
-      "legacy_number": null,
-      "phase": "NK",
-      "component": "NK-HEALTH",
-      "primary_topic": "saglik",
-      "related_topics": [],
-      "science_order": null,
-      "science_section": null,
-      "title": "Sağlık ve İnsan Bütünlüğü",
-      "title_en": "Health and Human Wholeness",
-      "question": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
-      "route": "makaleler/NK-HEALTH-C12.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
-      "related_articles": [
-        "A13",
-        "A12",
-        "Y03-TASIYICI-OZERKLIK-01",
-        "A26"
-      ]
+      "corpus_order": 74
     },
     {
       "key": "NK-HIST-C13",
@@ -2971,7 +3108,146 @@
         "L2-K03",
         "ANADOLU-MILLET-01",
         "VARLIK-TARIHI-01"
-      ]
+      ],
+      "corpus_order": 75
     }
-  ]
+  ],
+  "navigation_groups": {
+    "ZS": [
+      {
+        "key": "sentez",
+        "label": "Zanistarast Sentezi",
+        "first": 1,
+        "last": 1,
+        "topic": "ana-bilimsel-temel"
+      },
+      {
+        "key": "hebun",
+        "label": "Hebûn · Ontoloji",
+        "first": 2,
+        "last": 2,
+        "topic": "hebun"
+      },
+      {
+        "key": "zanabun",
+        "label": "Zanabûn · Epistemoloji",
+        "first": 3,
+        "last": 3,
+        "topic": "zanabun"
+      },
+      {
+        "key": "rasterast-bilim",
+        "label": "Rasterast · Bilimsel Doğrulama",
+        "first": 4,
+        "last": 4,
+        "topic": "rasterast-bilim"
+      },
+      {
+        "key": "varlik-duzen",
+        "label": "Varlık, Düzen ve Sistemler",
+        "first": 5,
+        "last": 11,
+        "topic": "varlik-duzen"
+      },
+      {
+        "key": "doga-bilimleri",
+        "label": "Fizik, Kimya ve Biyoloji",
+        "first": 12,
+        "last": 16,
+        "topic": "doga-bilimleri"
+      },
+      {
+        "key": "zaman",
+        "label": "Zaman ve Entropi",
+        "first": 17,
+        "last": 20,
+        "topic": "zaman"
+      },
+      {
+        "key": "insan-bilgi",
+        "label": "İnsan, Öz, Duygu, Zihin, Akıl ve Bilgi",
+        "first": 21,
+        "last": 27,
+        "topic": "insan-bilgi"
+      },
+      {
+        "key": "varlik-tarihi",
+        "label": "Varlık, Dünya ve İnsan Tarihi",
+        "first": 28,
+        "last": 32,
+        "topic": "varlik-tarihi"
+      },
+      {
+        "key": "bilimsel-yontem",
+        "label": "Bilimsel Yöntem, Mantık ve Doğrulama",
+        "first": 33,
+        "last": 36,
+        "topic": "bilimsel-yontem"
+      }
+    ],
+    "NK": [
+      {
+        "key": "uygarlik-temeli",
+        "label": "Uygarlığın Temelleri",
+        "first": 37,
+        "last": 37,
+        "topic": "uygarlik-temeli"
+      },
+      {
+        "key": "rabun",
+        "label": "Rabûn · Yönetim ve Hukuk",
+        "first": 38,
+        "last": 44,
+        "topic": "rabun"
+      },
+      {
+        "key": "mabun",
+        "label": "Mabûn · Ekonomi",
+        "first": 45,
+        "last": 52,
+        "topic": "mabun"
+      },
+      {
+        "key": "ahlak",
+        "label": "Ahlak ve Aksiyoloji",
+        "first": 53,
+        "last": 60,
+        "topic": "ahlak"
+      },
+      {
+        "key": "insan-gelisimi",
+        "label": "İnsan ve Toplum · Eğitim ve Sağlık",
+        "first": 61,
+        "last": 65
+      },
+      {
+        "key": "sanat",
+        "label": "Sanat, Kültür ve Dil",
+        "first": 66,
+        "last": 69,
+        "topic": "sanat"
+      },
+      {
+        "key": "ekoloji",
+        "label": "Ekoloji ve Altyapı",
+        "first": 70,
+        "last": 71,
+        "topic": "ekoloji"
+      },
+      {
+        "key": "rasterast-toplum",
+        "label": "Rasterast · Toplumsal Uygulamalar",
+        "first": 72,
+        "last": 74,
+        "topic": "rasterast-toplum"
+      },
+      {
+        "key": "uygarlik-tarihi",
+        "label": "Uygarlık Tarihi",
+        "first": 75,
+        "last": 75,
+        "topic": "uygarlik-tarihi"
+      }
+    ]
+  }
 }

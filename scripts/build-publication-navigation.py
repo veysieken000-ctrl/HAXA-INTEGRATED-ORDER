@@ -11,7 +11,6 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 AI = 'https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/'
-VERSION = 'publication-navigation-2026-12-13-v2'
 CSS = '''*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#091119;color:#f4f7fb;font:18px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#a9dcff;text-underline-offset:.2em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #78dbff;outline-offset:5px}header,main,footer{width:min(1120px,100%);margin:auto;padding:1.4rem clamp(1rem,4vw,2rem)}header{border-bottom:1px solid #314455}header nav,.catalog-actions,.topic-links{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:center}.brand{color:white;font-weight:800;font-size:1.1rem;text-decoration:none}.catalog-breadcrumb{font-size:.95rem;margin:0 0 1.4rem;color:#aebdcb}.catalog-breadcrumb a{display:inline-block;padding:.25rem 0}.catalog-kicker{font-size:.9rem;color:#9cbdcf;margin:0 0 .5rem}h1{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.15;margin:.5rem 0 1rem;max-width:33ch}h2{font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.3;margin:.1rem 0 1rem}h3{font-size:1.15rem;line-height:1.4;margin:.4rem 0}p{margin:.7rem 0 1rem;max-width:80ch}.catalog-section,.catalog-hero{padding:clamp(1.2rem,3vw,2rem);margin:0 0 1.4rem;border:1px solid #34414e;border-radius:24px;background:#121c27;min-width:0;scroll-margin-top:1rem}.catalog-hero{background:linear-gradient(135deg,#122638,#15202b)}.catalog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}.catalog-card{border:1px solid #3b5266;border-radius:16px;background:#0b1723;padding:1.1rem;min-width:0;overflow-wrap:anywhere}.catalog-card h3 a{color:#edf7ff}.catalog-card p{font-size:1rem;color:#c2d0db}.catalog-meta{font-size:.9rem;color:#b3c3ce}.catalog-state{font-size:.95rem;color:#c5d6e6}.catalog-actions{margin:1rem 0}.catalog-pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.55rem 1.05rem;border:1px solid #b9e8ff;border-radius:999px;background:linear-gradient(135deg,#0987ba,#215ae0);color:#fff;font-weight:700;text-decoration:none;text-align:center;line-height:1.4}.catalog-pill:hover{background:#1763b9}.catalog-note{border-left:3px solid #6dc9f1;padding:.5rem 1rem;background:#0a1723}.catalog-count{color:#9dddff;font-weight:750}.catalog-reading-links{padding-left:1.3rem}.catalog-reading-links li{margin:.7rem 0}.catalog-english{color:#bacddc;font-size:1rem}.catalog-back{display:inline-flex;min-height:44px;align-items:center}.catalog-article-link{display:block;min-height:44px}.catalog-related{margin-top:1rem}summary{cursor:pointer;min-height:44px;display:list-item;font-weight:700}details[open]>summary{margin-bottom:1rem}footer{color:#a9bdcc;font-size:.95rem;border-top:1px solid #314455}code{overflow-wrap:anywhere}.catalog-abstract{max-width:78ch}@media(max-width:560px){body{font-size:17px}.topic-links{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.topic-links .catalog-pill{font-size:1rem;min-width:0;padding:.65rem .4rem}.catalog-actions{gap:.55rem}.catalog-actions .catalog-pill{flex:1 1 140px}.catalog-section,.catalog-hero{border-radius:20px}.catalog-grid{grid-template-columns:1fr}header nav{gap:.5rem 1rem}h1{overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}'''
 
 def esc(value):
@@ -28,12 +27,21 @@ def load(root):
 
 def validate_data(d):
     rows=d['articles']; topics={t['key']:t for t in d['topics']}
-    assert len(rows)==72, 'The catalogue must contain exactly 72 records'
-    assert Counter(r['phase'] for r in rows)=={'ZS':36,'NK':36}, 'Phase counts changed'
+    counts = Counter(r['phase'] for r in rows)
+    assert counts == {'ZS': 36, 'NK': 39}, 'Phase counts changed'
+    assert d['counts'] == {'total': len(rows), **counts}, 'Catalogue counts disagree with article records'
     ids=[r['key'] for r in rows]
-    assert len(set(ids))==72, 'Duplicate article identity'
+    assert len(set(ids)) == len(rows), 'Duplicate article identity'
+    assert [r['corpus_order'] for r in rows] == list(range(1, len(rows) + 1)), 'Non-contiguous Corpus sequence'
+    assert [r['phase'] for r in rows] == ['ZS'] * counts['ZS'] + ['NK'] * counts['NK'], 'Phase order changed'
     assert sorted(r['science_order'] for r in rows if r['phase']=='ZS')==list(range(1,37)), 'Science sequence changed'
     assert next(r for r in rows if r['key']=='H03')['phase']=='ZS', 'H03 is counted once in ZS'
+    for phase, groups in d['navigation_groups'].items():
+        orders = [n for g in groups for n in range(g['first'], g['last'] + 1)]
+        assert orders == [r['corpus_order'] for r in rows if r['phase'] == phase], 'Topic groups must cover the phase in Corpus order'
+        assert len({g['key'] for g in groups}) == len(groups), 'Duplicate directory topic'
+        assert all('topic' not in g or g['topic'] in topics for g in groups), 'Unknown directory topic'
+    assert set(d['navigation_groups']) == set(counts), 'Missing directory phase'
     for r in rows:
         assert r['primary_topic'] in topics
         assert all(t in topics for t in r['related_topics'])
@@ -50,11 +58,12 @@ def render(root):
     topics={t['key']:t for t in d['topics']};rows=d['articles'];byid={r['key']:r for r in rows}
     outputs={'css/publication-catalog.css':CSS+'\n'}
     phase_route={'ZS':'zanistarast.html','NK':'newroza-kawa.html'}
-    phase_label={'ZS':'Zanistarast','NK':'Newroza Kawa'}
+    phase_label={'ZS':'Zanistarast','NK':'Newroza Kawa Uygarlığı'}
+    total_label = f"{d['counts']['total']} çalışma"
 
     def page(path,title,body,crumbs=(),items=()):
         p=pref(path)
-        bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html','72 çalışma')
+        bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html',total_label)
         for url,label in crumbs: bread+=' / '+anchor(p+url,label)
         ld={'@context':'https://schema.org','@type':'CollectionPage' if items else 'WebPage','name':title,'url':AI+path,'inLanguage':'tr','author':{'@type':'Person','name':d['author']}}
         entry=next((r for r in rows if r['route']==path),None)
@@ -62,9 +71,15 @@ def render(root):
             ld['mainEntity']={'@type':'ScholarlyArticle','@id':'https://doi.org/'+entry['doi'],'name':entry.get('title_en',entry['title']) if entry.get('doi_language')=='en' else entry['title'],'inLanguage':entry.get('doi_language','tr'),'identifier':{'@type':'PropertyValue','propertyID':'DOI','value':entry['doi']}}
         if items: ld['mainEntity']={'@type':'ItemList','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':r['title'],'url':AI+r['route']} for i,r in enumerate(items)]}
         js=json.dumps(ld,ensure_ascii=False).replace('</','<\\/')
+        menu_links = (
+            ('paper.html', 'Paper'), ('graph.html', 'Graph Sistem'),
+            ('speech.html', 'AI & Speech'), ('announcements.html', 'Duyurular'),
+            ('repositories.html', 'Depolar'),
+        )
+        menu = ''.join(anchor(p + url, label) for url, label in menu_links)
         return f'''<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="72 çalışma kataloğu"><script type="application/ld+json">{js}</script></head>
-<body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header><nav aria-label="Ana gezinme">{anchor(p+'index.html','Zanistarast','brand')}{anchor(p+'makaleler.html','Tüm çalışmalar · 72')}{anchor(p+'zanistarast.html','Zanistarast · 36')}{anchor(p+'newroza-kawa.html','Newroza Kawa · 36')}</nav></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="stylesheet" href="{p}css/publication-disclosures.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="{total_label} kataloğu"><script type="application/ld+json">{js}</script></head>
+<body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header class="catalog-header">{anchor(p+'index.html','Zanistarast','brand')}<details class="catalog-site-menu"><summary aria-label="Menü"><span aria-hidden="true">☰</span></summary><nav aria-label="Ana gezinme">{menu}</nav></details></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
 
     def state(r):
         return {'public_full_text':'Tam metin açık','not_yet_published':'Tam metin henüz yayımlanmadı','candidate':'Geliştirme başlığı · tam metin henüz yayımlanmadı','research_core':'Araştırma çekirdeği · tam metin henüz yayımlanmadı','research_outline':'Araştırma konusu ve 18 açık soru · tam makale henüz hazırlanmadı'}[r['reading_status']]
@@ -91,13 +106,82 @@ def render(root):
     def topic_links(keys,p):
         return '<nav class="topic-links" aria-label="Alt konular">'+''.join(anchor(p+topics[k]['route'],topics[k]['label'],'catalog-pill') for k in keys)+'</nav>'
 
+    def directory_row(r, prefix, fragment=None):
+        attributes = f' id="{esc(fragment)}"' if fragment else ''
+        status = '' if r['full_text'] else f'<small>{esc(state(r))}</small>'
+        return (
+            f'<li{attributes} data-corpus-order="{r["corpus_order"]}" data-article-id="{esc(r["key"])}">'
+            f'<a class="publication-row" href="{esc(prefix + r["route"])}">'
+            f'<span class="publication-number">{r["corpus_order"]}.</span>'
+            f'<span>{esc(r["title"])}{status}</span><span aria-hidden="true">›</span></a></li>'
+        )
+
+    def directory_topics(phase, prefix='', preserve_fragments=False):
+        groups = d['navigation_groups'][phase]
+        group_keys = {g['key'] for g in groups}
+        old_topics = set(d['phase_topics'][phase]) - group_keys
+        used_fragments = set()
+        parts = []
+        for group in groups:
+            first, last = group['first'], group['last']
+            selected = rows[first - 1:last]
+            fragment = None
+            if preserve_fragments:
+                if phase == 'ZS':
+                    section = f'bolum-{selected[0]["science_section"]}'
+                    if section not in used_fragments:
+                        fragment = section
+                        used_fragments.add(section)
+                elif group['key'] in d['phase_topics'][phase]:
+                    fragment = group['key']
+            list_id = f' id="{esc(fragment)}"' if fragment else ''
+            children = []
+            for r in selected:
+                topic = r['primary_topic']
+                old_fragment = None
+                if preserve_fragments and phase == 'NK' and topic in old_topics and topic not in used_fragments:
+                    old_fragment = topic
+                    used_fragments.add(topic)
+                children.append(directory_row(r, prefix, old_fragment))
+            roster = f'<ol class="publication-rows"{list_id}>{"".join(children)}</ol>'
+            if group['key'] == 'sentez':
+                parts.append(roster)
+            else:
+                topic_link = ''
+                if group.get('topic'):
+                    route = topics[group['topic']]['route']
+                    topic_link = anchor(prefix + route, 'Konu sayfası', 'publication-topic-link')
+                parts.append(f'<details class="publication-topic"><summary>{esc(group["label"])}</summary>{roster}{topic_link}</details>')
+        return ''.join(parts)
+
+    def directory():
+        panels = []
+        for phase in ('ZS', 'NK'):
+            groups = d['navigation_groups'][phase]
+            name = esc(phase_label[phase])
+            limits = f'{groups[0]["first"]}–{groups[-1]["last"]}'
+            panels.append(
+                f'<details class="publication-phase"><summary><span>{name}<small>{limits} · {d["counts"][phase]} çalışma</small></span></summary>'
+                f'<div class="publication-topics">{directory_topics(phase)}</div>'
+                f'{anchor(phase_route[phase], "Bölüm sayfası", "publication-topic-link")}</details>'
+            )
+        return '<div class="publication-directory">' + ''.join(panels) + '</div>'
+
+    def topic_directory(keys, prefix):
+        return '<details class="publication-topic"><summary>Konu sayfaları</summary>' + topic_links(keys, prefix) + '</details>'
+
+    def historical_time_reading(prefix):
+        path = 'makaleler/ZAMAN-SAPMASI-NUH-01.html'
+        return '<section class="catalog-section"><h2>Önceki okumalar</h2><p>' + anchor(prefix + path, 'Nûh Tufanı') + '</p></section>'
+
     # Every stable article identity has one landing page, even before full-text release.
     for r in rows:
         path=r['route'];p=pref(path);t=topics[r['primary_topic']]
         crumbs=[(phase_route[r['phase']],phase_label[r['phase']]),(t['route'],t['label'])]
-        body=f'<article class="catalog-hero" data-catalog-entry="{esc(r["key"])}"><p class="catalog-kicker">{esc(phase_label[r["phase"]])} · {esc(r["key"])}</p><h1>{esc(r["title"])}</h1><p class="catalog-english" lang="en">{esc(r["title_en"])}</p><p>{esc(d["author"])}</p><p class="catalog-state">{esc(state(r))}</p><p class="catalog-abstract">{esc(r["question"])}</p>'
+        english = f'<p class="catalog-english" lang="en">{esc(r["title_en"])}</p>' if r.get('title_en') else ''
+        body=f'<article class="catalog-hero" data-catalog-entry="{esc(r["key"])}"><p class="catalog-kicker">{esc(phase_label[r["phase"]])} · {esc(r["key"])}</p><h1>{esc(r["title"])}</h1>{english}<p>{esc(d["author"])}</p><p class="catalog-state">{esc(state(r))}</p><p class="catalog-abstract">{esc(r["question"])}</p>'
         if r.get('purpose')=='RESEARCH_RESOURCE_FOR_FUTURE_STUDIES':body+='<p class="catalog-note">Gelecek araştırmalar için açık kaynak. Kurucunun kararıyla dergiye gönderilmeyecek.</p>'
-        if r.get('science_order'):body+=f'<p class="catalog-meta">Zanistarast sırası: {r["science_order"]}</p>'
+        body+=f'<p class="catalog-meta">Corpus sırası: {r["corpus_order"]}</p>'
         if r.get('outline_path'):body+=f'<p>{anchor(p+r["outline_path"],"Konu, kurucu açıklaması ve 18 araştırma sorusu","catalog-pill")}</p>'
         if r['full_text']:
             body+=f'<p>Açık okuma sürümü: <strong>{esc(r["public_version"])}</strong>.</p><div class="catalog-actions">{reading_links(r,p)}</div>'
@@ -149,30 +233,40 @@ def render(root):
             subset=[r for r in main if r['phase']==phase]
             if subset:body+=f'<section class="catalog-section"><h2>{phase_label[phase]} · {len(subset)}</h2>'+cards(subset,p)+'</section>'
         if extra:body+='<section class="catalog-section"><h2>Bağlantılı çalışmalar</h2><p>Bu bağlantılar aynı makaleyi başka bir konuda yeniden bulmayı sağlar.</p>'+cards(extra,p)+'</section>'
+        if key == 'zaman':
+            body += historical_time_reading(p)
         if path in d['legacy_archives']:body+='<p>'+anchor(d['legacy_archives'][path],'Önceki konu sayfasının tarihsel arşivi')+'</p>'
         outputs[path]=page(path,t['label'],body,items=main)
 
     for phase,path in phase_route.items():
         selected=[r for r in rows if r['phase']==phase];p=pref(path)
-        body=f'<section class="catalog-hero"><p class="catalog-kicker">Makale dizisi</p><h1>{phase_label[phase]}</h1><p class="catalog-count">{len(selected)} çalışma</p><p>Konuyu seçin; her makalenin kalıcı girişi ve yayımlanmış dil sürümleri ilgili başlığın içindedir.</p>'+topic_links(d['phase_topics'][phase],p)+'</section>'
-        if phase=='ZS':
-            for s in d['science_sections']:
-                subset=[r for r in selected if r['science_section']==s['section']]
-                body+=f'<section class="catalog-section" id="bolum-{s["section"]}"><h2>{s["section"]}. {esc(s["name"])}</h2>'+cards(subset,p)+'</section>'
+        body = (
+            f'<section class="catalog-hero"><h1>{phase_label[phase]}</h1><p class="catalog-count">{len(selected)} çalışma</p></section>'
+            f'<section class="publication-topics" aria-label="Konular">{directory_topics(phase, p, preserve_fragments=True)}'
+            f'{topic_directory(d["phase_topics"][phase], p)}</section>'
+        )
+        if phase == 'ZS':
+            body += historical_time_reading(p)
         else:
-            for key in d['phase_topics'][phase]:
-                subset=[r for r in selected if r['primary_topic']==key]
-                if subset:body+=f'<section class="catalog-section" id="{esc(key)}"><h2>{anchor(p+topics[key]["route"],topics[key]["label"])} · {len(subset)}</h2>'+cards(subset,p)+'</section>'
             body+=f'<section class="catalog-section"><h2>Ortak bilimsel temel</h2><p>Rasterast’ın bilimdeki doğrulama filtresi ile toplumdaki yaklaşımı birbirine bağlanır. H03, Zanistarast dizisinde bir kez sayılır.</p><p>{anchor(p+byid["H03"]["route"],"H03 · Rasterast ana makalesi")}</p></section>'
         outputs[path]=page(path,phase_label[phase],body,items=selected)
 
-    body='<section class="catalog-hero"><p class="catalog-kicker">Kalıcı konu ve makale dizini</p><h1>72 çalışma</h1><p>36 Zanistarast ve 36 Newroza Kawa çalışması. Makaleler ilgili konu bağlantısının altında bulunur; yayımlanmış tam metinlere dil seçenekleriyle erişilir.</p><div class="catalog-actions">'+anchor('zanistarast.html','Zanistarast · 36','catalog-pill')+anchor('newroza-kawa.html','Newroza Kawa · 36','catalog-pill')+'</div></section>'
+    body=f'<section class="catalog-hero"><h1>Makale dizini</h1><p class="catalog-count">{total_label}</p></section>'+directory()
     body+='<p>'+anchor('research/physics-chemistry-biology/index.html','12–16 · Araştırma kaynakları ve yeni genişleme konusu','catalog-pill')+'</p>'
-    body+='<section class="catalog-section"><h2>Konular</h2>'+topic_links(d['homepage_topics'],'')+'</section>'
-    for phase in ('ZS','NK'):
-        selected=[r for r in rows if r['phase']==phase]
-        body+=f'<section class="catalog-section"><h2>{anchor(phase_route[phase],phase_label[phase])} · {len(selected)}</h2>'+cards(selected,'')+'</section>'
-    outputs['makaleler.html']=page('makaleler.html','72 çalışma · konu ve makale dizini',body,items=rows)
+    body += topic_directory(d['homepage_topics'], '')
+    outputs['makaleler.html']=page('makaleler.html',f'{total_label} · konu ve makale dizini',body,items=rows)
+
+    start = '<!-- BEGIN PUBLICATION CATALOG -->'
+    end = '<!-- END PUBLICATION CATALOG -->'
+    homepage = (root / 'index.html').read_text()
+    assert homepage.count(start) == homepage.count(end) == 1, 'Homepage catalogue markers missing or duplicated'
+    head, middle = homepage.split(start)
+    _, tail = middle.split(end)
+    home_catalogue = (
+        '<section id="konu-dizini" class="publication-home" aria-label="Makale dizini">'
+        + directory() + '<p>' + anchor('makaleler.html', f'Makale dizini · {total_label}') + '</p></section>'
+    )
+    outputs['index.html'] = f'{head}{start}\n{home_catalogue}\n{end}{tail}'
 
     for old,target in d['aliases'].items():
         p=pref(old)
@@ -195,21 +289,24 @@ def check(root,outputs,inventory=None):
         actual=root/path
         if not actual.exists() or actual.read_text()!=content:errors.append('Generated file differs: '+path)
         if not path.endswith('.html'):continue
-        p=Links();p.feed(content)
+        p=Links()
+        if path == 'index.html':
+            content = content.split('<!-- BEGIN PUBLICATION CATALOG -->', 1)[1].split('<!-- END PUBLICATION CATALOG -->', 1)[0]
+        p.feed(content)
         if len(p.ids)!=len(set(p.ids)):errors.append('Duplicate HTML id: '+path)
         for href in p.links:
             u=urlsplit(href)
             if u.scheme or u.netloc:continue
             target=posixpath.normpath(posixpath.join(posixpath.dirname(path),unquote(u.path))) if u.path else path
             if target.startswith('../'):errors.append('Link escapes root: '+path+' -> '+href)
-            elif not (root/target).is_file() and target not in (inventory or set()):errors.append('Broken local link: '+path+' -> '+href)
+            elif not (root/target).is_file() and not (root/target/'index.html').is_file() and target not in (inventory or set()) and target + '/index.html' not in (inventory or set()):errors.append('Broken local link: '+path+' -> '+href)
     if errors:raise ValueError('\n'.join(errors))
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,default=Path('.'));ap.add_argument('--check',action='store_true');a=ap.parse_args()
     outputs=render(a.root)
     if a.check:
-        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None);print(f'PASS: 72 unique articles; ZS 36 / NK 36; {len(outputs)} generated files; all reading and topic links resolve.')
+        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None);print(f'PASS: 75 unique articles; ZS 36 / NK 39; {len(outputs)} generated files; all reading and topic links resolve.')
     else:
         for path,value in outputs.items():
             dest=a.root/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(value)
