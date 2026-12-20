@@ -1,12 +1,12 @@
 # .org araştırma sitesi güncelleme listesi · 73 makale
 
-Güncelleme: 2026-12-20 · Europe/Istanbul. Tamamlanan: **44/73**.
+Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **44/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-RABUN-HOLDING-01@UNVERSIONED.
+**Sıradaki açık kayıt:** Y03-RABUN-HOLDING-01@v03-r01.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -105,15 +105,15 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 37. [x] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Katalog 37 · v02-r03 · [DOI](https://doi.org/10.5281/zenodo.25454869) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/index.html) · [Yayın](publications/NEWROZA-KAWA-01/v02-r03/index.html) · [Yayın alındısı](publications/NEWROZA-KAWA-01/v02-r03/SITE-PUBLICATION-RECEIPT.json)
 38. [x] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · Katalog 39 · v09-r02 · [DOI](https://doi.org/10.5281/zenodo.25455015) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A11/v09-r02/index.html) · [Yayın](publications/A11/v09-r02/index.html) · [Yayın alındısı](publications/A11/v09-r02/SITE-PUBLICATION-RECEIPT.json)
 39. [x] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · Katalog 40 · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25455020) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A22/v10-r02/index.html) · [Yayın](publications/A22/v10-r02/index.html) · [Yayın alındısı](publications/A22/v10-r02/SITE-PUBLICATION-RECEIPT.json)
-40. [ ] **Y03-RABUN-HOLDING-01 — Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** · v02 · `AWAITING_SHOWCASE_HANDOFF`
+40. [ ] **Y03-RABUN-HOLDING-01 — Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** · Katalog 50 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460624) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/index.html)
 41. [x] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · [DOI](https://doi.org/10.5281/zenodo.25454975) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html) · [Yayın](publications/A10/v11-r03/index.html) · [Yayın alındısı](publications/A10/v11-r03/SITE-PUBLICATION-RECEIPT.json)
-42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · v02 · `AWAITING_SHOWCASE_HANDOFF`
-43. [ ] **A25 — Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması** · v04 · `AWAITING_SHOWCASE_HANDOFF`
-44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_SHOWCASE_HANDOFF`
-45. [ ] **A21 — İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi** · v08 · `AWAITING_SHOWCASE_HANDOFF`
+42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · Katalog 51 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460555) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/index.html)
+43. [ ] **A25 — Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması** · Katalog 45 · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25460554) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A25/v05-r01/index.html)
+44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · Katalog 52 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25460626) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A26/v04-r01/index.html)
+45. [ ] **A21 — İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi** · Katalog 46 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25460620) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/index.html)
 46. [ ] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · v02 · `AWAITING_SHOWCASE_HANDOFF`
 47. [ ] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · v03 · `AWAITING_SHOWCASE_HANDOFF`
-48. [ ] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · v02 · `AWAITING_SHOWCASE_HANDOFF`
+48. [ ] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html)
 49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_SHOWCASE_HANDOFF`
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_SHOWCASE_HANDOFF`
 51. [ ] **A07 — Fıtrî düzen ve iradî etik** · v09 · `AWAITING_SHOWCASE_HANDOFF`
