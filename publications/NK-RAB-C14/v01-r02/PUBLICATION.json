@@ -1,0 +1,240 @@
+{
+  "article_id": "NK-RAB-C14",
+  "scientific_version": "v01-r02",
+  "doi": "10.5281/zenodo.25455293",
+  "version": "v01-r02",
+  "code": "NK-RAB-C14",
+  "queue_position": 73,
+  "execution_order": 44,
+  "title": "Peace, Diplomacy and the Governance of Shared Resources",
+  "titles": {
+    "en": "Peace, Diplomacy and the Governance of Shared Resources",
+    "tr": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+    "kmr": "Aştî, dîplomasî û rêvebirina çavkaniyên hevpar"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-20",
+  "status": "AUTHOR_PREPRINT",
+  "concept_doi": "10.5281/zenodo.25455292",
+  "zenodo_record_url": "https://zenodo.org/records/25455293",
+  "doi_url": "https://doi.org/10.5281/zenodo.25455293",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "license": "CC-BY-4.0",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "schema": "zanistarast.publication.v2",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/NK-RAB-C14/v01-r02/index.html",
+  "readings": {
+    "en": "publications/NK-RAB-C14/v01-r02/en.html",
+    "tr": "publications/NK-RAB-C14/v01-r02/tr.html",
+    "kmr": "publications/NK-RAB-C14/v01-r02/ku.html"
+  },
+  "abstracts": {
+    "en": "Two neighboring self-governing communities disagree about the location of a shortfall in their shared water system. Each of the two jointly admissible accounts leaves enough water to meet both communities’ essential needs, but each calls for an ordinary transfer in the opposite direction. This article asks when the communities can maintain essential service during the dispute and substantiate a joint finding about whether both floors were met by the agreed deadline. It proposes a reciprocal agreement with a separately authorized and physically additional reserve, a common evidence record, and an accessible right to contest the finding. A hypothetical comparison yields four outcomes. A timely decisive measurement permits an ordinary transfer. An unresolved measurement leaves no ordinary transfer that works under both accounts. A ten-unit reserve delivery to each endpoint meets both floors when the deliveries and local supply bounds are independently verified. With the same reserve authority and dispatch, an unresolved receipt at one endpoint leaves joint continuity unestablished. The result provides a way to keep protective cooperation, findings of performance, and resolution of the original dispute distinct in Rabûn, the governance model of Newroza Kawa. Transfer to migration and trade is limited to the procedural conditions relevant to each domain. The cases establish a conditional institutional result using hypothetical quantities.",
+    "kmr": "Gava du civakên cîran li ser pîvandina ava hevpar li hev nayên, kîjan usûl dikare di dema pêwîst de dabînkirina her du aliyan biparêze? Ev gotar pêşniyareke sazî ya Rabûn a Newroza Kawa dide û wê di mînakeke ferazî de vedikole. Model cihê çar rewşan diyar dike. Du dîrokên hevpar ên dabînkirinê yên ku bi tomarê re guncaw in, her yek ji bo veguhastina asayî navbereke gengaz dide. Navber ji hev cuda ne. Dema encameke pêbawer a pîvandinê berî wextê dawî yê şandinê tê gihandin, veguhastineke ji dîroka diyarkirî re guncaw dikare her du sînorên herî kêm pêk bîne. Dema her du dîrok hîn gengaz in, tu veguhastina asayî ji bo her duyan bi delîl nayê misogerkirin. Rezerva parastinê ya bi destûra serbixwe, dema ku gihîştina wê li her du aliyan di wextê xwe de tê piştrastkirin, dikare parastinê pêk bîne û nakokiya destpêkê vekirî bihêle. Destûr, kapasîte û şandin bi serê xwe gihîştinê piştrast nakin. Gotar ji kurteyeke berawirdî ya peymanên avê, bingeha normatîf a Newroza Kawa û encamên şertdar ên modelê pêk tê. Veguhastina çarçoveyê bo koçberî û bazirganiyê bi hin qaîdeyên usûlê sînordar e.",
+    "tr": "Ortak su hizmetinde ölçüm anlaşmazlığı sürerken iki komşu toplum, her iki tarafta da asgari ihtiyacın zamanında karşılandığını hangi koşullarda doğrulayabilir? Newroza Kawa’nın Rabûn Yönetim Modeli içinde bu soruyu, barışçı müzakereyi, ortak kanıtın denetlenmesini, süreli yetkiyi ve fiilî teslimi ilişkilendiren bir anlaşma tasarımıyla inceliyorum. İki toplumlu varsayımsal örnekte, son sevk anında ortak kayıtla bağdaşan iki arz durumu birbirine ters yönde aktarım gerektirir. Her durumda asgariyi sağlayabilecek bir olağan aktarım vardır. İki durum için birden geçerli tek bir olağan aktarım yoktur. Ayrı yetkilendirilmiş rezervden her iki tarafa zamanında onar birim ulaştığı doğrulanırsa, ölçüm anlaşmazlığı açıkken de belirlenen asgariler karşılanır. Kapasite, yetki ve sevk belgeleri tam olsa bile taraflardan birinin zamanında teslim aldığı bilinmiyorsa, iki tarafın korunduğu sonucu açık kalabilir. Sonuç, tanımlı karar seçenekleri ve kanıtla sınırlı koşullu bir çıkarımdır. Göç ve ticaret anlaşmalarına aktarılabilir olan, süreli koruma ile esasa ilişkin incelemenin birlikte yürütülmesi ve sonucun kendi kanıtıyla denetlenmesidir."
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25455293",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/NK-RAB-C14/v01-r02/MACHINE-READABLE.json",
+  "file_manifest": "publications/NK-RAB-C14/v01-r02/FILE-MANIFEST.json",
+  "peer_reviewed": false,
+  "independent_language_review_complete": false,
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-RAB-C14/v01-r02/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 232,
+      "sha256": "ad092e624cad9c210c2d70e179d7ce7046f5886d471605e27d891ecd2102434e",
+      "git_blob": "5bdd391f983ab93c5accdb7fe75146729aca1a7f"
+    },
+    {
+      "file": "article/NK-RAB-C14-EN-v01-r02.docx",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 23514,
+      "sha256": "4ca991d2dee5b3468301e879d587b898d4b3848fa562c5f874d2036e740a90fa",
+      "git_blob": "045da1aae0fe7e88d9cad238eb1289eadbffbb94"
+    },
+    {
+      "file": "article/NK-RAB-C14-EN-v01-r02.fulltext.json",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 29546,
+      "sha256": "6c533d2815c74bfc4c0021f613bd439fcda52ed1859bde6f1409d115ac798de8",
+      "git_blob": "093613f39801c0f73fca30d401c8a9c77499280e"
+    },
+    {
+      "file": "article/NK-RAB-C14-EN-v01-r02.md",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 27553,
+      "sha256": "b26d145e0389798a0f833fc9773558721230e5f6634d8c76a30639370a0bd202",
+      "git_blob": "53802b1bf73d6d1d96ac55bb21bfe27821a6e416"
+    },
+    {
+      "file": "article/NK-RAB-C14-EN-v01-r02.pdf",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-EN-v01-r02.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 166639,
+      "sha256": "53935f35f71be60d6b449a7253f3184ecee94979421b9c85837bf7264255cab6",
+      "git_blob": "5b159720118035eae08a94f825d531d99e9a4314"
+    },
+    {
+      "file": "article/NK-RAB-C14-KU-v01-r02.docx",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 21810,
+      "sha256": "1fe5bdbfbef763898b846c9dd69a08590eecba197de769957c1e1e4dfde2ede4",
+      "git_blob": "c67dd1e868baec335c2ceaf010ac2ab640e482a6"
+    },
+    {
+      "file": "article/NK-RAB-C14-KU-v01-r02.fulltext.json",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 28393,
+      "sha256": "9ec25730d7a7ac473421fc12ba26fa041aa9c6a12c37e14d5a30cb1ca9c76dee",
+      "git_blob": "77a8864b05a1a5cf3546f2394718c9df7b6ae426"
+    },
+    {
+      "file": "article/NK-RAB-C14-KU-v01-r02.md",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 26682,
+      "sha256": "12009f27203035a59ebb3b3dc58b7ea4241922f77181a9aa737161ca5ad88350",
+      "git_blob": "268c6cba2af78c675a3a4fc15ab660fb667dadac"
+    },
+    {
+      "file": "article/NK-RAB-C14-KU-v01-r02.pdf",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-KU-v01-r02.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 154153,
+      "sha256": "4977877c1fecd66189bfef3d018f0ea437aed6fdb0b17c3058abf062e73b4a29",
+      "git_blob": "88eb3a00de972a47d331f1071a3e854dc0488e39"
+    },
+    {
+      "file": "article/NK-RAB-C14-TR-v01-r02.docx",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 21057,
+      "sha256": "c501fab6fda97fb61a79d301cf780e8d86d3fc05a849939aa1d824daaf4444d1",
+      "git_blob": "175a1504fc0f486af1d788e349967dc7547ae399"
+    },
+    {
+      "file": "article/NK-RAB-C14-TR-v01-r02.fulltext.json",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 27498,
+      "sha256": "0c5389ef812cfe81bb6972044b2c569e04ede72f051af38237a57f6799405cbb",
+      "git_blob": "870248bcfbc64cadc865360d9a5ea41d02cbf84c"
+    },
+    {
+      "file": "article/NK-RAB-C14-TR-v01-r02.md",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 25746,
+      "sha256": "d9f13b2354252aa4cb7425a220245fc7eb72a8e0a8bce700f623809246e54d48",
+      "git_blob": "1645ce5f5f2ecef29af85cb31bf1d594b617047b"
+    },
+    {
+      "file": "article/NK-RAB-C14-TR-v01-r02.pdf",
+      "path": "publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/article/NK-RAB-C14-TR-v01-r02.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 132338,
+      "sha256": "592029448b7df728668ed3d5ea79b1f4a71419c607c210490309117e05a9f690",
+      "git_blob": "dd8800c6a02060ed2fa89c55f587ef9eb69f746a"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-RAB-C14/v01-r02/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 44007,
+      "sha256": "11e353bab46bb3263752c7076817b190784fb2bce9182a61e918aaeae4a95fa5",
+      "git_blob": "86a1e6225365f9081136356632e3e1b1eb8d7a0c"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-RAB-C14/v01-r02/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/index.html",
+      "language": "und",
+      "format": "html",
+      "bytes": 3627,
+      "sha256": "2d35266f74b1fd00a54965ba2e03ab878fc7bab7279595cc2b7c9583ac89f59a",
+      "git_blob": "0a7572fd5069a78958adb3a37a31d07e0085da8c"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-RAB-C14/v01-r02/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 45545,
+      "sha256": "4181231f38f033b7ea896b9e89cf595eaaa8a0dbc30a08da1cb316e974847e13",
+      "git_blob": "5d955ee5ef801ee7ed5d7a71d85596c0d941299e"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/NK-RAB-C14/v01-r02/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 985,
+      "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+      "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/NK-RAB-C14/v01-r02/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-RAB-C14/v01-r02/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 31177,
+      "sha256": "5df1973aaa9a75b57aea858bc8f01a51b09c96f1e47436eb852a0ad975be81aa",
+      "git_blob": "af55272dcd7cc52fbbdd126c912491f0c46d6404"
+    }
+  ]
+}

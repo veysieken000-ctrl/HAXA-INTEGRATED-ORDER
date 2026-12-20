@@ -2061,11 +2061,24 @@
       "title_en": "Newroza Kawa Civilization",
       "question": "Tek tek başarılı kurumlar aynı kişinin yaşamında birlikte başarısız olabilir mi?",
       "route": "makaleler/NEWROZA-KAWA-01.html",
-      "reading_status": "research_core",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v02-r03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NEWROZA-KAWA-01/v02-r03/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NEWROZA-KAWA-01/v02-r03/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NEWROZA-KAWA-01/v02-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+      "machine_path": "publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
       "related_articles": [
         "A10",
         "A25",
@@ -2073,7 +2086,14 @@
         "A27",
         "ANA-SENTEZ-01"
       ],
-      "corpus_order": 37
+      "corpus_order": 37,
+      "title_ku": "Şaristaniya Newroza Kawa",
+      "doi": "10.5281/zenodo.25454869",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25454869",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A10",
@@ -2089,15 +2109,35 @@
       "title_en": "Rabûn Governance Model",
       "question": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
       "route": "makaleler/A10.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v11-r03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A10/v11-r03/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A10/v11-r03/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A10/v11-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/A10/v11-r03/index.html",
+      "machine_path": "publications/A10/v11-r03/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 38
+      "corpus_order": 38,
+      "title_ku": "Modela Rêveberiyê ya Rabûnê",
+      "doi": "10.5281/zenodo.25454975",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25454975",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A11",
@@ -2116,24 +2156,35 @@
       "question": "Katkı hangi aşamalarda karara etki edebilir?",
       "route": "makaleler/A11.html",
       "reading_status": "public_full_text",
-      "public_version": "v08",
+      "public_version": "v09-r02",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A11/v08/en.html"
+          "path": "publications/A11/v09-r02/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A11/v09-r02/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A11/v08/ku.html"
+          "path": "publications/A11/v09-r02/ku.html"
         }
       ],
-      "files_path": "publications/A11/v08/index.html",
-      "machine_path": "publications/A11/v08/MACHINE-READABLE.json",
+      "files_path": "publications/A11/v09-r02/index.html",
+      "machine_path": "publications/A11/v09-r02/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
       ],
-      "corpus_order": 39
+      "corpus_order": 39,
+      "title_ku": "Temsîl di Rabûnê de û rêya ber bi biryareke îtirazbar ve",
+      "doi": "10.5281/zenodo.25455015",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25455015",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A22",
@@ -2150,24 +2201,35 @@
       "question": "Rol, belirli bir işlemden sorumluluğu ne zaman destekler?",
       "route": "makaleler/A22.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r02",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A22/v09/en.html"
+          "path": "publications/A22/v10-r02/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A22/v10-r02/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A22/v09/ku.html"
+          "path": "publications/A22/v10-r02/ku.html"
         }
       ],
-      "files_path": "publications/A22/v09/index.html",
-      "machine_path": "publications/A22/v09/MACHINE-READABLE.json",
+      "files_path": "publications/A22/v10-r02/index.html",
+      "machine_path": "publications/A22/v10-r02/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
       ],
-      "corpus_order": 40
+      "corpus_order": 40,
+      "title_ku": "Rolên civakî û berpirsiyariya ji bo kiryareke diyarkirî",
+      "doi": "10.5281/zenodo.25455020",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25455020",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A18",
@@ -2183,16 +2245,36 @@
       "title_en": "Legal Validity, Authority and Legitimacy in Zanistarast",
       "question": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
       "route": "makaleler/A18.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A18/v08-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A18/v08-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A18/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A18/v08-r01/index.html",
+      "machine_path": "publications/A18/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
       ],
-      "corpus_order": 41
+      "corpus_order": 41,
+      "title_ku": "Derbasdariya hiqûqî, desthilat û rewayî di Zanistarastê de",
+      "doi": "10.5281/zenodo.25455077",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25455077",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A20",
@@ -2208,16 +2290,36 @@
       "title_en": "When Moral and Legal Demands Conflict in Zanistarast",
       "question": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
       "route": "makaleler/A20.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A20/v08-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A20/v08-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A20/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A20/v08-r01/index.html",
+      "machine_path": "publications/A20/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
       ],
-      "corpus_order": 42
+      "corpus_order": 42,
+      "title_ku": "Dema daxwazên exlaqî û hiqûqî di Zanistarastê de li hev dikevin",
+      "doi": "10.5281/zenodo.25455079",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25455079",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A19",
@@ -2233,16 +2335,36 @@
       "title_en": "Proportionality after Responsibility in Zanistarast",
       "question": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
       "route": "makaleler/A19.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A19/v09-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A19/v09-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A19/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A19/v09-r01/index.html",
+      "machine_path": "publications/A19/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
       ],
-      "corpus_order": 43
+      "corpus_order": 43,
+      "title_ku": "Rêjeya guncaw a bertekê piştî diyarkirina berpirsiyariyê di Zanistarastê de",
+      "doi": "10.5281/zenodo.25455081",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25455081",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "NK-RAB-C14",
@@ -2255,16 +2377,36 @@
       "science_order": null,
       "science_section": null,
       "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
-      "title_en": null,
+      "title_en": "Peace, Diplomacy and the Governance of Shared Resources",
       "question": "Newroza Kawa, komşu toplumlarla su, göç ve ticaret konularında hangi anlaşma ve uyuşmazlık çözümü usullerini benimser?",
       "route": "makaleler/NK-RAB-C14.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r02",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-RAB-C14/v01-r02/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-RAB-C14/v01-r02/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-RAB-C14/v01-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-RAB-C14/v01-r02/index.html",
+      "machine_path": "publications/NK-RAB-C14/v01-r02/MACHINE-READABLE.json",
       "related_articles": [],
-      "corpus_order": 44
+      "corpus_order": 44,
+      "title_ku": "Aştî, dîplomasî û rêvebirina çavkaniyên hevpar",
+      "doi": "10.5281/zenodo.25455293",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25455293",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A25",
