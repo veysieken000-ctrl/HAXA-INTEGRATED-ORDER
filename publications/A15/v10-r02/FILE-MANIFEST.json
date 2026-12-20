@@ -144,24 +144,24 @@
   "readings": [
     {
       "file": "en.html",
-      "bytes": 61025,
-      "sha256": "93f5d8c0f8eafdb45dcf04ed817d76157129dec78abf4b8dfdbecf418bc042af",
+      "bytes": 61105,
+      "sha256": "768f0f47791f25b42eced8f848980d875ec1f8ce2ca5a0b65e0d3b4474bfd0b1",
       "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/en.html",
       "language": "en",
       "scientific_body_sha256": "991ee02e63927d529b0018df260fb016b0d1a18ec122e75388f3a0c6074b456a"
     },
     {
       "file": "tr.html",
-      "bytes": 61929,
-      "sha256": "7842f58050561b736c347d554de5536041d9b71a8db7deedd50f0130823a91cc",
+      "bytes": 62009,
+      "sha256": "a70365278718aae7270395cbf3a5ba75e7dc897ea88cead5f9e48f22c7158cc7",
       "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/tr.html",
       "language": "tr",
       "scientific_body_sha256": "1f6274f9257d1f78d78352903127563eba350bd413e7ac31d9681576ae0a1da0"
     },
     {
       "file": "ku.html",
-      "bytes": 62953,
-      "sha256": "0168abb4173f27621ca8142cf22ef654218415251e69b763c31dfff04e8887eb",
+      "bytes": 63033,
+      "sha256": "efbd34955b84cdc593ed2483e1251b696fba74d2d8d217458404f000d44048de",
       "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A15/v10-r02/ku.html",
       "language": "kmr",
       "scientific_body_sha256": "fdb3d0ceb87345c05dce7ea2e8146697e625735c2845ea24e82f34a4f7419b7e"

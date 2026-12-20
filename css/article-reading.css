@@ -1,0 +1,102 @@
+:root {
+  color-scheme: dark;
+  --reading-background: #0b0e11;
+  --reading-panel: #151c24;
+  --reading-line: #3d4a58;
+  --reading-text: #f4f6f8;
+  --reading-muted: #c4ced9;
+  --reading-link: #a8d8ff;
+  --reading-visited: #d4c0f7;
+  background: var(--reading-background);
+}
+
+body {
+  color: var(--reading-text);
+  background: var(--reading-background);
+  overflow-wrap: anywhere;
+}
+
+body :is(main, article, header, footer, .manuscript, .reading) {
+  color: var(--reading-text);
+  background: transparent;
+  border-color: var(--reading-line);
+}
+
+body :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--reading-text);
+}
+
+body :is(figcaption, caption, small, blockquote, .meta, .muted, .identity, .label, .eyebrow, .version) {
+  color: var(--reading-muted);
+  border-color: var(--reading-line);
+}
+
+body :is(nav, section, hr, .downloads, .files, .publication-nav) {
+  border-color: var(--reading-line);
+}
+
+body :is(.publication-note, .notice, .note, .toc, .language, .language-card, .skip, .equation, .sourceCode, pre) {
+  color: var(--reading-text);
+  background: var(--reading-panel);
+  border-color: var(--reading-line);
+}
+
+body :is(th, td) {
+  color: var(--reading-text);
+  border-color: var(--reading-line);
+}
+
+body :is(th, tbody tr:nth-child(even)) {
+  background: var(--reading-panel);
+}
+
+body :is(table, tbody, tr, td) {
+  border-color: var(--reading-line);
+}
+
+body a,
+body :is(header, nav, .actions) a {
+  color: var(--reading-link);
+}
+
+body a:visited,
+body :is(header, nav, .actions) a:visited {
+  color: var(--reading-visited);
+}
+
+body .actions a.primary,
+body .actions a.primary:visited {
+  color: #fff;
+}
+
+body :is(a, summary, [tabindex]):focus-visible {
+  outline: 2px solid #a8d8ff;
+  outline-offset: 3px;
+}
+
+body :is(.table-wrap, .table-scroll, .math.display, .equation, pre),
+body p:has(> math[display="block"]) {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+
+body :is(img, svg[viewBox]) {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+@media (max-width: 680px) {
+  body :is(main, article, section) {
+    min-inline-size: 0;
+  }
+
+  body table {
+    display: block;
+    max-inline-size: 100%;
+    overflow-x: auto;
+  }
+
+  body p:has(math) {
+    overflow-x: auto;
+  }
+}
