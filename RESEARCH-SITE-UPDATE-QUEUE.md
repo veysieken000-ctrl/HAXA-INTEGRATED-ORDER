@@ -1,6 +1,6 @@
-# .org araştırma sitesi güncelleme listesi · 72 makale
+# .org araştırma sitesi güncelleme listesi · 73 makale
 
-Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **36/72**.
+Güncelleme: 2026-12-20 · Europe/Istanbul. Tamamlanan: **36/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -138,6 +138,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
+73. [ ] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 
 ## 8. makale · site devri bekleniyor · 15 Aralık 2026
 

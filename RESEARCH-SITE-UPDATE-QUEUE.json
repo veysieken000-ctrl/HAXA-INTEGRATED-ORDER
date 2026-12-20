@@ -23,7 +23,7 @@
     ]
   },
   "downstream_queue": null,
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "timezone": "Europe/Istanbul",
   "protocol": "PUBLICATION-PIPELINE.json",
   "authoritative_rows": "ordered_items",
@@ -36,11 +36,11 @@
   "next_item": "NEWROZA-KAWA-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
-    "total": 72,
+    "total": 73,
     "ZS": 36,
-    "NK": 36,
+    "NK": 37,
     "completed": 36,
-    "unchecked": 36
+    "unchecked": 37
   },
   "ordered_items": [
     {
@@ -7461,6 +7461,27 @@
       "status": "AWAITING_SHOWCASE_HANDOFF",
       "claim": null,
       "article_route": "makaleler/NK-HIST-C13.html",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
+    },
+    {
+      "queue_position": 73,
+      "execution_order": 44,
+      "article_id": "NK-RAB-C14",
+      "code": "NK-RAB-C14",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+      "scientific_version": null,
+      "queue_key": "NK-RAB-C14@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "article_route": "makaleler/NK-RAB-C14.html",
       "required_languages": [
         "en",
         "tr",

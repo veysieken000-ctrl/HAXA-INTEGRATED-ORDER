@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.publication-pipeline.v1",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-20",
   "timezone": "Europe/Istanbul",
   "stages": [
     "corpus",
@@ -13,12 +13,12 @@
     "geç",
     "sıradaki makaleye geç"
   ],
-  "queue_size": 72,
+  "queue_size": 73,
   "phase_counts": {
     "ZS": 36,
-    "NK": 36
+    "NK": 37
   },
-  "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
+  "position_rule": "Aynı makale dört listede aynı sabit queue_position değerini taşır. Katalog sırası execution_order alanında izlenir. Mevcut 1–72 konumu ve kimliği korunur. Katalog 44, NK-RAB-C14, sabit 73. konumu kullanır.",
   "queues": {
     "corpus": {
       "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
@@ -93,7 +93,7 @@
   ],
   "handoff_rules": [
     "İşi bitiren sohbet kendi sonucunu işaretler ve yalnız bir sonraki aşamanın aynı numaralı satırını günceller. Sonraki aşamanın işaretini onun yerine koymaz.",
-    "Dört listede 72 satır daima kalır. Sonraki listeye eklemek yeni satır açmak değil, aynı makalenin satırına kesin sürüm ve devir bilgisi eklemektir.",
+    "Sonraki aşama, aynı makalenin sabit satırına kesin sürüm ve devir bilgisi ekler. Yeni sabit konum, açık kullanıcı kararıyla dört listeye birlikte eklenir.",
     "Bir sonraki hedefe kuyruk kaydı yazma bu zincirin parçasıdır; o hedefin makale metinlerini, sitesini veya DOI kaydını değiştirme yetkisi vermez.",
     "Hedef kuyruğu kaydedip geri okumadan handoff_state=ENQUEUED yapma. Aktarım başarısızsa kendi gerçek tamamlanma işaretini koru, HANDOFF_PENDING kaydet ve yeni işe geçmeden aktarımı tamamla.",
     "Dallar arası tek atomik işlem yoktur. Kendi commitini, ardından sonraki hedefin commitini ve aynı article_id@version kimliğini kullan; tekrar denemede aynı kaydı çoğaltma.",
