@@ -1,0 +1,442 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "Y03-EMEK-EMANET-01",
+  "code": "NK-MAB-58",
+  "queue_position": 48,
+  "scientific_version": "v03-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T05:38:29.316685+00:00",
+  "publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+  "deployment": {
+    "id": 50736500748,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50736500748",
+    "head_sha": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25460622",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25460622",
+  "doi_link": "https://zenodo.org/records/25460622",
+  "zenodo_version_doi_verification": {
+    "article_id": "Y03-EMEK-EMANET-01",
+    "doi": "10.5281/zenodo.25460622",
+    "version": "v03-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25460622"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-EMEK-EMANET-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+      "bytes": 32156,
+      "sha256": "42a922e46556aec4723d073c83d3ef9a0534041673eb4ddf406be38b12854828",
+      "git_blob": "270e184351d9b3f66b98c72eed4f6ab8791e2689",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+      "bytes": 44598,
+      "sha256": "c49a09b97db877d09cc693dcf7d96c5155a554cf19998daac4a8f1a3d70b3d76",
+      "git_blob": "7344ca3d129caaaabdd23f906afc8bb5790f1d2e",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.html",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.html",
+      "bytes": 80087,
+      "sha256": "6ee7b63a1b0dd124a8ff1bb174d09b25d95c4ffbbca1384ed31d92111363aff7",
+      "git_blob": "ec95d6031b2fd43de3ccbdc144c6031c50aa39ac",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+      "bytes": 42625,
+      "sha256": "5563815fa7a3a8bc3fdbf55aeff360dcdc605442b707155c03ac39d46226bba9",
+      "git_blob": "b11aca8168de8b2ca490bed108a9fe1ecc663b93",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+      "bytes": 275215,
+      "sha256": "0a585c9dfea1651b49c07791093242e093131b2f3eb3878080856ad27f40f596",
+      "git_blob": "1a1c638a7eee0ca0212d2cab9e6211aa55c63ac2",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.docx",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.docx",
+      "bytes": 26675,
+      "sha256": "e76e8b639fdea8b0cdeeb49b770f8b85d7bb8989aad92a9375992bf4dc916a80",
+      "git_blob": "8d43003068ea682649bc79c996ff33321bdcc56f",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+      "bytes": 43846,
+      "sha256": "8cee8de3b1a9a5c3e83c65235b845c461f1903b3ead73d9b9ae4038a1f9fbbe6",
+      "git_blob": "eee481ff45927e7e070cfb682219477e3c127bf6",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.html",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.html",
+      "bytes": 49091,
+      "sha256": "a6d3d6d18ec1b03b798ff2c2cb243fcc2f0b900114101ab7c7c1d8bed73fee54",
+      "git_blob": "2a7b62735d510974025ded1e0ed29be45a2cffd2",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+      "bytes": 41711,
+      "sha256": "d931b5d3f587b28dab34476fceea9f59e33068ccf90110c1657858243fb06ac1",
+      "git_blob": "5fb0220a95d6928608b84c2679573628df830cf9",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.pdf",
+      "bytes": 210459,
+      "sha256": "777555e5d4d04e39a87a8223da23133a1522de221ef35dee4fe4431fb81d54aa",
+      "git_blob": "e918d30637b077ae2ee0fb5690ea715fab413781",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-TR-v03-r01.docx",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.docx",
+      "bytes": 27175,
+      "sha256": "acabadf86dcf860083d8ec8c264fdb22c1c4f0bd8366bcfae6e0e6bddcc981a6",
+      "git_blob": "8594297c6784fd25230569d3427a58a0476f6a36",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-TR-v03-r01.fulltext.json",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.fulltext.json",
+      "bytes": 43571,
+      "sha256": "0950f7f4fa96abae76a4ef82dfe3f7b346f7b64bba35b53f2239d73372e7472f",
+      "git_blob": "be2d51fc5bee97592845e6d38dc63e7caf5f59d3",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-TR-v03-r01.html",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.html",
+      "bytes": 49068,
+      "sha256": "f181aed3682bd148fd2610e12b9355321fe7b3467b5901ffea687eec013d4b30",
+      "git_blob": "64c8d79944d53d4b76a07ecd694a6ff646b3a0dd",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-TR-v03-r01.md",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.md",
+      "bytes": 41679,
+      "sha256": "25c9d5ad032f66f46c5461f702f047079ce3f1f000e17712354f977277f99c98",
+      "git_blob": "8d0af1b2f7811a65c272e136d2338b353871fabc",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.pdf",
+      "bytes": 172578,
+      "sha256": "b838ede438392db73cc88cbb6bdbfe9dcfbe2f9e9b3e1ac26f8c532ca2ba7f47",
+      "git_blob": "7b9e1f5fa1798b8beb27452f4765155fa0e7306f",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "mabun.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/mabun.html",
+        "http_status": 200,
+        "bytes": 7136,
+        "sha256": "1674e13495db28a03d78a9974c3008b0ac7f17ea2748a8450ca152effd2b8ef9",
+        "git_blob": "ec297203641b2866775625ce740da6c7c9c8f24f"
+      },
+      {
+        "path": "makaleler/Y03-EMEK-EMANET-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-EMEK-EMANET-01.html",
+        "http_status": 200,
+        "bytes": 3760,
+        "sha256": "a04f22a64a55636e3b4bb95a89b4b801cb7b949b0e7ad5c3a3248be649234bd3",
+        "git_blob": "5f4889618d7426163bb7c09495229b8beb9d788b"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42923,
+        "sha256": "038f978806b33ec1eab31a9834204419f6a4fa8400ea1dd0763e7ac89a6d8d31",
+        "git_blob": "be1bcd2e8cbb058f5a6356aa06bdb8e7dc5d15f5"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 119569,
+        "sha256": "3b0d4ea60b3c8aa190c177a26ad11494473d9ab8a4fd04f43035dafaa51f2ba2",
+        "git_blob": "0ec516d58b1f32e3dcf520369df4609e4f8ee7d9"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 243,
+        "sha256": "fedfaa156d6b2df18c2fa3bbe347311ef90b14830cb326b4414b47c0d191a59d",
+        "git_blob": "0039b62f86b4284c1d3723e8d1683ae46e5be944"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 11233,
+        "sha256": "5e1ef465877ad6d79acb4fa2d6e5a5bd7ab6f9289cbe33765f922966b1e855fd",
+        "git_blob": "100c0eae5015b95a180b053a6afcfc354e0e52f3"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 12359,
+        "sha256": "938ea05c4a3593e3d8d4a634cc922e4086b09329895c0de3f836eb27d5e32dc5",
+        "git_blob": "a90230bb0dd5fd9e4c17934eacdef115800d1be3"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 16886,
+        "sha256": "bb6cbe9279887099d8b0ba04ee7f8d8ebf48429dc3b2f13cf3bcba37a4b620df",
+        "git_blob": "1131a21b9cfce7933c2c564ffe2708f19776bb7d"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2363,
+        "sha256": "a242b8471f799bd5b18edd4fd32048018b794ab5633b94ed03c288dfbda4bfd8",
+        "git_blob": "3006927da7703e57a43fe5f494b40d80714140ad"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 32156,
+        "sha256": "42a922e46556aec4723d073c83d3ef9a0534041673eb4ddf406be38b12854828",
+        "git_blob": "270e184351d9b3f66b98c72eed4f6ab8791e2689"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 44598,
+        "sha256": "c49a09b97db877d09cc693dcf7d96c5155a554cf19998daac4a8f1a3d70b3d76",
+        "git_blob": "7344ca3d129caaaabdd23f906afc8bb5790f1d2e"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.html",
+        "http_status": 200,
+        "bytes": 80087,
+        "sha256": "6ee7b63a1b0dd124a8ff1bb174d09b25d95c4ffbbca1384ed31d92111363aff7",
+        "git_blob": "ec95d6031b2fd43de3ccbdc144c6031c50aa39ac"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+        "http_status": 200,
+        "bytes": 42625,
+        "sha256": "5563815fa7a3a8bc3fdbf55aeff360dcdc605442b707155c03ac39d46226bba9",
+        "git_blob": "b11aca8168de8b2ca490bed108a9fe1ecc663b93"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 275215,
+        "sha256": "0a585c9dfea1651b49c07791093242e093131b2f3eb3878080856ad27f40f596",
+        "git_blob": "1a1c638a7eee0ca0212d2cab9e6211aa55c63ac2"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 26675,
+        "sha256": "e76e8b639fdea8b0cdeeb49b770f8b85d7bb8989aad92a9375992bf4dc916a80",
+        "git_blob": "8d43003068ea682649bc79c996ff33321bdcc56f"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 43846,
+        "sha256": "8cee8de3b1a9a5c3e83c65235b845c461f1903b3ead73d9b9ae4038a1f9fbbe6",
+        "git_blob": "eee481ff45927e7e070cfb682219477e3c127bf6"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.html",
+        "http_status": 200,
+        "bytes": 49091,
+        "sha256": "a6d3d6d18ec1b03b798ff2c2cb243fcc2f0b900114101ab7c7c1d8bed73fee54",
+        "git_blob": "2a7b62735d510974025ded1e0ed29be45a2cffd2"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+        "http_status": 200,
+        "bytes": 41711,
+        "sha256": "d931b5d3f587b28dab34476fceea9f59e33068ccf90110c1657858243fb06ac1",
+        "git_blob": "5fb0220a95d6928608b84c2679573628df830cf9"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 210459,
+        "sha256": "777555e5d4d04e39a87a8223da23133a1522de221ef35dee4fe4431fb81d54aa",
+        "git_blob": "e918d30637b077ae2ee0fb5690ea715fab413781"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 27175,
+        "sha256": "acabadf86dcf860083d8ec8c264fdb22c1c4f0bd8366bcfae6e0e6bddcc981a6",
+        "git_blob": "8594297c6784fd25230569d3427a58a0476f6a36"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 43571,
+        "sha256": "0950f7f4fa96abae76a4ef82dfe3f7b346f7b64bba35b53f2239d73372e7472f",
+        "git_blob": "be2d51fc5bee97592845e6d38dc63e7caf5f59d3"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.html",
+        "http_status": 200,
+        "bytes": 49068,
+        "sha256": "f181aed3682bd148fd2610e12b9355321fe7b3467b5901ffea687eec013d4b30",
+        "git_blob": "64c8d79944d53d4b76a07ecd694a6ff646b3a0dd"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.md",
+        "http_status": 200,
+        "bytes": 41679,
+        "sha256": "25c9d5ad032f66f46c5461f702f047079ce3f1f000e17712354f977277f99c98",
+        "git_blob": "8d0af1b2f7811a65c272e136d2338b353871fabc"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-TR-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 172578,
+        "sha256": "b838ede438392db73cc88cbb6bdbfe9dcfbe2f9e9b3e1ac26f8c532ca2ba7f47",
+        "git_blob": "7b9e1f5fa1798b8beb27452f4765155fa0e7306f"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/en.html",
+        "http_status": 200,
+        "bytes": 80144,
+        "sha256": "e4830e19eef0f12ff364b46b104e5ba6514b7444d4c8f275e9d5d54e35bcc8bc",
+        "git_blob": "9dff14965e5e2998b4a91b24f54fbff2d409c221"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+        "http_status": 200,
+        "bytes": 3988,
+        "sha256": "bd0a63669a71fcee392fccb2b60575a205716a7a875b23c7a423b45c49e0ab13",
+        "git_blob": "0cf911b38cca77a56001cbf6e4aee0be32126136"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/ku.html",
+        "http_status": 200,
+        "bytes": 49148,
+        "sha256": "9af9b564f246e0641e0a822d33d1a862307210b0bb776ce652ca52fccd939f96",
+        "git_blob": "5d506b38dad4f58b1010d375447a00ef253849ac"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/Y03-EMEK-EMANET-01/v03-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/tr.html",
+        "http_status": 200,
+        "bytes": 49125,
+        "sha256": "2347b7505060e00d35690b6396214eaa5203bc202f66ca9518633b54dd5ba8cb",
+        "git_blob": "4adbfaef5bca29198feeaea93241723860b7fa51"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/FILE-MANIFEST.json"
+}

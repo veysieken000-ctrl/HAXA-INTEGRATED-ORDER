@@ -1,0 +1,442 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "Y03-OPTIMALLIK-01",
+  "code": "NK-MAB-48",
+  "queue_position": 46,
+  "scientific_version": "v03-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T05:38:29.316685+00:00",
+  "publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+  "deployment": {
+    "id": 50736500748,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50736500748",
+    "head_sha": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25471270",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25471270",
+  "doi_link": "https://zenodo.org/records/25471270",
+  "zenodo_version_doi_verification": {
+    "article_id": "Y03-OPTIMALLIK-01",
+    "doi": "10.5281/zenodo.25471270",
+    "version": "v03-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25471270"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-OPTIMALLIK-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+      "bytes": 25429,
+      "sha256": "e921b26cced7c3227d140dfbbd6d14c0245c4d41cd281237690025ad04398821",
+      "git_blob": "4800cf5cf1a8f7243a70f6c7d78f0190ad1a4c64",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+      "bytes": 33106,
+      "sha256": "241bad046b73f217674c4d2b1afdabdd5ba6fb6ed83670bcc5d3a9387c9e312b",
+      "git_blob": "fdd5563c5b4945913682bf2f91ae2580fb0cdcc8",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.html",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.html",
+      "bytes": 38141,
+      "sha256": "d277201dba5aef207b2e4a0360d2e7a1d6bc81ac8572e977cfb3b7afacc21ab6",
+      "git_blob": "4bc3518412330d91facd56d32b6c63b86c0f3c47",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "bytes": 31253,
+      "sha256": "4fd40c827a7393ca24272fa8fb6d7bc4ef40ea580f360ff1cb7834be44f0c206",
+      "git_blob": "049575c62215fc303eadbf3679eea5bb80effe5c",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+      "bytes": 192659,
+      "sha256": "c94982ccd22088ca6f55178873f905ee1d5bfc2549e2ae73f806342516a9ce01",
+      "git_blob": "110cc6392eeb28f481fbbac8ce0962e20b63e721",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.docx",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.docx",
+      "bytes": 25345,
+      "sha256": "c306f0deab00d1baf85c79f229e047203fbbca23cca8f138b470e7d377f33996",
+      "git_blob": "02569dc4c4b6cc3e9be4ecd8d1762b40806c5b01",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+      "bytes": 39397,
+      "sha256": "975110bbe5d7708405b01b917f76c11d3528f6ab390f50e8ee82b1e1b90cdf8d",
+      "git_blob": "393fc7a55891a7cf9093e5c05459ba1e2d13dc27",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.html",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.html",
+      "bytes": 44463,
+      "sha256": "b296f4a44f0b3c0ced1b25cf3fce907517a598fe5823387c0ab3d6d262e754a3",
+      "git_blob": "6074c2753d0df88380033a28b607ba1eac4029d0",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+      "bytes": 37333,
+      "sha256": "50c7a80c6400463a1e5183082332d3d987985ae5713eb16430b2609844234cfa",
+      "git_blob": "285ed50fe24591e031dff81e87f0cb356032598c",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.pdf",
+      "bytes": 192187,
+      "sha256": "e26d526ff002ebc6fa7613ac7b86ac0b7755b42a35732d1f3aa813494225060f",
+      "git_blob": "184ae572a4e5790f3848ec7c71ee94cb5dbb61eb",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-TR-v03-r01.docx",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.docx",
+      "bytes": 24518,
+      "sha256": "2549192109c680fdc0e4f264988bd8a86b9c44ba683bd2a4fd9485bc2f6833d1",
+      "git_blob": "659d630509a9dafd0815f125feb4dadda1bc89c5",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-TR-v03-r01.fulltext.json",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.fulltext.json",
+      "bytes": 34671,
+      "sha256": "2e795ac81f0bae542f73a284b48d21323e1428b8b04514dbf312d60b5aced936",
+      "git_blob": "e69520856afa7b5df427d718c633268124dbc546",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-TR-v03-r01.html",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.html",
+      "bytes": 39654,
+      "sha256": "975c4af4b30a7142f17932ba97d281c529df530ebbb8bffe3056500ade504ef8",
+      "git_blob": "bd8cc3da77440401da28509825944728097995cb",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-TR-v03-r01.md",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.md",
+      "bytes": 32802,
+      "sha256": "85ab8be76f3f632351245537940157de9175f703ccba81c8ee097a1b6c326cab",
+      "git_blob": "4ba17f24bfe966ef1b8e6cbe3955923a831db27e",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.pdf",
+      "bytes": 201756,
+      "sha256": "df43c30ed9263f4a5a81e226c3218f520184aa50b33afb30a358b7cd8b71be56",
+      "git_blob": "e8745faaa959fdcdfbc3452178ae28105915abbf",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "mabun.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/mabun.html",
+        "http_status": 200,
+        "bytes": 7136,
+        "sha256": "1674e13495db28a03d78a9974c3008b0ac7f17ea2748a8450ca152effd2b8ef9",
+        "git_blob": "ec297203641b2866775625ce740da6c7c9c8f24f"
+      },
+      {
+        "path": "makaleler/Y03-OPTIMALLIK-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-OPTIMALLIK-01.html",
+        "http_status": 200,
+        "bytes": 3805,
+        "sha256": "574bc2b81f5f8652e26831f56ab6b52c9325e5a212ec241cbcaa4105a4cf859e",
+        "git_blob": "fe491805af827bfb24c827232ba30cccc53c2f01"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42923,
+        "sha256": "038f978806b33ec1eab31a9834204419f6a4fa8400ea1dd0763e7ac89a6d8d31",
+        "git_blob": "be1bcd2e8cbb058f5a6356aa06bdb8e7dc5d15f5"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 119569,
+        "sha256": "3b0d4ea60b3c8aa190c177a26ad11494473d9ab8a4fd04f43035dafaa51f2ba2",
+        "git_blob": "0ec516d58b1f32e3dcf520369df4609e4f8ee7d9"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 242,
+        "sha256": "b70dbab56b9a9ab8c2b760b0850b1fa00292e69defc0e4dcb2701643f7e11149",
+        "git_blob": "a1008fd749f8be63620574d879de8271b92bb1a7"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 11145,
+        "sha256": "4e493dae92f9cba06388af03e37111904fda9d8895ca0e6ab00e10df106d8fa9",
+        "git_blob": "302f3295136226c49430c0993c7ebfb77a3d87b6"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 12294,
+        "sha256": "34d16070e1fb9232a5c783da130bcc2d3fc066385b9968b964044f08d526fd62",
+        "git_blob": "266d22559a773f9d26f3fa05bc68cc3815ada260"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 16382,
+        "sha256": "83f76accf5030b9afb971effd2bcb211f8fa35f48c3b40850f8c7fe0e0fb4820",
+        "git_blob": "8ef63d433694fe468a6917c4d02673321611a2f0"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2348,
+        "sha256": "86d7de69e3e7a4ce17d81f022118a1a2721f02437bfe36482599de9064f29ef7",
+        "git_blob": "ad15806abae4393366056b4f236e54456887954f"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 25429,
+        "sha256": "e921b26cced7c3227d140dfbbd6d14c0245c4d41cd281237690025ad04398821",
+        "git_blob": "4800cf5cf1a8f7243a70f6c7d78f0190ad1a4c64"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 33106,
+        "sha256": "241bad046b73f217674c4d2b1afdabdd5ba6fb6ed83670bcc5d3a9387c9e312b",
+        "git_blob": "fdd5563c5b4945913682bf2f91ae2580fb0cdcc8"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.html",
+        "http_status": 200,
+        "bytes": 38141,
+        "sha256": "d277201dba5aef207b2e4a0360d2e7a1d6bc81ac8572e977cfb3b7afacc21ab6",
+        "git_blob": "4bc3518412330d91facd56d32b6c63b86c0f3c47"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+        "http_status": 200,
+        "bytes": 31253,
+        "sha256": "4fd40c827a7393ca24272fa8fb6d7bc4ef40ea580f360ff1cb7834be44f0c206",
+        "git_blob": "049575c62215fc303eadbf3679eea5bb80effe5c"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 192659,
+        "sha256": "c94982ccd22088ca6f55178873f905ee1d5bfc2549e2ae73f806342516a9ce01",
+        "git_blob": "110cc6392eeb28f481fbbac8ce0962e20b63e721"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 25345,
+        "sha256": "c306f0deab00d1baf85c79f229e047203fbbca23cca8f138b470e7d377f33996",
+        "git_blob": "02569dc4c4b6cc3e9be4ecd8d1762b40806c5b01"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 39397,
+        "sha256": "975110bbe5d7708405b01b917f76c11d3528f6ab390f50e8ee82b1e1b90cdf8d",
+        "git_blob": "393fc7a55891a7cf9093e5c05459ba1e2d13dc27"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.html",
+        "http_status": 200,
+        "bytes": 44463,
+        "sha256": "b296f4a44f0b3c0ced1b25cf3fce907517a598fe5823387c0ab3d6d262e754a3",
+        "git_blob": "6074c2753d0df88380033a28b607ba1eac4029d0"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+        "http_status": 200,
+        "bytes": 37333,
+        "sha256": "50c7a80c6400463a1e5183082332d3d987985ae5713eb16430b2609844234cfa",
+        "git_blob": "285ed50fe24591e031dff81e87f0cb356032598c"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 192187,
+        "sha256": "e26d526ff002ebc6fa7613ac7b86ac0b7755b42a35732d1f3aa813494225060f",
+        "git_blob": "184ae572a4e5790f3848ec7c71ee94cb5dbb61eb"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 24518,
+        "sha256": "2549192109c680fdc0e4f264988bd8a86b9c44ba683bd2a4fd9485bc2f6833d1",
+        "git_blob": "659d630509a9dafd0815f125feb4dadda1bc89c5"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 34671,
+        "sha256": "2e795ac81f0bae542f73a284b48d21323e1428b8b04514dbf312d60b5aced936",
+        "git_blob": "e69520856afa7b5df427d718c633268124dbc546"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.html",
+        "http_status": 200,
+        "bytes": 39654,
+        "sha256": "975c4af4b30a7142f17932ba97d281c529df530ebbb8bffe3056500ade504ef8",
+        "git_blob": "bd8cc3da77440401da28509825944728097995cb"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.md",
+        "http_status": 200,
+        "bytes": 32802,
+        "sha256": "85ab8be76f3f632351245537940157de9175f703ccba81c8ee097a1b6c326cab",
+        "git_blob": "4ba17f24bfe966ef1b8e6cbe3955923a831db27e"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-TR-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 201756,
+        "sha256": "df43c30ed9263f4a5a81e226c3218f520184aa50b33afb30a358b7cd8b71be56",
+        "git_blob": "e8745faaa959fdcdfbc3452178ae28105915abbf"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/en.html",
+        "http_status": 200,
+        "bytes": 38198,
+        "sha256": "e482002d3e3ee56d317c025cd8bb9459aa49abd8007e7e5f214dd8dbc428469a",
+        "git_blob": "074de1a2d68b2ee88a7a71a66fe0696d6ffe4059"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+        "http_status": 200,
+        "bytes": 4026,
+        "sha256": "01eb12316ed857e1311e355fe1dc9365f0bd2024adbfa9112a8994f8f51a8a5d",
+        "git_blob": "6b2202428b22a578020867231567dcf438fb2522"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/ku.html",
+        "http_status": 200,
+        "bytes": 44520,
+        "sha256": "4629067e5c3b3a671b4af2115fc901d5959c6e979cf4a1189c88e9d72f39dd29",
+        "git_blob": "50433bfb9afb778ca33fe1687e6531e6d181b4f7"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/Y03-OPTIMALLIK-01/v03-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/tr.html",
+        "http_status": 200,
+        "bytes": 39711,
+        "sha256": "2d1420543c689df924f29df1be39ef8a1dd57bc60c68a08c2b90a4dbdd145c07",
+        "git_blob": "72ce2a03d96fc50bce1de190d218e543be805902"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/FILE-MANIFEST.json"
+}

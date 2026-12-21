@@ -1,0 +1,442 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "Y03-MABUN-FIN-01",
+  "code": "NK-MAB-08",
+  "queue_position": 42,
+  "scientific_version": "v03-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T05:38:29.316685+00:00",
+  "publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+  "deployment": {
+    "id": 50736500748,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50736500748",
+    "head_sha": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25460555",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25460555",
+  "doi_link": "https://zenodo.org/records/25460555",
+  "zenodo_version_doi_verification": {
+    "article_id": "Y03-MABUN-FIN-01",
+    "doi": "10.5281/zenodo.25460555",
+    "version": "v03-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25460555"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-MABUN-FIN-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+      "bytes": 29254,
+      "sha256": "1af9edd9855c36b2d8e876a551352c7df0d82f6ac7a4876475264fb6f97f361f",
+      "git_blob": "cbd40b1e9a30b695b2db801d96e6147d5e924a9a",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+      "bytes": 39479,
+      "sha256": "ea95bd328e5f8b12cafbce880fbe4d7086ad0d48e477b284177aedf0dae0860d",
+      "git_blob": "4c5b0723fbc2259efc291804a1b7e6f83a18837c",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.html",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.html",
+      "bytes": 46553,
+      "sha256": "ad0e59c825c744d4e430bf09239d522438ffb16f97f6b1390837cbe8d879c267",
+      "git_blob": "8ece3de0afd2409802222ebac1f5446fc5227b26",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+      "bytes": 37543,
+      "sha256": "c1cc8adbf75e140da7402387bd8406d3992b2bae0074ebc91bd1006066894274",
+      "git_blob": "eb6f67d8f457f1e3f99f365065edb52c8361c582",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+      "bytes": 227641,
+      "sha256": "78c028dc8ac8cde8648c2b9b8a0d064ab8ef8993f1162e6e2bd0d667042832ae",
+      "git_blob": "c06d2134722a70c92c8c02c0aaee5deda72e70dc",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.docx",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.docx",
+      "bytes": 27198,
+      "sha256": "b269fe1ac2b9c78114a58bc70dfa1b8aab5725129fb41bc2aae0647fdff4d6e3",
+      "git_blob": "b7b134aca7c1902d19707baf8d4f36ab8d046c9e",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+      "bytes": 35620,
+      "sha256": "e80052ce9ae7d0591b0f5ed86b869c5f80dc9775918d5fc407c5fe3444d67312",
+      "git_blob": "5bc1115dfd7c0e693d905659a852617b84c2be96",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.html",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.html",
+      "bytes": 69192,
+      "sha256": "ed8e2499dd58d0a8053ea5061cbcda7e0b218ed8bd0292cef25e2a1ce0d2185c",
+      "git_blob": "dbe5ecc2c795370344cd666207ba04c546558c7a",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+      "bytes": 33645,
+      "sha256": "31f79c3845519334c3bf43498c014fddb9eb3dc60636f0eae3fba27c22a79a63",
+      "git_blob": "32dab7234c4d4eed84f34bd7096e749fe603bd14",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.pdf",
+      "bytes": 259232,
+      "sha256": "44f35415097138be98f20d0c0adec1446e5e28bad1a1712d808907ec6fbc0036",
+      "git_blob": "90b12dade58479bd6104dc0f95c577dc3c794773",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-TR-v03-r01.docx",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.docx",
+      "bytes": 26609,
+      "sha256": "2217f2bfe84bc94544bc79c33e19a4100672a7ded04140e8f3c67ca25513481f",
+      "git_blob": "e5d40fbffabcc541320dde87ba51aa3e27253d5c",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-TR-v03-r01.fulltext.json",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.fulltext.json",
+      "bytes": 40349,
+      "sha256": "52039f096a5922b773023f2c971f64a7ed57a89d87e974ac8e2d971cf84632dd",
+      "git_blob": "49c301d6d6dd046ca529c756256beb564e44632b",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-TR-v03-r01.html",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.html",
+      "bytes": 47302,
+      "sha256": "1d0ee1106e861b753bc318882efd8159d6ded09c8534a0aa34fe853b8571f6e7",
+      "git_blob": "d36eaf56cab1706b246263ec0d93763de6b84d3e",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-TR-v03-r01.md",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.md",
+      "bytes": 38395,
+      "sha256": "c630843c715901ca2f65821f42c17824a755cf81054ed6dc691488c82857e6f1",
+      "git_blob": "bdafa4b82402f0eb122a946b58bca9483de75e21",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.pdf",
+      "bytes": 207205,
+      "sha256": "6f4c7661a5483a421574517d127d3ee36a3180b0fc28a388bb23301d3786e4a5",
+      "git_blob": "41d28cf0058e10ca4fe722d3b96919019448bcf6",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "mabun.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/mabun.html",
+        "http_status": 200,
+        "bytes": 7136,
+        "sha256": "1674e13495db28a03d78a9974c3008b0ac7f17ea2748a8450ca152effd2b8ef9",
+        "git_blob": "ec297203641b2866775625ce740da6c7c9c8f24f"
+      },
+      {
+        "path": "makaleler/Y03-MABUN-FIN-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-MABUN-FIN-01.html",
+        "http_status": 200,
+        "bytes": 3897,
+        "sha256": "30c5d13a486037d9fd4bb4b538a02921f6cf4a1ad245d96b2a3334dc789b1b3b",
+        "git_blob": "6ec5f37b5f07d57033eca6fb4ebccd914480e1c0"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42923,
+        "sha256": "038f978806b33ec1eab31a9834204419f6a4fa8400ea1dd0763e7ac89a6d8d31",
+        "git_blob": "be1bcd2e8cbb058f5a6356aa06bdb8e7dc5d15f5"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 119569,
+        "sha256": "3b0d4ea60b3c8aa190c177a26ad11494473d9ab8a4fd04f43035dafaa51f2ba2",
+        "git_blob": "0ec516d58b1f32e3dcf520369df4609e4f8ee7d9"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 251,
+        "sha256": "bb4b267a6e79be008d13f1692cb5046db58851a17f0c113c738b4baf0df2e4bb",
+        "git_blob": "b169e7ecb349981fedae003d85052a00810dbe89"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 11057,
+        "sha256": "596536818c16f71b1d25c2e1c5947cd085a9fb4a5f757e1a9fef8d994fbb9018",
+        "git_blob": "da785a434aafe853b4df7de8e7f9af81d9c9e1d1"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 12236,
+        "sha256": "b526ebc53b1d077e27c23805ce5c01bb714100320572d002abe325b6e5ee839d",
+        "git_blob": "4281306df89904ad01f0cec2ea6d579ff2c849ef"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 16645,
+        "sha256": "7771f874499a8a660871f93c0ebcfb96f6cc003941465123dbb5406cfad455fd",
+        "git_blob": "eda7ca9a0a5c524e5eafb24aef7979d5870565aa"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2333,
+        "sha256": "5f43d63c95885741190c39aa3d3052134a97c6b8f724ba9e7779286cfa3e8a95",
+        "git_blob": "69d48b6aad9e80f4e31fc560fe99d59090d909ab"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 29254,
+        "sha256": "1af9edd9855c36b2d8e876a551352c7df0d82f6ac7a4876475264fb6f97f361f",
+        "git_blob": "cbd40b1e9a30b695b2db801d96e6147d5e924a9a"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 39479,
+        "sha256": "ea95bd328e5f8b12cafbce880fbe4d7086ad0d48e477b284177aedf0dae0860d",
+        "git_blob": "4c5b0723fbc2259efc291804a1b7e6f83a18837c"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.html",
+        "http_status": 200,
+        "bytes": 46553,
+        "sha256": "ad0e59c825c744d4e430bf09239d522438ffb16f97f6b1390837cbe8d879c267",
+        "git_blob": "8ece3de0afd2409802222ebac1f5446fc5227b26"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+        "http_status": 200,
+        "bytes": 37543,
+        "sha256": "c1cc8adbf75e140da7402387bd8406d3992b2bae0074ebc91bd1006066894274",
+        "git_blob": "eb6f67d8f457f1e3f99f365065edb52c8361c582"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 227641,
+        "sha256": "78c028dc8ac8cde8648c2b9b8a0d064ab8ef8993f1162e6e2bd0d667042832ae",
+        "git_blob": "c06d2134722a70c92c8c02c0aaee5deda72e70dc"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 27198,
+        "sha256": "b269fe1ac2b9c78114a58bc70dfa1b8aab5725129fb41bc2aae0647fdff4d6e3",
+        "git_blob": "b7b134aca7c1902d19707baf8d4f36ab8d046c9e"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 35620,
+        "sha256": "e80052ce9ae7d0591b0f5ed86b869c5f80dc9775918d5fc407c5fe3444d67312",
+        "git_blob": "5bc1115dfd7c0e693d905659a852617b84c2be96"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.html",
+        "http_status": 200,
+        "bytes": 69192,
+        "sha256": "ed8e2499dd58d0a8053ea5061cbcda7e0b218ed8bd0292cef25e2a1ce0d2185c",
+        "git_blob": "dbe5ecc2c795370344cd666207ba04c546558c7a"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+        "http_status": 200,
+        "bytes": 33645,
+        "sha256": "31f79c3845519334c3bf43498c014fddb9eb3dc60636f0eae3fba27c22a79a63",
+        "git_blob": "32dab7234c4d4eed84f34bd7096e749fe603bd14"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 259232,
+        "sha256": "44f35415097138be98f20d0c0adec1446e5e28bad1a1712d808907ec6fbc0036",
+        "git_blob": "90b12dade58479bd6104dc0f95c577dc3c794773"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 26609,
+        "sha256": "2217f2bfe84bc94544bc79c33e19a4100672a7ded04140e8f3c67ca25513481f",
+        "git_blob": "e5d40fbffabcc541320dde87ba51aa3e27253d5c"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 40349,
+        "sha256": "52039f096a5922b773023f2c971f64a7ed57a89d87e974ac8e2d971cf84632dd",
+        "git_blob": "49c301d6d6dd046ca529c756256beb564e44632b"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.html",
+        "http_status": 200,
+        "bytes": 47302,
+        "sha256": "1d0ee1106e861b753bc318882efd8159d6ded09c8534a0aa34fe853b8571f6e7",
+        "git_blob": "d36eaf56cab1706b246263ec0d93763de6b84d3e"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.md",
+        "http_status": 200,
+        "bytes": 38395,
+        "sha256": "c630843c715901ca2f65821f42c17824a755cf81054ed6dc691488c82857e6f1",
+        "git_blob": "bdafa4b82402f0eb122a946b58bca9483de75e21"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-TR-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 207205,
+        "sha256": "6f4c7661a5483a421574517d127d3ee36a3180b0fc28a388bb23301d3786e4a5",
+        "git_blob": "41d28cf0058e10ca4fe722d3b96919019448bcf6"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/en.html",
+        "http_status": 200,
+        "bytes": 46610,
+        "sha256": "e9924f8f632ce9db64062368fda97c5eeead1acc0e1d5ae009b9fdb6f1e8c8d7",
+        "git_blob": "6609328c23a96d34f76a7923eb121f62c4ee14c0"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+        "http_status": 200,
+        "bytes": 4073,
+        "sha256": "1d62616c2dd1da3463297718d93b857c607a394d375b6cca4b38f3587a9b8ed9",
+        "git_blob": "f780b60a40899c682285a05eb029e885713411a6"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/ku.html",
+        "http_status": 200,
+        "bytes": 69249,
+        "sha256": "86e8a45ecc3f6a9b602140ac44eaa37a8e70120aaabb6b4b69aa1fdc23ed7f4d",
+        "git_blob": "b72805585ac0aab874b0468a0211cc27f976cb5b"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/Y03-MABUN-FIN-01/v03-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/tr.html",
+        "http_status": 200,
+        "bytes": 47359,
+        "sha256": "469cebe17305310d7ab01d2e71eaa0fb67c967e31b9f3e96ba7a94832ac7db29",
+        "git_blob": "30acb02a67ae0a27720ceb0a3c6b510bb9e52e32"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/FILE-MANIFEST.json"
+}

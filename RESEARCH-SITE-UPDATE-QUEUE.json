@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "Y03-RABUN-HOLDING-01@v03-r01",
-  "next_item": "Y03-RABUN-HOLDING-01@v03-r01",
+  "next_queue_key": "Y03-KOTULUK-01@UNVERSIONED",
+  "next_item": "Y03-KOTULUK-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "completed": 44,
-    "unchecked": 29
+    "completed": 52,
+    "unchecked": 21
   },
   "ordered_items": [
     {
@@ -7364,8 +7364,8 @@
       "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-RABUN-HOLDING-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-RABUN-HOLDING-01.html",
       "required_languages": [
@@ -7373,7 +7373,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25460624",
       "zenodo_record_url": "https://zenodo.org/records/25460624",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -7539,7 +7539,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-RABUN-HOLDING-01/v03-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-RABUN-HOLDING-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-RABUN-HOLDING-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25460624",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/Y03-RABUN-HOLDING-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-RABUN-HOLDING-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "603597076217530bb72c9fbe274cf7a496d49e30",
+        "receipt_sha256": "732a3a48d6c78804ca89036eedd4ede4d109b625c5a9f8747a11b36d926a0344",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 41,
@@ -7781,8 +7800,8 @@
       "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-MABUN-FIN-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-MABUN-FIN-01.html",
       "required_languages": [
@@ -7790,7 +7809,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25460555",
       "zenodo_record_url": "https://zenodo.org/records/25460555",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -7956,7 +7975,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25460555",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/Y03-MABUN-FIN-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-MABUN-FIN-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "e95507320a600cf5e3ae85beba432673c627641a",
+        "receipt_sha256": "f7f782f0b939137ac5d51352bbb70d7cd4c75b634ac245fa345a0e5d44ed78b2",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 43,
@@ -7968,8 +8006,8 @@
       "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
       "scientific_version": "v05-r01",
       "queue_key": "A25@v05-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A25.html",
       "required_languages": [
@@ -7977,7 +8015,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25460554",
       "zenodo_record_url": "https://zenodo.org/records/25460554",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8143,7 +8181,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v05-r01",
+      "current_reading_route": "publications/A25/v05-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v05-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v05-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25460554",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/A25/v05-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A25/v05-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "6da09bfdc23a34ad9de981c174758d9cc392df9a",
+        "receipt_sha256": "f8b09eaba002202db8bbffeb67cb0b7bb29b5727a86e1cc3c8a9cccec2b94b1f",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 44,
@@ -8155,8 +8212,8 @@
       "title": "Tahsisattan zamanında kullanılabilir desteğe",
       "scientific_version": "v04-r01",
       "queue_key": "A26@v04-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A26.html",
       "required_languages": [
@@ -8164,7 +8221,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25460626",
       "zenodo_record_url": "https://zenodo.org/records/25460626",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8330,7 +8387,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v04-r01",
+      "current_reading_route": "publications/A26/v04-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25460626",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/A26/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "63c5587c39fed02f3518a7191d536ba905f151d2",
+        "receipt_sha256": "2209b6a0266acf0c46722d2db3ca354fd8d5a926f3b6f8d810e18b36123c7c8f",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 45,
@@ -8342,8 +8418,8 @@
       "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
       "scientific_version": "v09-r01",
       "queue_key": "A21@v09-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A21.html",
       "required_languages": [
@@ -8351,7 +8427,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25460620",
       "zenodo_record_url": "https://zenodo.org/records/25460620",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8517,7 +8593,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r01",
+      "current_reading_route": "publications/A21/v09-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A21/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A21/v09-r01/index.html",
+        "files": 30,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25460620",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/A21/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A21/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "a705eabec2eaa8425b9e458b76ad29498bfbe37c",
+        "receipt_sha256": "ecb5c7475e519faf5ac5fe95ed20161d746673dc4a7c8995921e6ea1da19991f",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 46,
@@ -8529,8 +8624,8 @@
       "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-OPTIMALLIK-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-OPTIMALLIK-01.html",
       "required_languages": [
@@ -8538,7 +8633,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25471270",
       "zenodo_record_url": "https://zenodo.org/records/25471270",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8704,7 +8799,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25471270",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/Y03-OPTIMALLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-OPTIMALLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "73ff0ca6f18c46438d2a8c3d4e2baf8ebfd5a2df",
+        "receipt_sha256": "19c029f5d40209ebdf13b3fb583bb47578565ea3aba5fa1412acc8db53c0a37b",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 47,
@@ -8716,8 +8830,8 @@
       "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
       "scientific_version": "v04-r01",
       "queue_key": "A27@v04-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A27.html",
       "required_languages": [
@@ -8725,7 +8839,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25471268",
       "zenodo_record_url": "https://zenodo.org/records/25471268",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -8891,7 +9005,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v04-r01",
+      "current_reading_route": "publications/A27/v04-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A27/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A27/v04-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25471268",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/A27/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A27/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "cba4851ce0608b36384c3c26567c9df3e630330d",
+        "receipt_sha256": "af2428c49c4541bbe0252570d3de8b388e774e20e408cfc241e2c9d18b226190",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 48,
@@ -8903,8 +9036,8 @@
       "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-EMEK-EMANET-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-EMEK-EMANET-01.html",
       "required_languages": [
@@ -8912,7 +9045,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25460622",
       "zenodo_record_url": "https://zenodo.org/records/25460622",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -9078,7 +9211,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+      "site_publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25460622",
+        "checked_at": "2026-12-21T05:38:29.316685+00:00",
+        "receipt_path": "publications/Y03-EMEK-EMANET-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-EMEK-EMANET-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "eeb81a668d292f801bf8dc8b9941243e615616b3",
+        "receipt_sha256": "48ed524fb1ae0710f06806e25a272af420cc3d718d1a8eda87cec97caf329ceb",
+        "pages_run_id": 50736500748,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 49,
@@ -10346,240 +10498,7 @@
       }
     }
   ],
-  "pending_items": [
-    {
-      "queue_position": 40,
-      "article_id": "Y03-RABUN-HOLDING-01",
-      "code": "NK-RAB-42",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-RABUN-HOLDING-01@v03-r01",
-      "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "01f76f116db11bdcf8935639bbc2acdcbe067528",
-      "source_publication_record": "publications/Y03-RABUN-HOLDING-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25460624",
-      "zenodo_record_url": "https://zenodo.org/records/25460624",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 40
-      }
-    },
-    {
-      "queue_position": 42,
-      "article_id": "Y03-MABUN-FIN-01",
-      "code": "NK-MAB-08",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-MABUN-FIN-01@v03-r01",
-      "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "01f76f116db11bdcf8935639bbc2acdcbe067528",
-      "source_publication_record": "publications/Y03-MABUN-FIN-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25460555",
-      "zenodo_record_url": "https://zenodo.org/records/25460555",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 42
-      }
-    },
-    {
-      "queue_position": 43,
-      "article_id": "A25",
-      "code": "NK-MAB-18",
-      "scientific_version": "v05-r01",
-      "target_version": "v05-r01",
-      "queue_key": "A25@v05-r01",
-      "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "01f76f116db11bdcf8935639bbc2acdcbe067528",
-      "source_publication_record": "publications/A25/v05-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25460554",
-      "zenodo_record_url": "https://zenodo.org/records/25460554",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 43
-      }
-    },
-    {
-      "queue_position": 44,
-      "article_id": "A26",
-      "code": "NK-MAB-28",
-      "scientific_version": "v04-r01",
-      "target_version": "v04-r01",
-      "queue_key": "A26@v04-r01",
-      "title": "Tahsisattan zamanında kullanılabilir desteğe",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "01f76f116db11bdcf8935639bbc2acdcbe067528",
-      "source_publication_record": "publications/A26/v04-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25460626",
-      "zenodo_record_url": "https://zenodo.org/records/25460626",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 44
-      }
-    },
-    {
-      "queue_position": 45,
-      "article_id": "A21",
-      "code": "NK-MAB-45",
-      "scientific_version": "v09-r01",
-      "target_version": "v09-r01",
-      "queue_key": "A21@v09-r01",
-      "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "01f76f116db11bdcf8935639bbc2acdcbe067528",
-      "source_publication_record": "publications/A21/v09-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25460620",
-      "zenodo_record_url": "https://zenodo.org/records/25460620",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 45
-      }
-    },
-    {
-      "queue_position": 46,
-      "article_id": "Y03-OPTIMALLIK-01",
-      "code": "NK-MAB-48",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-OPTIMALLIK-01@v03-r01",
-      "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "e7e1ab38bbd79936433fbf60b802971b1c641dac",
-      "source_publication_record": "publications/Y03-OPTIMALLIK-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25471270",
-      "zenodo_record_url": "https://zenodo.org/records/25471270",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 46
-      }
-    },
-    {
-      "queue_position": 47,
-      "article_id": "A27",
-      "code": "NK-MAB-53",
-      "scientific_version": "v04-r01",
-      "target_version": "v04-r01",
-      "queue_key": "A27@v04-r01",
-      "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "e7e1ab38bbd79936433fbf60b802971b1c641dac",
-      "source_publication_record": "publications/A27/v04-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25471268",
-      "zenodo_record_url": "https://zenodo.org/records/25471268",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 47
-      }
-    },
-    {
-      "queue_position": 48,
-      "article_id": "Y03-EMEK-EMANET-01",
-      "code": "NK-MAB-58",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-EMEK-EMANET-01@v03-r01",
-      "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "01f76f116db11bdcf8935639bbc2acdcbe067528",
-      "source_publication_record": "publications/Y03-EMEK-EMANET-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25460622",
-      "zenodo_record_url": "https://zenodo.org/records/25460622",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 48
-      }
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -11241,16 +11160,112 @@
         "collection": "ordered_items",
         "queue_position": 73
       }
+    },
+    {
+      "queue_position": 43,
+      "article_id": "A25",
+      "scientific_version": "v05-r01",
+      "version": "v05-r01",
+      "queue_key": "A25@v05-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 43
+      }
+    },
+    {
+      "queue_position": 45,
+      "article_id": "A21",
+      "scientific_version": "v09-r01",
+      "version": "v09-r01",
+      "queue_key": "A21@v09-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 45
+      }
+    },
+    {
+      "queue_position": 48,
+      "article_id": "Y03-EMEK-EMANET-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-EMEK-EMANET-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 48
+      }
+    },
+    {
+      "queue_position": 47,
+      "article_id": "A27",
+      "scientific_version": "v04-r01",
+      "version": "v04-r01",
+      "queue_key": "A27@v04-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 47
+      }
+    },
+    {
+      "queue_position": 46,
+      "article_id": "Y03-OPTIMALLIK-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-OPTIMALLIK-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 46
+      }
+    },
+    {
+      "queue_position": 40,
+      "article_id": "Y03-RABUN-HOLDING-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-RABUN-HOLDING-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 40
+      }
+    },
+    {
+      "queue_position": 42,
+      "article_id": "Y03-MABUN-FIN-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-MABUN-FIN-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 42
+      }
+    },
+    {
+      "queue_position": 44,
+      "article_id": "A26",
+      "scientific_version": "v04-r01",
+      "version": "v04-r01",
+      "queue_key": "A26@v04-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 44
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "NK-RAB-C14",
-    "scientific_version": "v01-r02",
-    "queue_position": 73,
-    "publication_commit": "52272d273267abfb54e17d2d66dcb7831faeb7bd",
-    "receipt_path": "publications/NK-RAB-C14/v01-r02/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "5b9389ec78fcb9d7165db8865af12e44a2b48b9d",
-    "checked_on": "2026-12-20"
+    "article_id": "A26",
+    "scientific_version": "v04-r01",
+    "queue_position": 44,
+    "publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
+    "receipt_path": "publications/A26/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "63c5587c39fed02f3518a7191d536ba905f151d2",
+    "checked_on": "2026-12-21"
   },
   "historical_slot_publications": [
     {
