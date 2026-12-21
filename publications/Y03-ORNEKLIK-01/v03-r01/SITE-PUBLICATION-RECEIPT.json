@@ -1,0 +1,442 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "Y03-ORNEKLIK-01",
+  "code": "NK-AXIO-46",
+  "queue_position": 56,
+  "scientific_version": "v03-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T17:50:10.000111+00:00",
+  "publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+  "deployment": {
+    "id": 50861821276,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50861821276",
+    "head_sha": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25498201",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498201",
+  "doi_link": "https://zenodo.org/records/25498201",
+  "zenodo_version_doi_verification": {
+    "article_id": "Y03-ORNEKLIK-01",
+    "doi": "10.5281/zenodo.25498201",
+    "version": "v03-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25498201"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-ORNEKLIK-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+      "bytes": 19566,
+      "sha256": "97993e46b624f7e3b69a6a7e842ccd11ad21559f717878100c39e7f2b31f464c",
+      "git_blob": "e6a18f159d50db8128748deba1ef3b69740defb1",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+      "bytes": 23053,
+      "sha256": "ccb641f5e707712f8122d25b62175fa23dfd186427507a1b353bf06b2996da25",
+      "git_blob": "108267106511a2e43710dc0f1de319a10739b373",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.html",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.html",
+      "bytes": 26575,
+      "sha256": "96baf4e196082f4f200d4aa612e48b099ef3af8fa7a92b2b853ce5792f6e7de0",
+      "git_blob": "3f0032ba06a89d83618801ab74f77d9e4021e816",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+      "bytes": 21566,
+      "sha256": "8395a9b68b13bdb7f9713119360e21bd024117b9ef45a8b9028329599726dbf0",
+      "git_blob": "06c0d99f135680a96ee3c14c27dadc5ce92a59af",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+      "bytes": 141303,
+      "sha256": "f22c3866068d9b9f1e0b6ed79dfcebe29ed8577320222b9524ec7612647ce499",
+      "git_blob": "749ccc73e75ff6400373f4c29fbc91e6b1a500bb",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.docx",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.docx",
+      "bytes": 18728,
+      "sha256": "b4f8c619850d3dafb8195a58bd628c9e735a0f4dfb01fc1de80b8b877f377084",
+      "git_blob": "099af751d0a6b45f14ae8ea37d22bb4906b7040e",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+      "bytes": 21894,
+      "sha256": "5ef19905b32e16967490ec64be743a869bdff9c046745d61e26e85751806a64e",
+      "git_blob": "f07b9b88284a296461cf8ee960e7edf0fa178681",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.html",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.html",
+      "bytes": 25156,
+      "sha256": "2417cb5a6741f2a147d24dcad45027ae5997cc3f5751845b319334c6ef858ce2",
+      "git_blob": "d9c62b10d22b923eb3ec31755ba807fe22364845",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+      "bytes": 20484,
+      "sha256": "3f069da6e40d0a0effaa65eb72c782dd26bb581f4f292124ed38696d5964c0d5",
+      "git_blob": "05a6083025c16f4364e1d354c29cbcc25c8d6af8",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.pdf",
+      "bytes": 133621,
+      "sha256": "abc5a652570cf4669cfe3afc78429101f228426fc4cc01c18a942cd24952ecfc",
+      "git_blob": "6d5f3bb9d113416ab417a7a2af87366e071f58db",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-TR-v03-r01.docx",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.docx",
+      "bytes": 18165,
+      "sha256": "f9b7b16d7fc874a27b49f72bf5ef83a8ecf9f279f2a809e1a97098be83652b21",
+      "git_blob": "31c5f658d6447e28bd499c8b40161ecc1dca7d80",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-TR-v03-r01.fulltext.json",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.fulltext.json",
+      "bytes": 20517,
+      "sha256": "ac0871fa8e3b76fe7587c018301cbe7ddedcd6fd2bca5e0f49f59705cb5833e5",
+      "git_blob": "5870d6a5f2553b6f53c09d42c88c27462d8ce451",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-TR-v03-r01.html",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.html",
+      "bytes": 23953,
+      "sha256": "03a0e9d2155890334f151c1b69b342cbcc58df51f7cda9b07d0fe0a722174043",
+      "git_blob": "764bc62b722c463b257f73ebe0d6fe1a991421ed",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-TR-v03-r01.md",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.md",
+      "bytes": 19089,
+      "sha256": "49d3b5039056b9080e79bf2bfef229bb5e7d57438f8b1eda0bf3eea17dcddaaa",
+      "git_blob": "930a1caacd67464ee629c8f4368a918043725893",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.pdf",
+      "bytes": 142815,
+      "sha256": "1871b63f80ab59c331cca5c37ee0de7dc2b6657436619690079a63f9a7313bb0",
+      "git_blob": "3331cafe5dfb7109e10368281d384810f5aebaaf",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "ahlak.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ahlak.html",
+        "http_status": 200,
+        "bytes": 10385,
+        "sha256": "347956e7cc6b377d1aae90578403f1f2ad3efaf04b5e3beea53d12c19ab0abd3",
+        "git_blob": "edd89dc3dfd860a0d02f37bc24fa58d33c9c0885"
+      },
+      {
+        "path": "makaleler/Y03-ORNEKLIK-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-ORNEKLIK-01.html",
+        "http_status": 200,
+        "bytes": 3585,
+        "sha256": "2b333e1bec4b01280d9c2d643ba6f0218a65cd178bf1bd4bbbd25737fbb64a1a",
+        "git_blob": "8b2c5e668e49c80ff7fa5119f7bbeed55d9d94e3"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42666,
+        "sha256": "73f49da7e996c4c83e77d5b09d276be8641aa6d554afc0ff46e44ec2f6796190",
+        "git_blob": "c6985d2673de2119dc6dee32488e77e1402a723e"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 125400,
+        "sha256": "a5ecacc3cb9ed5de13a9912521fb9f1911106182a6d01c4b1abab52a945d8b1d",
+        "git_blob": "587e07bd9a7479d43bad73e5a9ff6c7cdad52b90"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 237,
+        "sha256": "dcb14959e87685451abe2d23d39592d5d3736565daa176176d35f53e44f1694e",
+        "git_blob": "a178648caede787228b200314d084640ba8f5c36"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 10969,
+        "sha256": "cca7cdd03575342d92bd4c185c733067b4ae985b702a95542b7a0ae3ca8e485a",
+        "git_blob": "558bc80c06167c8dd0503c29bfc6eacea45fd54b"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 12060,
+        "sha256": "eaf0a73b813a6aad387726021e988a0bf5a97c63b51e4687618291925b3a73d9",
+        "git_blob": "7653c38490a1b90ee15a1284ad6939017ebf045d"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 15408,
+        "sha256": "3625289ba49a3701ef9c48d17e4d71ea7c82d7e70ee2acda05d76ba8ea8bf32c",
+        "git_blob": "9433f1a1af7625f21f51d2e6374ae61298fb65af"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2318,
+        "sha256": "06c788baa890fb390a12a54d35d1a0ebded06456be28eb01af065fb6493d91ad",
+        "git_blob": "5776a1d299a0f3aeab8a830403441c8fe964da2a"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 19566,
+        "sha256": "97993e46b624f7e3b69a6a7e842ccd11ad21559f717878100c39e7f2b31f464c",
+        "git_blob": "e6a18f159d50db8128748deba1ef3b69740defb1"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 23053,
+        "sha256": "ccb641f5e707712f8122d25b62175fa23dfd186427507a1b353bf06b2996da25",
+        "git_blob": "108267106511a2e43710dc0f1de319a10739b373"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.html",
+        "http_status": 200,
+        "bytes": 26575,
+        "sha256": "96baf4e196082f4f200d4aa612e48b099ef3af8fa7a92b2b853ce5792f6e7de0",
+        "git_blob": "3f0032ba06a89d83618801ab74f77d9e4021e816"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+        "http_status": 200,
+        "bytes": 21566,
+        "sha256": "8395a9b68b13bdb7f9713119360e21bd024117b9ef45a8b9028329599726dbf0",
+        "git_blob": "06c0d99f135680a96ee3c14c27dadc5ce92a59af"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 141303,
+        "sha256": "f22c3866068d9b9f1e0b6ed79dfcebe29ed8577320222b9524ec7612647ce499",
+        "git_blob": "749ccc73e75ff6400373f4c29fbc91e6b1a500bb"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 18728,
+        "sha256": "b4f8c619850d3dafb8195a58bd628c9e735a0f4dfb01fc1de80b8b877f377084",
+        "git_blob": "099af751d0a6b45f14ae8ea37d22bb4906b7040e"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 21894,
+        "sha256": "5ef19905b32e16967490ec64be743a869bdff9c046745d61e26e85751806a64e",
+        "git_blob": "f07b9b88284a296461cf8ee960e7edf0fa178681"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.html",
+        "http_status": 200,
+        "bytes": 25156,
+        "sha256": "2417cb5a6741f2a147d24dcad45027ae5997cc3f5751845b319334c6ef858ce2",
+        "git_blob": "d9c62b10d22b923eb3ec31755ba807fe22364845"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+        "http_status": 200,
+        "bytes": 20484,
+        "sha256": "3f069da6e40d0a0effaa65eb72c782dd26bb581f4f292124ed38696d5964c0d5",
+        "git_blob": "05a6083025c16f4364e1d354c29cbcc25c8d6af8"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 133621,
+        "sha256": "abc5a652570cf4669cfe3afc78429101f228426fc4cc01c18a942cd24952ecfc",
+        "git_blob": "6d5f3bb9d113416ab417a7a2af87366e071f58db"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 18165,
+        "sha256": "f9b7b16d7fc874a27b49f72bf5ef83a8ecf9f279f2a809e1a97098be83652b21",
+        "git_blob": "31c5f658d6447e28bd499c8b40161ecc1dca7d80"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 20517,
+        "sha256": "ac0871fa8e3b76fe7587c018301cbe7ddedcd6fd2bca5e0f49f59705cb5833e5",
+        "git_blob": "5870d6a5f2553b6f53c09d42c88c27462d8ce451"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.html",
+        "http_status": 200,
+        "bytes": 23953,
+        "sha256": "03a0e9d2155890334f151c1b69b342cbcc58df51f7cda9b07d0fe0a722174043",
+        "git_blob": "764bc62b722c463b257f73ebe0d6fe1a991421ed"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.md",
+        "http_status": 200,
+        "bytes": 19089,
+        "sha256": "49d3b5039056b9080e79bf2bfef229bb5e7d57438f8b1eda0bf3eea17dcddaaa",
+        "git_blob": "930a1caacd67464ee629c8f4368a918043725893"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-TR-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 142815,
+        "sha256": "1871b63f80ab59c331cca5c37ee0de7dc2b6657436619690079a63f9a7313bb0",
+        "git_blob": "3331cafe5dfb7109e10368281d384810f5aebaaf"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/en.html",
+        "http_status": 200,
+        "bytes": 26632,
+        "sha256": "22074e0befe865a1868a2267c1afdc0dc9f5449965c1634ad31e6cfe2c18fd07",
+        "git_blob": "4d2458fcdc4ee1d724b81b849a5e3474ee66a0a4"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+        "http_status": 200,
+        "bytes": 3890,
+        "sha256": "299f8b7567445820adabb3d61382bd2fdbcf089b2bc568a31d3b3799d9c2acd7",
+        "git_blob": "6c723e06dde1194e71d2f78dae0e9344734ba352"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/ku.html",
+        "http_status": 200,
+        "bytes": 25213,
+        "sha256": "2140a97d609c1166143768c4c8e0129459bd1ab55b51eae807a11611ba85ce5f",
+        "git_blob": "49e7a9b32eb7257ff5bbe4bbd91710da1796db7b"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/Y03-ORNEKLIK-01/v03-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/tr.html",
+        "http_status": 200,
+        "bytes": 24010,
+        "sha256": "9be8a4148427ae1ead9e65db6f9cd7209e254069ca9072078d012539ffbebd37",
+        "git_blob": "9fd92c5bfaf130c2dfeb254b550f46f13203a3d1"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/FILE-MANIFEST.json"
+}

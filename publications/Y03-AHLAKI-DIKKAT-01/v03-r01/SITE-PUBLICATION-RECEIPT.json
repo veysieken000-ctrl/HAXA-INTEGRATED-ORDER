@@ -1,0 +1,442 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "Y03-AHLAKI-DIKKAT-01",
+  "code": "NK-AXIO-33",
+  "queue_position": 54,
+  "scientific_version": "v03-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T17:50:10.000111+00:00",
+  "publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+  "deployment": {
+    "id": 50861821276,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50861821276",
+    "head_sha": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25498176",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498176",
+  "doi_link": "https://zenodo.org/records/25498176",
+  "zenodo_version_doi_verification": {
+    "article_id": "Y03-AHLAKI-DIKKAT-01",
+    "doi": "10.5281/zenodo.25498176",
+    "version": "v03-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25498176"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-AHLAKI-DIKKAT-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx",
+      "bytes": 19524,
+      "sha256": "a20c365610a95ccec233e6e7c2b85aed7eb949c2be700c27fde2db659f69e5a2",
+      "git_blob": "afd348ab0bf13cd781e8a4c64bf299d9355fcc6c",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.fulltext.json",
+      "bytes": 21963,
+      "sha256": "691d23256f2a52e61eee8cea10f11a4a97c636d806e05ced093fca0f57fe735e",
+      "git_blob": "5416ac99879a61cb7489030e810f49e3481680e7",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.html",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.html",
+      "bytes": 25621,
+      "sha256": "439a79fbc354667f68703ba2400a26d6ffdb4e80594c90f6cb97fa8826c3cade",
+      "git_blob": "18f3ec7c607717e74e5f194d562e783bef4163ab",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md",
+      "bytes": 20591,
+      "sha256": "c14c26832a31c34338fb2b74f947c47ffdc40df7965e1750b4d2dfbcd94414c7",
+      "git_blob": "aa0db11119f01524ed5ce9e2cc95116578cc4931",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf",
+      "bytes": 137392,
+      "sha256": "a39b3aedeae368fb2e268c6f2d43232f4c12a9a8088525a7b21baf4ccfbf5a24",
+      "git_blob": "3f0c0fea5aeec071513a274aa504654af7b5a5d9",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.docx",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.docx",
+      "bytes": 18127,
+      "sha256": "26423f6b2d597baa99e709c0d9eeda3550307f2f40f345067d03d069fe80a1cc",
+      "git_blob": "3303cd805d0b0aa02dfff4cdf23cc9f58e91798a",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.fulltext.json",
+      "bytes": 19347,
+      "sha256": "c7624f85c833412c6b8228792f1c8322ac5d293888d0b74852695e109e798a03",
+      "git_blob": "bc1a4de45dc10df07e69c34e8aebe10ad8f5cce2",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.html",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.html",
+      "bytes": 22449,
+      "sha256": "1efa8a54d4538414ef176eaa80d0dc80856f7b915ab0f56151e689d75d841a3e",
+      "git_blob": "df808f50bd7855e3b8318bf191f405023f4b568e",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.md",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.md",
+      "bytes": 18010,
+      "sha256": "a9f73a4b41402ef5c483ef772d684f78905291b7ed9d32ff089fc14bae86c40f",
+      "git_blob": "e24e4e21474e193b752267babcfcba13ff3ba772",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.pdf",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.pdf",
+      "bytes": 127767,
+      "sha256": "69521141899e9abd620e2fda6bd4ba5b8f1c400685e0f408b2e8411294b9028c",
+      "git_blob": "588a6973acf11b34b703b88d99ef0ae325eeb723",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.docx",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.docx",
+      "bytes": 17619,
+      "sha256": "833f1ea46a1c5b5a20a2e4e06169e4ca640880ff458f884b99d54280a2dae788",
+      "git_blob": "fda26187702505199de687d2065bc00dd4fff930",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.fulltext.json",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.fulltext.json",
+      "bytes": 18968,
+      "sha256": "e38085faa317dab8e7274201c11a4c379fc6316f4ab753eb15d3f44ec35f02d6",
+      "git_blob": "d1587c8f5e59feeed750cb9cf1c4bcad6ffa1b84",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.html",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.html",
+      "bytes": 22109,
+      "sha256": "61d2375f698b17eb4d2008ab30ef4e494d1375e266482492b8c9882aaeb6b220",
+      "git_blob": "2fc81b80325d38004570ebdb07d5a2b1f50d6011",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.md",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.md",
+      "bytes": 17478,
+      "sha256": "2302dc71872f95bf6a74235e49d3be51f93a7e3665ad2883e3224e9d57da7c23",
+      "git_blob": "13ccdf0c5232b9606d5f444755364af99ec93aef",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.pdf",
+      "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.pdf",
+      "bytes": 136710,
+      "sha256": "28f3b28d018911e03dd18240ad73a7b0909a896a493396f0909033cfc6aeb310",
+      "git_blob": "d0465a703c05b25aaa500233c96720e9d530d140",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "ahlak.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ahlak.html",
+        "http_status": 200,
+        "bytes": 10385,
+        "sha256": "347956e7cc6b377d1aae90578403f1f2ad3efaf04b5e3beea53d12c19ab0abd3",
+        "git_blob": "edd89dc3dfd860a0d02f37bc24fa58d33c9c0885"
+      },
+      {
+        "path": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-AHLAKI-DIKKAT-01.html",
+        "http_status": 200,
+        "bytes": 3570,
+        "sha256": "14dceb966aecb22130609b0d27fd1c5a9169a3d305cee6b65821897363d7d616",
+        "git_blob": "4a05f8e4df5d2d256b3d0eeb17803629889f5097"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42666,
+        "sha256": "73f49da7e996c4c83e77d5b09d276be8641aa6d554afc0ff46e44ec2f6796190",
+        "git_blob": "c6985d2673de2119dc6dee32488e77e1402a723e"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 125400,
+        "sha256": "a5ecacc3cb9ed5de13a9912521fb9f1911106182a6d01c4b1abab52a945d8b1d",
+        "git_blob": "587e07bd9a7479d43bad73e5a9ff6c7cdad52b90"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 220,
+        "sha256": "7ffcd2a71ed73cb9d44f9a5043942acdc5fcc5195d6e3b092da6f5b126d0b891",
+        "git_blob": "cf6c0fee6bffa4ad95340998c29e063ac72abcc6"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 11409,
+        "sha256": "78bd2720cbeee08cae826d9157fbdccb781445dc5fc564827b894ef1e7c1b48a",
+        "git_blob": "eaf96aa8f1eeea2aedafca67f47fc500177b8dc1"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 12480,
+        "sha256": "db52a76abe6baed1ccbda2c14371800b6fd11e29b7204b086c77380e099538ac",
+        "git_blob": "71375f2cefba5cb497aa3791d87c30465fbff8f5"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 15713,
+        "sha256": "ae6615612472ccafa09f4af9ed9b89814c16d664eed83626050d9116d4cc7a16",
+        "git_blob": "14139ecc93358fec84db201e10ee893f1a0eb998"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2393,
+        "sha256": "a4388fe0c778081bcb19e367b52f0ef81ecd5f1a9d539caf8470ac5a24f82a44",
+        "git_blob": "de23533df9a2f73d0a1e28e280902c64b29209cb"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 19524,
+        "sha256": "a20c365610a95ccec233e6e7c2b85aed7eb949c2be700c27fde2db659f69e5a2",
+        "git_blob": "afd348ab0bf13cd781e8a4c64bf299d9355fcc6c"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 21963,
+        "sha256": "691d23256f2a52e61eee8cea10f11a4a97c636d806e05ced093fca0f57fe735e",
+        "git_blob": "5416ac99879a61cb7489030e810f49e3481680e7"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.html",
+        "http_status": 200,
+        "bytes": 25621,
+        "sha256": "439a79fbc354667f68703ba2400a26d6ffdb4e80594c90f6cb97fa8826c3cade",
+        "git_blob": "18f3ec7c607717e74e5f194d562e783bef4163ab"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md",
+        "http_status": 200,
+        "bytes": 20591,
+        "sha256": "c14c26832a31c34338fb2b74f947c47ffdc40df7965e1750b4d2dfbcd94414c7",
+        "git_blob": "aa0db11119f01524ed5ce9e2cc95116578cc4931"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 137392,
+        "sha256": "a39b3aedeae368fb2e268c6f2d43232f4c12a9a8088525a7b21baf4ccfbf5a24",
+        "git_blob": "3f0c0fea5aeec071513a274aa504654af7b5a5d9"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 18127,
+        "sha256": "26423f6b2d597baa99e709c0d9eeda3550307f2f40f345067d03d069fe80a1cc",
+        "git_blob": "3303cd805d0b0aa02dfff4cdf23cc9f58e91798a"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 19347,
+        "sha256": "c7624f85c833412c6b8228792f1c8322ac5d293888d0b74852695e109e798a03",
+        "git_blob": "bc1a4de45dc10df07e69c34e8aebe10ad8f5cce2"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.html",
+        "http_status": 200,
+        "bytes": 22449,
+        "sha256": "1efa8a54d4538414ef176eaa80d0dc80856f7b915ab0f56151e689d75d841a3e",
+        "git_blob": "df808f50bd7855e3b8318bf191f405023f4b568e"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.md",
+        "http_status": 200,
+        "bytes": 18010,
+        "sha256": "a9f73a4b41402ef5c483ef772d684f78905291b7ed9d32ff089fc14bae86c40f",
+        "git_blob": "e24e4e21474e193b752267babcfcba13ff3ba772"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-KU-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 127767,
+        "sha256": "69521141899e9abd620e2fda6bd4ba5b8f1c400685e0f408b2e8411294b9028c",
+        "git_blob": "588a6973acf11b34b703b88d99ef0ae325eeb723"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.docx",
+        "http_status": 200,
+        "bytes": 17619,
+        "sha256": "833f1ea46a1c5b5a20a2e4e06169e4ca640880ff458f884b99d54280a2dae788",
+        "git_blob": "fda26187702505199de687d2065bc00dd4fff930"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 18968,
+        "sha256": "e38085faa317dab8e7274201c11a4c379fc6316f4ab753eb15d3f44ec35f02d6",
+        "git_blob": "d1587c8f5e59feeed750cb9cf1c4bcad6ffa1b84"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.html",
+        "http_status": 200,
+        "bytes": 22109,
+        "sha256": "61d2375f698b17eb4d2008ab30ef4e494d1375e266482492b8c9882aaeb6b220",
+        "git_blob": "2fc81b80325d38004570ebdb07d5a2b1f50d6011"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.md",
+        "http_status": 200,
+        "bytes": 17478,
+        "sha256": "2302dc71872f95bf6a74235e49d3be51f93a7e3665ad2883e3224e9d57da7c23",
+        "git_blob": "13ccdf0c5232b9606d5f444755364af99ec93aef"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/article/Y03-AHLAKI-DIKKAT-01-TR-v03-r01.pdf",
+        "http_status": 200,
+        "bytes": 136710,
+        "sha256": "28f3b28d018911e03dd18240ad73a7b0909a896a493396f0909033cfc6aeb310",
+        "git_blob": "d0465a703c05b25aaa500233c96720e9d530d140"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/en.html",
+        "http_status": 200,
+        "bytes": 25678,
+        "sha256": "5d190db62346f9d21ff604f3c9a80fbacc5872e65e7f17b3d2031c55d7b6c089",
+        "git_blob": "788fe461169230c67cbe6b43a86ed65e2ee4f220"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+        "http_status": 200,
+        "bytes": 3931,
+        "sha256": "77be9841ea18673c6f24797ce267590f66912d11c750e90643175e331748bf06",
+        "git_blob": "29ef8f6d40b2443219bda5058a22aebad2625162"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/ku.html",
+        "http_status": 200,
+        "bytes": 22506,
+        "sha256": "1096c2b153afd96aa3d4ea5ab77ad2f19d8ebbf97dbbd9b7664bcbd749a94eb0",
+        "git_blob": "8299a1c2bca332bc6b0f4081db8d3395c3ff4d54"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/tr.html",
+        "http_status": 200,
+        "bytes": 22166,
+        "sha256": "aa015e1eb40017b9a9f180a0edc4cd539d1e8e59c0c7de2cf3babe3e8adabe0e",
+        "git_blob": "3ab96ac1654c8ceff90ada679e07424c092934ec"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/FILE-MANIFEST.json"
+}

@@ -1,0 +1,442 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "Y03-KULTUR-DEGER-01",
+  "code": "NK-AXIO-11",
+  "queue_position": 50,
+  "scientific_version": "v04-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T17:50:10.000111+00:00",
+  "publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+  "deployment": {
+    "id": 50861821276,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50861821276",
+    "head_sha": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25498117",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498117",
+  "doi_link": "https://zenodo.org/records/25498117",
+  "zenodo_version_doi_verification": {
+    "article_id": "Y03-KULTUR-DEGER-01",
+    "doi": "10.5281/zenodo.25498117",
+    "version": "v04-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25498117"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KULTUR-DEGER-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+      "bytes": 20257,
+      "sha256": "a9017aa57effe2b54e9a5611479af0151b47d8d20ba5c9824bfa6762c95d4e2b",
+      "git_blob": "29420a5905dc6ffdb82f7956d5d5f26dc626ee97",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+      "bytes": 23806,
+      "sha256": "619f09203d157ba9942d95a37f725e62dea562349f9249bd4d4f032b31f2d5b1",
+      "git_blob": "7dec80c43790d5aa5f1251961b0d71b5fb19f067",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.html",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.html",
+      "bytes": 27125,
+      "sha256": "173bfb5eb1461bdfe8c146823258f289a9b9255a9ef2a1f1ea639dd81f5a2567",
+      "git_blob": "3604508c0a94458fe1837c103fd691aa50fddd27",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+      "bytes": 22159,
+      "sha256": "f173afa174f8b26c0a68515889307ad3522ec6357831dc07ccfca951739342b5",
+      "git_blob": "e2a96cc32e3ce8d720156a465bec50b23bb3ada9",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+      "bytes": 138296,
+      "sha256": "3cd50624a4580654310795c3a6b04cc07ac3870970afcb8fb327cde7e362534a",
+      "git_blob": "a1040b3bba3529618149ae614fd513a39815658f",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.docx",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.docx",
+      "bytes": 18778,
+      "sha256": "d3a014302c76c9b3bf310bd8501cecf336e770ab0c407b8ce7fa162f3273a419",
+      "git_blob": "effba98f051a60466fdf28d16b824a2e7a470720",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+      "bytes": 21489,
+      "sha256": "e9db2e9fa60b2943141ee299984f0700d58a11d1c85ebf3b1e258cf3bbc43671",
+      "git_blob": "255207de010289d5ba299905133c41cd07fdc3e1",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.html",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.html",
+      "bytes": 24602,
+      "sha256": "a0d3b4588ed58840edbc95eb6f50c5045d1fc938ce5b81a9ecba6872c9e0fa1f",
+      "git_blob": "2e8a583be38ac2d22ccb99084558255be7d8cfdd",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+      "bytes": 20049,
+      "sha256": "a7590ee243a0efacac1d83ac919897d74378d53c7bd6e54bdfb6fdafe05a2f14",
+      "git_blob": "ff30db01dfe745d4fad3f5096c151d4b52810ae6",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.pdf",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.pdf",
+      "bytes": 134974,
+      "sha256": "d99173db9e08101050653f8517bc0c9fd19874ab82494850ce4678c3fe986d4e",
+      "git_blob": "69e98abaa63b87b0b6f6ce40fb85c53e3fc16d9e",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-TR-v04-r01.docx",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.docx",
+      "bytes": 18736,
+      "sha256": "22264d902dbb1338cb7a227c2dc3c32178e0a2a8e1dbc346613361fd8c0dd9e0",
+      "git_blob": "d845bf98b9d5c51f8753934b93e9014e17ece594",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-TR-v04-r01.fulltext.json",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.fulltext.json",
+      "bytes": 21918,
+      "sha256": "9f09b101bc570e4eadbef03f9a7c43eb06cb53c454d62bfc584a0dc24c6cd289",
+      "git_blob": "f08708a66d11316764aaca4e0e71a431a0500334",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-TR-v04-r01.html",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.html",
+      "bytes": 25324,
+      "sha256": "4b77bc685c89949550bb43308aa8186c4b2877ead967e5ccbf57f21fb7c94333",
+      "git_blob": "28881a2584666ebef620b72ca3cecbcb6918a5be",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-TR-v04-r01.md",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.md",
+      "bytes": 20429,
+      "sha256": "e09346f0910cd9637830d01f1863546597979aca752de46988d074128e6c406b",
+      "git_blob": "56c6ed7fdc81060dd770c35d12df19708f2f2507",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-TR-v04-r01.pdf",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.pdf",
+      "bytes": 187985,
+      "sha256": "be694e8a70b3d440c757dabc913e8db932c50a3a7e177266a2a498054cba3ae1",
+      "git_blob": "ea68ff52a8081a2f6752c9f19e270d9a4e28db42",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 29,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "ahlak.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ahlak.html",
+        "http_status": 200,
+        "bytes": 10385,
+        "sha256": "347956e7cc6b377d1aae90578403f1f2ad3efaf04b5e3beea53d12c19ab0abd3",
+        "git_blob": "edd89dc3dfd860a0d02f37bc24fa58d33c9c0885"
+      },
+      {
+        "path": "makaleler/Y03-KULTUR-DEGER-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KULTUR-DEGER-01.html",
+        "http_status": 200,
+        "bytes": 3621,
+        "sha256": "50c35cb4997977fe3b89ffc7d1d9549685fa89c19ba906be0e7c74e0822f35e6",
+        "git_blob": "d1dc8656f984f0c848359000dcd4d7f3ccd2a09a"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42666,
+        "sha256": "73f49da7e996c4c83e77d5b09d276be8641aa6d554afc0ff46e44ec2f6796190",
+        "git_blob": "c6985d2673de2119dc6dee32488e77e1402a723e"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 125400,
+        "sha256": "a5ecacc3cb9ed5de13a9912521fb9f1911106182a6d01c4b1abab52a945d8b1d",
+        "git_blob": "587e07bd9a7479d43bad73e5a9ff6c7cdad52b90"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 217,
+        "sha256": "44ff2217d37bdc48ec7dcd8d6f19f8b4e45b20a8f2e039ba9677b0391659ace8",
+        "git_blob": "5863ecb739a9a4423c5b60b177e307852e04fc45"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 11321,
+        "sha256": "57a3fc1b698a82593208929c6ab7d739814d0c2995830243c294179eb68daa38",
+        "git_blob": "a9d0ef091270901223f76933ab90a681e773a7b6"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 12400,
+        "sha256": "df6bbb8e9bd0d56eaae56acc3937bc11c7b4bfdddecfe352e5a6dd278345cb1b",
+        "git_blob": "98aa10404ac19b43857f442cb4ead30536dbe7ec"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 16056,
+        "sha256": "c0ee0f7de50cb722dd03265af3dbd8a0955224d6786c561991b36b2b74b40d7b",
+        "git_blob": "a754dfa2a72b9218af3ee49a9851a48dc533abf0"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2378,
+        "sha256": "1c5ccd65b2de9d39c5a1898f96d3ca97915240dcba79a6b4cb3247fa9b07024a",
+        "git_blob": "f4dd3df0eb927b3c9f9ef984b60f08cf34862385"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+        "http_status": 200,
+        "bytes": 20257,
+        "sha256": "a9017aa57effe2b54e9a5611479af0151b47d8d20ba5c9824bfa6762c95d4e2b",
+        "git_blob": "29420a5905dc6ffdb82f7956d5d5f26dc626ee97"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 23806,
+        "sha256": "619f09203d157ba9942d95a37f725e62dea562349f9249bd4d4f032b31f2d5b1",
+        "git_blob": "7dec80c43790d5aa5f1251961b0d71b5fb19f067"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.html",
+        "http_status": 200,
+        "bytes": 27125,
+        "sha256": "173bfb5eb1461bdfe8c146823258f289a9b9255a9ef2a1f1ea639dd81f5a2567",
+        "git_blob": "3604508c0a94458fe1837c103fd691aa50fddd27"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+        "http_status": 200,
+        "bytes": 22159,
+        "sha256": "f173afa174f8b26c0a68515889307ad3522ec6357831dc07ccfca951739342b5",
+        "git_blob": "e2a96cc32e3ce8d720156a465bec50b23bb3ada9"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+        "http_status": 200,
+        "bytes": 138296,
+        "sha256": "3cd50624a4580654310795c3a6b04cc07ac3870970afcb8fb327cde7e362534a",
+        "git_blob": "a1040b3bba3529618149ae614fd513a39815658f"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.docx",
+        "http_status": 200,
+        "bytes": 18778,
+        "sha256": "d3a014302c76c9b3bf310bd8501cecf336e770ab0c407b8ce7fa162f3273a419",
+        "git_blob": "effba98f051a60466fdf28d16b824a2e7a470720"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 21489,
+        "sha256": "e9db2e9fa60b2943141ee299984f0700d58a11d1c85ebf3b1e258cf3bbc43671",
+        "git_blob": "255207de010289d5ba299905133c41cd07fdc3e1"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.html",
+        "http_status": 200,
+        "bytes": 24602,
+        "sha256": "a0d3b4588ed58840edbc95eb6f50c5045d1fc938ce5b81a9ecba6872c9e0fa1f",
+        "git_blob": "2e8a583be38ac2d22ccb99084558255be7d8cfdd"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+        "http_status": 200,
+        "bytes": 20049,
+        "sha256": "a7590ee243a0efacac1d83ac919897d74378d53c7bd6e54bdfb6fdafe05a2f14",
+        "git_blob": "ff30db01dfe745d4fad3f5096c151d4b52810ae6"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.pdf",
+        "http_status": 200,
+        "bytes": 134974,
+        "sha256": "d99173db9e08101050653f8517bc0c9fd19874ab82494850ce4678c3fe986d4e",
+        "git_blob": "69e98abaa63b87b0b6f6ce40fb85c53e3fc16d9e"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.docx",
+        "http_status": 200,
+        "bytes": 18736,
+        "sha256": "22264d902dbb1338cb7a227c2dc3c32178e0a2a8e1dbc346613361fd8c0dd9e0",
+        "git_blob": "d845bf98b9d5c51f8753934b93e9014e17ece594"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 21918,
+        "sha256": "9f09b101bc570e4eadbef03f9a7c43eb06cb53c454d62bfc584a0dc24c6cd289",
+        "git_blob": "f08708a66d11316764aaca4e0e71a431a0500334"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.html",
+        "http_status": 200,
+        "bytes": 25324,
+        "sha256": "4b77bc685c89949550bb43308aa8186c4b2877ead967e5ccbf57f21fb7c94333",
+        "git_blob": "28881a2584666ebef620b72ca3cecbcb6918a5be"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.md",
+        "http_status": 200,
+        "bytes": 20429,
+        "sha256": "e09346f0910cd9637830d01f1863546597979aca752de46988d074128e6c406b",
+        "git_blob": "56c6ed7fdc81060dd770c35d12df19708f2f2507"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-TR-v04-r01.pdf",
+        "http_status": 200,
+        "bytes": 187985,
+        "sha256": "be694e8a70b3d440c757dabc913e8db932c50a3a7e177266a2a498054cba3ae1",
+        "git_blob": "ea68ff52a8081a2f6752c9f19e270d9a4e28db42"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/en.html",
+        "http_status": 200,
+        "bytes": 27182,
+        "sha256": "15542d9ce2401239b79d3ac45d3ae2817169a48d2de39b0691f42d862f8a9757",
+        "git_blob": "cee4151ab590950af583db539a532d639e66a26f"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+        "http_status": 200,
+        "bytes": 3940,
+        "sha256": "c99502e4eabb734e30b4855a900451321738910d6ad268501c056c71088cb89d",
+        "git_blob": "11cd1445cce02e18d55a7c3161b3f3fa0496defe"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html",
+        "http_status": 200,
+        "bytes": 24659,
+        "sha256": "718cee76b5a2c3160b892bdaf635225c0522b402a609efe5bb32823857435b4a",
+        "git_blob": "1d2c2f89678c5f9dd0d58069fc2d3867aa12ba16"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/tr.html",
+        "http_status": 200,
+        "bytes": 25381,
+        "sha256": "f2d055e2baac28c1dd28113e1b2f6e1a1100dfca6937bdf47c0f537993eee635",
+        "git_blob": "36026b730c99d374e1b3e5dc8047b85b57714006"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/FILE-MANIFEST.json"
+}

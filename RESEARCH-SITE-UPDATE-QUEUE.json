@@ -32,15 +32,15 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": "Y03-KOTULUK-01@v03-r01",
-  "next_item": "Y03-KOTULUK-01@v03-r01",
+  "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@UNVERSIONED",
+  "next_item": "Y03-TASIYICI-OZERKLIK-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "completed": 54,
-    "unchecked": 19
+    "completed": 62,
+    "unchecked": 11
   },
   "ordered_items": [
     {
@@ -9242,8 +9242,8 @@
       "title": "Kötülük, faillik ve varlığın daralması",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-KOTULUK-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-KOTULUK-01.html",
       "required_languages": [
@@ -9251,7 +9251,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498039",
       "zenodo_record_url": "https://zenodo.org/records/25498039",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -9417,7 +9417,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-KOTULUK-01/v03-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498039",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/Y03-KOTULUK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KOTULUK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "b881a8953b1455a9926412a90145341f27e33f0c",
+        "receipt_sha256": "d907e95d88030a4b4198cbac4df9f114d0f438416c62d0ca4b0a3deee4cd31d2",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 50,
@@ -9429,8 +9448,8 @@
       "title": "Kültürler arası değer değerlendirmesi",
       "scientific_version": "v04-r01",
       "queue_key": "Y03-KULTUR-DEGER-01@v04-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-KULTUR-DEGER-01.html",
       "required_languages": [
@@ -9438,7 +9457,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498117",
       "zenodo_record_url": "https://zenodo.org/records/25498117",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -9604,7 +9623,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v04-r01",
+      "current_reading_route": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498117",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/Y03-KULTUR-DEGER-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-KULTUR-DEGER-01/v04-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "a019832ce4e48de49bda6073365a33f18d226083",
+        "receipt_sha256": "ec959f163fc16682a6ba0c0076ca4bb6ba2a6e8886e5c7209b0ea398deb6b52b",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 51,
@@ -9822,8 +9860,8 @@
       "title": "Niyet, eylem, sonuç ve sorumluluk",
       "scientific_version": "v10-r01",
       "queue_key": "A08@v10-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A08.html",
       "required_languages": [
@@ -9831,7 +9869,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498002",
       "zenodo_record_url": "https://zenodo.org/records/25498002",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -9997,7 +10035,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v10-r01",
+      "current_reading_route": "publications/A08/v10-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A08/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A08/v10-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498002",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/A08/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A08/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "667284fa5068098ba5cd52ac905d34a78cad9eb3",
+        "receipt_sha256": "f4bb5c17ed49463e57b2c60176183a2aedd5363f3e70ab9006b380c03966feef",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 53,
@@ -10009,8 +10066,8 @@
       "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
       "scientific_version": "v10-r01",
       "queue_key": "A09@v10-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A09.html",
       "required_languages": [
@@ -10018,7 +10075,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498186",
       "zenodo_record_url": "https://zenodo.org/records/25498186",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -10184,7 +10241,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v10-r01",
+      "current_reading_route": "publications/A09/v10-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A09/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A09/v10-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498186",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/A09/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A09/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "835ec60f29e7608c5aa48ad2726865577bda7d52",
+        "receipt_sha256": "48cb7565def3f8f50271e8bc3774043f53f422cb87d822cbf6c9a9269fdb9b90",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 54,
@@ -10196,8 +10272,8 @@
       "title": "Ahlaki körlük ve normalleştirme",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-AHLAKI-DIKKAT-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
       "required_languages": [
@@ -10205,7 +10281,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498176",
       "zenodo_record_url": "https://zenodo.org/records/25498176",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -10371,7 +10447,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498176",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "92e5d5c02d54a5e399345244c6cb8121953766b1",
+        "receipt_sha256": "16e5887a2f7319674579e47f45a7272ff4e5025f40072f7d68cf1c1cbd530164",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 55,
@@ -10404,8 +10499,8 @@
       "title": "Kurucu örneklikten kurumsal ölçütlere",
       "scientific_version": "v03-r01",
       "queue_key": "Y03-ORNEKLIK-01@v03-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/Y03-ORNEKLIK-01.html",
       "required_languages": [
@@ -10413,7 +10508,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498201",
       "zenodo_record_url": "https://zenodo.org/records/25498201",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -10579,7 +10674,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v03-r01",
+      "current_reading_route": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498201",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/Y03-ORNEKLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/Y03-ORNEKLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "bafbabbe7e7c1f7761d8ad4c031e875c017d4d0d",
+        "receipt_sha256": "530dc0bd88689f4d3c71baf73627bbc8beeaa96bac67e72923b2d430860aa90a",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 57,
@@ -11478,8 +11592,8 @@
       "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
       "scientific_version": "v09-r01",
       "queue_key": "A24@v09-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A24.html",
       "required_languages": [
@@ -11487,7 +11601,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498140",
       "zenodo_record_url": "https://zenodo.org/records/25498140",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -11653,7 +11767,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v09-r01",
+      "current_reading_route": "publications/A24/v09-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498140",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/A24/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "11f5737162956ce33428d72ac2d9b06c34cef52b",
+        "receipt_sha256": "7bafd9c13af5760fdfefaa95eb4a9ea029ab04da233c9126ad963d4220977d15",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 65,
@@ -11665,8 +11798,8 @@
       "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
       "scientific_version": "v08-r01",
       "queue_key": "A23@v08-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A23.html",
       "required_languages": [
@@ -11674,7 +11807,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25498203",
       "zenodo_record_url": "https://zenodo.org/records/25498203",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -11840,7 +11973,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v08-r01",
+      "current_reading_route": "publications/A23/v08-r01/index.html",
+      "site_publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A23/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A23/v08-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25498203",
+        "checked_at": "2026-12-21T17:50:10.000111+00:00",
+        "receipt_path": "publications/A23/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A23/v08-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "9530a27ac8270ee64332b490e6790c912686e03b",
+        "receipt_sha256": "9aac841567a081e03c348240a1907e58acd7b39e2ca1472d07aaabd79783f34c",
+        "pages_run_id": 50861821276,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 66,
@@ -12196,240 +12348,7 @@
       }
     }
   ],
-  "pending_items": [
-    {
-      "queue_position": 49,
-      "article_id": "Y03-KOTULUK-01",
-      "code": "NK-AXIO-07",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-KOTULUK-01@v03-r01",
-      "title": "Kötülük, faillik ve varlığın daralması",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/Y03-KOTULUK-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498039",
-      "zenodo_record_url": "https://zenodo.org/records/25498039",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 49
-      }
-    },
-    {
-      "queue_position": 50,
-      "article_id": "Y03-KULTUR-DEGER-01",
-      "code": "NK-AXIO-11",
-      "scientific_version": "v04-r01",
-      "target_version": "v04-r01",
-      "queue_key": "Y03-KULTUR-DEGER-01@v04-r01",
-      "title": "Kültürler arası değer değerlendirmesi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/Y03-KULTUR-DEGER-01/v04-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498117",
-      "zenodo_record_url": "https://zenodo.org/records/25498117",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 50
-      }
-    },
-    {
-      "queue_position": 52,
-      "article_id": "A08",
-      "code": "NK-AXIO-25",
-      "scientific_version": "v10-r01",
-      "target_version": "v10-r01",
-      "queue_key": "A08@v10-r01",
-      "title": "Niyet, eylem, sonuç ve sorumluluk",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/A08/v10-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498002",
-      "zenodo_record_url": "https://zenodo.org/records/25498002",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 52
-      }
-    },
-    {
-      "queue_position": 53,
-      "article_id": "A09",
-      "code": "NK-AXIO-31",
-      "scientific_version": "v10-r01",
-      "target_version": "v10-r01",
-      "queue_key": "A09@v10-r01",
-      "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/A09/v10-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498186",
-      "zenodo_record_url": "https://zenodo.org/records/25498186",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 53
-      }
-    },
-    {
-      "queue_position": 54,
-      "article_id": "Y03-AHLAKI-DIKKAT-01",
-      "code": "NK-AXIO-33",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-AHLAKI-DIKKAT-01@v03-r01",
-      "title": "Ahlaki körlük ve normalleştirme",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498176",
-      "zenodo_record_url": "https://zenodo.org/records/25498176",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 54
-      }
-    },
-    {
-      "queue_position": 56,
-      "article_id": "Y03-ORNEKLIK-01",
-      "code": "NK-AXIO-46",
-      "scientific_version": "v03-r01",
-      "target_version": "v03-r01",
-      "queue_key": "Y03-ORNEKLIK-01@v03-r01",
-      "title": "Kurucu örneklikten kurumsal ölçütlere",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/Y03-ORNEKLIK-01/v03-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498201",
-      "zenodo_record_url": "https://zenodo.org/records/25498201",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 56
-      }
-    },
-    {
-      "queue_position": 64,
-      "article_id": "A24",
-      "code": "NK-EDU-26",
-      "scientific_version": "v09-r01",
-      "target_version": "v09-r01",
-      "queue_key": "A24@v09-r01",
-      "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/A24/v09-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498140",
-      "zenodo_record_url": "https://zenodo.org/records/25498140",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 64
-      }
-    },
-    {
-      "queue_position": 65,
-      "article_id": "A23",
-      "code": "NK-EDU-55",
-      "scientific_version": "v08-r01",
-      "target_version": "v08-r01",
-      "queue_key": "A23@v08-r01",
-      "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/A23/v08-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25498203",
-      "zenodo_record_url": "https://zenodo.org/records/25498203",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 65
-      }
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 5,
@@ -13211,15 +13130,111 @@
         "collection": "ordered_items",
         "queue_position": 51
       }
+    },
+    {
+      "queue_position": 52,
+      "article_id": "A08",
+      "scientific_version": "v10-r01",
+      "version": "v10-r01",
+      "queue_key": "A08@v10-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 52
+      }
+    },
+    {
+      "queue_position": 49,
+      "article_id": "Y03-KOTULUK-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-KOTULUK-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 49
+      }
+    },
+    {
+      "queue_position": 54,
+      "article_id": "Y03-AHLAKI-DIKKAT-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-AHLAKI-DIKKAT-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 54
+      }
+    },
+    {
+      "queue_position": 50,
+      "article_id": "Y03-KULTUR-DEGER-01",
+      "scientific_version": "v04-r01",
+      "version": "v04-r01",
+      "queue_key": "Y03-KULTUR-DEGER-01@v04-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 50
+      }
+    },
+    {
+      "queue_position": 56,
+      "article_id": "Y03-ORNEKLIK-01",
+      "scientific_version": "v03-r01",
+      "version": "v03-r01",
+      "queue_key": "Y03-ORNEKLIK-01@v03-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 56
+      }
+    },
+    {
+      "queue_position": 53,
+      "article_id": "A09",
+      "scientific_version": "v10-r01",
+      "version": "v10-r01",
+      "queue_key": "A09@v10-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 53
+      }
+    },
+    {
+      "queue_position": 65,
+      "article_id": "A23",
+      "scientific_version": "v08-r01",
+      "version": "v08-r01",
+      "queue_key": "A23@v08-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 65
+      }
+    },
+    {
+      "queue_position": 64,
+      "article_id": "A24",
+      "scientific_version": "v09-r01",
+      "version": "v09-r01",
+      "queue_key": "A24@v09-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 64
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "A07",
-    "scientific_version": "v10-r01",
-    "queue_position": 51,
-    "publication_commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
-    "receipt_path": "publications/A07/v10-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "c1ebef3df05341dbeaf81884cfd52ae9ce7ce9fe",
+    "article_id": "A24",
+    "scientific_version": "v09-r01",
+    "queue_position": 64,
+    "publication_commit": "c9778d088a01d43e3295032ff609e68cd0aa8bd6",
+    "receipt_path": "publications/A24/v09-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "11f5737162956ce33428d72ac2d9b06c34cef52b",
     "checked_on": "2026-12-21"
   },
   "historical_slot_publications": [
