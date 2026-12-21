@@ -2878,23 +2878,34 @@
       "question": "Gözlenen sonuçtan niyet ve sorumluluk hakkında ne çıkarılabilir?",
       "route": "makaleler/A08.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A08/v09/en.html"
+          "path": "publications/A08/v10-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A08/v10-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A08/v09/ku.html"
+          "path": "publications/A08/v10-r01/ku.html"
         }
       ],
-      "files_path": "publications/A08/v09/index.html",
-      "machine_path": "publications/A08/v09/MACHINE-READABLE.json",
+      "files_path": "publications/A08/v10-r01/index.html",
+      "machine_path": "publications/A08/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 55
+      "corpus_order": 55,
+      "title_ku": "Niyet, Kirin, Encam û Berpirsiyarî",
+      "doi": "10.5281/zenodo.25498002",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498002",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-KOTULUK-01",
@@ -2907,27 +2918,38 @@
       "science_order": null,
       "science_section": null,
       "title": "Kötülük, faillik ve varlığın daralması",
-      "title_en": "Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm",
+      "title_en": "Evil, Agency and the Contraction of Being",
       "question": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
       "route": "makaleler/Y03-KOTULUK-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02",
+      "public_version": "v03-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-KOTULUK-01/v02/en.html"
+          "path": "publications/Y03-KOTULUK-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-KOTULUK-01/v03-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-KOTULUK-01/v02/ku.html"
+          "path": "publications/Y03-KOTULUK-01/v03-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-KOTULUK-01/v02/index.html",
-      "machine_path": "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-KOTULUK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-KOTULUK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 56
+      "corpus_order": 56,
+      "title_ku": "Xerabî, Kirdekarî û Tengbûna Hebûnê",
+      "doi": "10.5281/zenodo.25498039",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498039",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-AHLAKI-DIKKAT-01",
@@ -2940,18 +2962,38 @@
       "science_order": null,
       "science_section": null,
       "title": "Ahlaki körlük ve normalleştirme",
-      "title_en": "Moral Blindness and Normalization: Knowing, Caring and Reorienting",
+      "title_en": "Moral Blindness and Normalization",
       "question": "Normalleşme ahlaki dikkati nasıl etkiler?",
       "route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 57
+      "corpus_order": 57,
+      "title_ku": "Korbûna Exlaqî û Asayîkirin",
+      "doi": "10.5281/zenodo.25498176",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498176",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-KULTUR-DEGER-01",
@@ -2964,27 +3006,38 @@
       "science_order": null,
       "science_section": null,
       "title": "Kültürler arası değer değerlendirmesi",
-      "title_en": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+      "title_en": "Cross-Cultural Value Assessment",
       "question": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
       "route": "makaleler/Y03-KULTUR-DEGER-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v03",
+      "public_version": "v04-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-KULTUR-DEGER-01/v03/en.html"
+          "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-KULTUR-DEGER-01/v03/ku.html"
+          "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
-      "machine_path": "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+      "machine_path": "publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 58
+      "corpus_order": 58,
+      "title_ku": "Nirxandina Nirxan di Navbera Çandan de",
+      "doi": "10.5281/zenodo.25498117",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498117",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-ORNEKLIK-01",
@@ -2997,18 +3050,38 @@
       "science_order": null,
       "science_section": null,
       "title": "Kurucu örneklikten kurumsal ölçütlere",
-      "title_en": "From Foundational Exemplarity to Institutional Criteria: Sīra, Principle, and Context of Application",
+      "title_en": "From Foundational Exemplarity to Institutional Criteria",
       "question": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
       "route": "makaleler/Y03-ORNEKLIK-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-ORNEKLIK-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-ORNEKLIK-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-ORNEKLIK-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 59
+      "corpus_order": 59,
+      "title_ku": "Ji Mînakbûna Damezrîner Ber bi Pîvanên Sazî ve",
+      "doi": "10.5281/zenodo.25498201",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498201",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A09",
@@ -3024,15 +3097,35 @@
       "title_en": "Judgment, Ethics and Final Accountability in Zanistarast",
       "question": "Nihai hesap verme etik hükmü nasıl etkiler?",
       "route": "makaleler/A09.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v10-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A09/v10-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A09/v10-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A09/v10-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A09/v10-r01/index.html",
+      "machine_path": "publications/A09/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 60
+      "corpus_order": 60,
+      "title_ku": "Hukum, Exlaq û Hesabdayîna Dawî di Zanistarastê de",
+      "doi": "10.5281/zenodo.25498186",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498186",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A23",
@@ -3048,15 +3141,35 @@
       "title_en": "Integrated Education: Ethical Aims, Accessible Activities and Evidence of Learning",
       "question": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
       "route": "makaleler/A23.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A23/v08-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A23/v08-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A23/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A23/v08-r01/index.html",
+      "machine_path": "publications/A23/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 61
+      "corpus_order": 61,
+      "title_ku": "Perwerdehiya Yekgirtî: Armancên Exlaqî, Çalakiyên Gihîştbar û Delîla Fêrbûnê",
+      "doi": "10.5281/zenodo.25498203",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498203",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A24",
@@ -3073,23 +3186,34 @@
       "question": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
       "route": "makaleler/A24.html",
       "reading_status": "public_full_text",
-      "public_version": "v08-r01",
+      "public_version": "v09-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A24/v08-r01/en.html"
+          "path": "publications/A24/v09-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A24/v09-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A24/v08-r01/ku.html"
+          "path": "publications/A24/v09-r01/ku.html"
         }
       ],
-      "files_path": "publications/A24/v08-r01/index.html",
-      "machine_path": "publications/A24/v08-r01/MACHINE-READABLE.json",
+      "files_path": "publications/A24/v09-r01/index.html",
+      "machine_path": "publications/A24/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 62
+      "corpus_order": 62,
+      "title_ku": "Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn",
+      "doi": "10.5281/zenodo.25498140",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25498140",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "NK-HEALTH-C12",

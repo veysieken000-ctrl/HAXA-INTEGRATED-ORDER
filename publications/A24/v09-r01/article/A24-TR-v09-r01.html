@@ -1,0 +1,1219 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cevaptan Sonra: Yardım Geçmişi ve Sonraki Öğretim Kararı</title>
+<meta name="author" content="Veysi yê MALA SAF">
+<meta name="description" content="Öğretmen, yardımla verilen doğru cevaptan sonra ne yapmalıdır? Bu çalışma, sonraki öğretim kararını hedefe, kullanılabilir erişime, fiilen verilen yardıma ve öğrencinin sağladığı akıl yürütmeye bağlar. Kurgusal kutulama dizisi erişimi, hatırlatmayı, sunulan yöntemi ve sonraki bağımsız performansı ayırır. Dört yanıt kuralı, birkaç açıklama hâlâ mümkünken bir yoklamanın hangi koşulda kararı destekleyebildiğini gösterir. Zamana bağlı model, bir olay hakkında yeni kanıt elde etmeyi öğrencinin öğretim yoluyla değişmesinden ayırır. Aynı sonuç, farklı yanıt kuralı ve yardım birleşimlerinden çıkabilir. İşlenmiş örnekte, hangi adımın verildiğine ilişkin güvenilir kayıt, belirtilen kararlılık öncülü altında önceki yanıtta öğrencinin hangi adımı sağladığını belirlemeye yarar. Aracın hangi yardımı verebildiği bilinse bile bu atıf açık kalabilir. Hüküm belirli bir olay ve ölçütle ilgilidir. Öğretmenin daha sonra neyi açıklayacağına veya yoklayacağına karar vermesi için güncel kanıt, ek ölçmenin yükü ve öğrencinin katılıp yoruma itiraz edebilmesi de önem taşır.">
+<meta name="citation_title" content="Cevaptan Sonra: Yardım Geçmişi ve Sonraki Öğretim Kararı">
+<meta name="citation_author" content="Veysi yê MALA SAF">
+<meta name="citation_publication_date" content="2026-12-21">
+<meta name="citation_language" content="tr">
+<meta name="citation_reference" content="10.5281/zenodo.25498140">
+<link rel="canonical" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/tr.html">
+<link rel="alternate" hreflang="en" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/en.html">
+<link rel="alternate" hreflang="tr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/tr.html">
+<link rel="alternate" hreflang="kmr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/ku.html">
+<link rel="alternate" hreflang="x-default" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A24/v09-r01/index.html">
+<link rel="alternate" type="application/json" href="../MACHINE-READABLE.json">
+<link rel="stylesheet" href="../style.css">
+
+</head><body>
+<nav aria-label="Yayın / Publication"><a href="../../../../makaleler/A24.html">Makale girişi</a><a href="../index.html">Dosyalar / Files</a><a href="../en.html" lang="en" hreflang="en">English</a><a href="../tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="../ku.html" lang="kmr" hreflang="kmr">Kurmancî</a><a href="https://doi.org/10.5281/zenodo.25498140">DOI 10.5281/zenodo.25498140</a></nav>
+<main class="manuscript"><p class="version">Türkçe tam metin · <a href="https://doi.org/10.5281/zenodo.25498140">DOI 10.5281/zenodo.25498140</a> · v09-r01</p>
+<h1
+id="cevaptan-sonra-yardım-geçmişi-ve-sonraki-öğretim-kararı">Cevaptan
+Sonra: Yardım Geçmişi ve Sonraki Öğretim Kararı</h1>
+<p><strong>Veysi yê MALA SAF</strong></p>
+<h2 id="öz">Öz</h2>
+<p>Öğretmen, yardımla verilen doğru cevaptan sonra ne yapmalıdır? Bu
+çalışma, sonraki öğretim kararını hedefe, kullanılabilir erişime, fiilen
+verilen yardıma ve öğrencinin sağladığı akıl yürütmeye bağlar. Kurgusal
+kutulama dizisi erişimi, hatırlatmayı, sunulan yöntemi ve sonraki
+bağımsız performansı ayırır. Dört yanıt kuralı, birkaç açıklama hâlâ
+mümkünken bir yoklamanın hangi koşulda kararı destekleyebildiğini
+gösterir. Zamana bağlı model, bir olay hakkında yeni kanıt elde etmeyi
+öğrencinin öğretim yoluyla değişmesinden ayırır. Aynı sonuç, farklı
+yanıt kuralı ve yardım birleşimlerinden çıkabilir. İşlenmiş örnekte,
+hangi adımın verildiğine ilişkin güvenilir kayıt, belirtilen kararlılık
+öncülü altında önceki yanıtta öğrencinin hangi adımı sağladığını
+belirlemeye yarar. Aracın hangi yardımı verebildiği bilinse bile bu atıf
+açık kalabilir. Hüküm belirli bir olay ve ölçütle ilgilidir. Öğretmenin
+daha sonra neyi açıklayacağına veya yoklayacağına karar vermesi için
+güncel kanıt, ek ölçmenin yükü ve öğrencinin katılıp yoruma itiraz
+edebilmesi de önem taşır.</p>
+<p><strong>Anahtar kelimeler:</strong> öğretim kararları, yardım
+geçmişi, erişilebilir değerlendirme, açıklama, tanılayıcı görevler, geri
+besleme, Zanistarast</p>
+<h2 id="giriş-ve-araştırma-sorusu">1. Giriş ve araştırma sorusu</h2>
+<p>Kırk sekiz kitabın altıya bölümü sekizdir. Bir görevde sonuç, her
+biri altı kitap alan kutuların sayısını belirtir. Başka bir görevde,
+altı kutuya dağıtılan kitapların kutu başına sayısını belirtir. Öğrenci
+iki görevde de doğru sayıyı söyleyebilir ve yine de bu sayının hangi
+niceliği gösterdiğini belirlemekte yardıma ihtiyaç duyabilir. Bir
+kutunun boş kalması gerekiyorsa bölme işlemi doğru kalır; toplam kutu
+stoku hakkında başka bir soru önem kazanır.</p>
+<p>Bir öğrenme olayının hangi özellikleri, öğretmenin sonraki kararını
+gerekçelendirir? İlgili olay; öğrenciyi, hedefi, ölçütü, görevi, bilinen
+önceki karşılaşmaları, kullanılabilir erişimi, yardımı, yanıtı, yanıtın
+gerekçesini ve sonraki kanıtı içerir. Bir etkinliği sunmak, katılımı
+mümkün kılmak, performansı gözlemek ve öğrenmeyi ortaya koymak ayrı
+başarılardır. Buradaki soru, mevcut kaydın sonraki açıklamaya,
+düzeltmeye, yoklamaya veya genişletmeye nasıl dayanak olduğudur. Genel
+bir kapasite iddiası, sonraki tek adım hakkındaki karardan daha
+fazlasını gerektirir.</p>
+<p>Sav, matematiksel çıkarım ile eğitsel çıkarımı ayırır. Nicelikler ve
+kısıtlar doğru sayıyı belirler. Anlama hakkında çıkarım için, öğrencinin
+karşılaştığı göreve ve yanıtın nasıl üretildiğine ilişkin kanıt da
+gerekir. Yararlı bir soru seçmek ile en iyi öğretim yöntemini seçmek
+ayrıca ayrılır. İlki, yanıtın ayırt edebileceği seçeneklerle koşullu
+olarak gerekçelendirilebilir. İkincisi eğitimin amaçlarını, yükleri,
+kaynakları ve sonuçlara ilişkin kanıtı da gerektirir.</p>
+<p>Temel sorun aynı zamanda zamansaldır. Öğretmen değişmemiş bir
+performans hakkında daha çok bilgi edinebilir; öğrenci de sunulan
+öğretim sırasında değişebilir. Bunlar ayrı gelişmelerdir. Önceki teşhis
+bir ders sonrasında güncelliğini korumayabilir; sonraki başarı da
+öğrencinin daha önce ne bildiğini göstermez. Önerilen açıklama,
+belirlenmiş eğitsel amaca ilerlemeyi sonuçlardan düzeltilmiş gerekçelere
+dönüşle bağlar. Bu gelişim yönlerini, çıkarım biçimleri olan tümdengelim
+ve tümevarımdan ayırır. Özgül soru, mevcut kaydın hangi sonraki eylemi
+gerekçelendirdiğidir. Programın kapsaması, genel kapasite iddiası ve
+öğretim yönteminin etkililiği, ek gerekçeler isteyen komşu sorular
+olarak kalır.</p>
+<h2 id="kavramsal-çerçeve-ve-yöntem">2. Kavramsal çerçeve ve yöntem</h2>
+<h3 id="bütünleşik-öğrenci-akıl-ve-ahlaki-yetişme">2.1 Bütünleşik
+öğrenci, akıl ve ahlaki yetişme</h3>
+<p>Zanistarast’ta <em>akıl</em>, kendini bilme, sorumlu kavrayış ve
+kişinin özünün korunması için çalıştırılan araçtır. Bilgiden bilgi
+üretme, aklın kapasitelerinden biridir. <em>Zekâ</em>; algı, bellek,
+öğrenme ve mevcut bilgi ve imkânlarla işlem yapmayı içerir; insanın
+öğrenmesinde de çalışır. Bu açıklama, insanın anlama ve hüküm oluşturma
+sorumluluğuna ilişkindir. Diğer hayvanların öğrenmesini, duygulanımını
+veya yenilikçi davranışını reddetmez; bunların kapasiteleri görevlerine
+uygun kanıtla ele alınır.</p>
+<p>Hebûn’da Ehad yaratılmamış Yek, insan ise yaratılmış ve bütünleşik
+Yek’tir. Öz, varlığa özgü ontolojik temeli, Tek onun tekilliğini, Yek
+ise katmanlar ve ilişkiler içinde gerçekleşen bütünlüğünü adlandırır.
+Fizik, biyoloji ve zihin katmanları insanın fıtrî ahlak sistemine
+aittir. Öz, duygu ve akıl iradî hükümde rol oynar. Ruhun bütünleştirici
+işlevi vardır. İnsanın hükmü ile nihai ilahî hükmün kapsamları ayrıdır.
+İnsan katmanları, kozmik boyutlar ve araştırma katmanları farklı
+soruları yanıtlar. Bu felsefi ve dinî öncüller öğrenenin nasıl ele
+alındığını yönlendirir. Kutulama modeli, belirtilen matematiksel görevi
+ve sonraki öğretim kararının dayanaklarını inceler.</p>
+<p>Duygu, özü koruyan kanun olarak anlaşılır. Bu koruma yönü, duygunun
+yöneldiği her nesneyi veya her tepkiyi uygun kılmaz. Akıl, geçici isteği
+yeterli saymak yerine saf duyguları devamlı iyilikle ilişkisi içinde
+araştırır, kabul eder ve korur. Kendini bilme, düzeltmeden öğrenme ve
+Ehad karşısındaki sorumluluk, akla doğru sayıyı bulmanın ötesinde bir
+amaç verir. Duygusal sıkıntı da yanlış okul yanıtı da kişinin ahlaki
+aşağılığını ortaya koymaz.</p>
+<p>Eğitimde <em>edep</em>, saygılı ve özenli davranış; <em>hayâ</em>,
+insan onurunu gözetme; <em>terbiye</em>, davranışın yetiştirilmesi
+önceliklidir. Yardımı doğru bildirme, dayanışma, çalışkanlık, özen ve
+saygılı düzeltme bu amaca dahildir. Öğretim, açıklamayı, uygulamayı ve
+geri bildirimi bu çerçevede düzenler. Fıtrî ahlak verilmiş yapı ve
+işleyişle; iradî hüküm bilgi, niyet, tercih ve sorumlulukla ilgilidir.
+Yanlış iradî hüküm insanın fıtrî ahlakını bozabilir; fakat engellilik,
+yabancı bir dil veya erişilemez görev böyle bir hükmün kanıtı değildir.
+Davranış ve imkân hakkında kanıt gerekir.</p>
+<p>Zanabûn bilginin gerekçelerini inceler. Epistemolojik kullanımda
+ikinci bilen, sonucun doğruluk karşılığının kesinleşmesini anlatır.
+Öğretmenlerin uzlaşması inceleme kaydında ayrı bir gözlemdir. Rasterast,
+Xwendin, Şopandin, Rexne, Nirxandin ve Sererastkirin işlevleriyle
+gerekçeleri inceler ve önceki hükümlere döner. Rabûn öğretim, erişim ve
+düzeltmenin yetkisiyle sorumluluğunu ele alır. Sınıf çözümlemesi, savın
+dayanağı ile o sava göre hareket etmenin gerekçesini bu ayrımlar
+üzerinden ilişkilendirir.</p>
+<h3 id="ne-yenidir-kimin-için-yenidir">2.2 Ne yenidir, kimin için
+yenidir?</h3>
+<p>Öğretilmiş bir kuralı uygulamak değerli bir başarıdır. Aynı ilişkinin
+başka bir durumda da geçerli olduğunu fark etmek, o duruma aktarım
+hakkında kanıt sağlar. Daha genel bir kural kurmak ve belirtilen
+koşullarda neden geçerli olduğunu göstermek başka tür bir kanıttır.
+Kural öğrenci için yeni, mevcut derste bulunmayan veya bir araştırma
+alanı için yeni olabilir. Öğrencinin keşfi hakkında iddia, önceki
+karşılaşmalara ilişkin kanıt gerektirir. Alandaki yenilik iddiası,
+literatür tabanı ve o alana uygun gerekçe ister. Öğrenci bilinen bir
+kuralı yeniden keşfedebilir ve eğitsel bakımdan önemli bir kazanım elde
+edebilir.</p>
+<p>Bu nedenle bilindiği ölçüde ders dışı karşılaşmalar da görev
+geçmişine dahildir. Bir yanıt aile içindeki uygulamadan, önceki bir
+alıştırmadan veya başka yerde görülen çözümden yararlanabilir.
+Bilinmeyen geçmiş bilinmiyor olarak kaydedilir. Makul açıklamayla
+birlikte doğru yanıt, o performans hakkındaki iddiayı destekler. Akıl
+yürütmenin kökeni ve kararlılığı ayrıca sorulmalıdır. Açıklama,
+uygulamalı gösterim ve sonraki uygun uygulama, belirtilen anlamaya
+ilişkin kanıtın farklı yollarıdır.</p>
+<h3 id="yardım-ne-sağladı">2.3 Yardım ne sağladı?</h3>
+<p>Önerilen kayıt, hedefle ve sunulduğu haliyle görevle başlar. Değişen
+özellikleri, sunum ve yanıt yollarını, bilinen önceki karşılaşmaları,
+yardımın zamanını ve içeriğini, yanıtı ve gerekçesini, alternatif
+yorumları ve sonraki kanıtı belirler. Bu alanlar, yanıtın hangi
+parçasının hedeflenen çıkarımla ilgili olduğunu açıklar.</p>
+<p>Tablo 1, yardım türlerini hedefe göre ne sağladıkları üzerinden
+ayırır. Tek bir davranışın birden fazla işlevi olabilir. Hedef kutulama
+aritmetiğiyse sorunun seslendirilmesi aynı bilgiye erişim sağlar. Hangi
+aritmetik işlemin yapılacağını söylemek, çözümün bir bölümünü sağlar.
+Basılı metni okumak hedefin kendisiyse ortamın değiştirilmesi
+değerlendirilen şeyi değiştirir.</p>
+<p><strong>Tablo 1. Görevde yardımın sağlayabilecekleri</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Yardım</th>
+<th>Kaydedilecek bilgi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Erişim</td>
+<td>Kullanılabilir sunum veya yanıt yolu ve koruduğu hedef bilgi.</td>
+</tr>
+<tr class="even">
+<td>Hatırlatma</td>
+<td>Dikkatin yöneltildiği koşul veya önceden öğretilmiş ilişki ve bunun
+zamanı.</td>
+</tr>
+<tr class="odd">
+<td>Yapılandırma desteği</td>
+<td>Verilen tablo, nesneler veya ara adım; bunların bilgiyi düzenlemesi
+ya da eksik çıkarımı sağlaması.</td>
+</tr>
+<tr class="even">
+<td>Hazır yöntem veya yanıt</td>
+<td>Hangi işlemin, gerekçenin veya sonucun verildiği ve öğrencinin
+sonrasında ne sağladığı.</td>
+</tr>
+</tbody>
+</table>
+<p>Hatırlatma sonrasındaki başarı, kayıtlı koşullarda sonraki destek
+seçimini makul kılabilir. Hatırlatmanın nedensel katkısını tahmin etmek
+zamanın, tekrarın, önceki girişimlerin ve sıranın hesaba katılmasını
+gerektirir. Sonraki bir görevde erişim uyarlamaları korunurken
+değerlendirilen çıkarımı sağlayacak göreve özgü yardım verilmemiş
+olabilir.</p>
+<p>Karar karşılaştırması, başlangıçtaki destekli doğru yanıtı sabit
+tutar ve sonraki görevin durumunu değiştirir. Önerilen yoklama,
+ayırabildiği seçenekler ve öğrenci için uygulanabilirliğine ilişkin
+kanıtla gerekçelendirilir. İkinci karşılaştırma, aday yanıt kurallarını
+belirtir ve farklı izleme görevlerinin neleri ayırabileceğini
+türetir.</p>
+<h3 id="ölçüte-uygun-yanıt-ve-savunulabilir-karar">2.4 Ölçüte uygun
+yanıt ve savunulabilir karar</h3>
+<p>Değerlendirme birimi; öğrenci, hedef, ölçüt, görev, zamanlı olay,
+sunum ve yanıt yolu ile yardımdır. Bir yanıt, hedef çıkarımın bağımsız
+uygulamasına kanıt olmaya uygun sayılmasa da gözlem olarak korunur. Bu
+ek iddia için yol kullanılabilir olmalı, görev hedefi korumalı ve hedef
+çıkarım sağlanmış olmamalıdır. Bu koşullar somut gerekçe ister. Yardımlı
+veya yardımsız gibi genel bir etiket bunları kanıtlamaz.</p>
+<p>Nicelikleri kullanılabilir kılan ekran okuyucu kutulama
+değerlendirmesinde kalabilir. Hedef basılı rakamları okumaksa aynı
+müdahale ilgili performansı değiştirir. Bir kutuyu rezerv ayırma
+uyarısı, hem öğrencinin devam etmesini sağlayabilir hem öğretmenin
+değerlendirmek istediği adımı verebilir. Kayıt iki işlevi de belirler.
+Erişim desteğini kusur, meşru ipucu kullanımını uygunsuz davranış
+saymaz.</p>
+<p>Yanıtın bulunmaması, bilinen engel, bilinmeyen yardım ve gözlenmiş
+hata ayrı kayıtlardır. Bilinmeyen yardım geriye dönük olarak kopyalamayı
+da bağımsızlığı da kanıtlamaz. Gözlenmiş doğru sayı, bir kayıt olarak
+doğru kalır; belirli bir öğrenme iddiasına dayanak olması açık
+kalabilir. Ölçüte uygun gözlenmiş hata, ele alınacak göreve özgü
+çıkarımı gösterebilir; genel yetersizlik teşhisi değildir. Sonraki
+yoklamanın kendi zamanı ve koşulları vardır; önceki kaçırılmış fırsatı
+silemez.</p>
+<p>Burada benimsenen karar ölçütü açık ve sınırlıdır. Belirtilen hedef,
+izin verilebilir eylemler ve kaynaklar altında bir eylem, ancak
+gerekçeleri kanıtla uyumlu her geçmişte ayakta kalıyorsa sağlam biçimde
+gerekçelendirilmiş sayılır. Eylemin izin verilebilir olması da
+savunulmuş eğitsel ve etik öncüller içerir. Bu özellik yanıt tablosundan
+üretilemez. Öğretmen belirsizlik altında meşru ve genel olarak yararlı
+öğretim sunabilir; belirli bir eksikliğin teşhis edildiği yönündeki daha
+güçlü iddia ayrıca kanıt ister.</p>
+<h3 id="çözümlemenin-kapsamı">2.5 Çözümlemenin kapsamı</h3>
+<p>Yöntem; kavramsal ayrımları, kurgusal karşılaştırmaları, koşullu
+ispatı ve sonlu doğrulamayı birleştirir. Temel kutulama hesabı doğru
+görev yanıtını belirler. Dört aday yanıt kuralı, varsayılan aile
+içindeki ayırt edilebilirliği inceler. Bölüm 3.5-3.7’deki genişletme;
+gözlemler, yardım ve geçmişler değişirken karar koşullarını sınar.
+Hiçbir kural ailesinin gerçek öğrencilerin bütün stratejilerini
+kapsadığı ileri sürülmez. Yeni öğrenci gözlemi yapılmamış, nedensel
+öğretim etkisi tahmin edilmemiştir.</p>
+<p>Yayımlanmış çalışmalar belirli karşılaştırmalar için kullanılır.
+Değerlendirme tasarımındaki bir ayrım, sonuçtaki müdahalenin öğrenmeyi
+artırdığını kanıtlamadan kanıt toplamayı gerekçelendirebilir. Uygulamada
+öğrenci kullanılabilir bir yolla açıklayabilir, gösterebilir, soru
+sorabilir veya öğretmenin yorumuna itiraz edebilir. Kayıt, kararla
+ilgili bilgiyi ve kararı savunmak için gereken en az ek ayrıntıyı
+içermelidir.</p>
+<h3 id="doğrusal-ve-dairesel-gelişim-tümdengelim-ve-tümevarım">2.6
+Doğrusal ve dairesel gelişim, tümdengelim ve tümevarım</h3>
+<p>Doğrusal gelişim, adı konmuş bir genişlemeyi ifade eder: kalanı
+açıklamak, değişen koşulda kural uygulamak, gerekçeli genelleme kurmak
+veya katılım için kullanılabilir fırsat kazanmak. Açık bir önceki kayıt
+ve ölçüte göre değerlendirilir. Daha zor çalışma kâğıdı, daha yüksek
+toplam veya zamanın geçmesi tek başına bu gelişimi göstermez. Gereken
+erişim düzenlemesini sürdürmek ilerlemeyi mümkün kılabilir; yardımı
+kaldırmak eğitsel başarının genel tanımı değildir.</p>
+<p>Dairesel gelişim, ilişkiler üzerinden dönüşü ifade eder: öğrenci
+görevi dener veya sorgular; öğretmen kaydı inceler, açıklamayı ya da
+sunulan imkânı değiştirir ve yeni fırsat sağlar; sonuçlar sonraki karara
+bilgi verir. İlgili dayanak, fırsat veya savunulmuş yorum değiştiğinde
+döngü üretkendir. Aynı dayanaksız yanıtın onayını tekrarlamak bağımsız
+kanıt eklemez. Öğrenme henüz gözlenmeden erişimi onarmak da değerli bir
+sonuç olabilir. İlerleme ile geri dönüşün bu nedenle ayrı kayıtları
+gerekir.</p>
+<p>Tümdengelim, belirtilen öncüllerden sonuçlarına gider. Kutulama
+varsayımları denklem (1)’i; aday yanıt kuralı ve belirli yardım koşulu
+öngörülen toplamı verir. Aykırı gözlem; kayıt, kural ailesi veya
+kararlılık dâhil en az bir öncülü sorgulatır. Hangi öncülün yanlış
+olduğunu tek başına belirlemez. Geçerli çıkarım da ampirik ve normatif
+öncüllerin doğruluğunu kendi gerekçelerine bırakır.</p>
+<p>Tümevarımsal araştırma, gözlenmiş örneklerden kapsamı belirtilmiş
+geçici örüntüye gider. Öğrenci birkaç düzenlemeden kural önerebilir;
+öğretmen birkaç yanıttan açıklama geliştirebilir. Sonlu başarı listesi
+bu çıkarımları garanti etmez. Sonraki görev tanıdık yanıtı yeniden
+üretmek yerine canlı alternatifi açığa çıkarmalıdır. Bu makaledeki
+vakalar kurgusaldır. Araştırma biçimini ve sınırını gösterir;
+öğrencilerden alınmış ampirik örneklem oluşturmaz. Tanımlı sonlu aile
+sabitlendiğinde, doğru kaydedilmiş sonuçla uyuşmayan kuralı elemek
+koşullu tümdengelimdir; aileyi gerçek öğrencilere genişletmek kanıt
+gerektirir. İspatta kullanılan matematiksel tümevarım da tümdengelimsel
+yöntemdir ve ampirik genellemeden ayrılır.</p>
+<p>Bu iki çift kesişir; özdeş değildir. Tümdengelimsel öngörü yeni
+göreve veya önceki yorumun yeniden incelenmesine yön verebilir.
+Tümevarımsal öneri genişlemeyi veya düzeltmeyi başlatabilir. Araştırma
+yanlış öncüle dönerken müfredat ilerleyebilir. Kurucu çerçevede kuruluş
+yönleri de tümdengelim ve tümevarım adlarını taşır; bu ontolojik
+kullanımlar sınıf öngörüsünü kanıtlamaz. İlgili diğer makaleler, bu
+açıklamayı doğrulayan 58 bağımsız gözlem değil, kavramsal ayrımlar ve
+karşı örnekler sağlar.</p>
+<h2 id="kutulama-dizisinden-sonuçlar">3. Kutulama dizisinden
+sonuçlar</h2>
+<h3 id="altı-karşılaştırma-ve-öğretime-etkileri">3.1 Altı karşılaştırma
+ve öğretime etkileri</h3>
+<p>Bir grup, ortak kütüphane için kitap hazırlamaktadır. Matematiksel
+hedefler; bölmenin birimlerini yorumlamak, kullanılabilir taşıma
+kapasitesini belirlemek ve tam kutu kuralını gerekçelendirmektir. Etik
+hedefler doğru kayıt tutmayı, yardımı belirtmeyi, işi paylaşmayı ve
+hatayı saygıyla düzeltmeyi içerir. Tablo 2 altı kurgusal karşılaştırmayı
+belirtir. Öğretim yanıtları, öğrenci yeni kanıt sunduğunda
+değiştirilebilecek koşullu seçeneklerdir.</p>
+<p><strong>Tablo 2. Öğrenme kanıtı ve olası sonraki
+kararlar</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Durum</th>
+<th>Görev veya yardım karşılaştırması</th>
+<th>Sonraki öğretim kararı</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>C1. Yeni bağlamda aynı ilişki</td>
+<td>48 kitabın, kutu başına altı kitapla yerleştirildiği çözümden sonra
+öğrenci aynı kapasitede 72 defter için on iki kutu söyler. Nesneler ve
+sayılar değişirken ilişki sabittir.</td>
+<td>On ikinin neyi saydığını, toplamın ve kapasitenin sonucu nasıl
+belirlediğini sorun. Bu, öğretilmiş ilişkinin yeni bağlamda kullanımını
+yoklayabilir.</td>
+</tr>
+<tr class="even">
+<td>C2. Farklı niceliklerde aynı sayı</td>
+<td>Kutu başına altı kitapla 48 kitap için sekiz kutu gerekir. 48 kitabı
+altı kutuya dağıtmak kutu başına sekiz kitap verir. İki hesap da sekiz
+sonucunu verir.</td>
+<td>Birim veya yorum açık değilse soruları karşılaştırın; sabit olanı ve
+arananı belirleyen çizim, sözlü açıklama veya gösterim isteyin.</td>
+</tr>
+<tr class="odd">
+<td>C3. Ek boş rezerv</td>
+<td>Kapasitesi altı olan sekiz kutunun tümü kullanılabilirse 48 kitap
+taşınır. Bu sekiz kutudan birini boş tutmak yedi taşıma kutusu ve yalnız
+42 kitaplık yer bırakır. Gereken en az toplam dokuz olur.</td>
+<td>İki sürümü karşılaştırın; stokun yeterliliğinden önce taşıma için
+kullanılabilir kutu sayısını belirletin.</td>
+</tr>
+<tr class="even">
+<td>C4. Farklı yardımdan sonra aynı yanıt</td>
+<td>Üç öğrenci rezerv görevinde toplam dokuz kutu söyler. Biri kayıtlı
+göreve özgü ipucundan önce rezervi fark eder. Biri rezervi kontrol etme
+hatırlatmasından sonra yanıtlar. Biri hazır çözümü izler.</td>
+<td>Hangi desteğin ne zaman verildiğini kaydedin. Karşılaştırılabilir
+yeni görev, erişimi koruyup hedefle ilgili desteği değiştirerek
+öğrencinin ne yapabildiğini gösterebilir.</td>
+</tr>
+<tr class="odd">
+<td>C5. Önerilen kurala karşı örnek</td>
+<td>Öğrenci rezervi bölüme eklemeyi önerir. 50 kitap, altı kapasite ve
+bir rezerv için bu dokuz tam üçte bir verir. Sekiz dolu kutudan iki
+kitap artar; bunlara bir taşıma kutusu daha gerekir. Doğru toplam
+ondur.</td>
+<td>Kuralın kalan kitapları ve tam kutu koşulunu nasıl temsil etmesi
+gerektiğini sorun. Böylece taşıma sayısının neden yukarı yuvarlandığı
+yoklanır.</td>
+</tr>
+<tr class="even">
+<td>C6. Yeni görevde performans</td>
+<td>İki öğrenci hazır yöntem varken doğru rezerv yanıtını vermiştir.
+Daha sonra ikisine de erişilebilir yeni görev sunulur: 50 kitap, kutu
+başına altı kitap ve bir boş rezerv. Biri hazır yöntem olmadan onu
+gerekçelendirir, diğeri dokuzu tekrarlar.</td>
+<td>Sonraki kayıtlar uygulama hakkında farklı kanıt sağlar. İkinci
+öğrenciden kalana ne olduğunu göstermesini isteyin; düzeltme yapılırsa
+ardından başka uygun örneği inceleyin.</td>
+</tr>
+</tbody>
+</table>
+<p>C2’de aynı sayı görevin farklı yorumlarıyla uyumludur. Sayının neyi
+gösterdiğini sormak, ayrıştırılmamış başka bir bölme alıştırmasından
+daha bilgilendirici olabilir. C4, doğru yanıtın kaynağıyla ilgili sorunu
+gösterir. Hangi yardımın bulunduğunu bilen öğretmen, öğrencinin artık
+problemin hangi kısmını üstlenebildiğini sorabilir. C6 erişimi korur ve
+hazır yöntemi kullanma imkânını değiştirir; sonraki performans
+hakkındaki hükmün dayanağını belirginleştirir.</p>
+<h3 id="kutu-sayısı-için-koşullu-sonuç">3.2 Kutu sayısı için koşullu
+sonuç</h3>
+<p>n ve r negatif olmayan tam sayılar, c pozitif tam sayı olsun. Eş
+büyüklükte ve bölünmez n kitap vardır. Her kutu c kitap alır. Ayrıca r
+boş kutu rezerv olarak ayrılmalıdır. Modelde paketleme veya dağıtımla
+ilgili başka kısıt yoktur.</p>
+<p>Taşıma için k kutu kullanılırsa kapasite kc kitaptır. Bütün kitapları
+taşımak kc ≥ n gerektirir. c &gt; 0 ve k tam sayı olduğundan en küçük k,
+⌈n/c⌉ olur. Bu alt sınıra ulaşılır. n sayısını c’ye tam bölüm ve kalanla
+ayırın; tam gruplar için kutuları doldurun, kalan pozitifse bir kutu
+daha kullanın. r boş rezerv eklenince gereken en az toplam şöyledir:</p>
+<ol type="1">
+<li>K(n,c,r) = ⌈n/c⌉ + r.</li>
+</ol>
+<p>n = 0 olduğunda taşıma sayısı sıfırdır; açık rezerv koşulu K(0,c,r) =
+r verir. c = 1 olduğunda her kitap bir taşıma kutusu kullanır. İlişki
+pozitif tam sayı kapasiteyi ve ayrıca boş kalacak rezerv anlamını
+varsayar. Eş olmayan kitaplar, farklı kutu kapasiteleri veya kitapların
+birlikte yerleştirilmesine ilişkin kurallar başka model gerektirir.</p>
+<p>İspat, öğretmenin kontrol edebileceği yanıtı belirler. Öğrenci buna
+öğretilmiş kuralı uygulayarak, kalandan kural türeterek veya hazır
+örneği izleyerek ulaşabilir. Hangi gerekçeyi kendisinin sağlayabildiğini
+değerlendirmek için kayıt ve uygun izleme görevi gerekir. Bu temel
+sonucun öğrenci tarafından yeniden keşfi öğrenme açısından değer
+taşıyabilir.</p>
+<h3 id="izleyen-yanıt-gözlenmemişken-yoklama-seçmek">3.3 İzleyen yanıt
+gözlenmemişken yoklama seçmek</h3>
+<p>C4’te öğrenci hazır yöntem sonrasında doğru yanıt vermiştir. Sonraki
+yanıtın kaydedilmediğini varsayalım. Öğretmenin destekli performansa
+dayanağı vardır; öğrencinin kuralı görev çözümünü sağlayan yardım
+olmaksızın uyguladığına dayanağı yoktur. İzleyen görevi başarısız saymak
+gözlem uydurur. İlk yanıt doğru olduğu için başarılı saymak aynı
+yetersiz kanıtı iki kez kullanır. Pratik soru, bu eksikle birlikte
+sırada makul olarak ne yapılabileceğidir.</p>
+<p>Ek boş rezervle tam kutu kapasitesini açıklama hedefi korunsun. Uygun
+sonraki görev kullanılabilir erişimi korumalı ve değerlendirilen
+çıkarımı öğrencinin sunmasına fırsat vermelidir. Hazır çözüm satırını
+tekrarlayarak elde edilebilen aynı sayı zayıf ayırıcıdır. Pozitif kalan
+üreten küçük değişiklik, bir taşıma kutusuna daha neden ihtiyaç
+duyulduğunu sormayı sağlar. Böylece aday yoklama, görünür kılabileceği
+ayrımla gerekçelendirilir. Bu, yoklamanın öğrenmeyi artıracağını veya
+her öğretmenin zamanı için en iyi seçim olduğunu kanıtlamaz.</p>
+<p><strong>Tablo 3. Kanıt eksikleri ve gerekçeli sonraki
+eylem</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mevcut kayıt</th>
+<th>Açık olasılıklar</th>
+<th>Bu kapsamda gerekçeli sonraki eylem</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. İzleyen yanıt yok</td>
+<td>Öğrenci yeni örneği gerekçelendirebilir, ek öğretime ihtiyaç
+duyabilir veya yanıt fırsatı bulmamış olabilir.</td>
+<td>Olmayan yanıtı öğrenme kanıtı olarak yorumlamadan kullanılabilir
+izleme fırsatını kurun ve sunun.</td>
+</tr>
+<tr class="even">
+<td>B. Bilinen erişim engeli</td>
+<td>Öğrenci sunulan biçimde niceliklere ulaşamaz. Rezerv kuralını
+anlaması bu olayda yoklanmamıştır.</td>
+<td>Hedefi koruyarak sunum veya yanıt yolunu düzeltin; sonra uygun yanıt
+toplayın.</td>
+</tr>
+<tr class="odd">
+<td>C. Gözlenmiş kalan hatası</td>
+<td>Kullanılabilir yeni görevde öğrenci bölümü açıklar; pozitif kalanın
+ek taşıma kutusu gerektirmediğini düşünür.</td>
+<td>Bu belirli çıkarımı ele alın; sonraki uygun örnekte açıklama veya
+gösterim isteyin.</td>
+</tr>
+<tr class="even">
+<td>D. Mevcut kural açıklanmış</td>
+<td>Kullanılabilir yeni görevde öğrenci çözüm sağlayan yardım olmadan
+taşıma sayısını ve ek rezervi gerekçelendirir.</td>
+<td>Bu sınırlı performans sonucunu koruyun. Yeni görev, gösterilmiş
+adımı tekrarlamak yerine ilan edilmiş genişletmeyi inceleyebilir.</td>
+</tr>
+</tbody>
+</table>
+<p>A ile B erişim hakkında farklı iddia gerektirir. A, yolun
+kullanılamaz olduğuna kanıt vermez; B bilinen engeli varsayar. C
+belirtilen yardım koşullarında belirli çıkarıma ilişkin kanıt sağlar. D
+değerlendirilen performansın kanıtıdır. Zaman içindeki kalıcılığı, görev
+ailesi dışına aktarımı ve kişisel yeniliği açık bırakır. Böylece kayıt,
+her eksik alanı aynı telafi dersine dönüştürmeden sonraki eyleme gerekçe
+verir.</p>
+<p>Öneri bir ilgililik kuralına da ihtiyaç duyar. Mevcut yanıtın hangi
+makul yorumları farklı destek gerektirir? C’de kalan kitapları göstermek
+ilgilidir; çünkü bölümü anlamak ile bölünmez nesneleri yerleştirmek
+arasındaki farkı açar. Hedef basılı metni okumaksa bunu sesli
+niceliklerle değiştirmek değerlendirme hedefini değiştirir. Öğretmen
+yeni hedefi belirtmeli, önceki sonucu kendi kapsamında korumalıdır.
+Çekici yeni görev başka bir eski soruyu geriye dönük yanıtlayamaz.</p>
+<p>Öğretim seçimi, kaynakları sağlanmadan önce gerekçelendirilebilir.
+İzleme uzman veya ortak cihaz gerektiriyorsa öğretmen kullanılabilir
+fırsatı kurmalı ve çakışan taahhütleri çözmelidir. Tek randevunun ayrı
+olarak mümkün olması aynı kaynağın iki öğrenciye eşzamanlı hizmet
+verebildiğini kanıtlamaz. Alternatif destek veya sonraki oturum aday
+olabilir; kullanılabilirliği ayrıca kontrol edilmelidir. Koordinasyon
+sorumluluğu öğrencinin performansından ayrı incelenir.</p>
+<p>İzleyen görev daha sonra gerçekten sunulduğunda yeni görev ve fırsat
+kaydı oluşur. Sonucu yeni öğretim kararını destekleyebilir; önceki
+gözlem yokluğu kayıtlı kalır. Önceki fırsatın erişilemez olduğu
+biliniyorsa sonraki ders bu kaybı ortadan kaldırmaz. Koşullar
+bilinmiyorsa yeni ders geriye dönük engel bulgusu sağlamaz. Programın
+imkân sunması ve olaya özgü öğretim seçimi ayrı dayanaklarını korur.</p>
+<p>Dört geçmiş kurgusal kararlardır; öğrenci verisi değildir. Önerilen
+kaydın sonraki adıma ilişkin gerekçeyi nasıl değiştirdiğini gösterirler.
+Bu ayrımların öğretimi iyileştirdiğini, iş yükünü azalttığını veya
+bilginin kalıcılığını artırdığını sınamak, bu sonuçlara uygun gözlemler
+ve karşılaştırma gerektirir.</p>
+<h3 id="aynı-toplam-farklı-yoklamalar-gerektirdiğinde">3.4 Aynı toplam
+farklı yoklamalar gerektirdiğinde</h3>
+<p>Öğrenci hazır yöntem varken başlangıç sorusunu doğru yanıtlamıştır.
+Öğretmen pozitif kalan, rezerv, iki adım veya ileri uygulamadan
+hangisini ele alması gerektiğini öğrenmek ister. Fırsat ve yanıt
+kayıtları, yeni yoklamanın ne zaman kullanılabilir olduğunu ve
+öğrencinin ne zaman gerçekten denediğini belirler. Buradaki soru,
+gözlenen yanıtın belirli destek ihtiyaçlarını ayırıp ayırmayacağıdır.
+Açık alternatiflerin farklı tepki verdiği koşulu değiştirmek yeni
+gözlemi bilgilendirici kılabilir. Model kutulama yanıtına ilişkin
+kuralları karşılaştırır.</p>
+<p>Bölüm 3.2’nin varsayımları korunsun. Dört aday kuralın tam bölümü q =
+⌊n/c⌋ doğru hesapladığını varsayalım. Kurallar pozitif kalan için taşıma
+kutusu ekleme ve gereken boş rezervi ekleme bakımından farklılaşır.
+Kural kalan düzeltmesini yapıyorsa x = 1, yapmıyorsa x = 0 olsun.
+Rezervleri ekliyorsa y = 1, eklemiyorsa y = 0 olsun. Öğrenci yoklamalar
+boyunca bu kurallardan birini kararlı kullanıyorsa öngörülen toplam
+şöyledir:</p>
+<ol start="2" type="1">
+<li>T(x,y) = q + x · 1[n mod c &gt; 0] + y · r.</li>
+</ol>
+<p>Yoklamalar erişimi korur ve uygun olduğunda yeni sayılar kullanır.
+Öğretmen göreve özgü yardımı kaydeder; hazır çözümü göstermeden yanıt
+alır. Tablo, belirtilen dört kural altındaki öngörüleri verir.</p>
+<p><strong>Tablo 4. Aday yoklamalar ve öngörülen toplamlar</strong></p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Yoklama</th>
+<th style="text-align: right;">İki adım (1,1)</th>
+<th style="text-align: right;">Kalanı atlar (0,1)</th>
+<th style="text-align: right;">Rezervi atlar (1,0)</th>
+<th style="text-align: right;">İkisini atlar (0,0)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Karma M, n = 50, c = 6, r = 1</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td>Kalan R, n = 50, c = 6, r = 0</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="odd">
+<td>Rezerv E, n = 54, c = 6, r = 1</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+</tr>
+</tbody>
+</table>
+<p>M’de dokuz, iki farklı açıklamayla uyumludur. Sekiz taşıma kutusu ve
+bir boş rezerv planlayan öğrencinin kalan iki kitabın nereye gideceğini
+incelemesi gerekir. Dokuz taşıma kutusu ve sıfır rezerv planlayan
+öğrencinin boş kutunun neden ek olduğunu incelemesi gerekir. Kitap
+taşıyan ve boş kalan kutuları göstermesini istemek, yanıt her iki sayıyı
+veriyor ve yardım bunları sağlamıyorsa M içinde iki durumu ayırabilir.
+Değerlendirme yalnız toplamları kaydediyor ve sıfır veya bir rezerv
+kullanıyorsa tek yoklama dört kuraldan en az ikisini ayıramaz. Tam
+bölünme kalan düzeltmesini, sıfır rezerv rezerv düzeltmesini gizler;
+pozitif kalan ve bir rezerv M’deki çakışmayı üretir. R ve E’nin iki
+toplamı dört olasılığı ayırır. M daha önce dokuz vermişse, belirtilen
+kararlılık varsayımı altında R veya E’den biri kalan iki adayı
+ayırabilir.</p>
+<p>Bu sınır yanıt ve görev tasarımına bağlıdır. Pozitif kalan ile iki
+veya daha çok rezerv, sıfır, bir, r ve r + 1 olmak üzere farklı ek
+toplamlar verir. Örneğin altı kapasiteli kutularla 50 kitap ve iki
+rezerv, yukarıdaki dört sütunda 11, 10, 9 ve 8 verir. Bu yoklama tek
+rezervli göreve göre farklı bir talep ekler. Belirtilen öngörüleri
+ayıran yoklamada bile doğru sayı, başka olası stratejileri ve
+açıklamanın niteliğini kendi kanıtına bırakır. Hedefi koruyorsa ve
+öğrenci kullanabiliyorsa nesnelerle gösterim veya sözlü açıklama
+istenebilir.</p>
+<p>Öğrencinin reddettiği yoklama veya öğretmenin gözlemediği yanıt
+hiçbir kuralı elemez. Bilinen erişim engeli önce düzeltme gerektirir.
+Öngörülen toplamların dışındaki yanıt veya geri bildirim sonrası
+strateji değişikliği, niceliklerin yanlış anlaşılması olasılığı da dahil
+yeni kanıtı incelemeyi gerektirir. Öğretmen yoklamalar arasında bilerek
+ipucu verir veya öğretim yaparsa ikinci yanıtın yardım geçmişi yenidir.
+Ortak öngörüler girişimler boyunca kararlı kural varsayar. Bu,
+belirtilen varsayımlar altında belirli bir karar için yoklama seçme
+yoludur; izleme görevinin kuralı ne kadar iyi öğrettiğini tahmin
+etmez.</p>
+<h3 id="bir-yoklama-kuralı-belirlemeden-ne-zaman-kararı-destekler">3.5
+Bir yoklama, kuralı belirlemeden ne zaman kararı destekler?</h3>
+<p>H sonlu bir aday geçmiş veya yanıt kuralı kümesi, Γ mevcut kanıtla
+uyumlu boş olmayan altküme olsun. Her h için A(h), belirtilen hedef
+altında savunulmuş izin verilebilir sonraki eylemler kümesidir. Yalnız
+tek eylem içermek zorunda değildir. Geniş açıklama, hedefli açıklama ve
+sonraki yoklama, farklı maliyetlere sahip olsalar da meşru olabilir.
+Mevcut belirsizlik çözülmeden gerekçeli kalan küme şöyledir:</p>
+<ol start="3" type="1">
+<li>W(Γ) = Γ içindeki h’ler boyunca A(h) kümelerinin kesişimi; Γ boş
+değildir.</li>
+</ol>
+<p>Örneğin Tablo 4’te M dokuz döndükten sonra kararlı aday aile (0,1)
+ile (1,0)’ı bırakır. İlk geçmişte hedefli kalan açıklamasının, ikincide
+hedefli rezerv açıklamasının gerekçeli olduğunu varsayalım. Böylece her
+geçmişte hedefli bir eylem vardır; fakat kayıt henüz hangisi olduğunu
+belirlemez. Eğitsel öncüller izin veriyorsa iki adımı birlikte ele alan
+genel ders yine sunulabilir. Bunun kullanılabilir olması, başlangıçta
+hangi çıkarımın eksik olduğunu belirlemez.</p>
+<p>p(h), bilinen yardım koşulunda kullanılabilir ve hedefi koruyan
+yoklamanın sonucu olsun. Bu karşılaştırmada belirlenimcilik ve kararlı
+kural, model öncülleridir. Her olası gözlenmiş o sonucu için şu küme
+korunur:</p>
+<ol start="4" type="1">
+<li>Γ(o) = {h in Γ: p(h) = o}.</li>
+</ol>
+<p><strong>Koşullu önerme 1.</strong> Gözlenen sonuçtan eylem seçen bir
+politika, ancak ve ancak erişilebilir her sonuç için W(Γ(o)) boş değilse
+uyumlu bütün geçmişlerde gerekçelidir. Gereklilik açıktır: o sonrasında
+seçilen eylem, hâlâ o sonucunu üreten her geçmişte izin verilebilir
+olmalıdır. Yeterlilik için boş olmayan her kesişimden bir eylem seçip o
+sonuca atayın. İspat sonlu ve belirtilmiş eylem alanına ilişkindir; en
+iyi eylemi seçmez, olasılık atamaz ve eylemleri izin verilebilir kılan
+öncülleri kanıtlamaz.</p>
+<p>Bu nedenle yoklama, bazı geçmişleri ayıramasa da karara yeterli
+olabilir. İki kural aynı eylemi gerekçelendiriyorsa bu öncüller altında
+onları ayırmak o anki karara katkı sağlamaz. Buna karşılık ilgisiz
+birçok seçeneği ayıran yoklama, eylem açısından önemli iki seçeneği
+birlikte bırakabilir. Tablo 4 somut yararlı ayrımı gösterir: M dokuz
+döndükten sonra R veya E kalan iki kuralı ayırır. Aynı ve değişmemiş
+koşullarda ikinci M, belirlenimci model içinde bu ayrımı eklemez.</p>
+<p><strong>Koşullu önerme 2.</strong> Boş olmayan Γ′, Γ’nın altkümesiyse
+W(Γ), W(Γ′)’nün altkümesidir. Γ’nın tamamında izin verilebilir her eylem
+daha küçük kümenin tamamında da izin verilebilir kalır. Daha
+bilgilendirici ve tutarlı kanıt daha özgül eyleme izin verebilir. Bu,
+yeni gözlemin eğitsel sonucu her zaman iyileştirdiği öngörüsü değildir.
+Kanıt pratik engeli açığa çıkarabilir; yeni etik veya kaynak bilgisi
+yalnız Γ’yı daraltmak yerine A(h)’nin kendisini değiştirebilir.</p>
+<p>Uyumlu kümenin boş olması model veya kayıt sorunu sayılır. Öngörü
+dışındaki yanıt başka stratejiyi, işlem sürçmesini, yanlış anlaşılmış
+niceliği, değişmiş kuralı veya kayıt hatasını gösterebilir. Boş küme
+üzerindeki biçimsel kesişim her eyleme yetki vermek için kullanılmaz.
+Öğretmen teşhisten önce kayda ve göreve döner.</p>
+<h3 id="yardım-yoklamanın-açığa-çıkaracağı-ayrımı-silebilir">3.6 Yardım,
+yoklamanın açığa çıkaracağı ayrımı silebilir</h3>
+<p>Bölüm 3.4’teki ikili yanıt özellikleri h = (x,y) olsun. Sınırlı
+gösterim için yardım kalan düzeltmesini sağlıyorsa a = 1, rezerv
+düzeltmesini sağlıyorsa b = 1 olsun. Öğrencinin verilen adımları o
+girişimde doğru izlediği varsayılsın. Geçici destekli yanıt
+şöyledir:</p>
+<ol start="5" type="1">
+<li>Yardım altındaki T = q + max(x,a) · 1[n mod c &gt; 0] + max(y,b) ·
+r.</li>
+</ol>
+<p>Bu ifade destekli yanıtı anlatır; yardım almanın anlamayı kalıcı
+değiştirdiği iddiası değildir. M’de rezerv adımını vermek hem (1,1) hem
+(1,0) kuralına on ürettirir; iki adımı vermek bütün kurallara on
+ürettirir. Bu yanıtları yardımsız öngörülerle elemek, iki çıkarımı da
+öğrencinin sağladığına ilişkin kanıt uydurur. Doğru uyumluluk hesabı
+gerçekten bulunan yardımı kullanır.</p>
+<p><strong>Tablo 5. M’de farklı yardımlarla aynı doğru
+toplam</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bu girişimdeki yardım</th>
+<th>On toplamıyla uyumlu kurallar</th>
+<th>Sınırlı çıkarım</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Yalnız hedefi koruyan erişim</td>
+<td>(1,1)</td>
+<td>Bu aile içinde iki düzeltme de öğrencinin kuralında temsil
+edilir.</td>
+</tr>
+<tr class="even">
+<td>Rezerv adımı verilmiş</td>
+<td>(1,1), (1,0)</td>
+<td>Kalan özelliği ayrılır; öğrencinin rezerv özelliği çözümlenmemiş
+kalır.</td>
+</tr>
+<tr class="odd">
+<td>Kalan adımı verilmiş</td>
+<td>(1,1), (0,1)</td>
+<td>Rezerv özelliği ayrılır; öğrencinin kalan özelliği çözümlenmemiş
+kalır.</td>
+</tr>
+<tr class="even">
+<td>İki adım da verilmiş</td>
+<td>Dört kuralın tamamı</td>
+<td>Destekli toplam bu kurallar arasında ayrım sağlamaz.</td>
+</tr>
+<tr class="odd">
+<td>Hangi yardımın verildiği bilinmiyor</td>
+<td>Uyumlu yardım geçmişleri üzerinden birleşim</td>
+<td>En elverişli veya en elverişsiz yardım geçmişini varsaymayın.</td>
+</tr>
+</tbody>
+</table>
+<p>Tablo, adımları tam izlemeye ilişkin açık öncüllere dayanır. Kısmen
+anlaşılan ipucu, reddedilmiş öneri veya hedef çıkarımı gerektiren
+gösterim farklı davranabilir. Bağımsız kuralın tamamı açısından ölçüte
+uygun sayılmayan yanıt bile, savunulmuş model daha dar çıkarımı
+destekliyorsa yardımın sağlamadığı bileşene ilişkin kanıt taşıyabilir.
+Bilinmeyen yardım bazen böyle bir bileşeni belirlenmiş bırakır;
+belirsizlik bilinen her şeyi atma gerekçesi değildir.</p>
+<p>R ile E arasında öğretim yapmak da karşılaştırmayı değiştirir. Ders
+öncesindeki herhangi bir kuraldan ders sonrasındaki herhangi bir kurala
+geçişe izin verilirse iki toplam tek kararlı ders öncesi kuralı
+belirlemez. Örneğin R’de dokuz ve ardından E’de on, öğretim öncesi (1,0)
+ile sonrası (0,1)’i birleştirebilir; iki girişimi tek bir (1,1) kuralı
+yönetmiş olmayabilir. Geçiş modeli bu olasılıkları ancak gerekçeyle
+sınırlar. Kayıtları sıraya koymak bu öncülü sağlamaz.</p>
+<h3 id="ortak-belirsizlik-pratik-erişim-ve-koşullu-plan">3.7 Ortak
+belirsizlik, pratik erişim ve koşullu plan</h3>
+<p>İki öğrencinin de M’de dokuz söylediğini varsayalım. Güvenilir ek
+kayıt, kimliğini belirtmeden tam birinin şu anda (0,1), diğerinin (1,0)
+kullandığını söylesin. İki ortak geçmiş vardır. Ayrı marjinal
+olasılıklar dört ortak geçmişe izin vermez. Birinci öğrencinin ölçüte
+uygun R yoklaması, varsayılan modelde ortak geçmişi belirler: sekiz
+(0,1)’e, dokuz (1,0)’a karşılık gelir. Tam bir kişi öncülü, ikinci
+tanılayıcı gözlem olmadan ikinci öğrenciye koşullu atamayı destekler.
+Bu, ikinci öğrencinin performansını gözlemek değil, o öncül altında
+çıkarımdır.</p>
+<p>Ek kayıt yalnız en az birinin desteğe ihtiyaç duyduğunu söylüyorsa
+veya stratejiler değiştiyse aynı kestirme gerekçelenmez. Aynı sınıfta
+bulunmak tam bir kişi ilişkisini kurmaz. Öğrenciler üzerinden bildirilen
+toplam, hiçbir öğrenciyi adlandırmadan genel planı daraltabilir;
+bireysel atıf ortak kaydın gerçekten belirlediği şeye uymalıdır. Böylece
+toplulaştırılmış kanıt ile bireysel kanıt ayrımı korunur.</p>
+<p>Karar kullanılabilir fırsat da ister. Kâğıt üzerinde bütün aday
+kuralları ayıran yoklama pratikte erişilemez olabilir veya hedeflenen
+değerlendirme dışında sayısal talep içerebilir. Bölüm 3.4’teki iki
+rezervli yoklama, bu talep düşünülmeden tek rezervli değerlendirmenin
+yerine otomatik konulamaz. Hedefi koruduğunda ve öğrenci
+kullanabildiğinde nesnelerle veya sözlü bileşen yanıtı alternatif
+olabilir.</p>
+<p>Destek ortak kullanılıyorsa her biri ayrı olarak son tarihe sığan
+randevular aynı cihaz, tercüman veya öğretmen için yarışabilir. Koşullu
+plan birlikte uygulanabilir takvimi ve her seçim öncesi mevcut bilgiyi
+içermelidir. İnceleme alındısı tek başına kaynağı kullanılabilir kılmaz.
+Geç fakat yararlı oturum kendi değerini korur; önceki kaçırılmış fırsat
+kayıtlı kalır. Öğrenme eksikliği kusurlu kişiyi belirlemez; hiçbir
+aritmetik takvim ceza yetkisi vermez.</p>
+<h3 id="doğrulama-ve-sonucun-sınırı">3.8 Doğrulama ve sonucun
+sınırı</h3>
+<p>Sonlu genişletme, sonuca bağlı açık politikaları önerme 1’in kesişim
+koşuluyla bağımsız karşılaştırır. Dört kuralın boş olmayan 15 altkümesi,
+iki eylemli alanda boş olmayan izin verilebilir eylem kümelerinin 81
+ataması ve M, R, E ile iki rezervli yoklama kullanılır. 4.860
+yapılandırma uyuşur. Bu, belirtilen sonlu teoremin uygulama kontrolüdür;
+ampirik sıklık veya örnekleme yoluyla genel ispat değildir.</p>
+<p>Ayrı kontroller, boş olmayan kural altkümesi, dört yoklamadan biri ve
+dört varsayılan yardım koşulundan birinin 240 birleşimini inceler.
+Doğrudan destekli öngörüler uyumlu geçmiş hesabıyla eşleşir. Boş olmayan
+bütün kanıt daraltmaları önerme 2’yi korur. Açık örnekler; verilen
+yanıttan yanlış teşhisi, bilinmeyen yardımı, ulaşılamayan yanıtı, boş
+başlangıç kaydını, yoklamalar arasında değişen kuralları ve iki
+öğrencili ortak ilişkiyi sınar. Eski kutulama ve yoklama hesaplarının
+mevcut türetimleri ve kontrolleri korunur; yeni iş sayılmazlar.</p>
+<p>Bu kontroller iç tutarlılığı değerlendirir. Dört kuralın belirli
+çocuğu tanımladığını, belirtilen ipucunun izlendiğini, seçilen eylemin
+izin verilebilir olduğunu veya yoklamanın kullanılabilir olduğunu
+kanıtlamazlar. Bu öncüller eğitsel ve kanıtsal sorulardır. Kalibre
+edilmiş olasılıksal model başka kararlara dayanak olabilir; burada
+olasılık, gizil yetenek puanı veya beklenen öğretim kazanımı tahmin
+edilmez.</p>
+<h3 id="öğretimden-sonra-bir-kararı-ileri-taşımak">3.9 Öğretimden sonra
+bir kararı ileri taşımak</h3>
+<p>Önerme 2’deki daralma sonucu; hedef, aday durum ve izin verilebilir
+eylem öncülleri sabit kaldığında geçerlidir. Öğretim, değerlendirilen
+durumu değiştirebilir. Sonraki yanıt bu nedenle gözlem kadar geçiş
+üzerinden de yorumlanmalıdır. h, kalıcı öğrenci türünü değil, belirli
+fırsattaki yanıt kuralını adlandırsın. Γ_t mevcut kayıtla uyumlu
+kuralları içersin. Gerekçelendirilmiş D_t bağıntısı, aradaki olay öncesi
+ve sonrasındaki izin verilen (h,h’) çiftlerini içerir. Öngörülen aday
+küme:</p>
+<ol start="6" type="1">
+<li>Γ^-_(t+1) = {h’ : Γ_t içinde, (h,h’) D_t içinde olacak bir h
+vardır}.</li>
+</ol>
+<p>Kullanılabilir p yoklaması, bilinen s yardımı ve kaydedilmiş o yanıtı
+için güncelleme:</p>
+<ol start="7" type="1">
+<li>Γ_(t+1) = {h’ : h’ Γ^-<em>(t+1) içindedir ve P</em>(p,s)(h’) =
+o}.</li>
+</ol>
+<p>Burada P, denklem (5)’teki destekli yanıt öngörüsüdür. Bilinmeyen
+yardım, uyumlu yardım koşulları üzerinden birleşim gerektirir.
+Gözlenmemiş veya kullanılamaz yanıtta böyle eleme yapılamaz; eksik
+kanıtın gerekçesi açık tutularak öngörülen küme korunur. Boş öngörü veya
+güncelleme, model ya da kayıt sorununa işaret eder. Boş kesişim
+üzerinden her eylemi gerekçelendiremez. Değişen hedef yeni değerlendirme
+bağlamı ister; yalnız denklem (7) iki ölçütü karşılaştırılabilir
+kılmaz.</p>
+<p><strong>Koşullu önerme 3.</strong> Önceden gerekçelendirilmiş a
+eylemi, geçişten sonra ve yeni yanıttan önce, ancak ve ancak boş olmayan
+öngörü kümesindeki her h’ için A_(t+1)(h’) içinde kalıyorsa sağlam
+biçimde izin verilebilirdir. Gereklilik, erişilebilir her sonraki durumu
+incelemekten; yeterlilik, uyumlu her sonraki durumun a’ya izin
+vermesinden çıkar. Yanıttan sonra aynı ölçüt boş olmayan güncel kümeye
+uygulanır. Bu, önceki eylem ölçütünün zamana bağlı durumlara
+uygulanmasıdır. Geçiş yasası veya en iyi öğretim eylemini kurmaz.</p>
+<p>Özdeşlik bağıntısı ve değişmeyen eylem öncülleri altında denklem (7),
+olağan kanıt daralmasına indirgenir. Daha az sınırlayıcı bağıntıda
+öngörü kümesi genişleyebilir. Bu model içinde değişime ilişkin sınırlama
+gerekçelendirilemiyorsa H × H içindeki bütün çiftler ihtiyatlı çalışma
+alanında tutulmalıdır. Bir sonraki durumu sırf dersin onu düzeltmesi
+amaçlandı diye elemek, istenen öğrenme sonucunu varsaymaktır.</p>
+<p>Somut karşılaştırmada, ölçüte uygun M = dokuz yanıtı (0,1) ve (1,0)’ı
+bırakır. Ardından ölçüte uygun R = sekiz yanıtı, kararlı kural öncülü
+altında (0,1)’i belirler: kalan atlanmakta, rezerv temsil edilmektedir.
+Öğretmen kalanı açıklar. D_t, öğrencinin (0,1)’de kalmasına veya (1,1)’e
+geçmesine izin versin. Her iki sonraki durum rezervi temsil eder; yalnız
+biri kalanı temsil eder. Yeni R = dokuz yanıtı, tanımlı aile içinde
+düzelmiş sonraki durumu ayırır. Gecikmeli kalıcılığı, açıklamanın
+nedensel etkisini veya her sonraki görevde değişmeyen stratejiyi
+kanıtlamaz. Değişim sınırsız bırakılırsa R = dokuz, (1,0)’ı da kabul
+eder ve rezerv açık kalır. Geçiş varsayımı bu nedenle gerçek gerekçe
+yükü taşır.</p>
+<p>Geri besleme kaydı; önceki hatayı, sunulan açıklamayı ve sonraki
+performansı ayrı olaylar olarak korur. Önceki ihtiyacı silmeden ve
+sürekli ustalık vaat etmeden belirli bir düzeltme yoklamasını bitirmeyi
+gerekçelendirebilir. İlerleme, ölçüte uygun kanıtta veya kullanılabilir
+fırsatta belirlenmiş değişim gerektirir; aynı kayıttan tekrar geçmek
+yeterli değildir.</p>
+<h3 id="öneriden-yeni-uygulamaya-işlenmiş-döngü">3.10 Öneriden yeni
+uygulamaya işlenmiş döngü</h3>
+<p>Tablo 6, iki çıkarım yönü ile iki gelişim yönünün bir kurgusal derste
+nasıl çalışabildiğini belirtir. Satırlar önceki koşullar altında seçim
+önerir; öğretim denemesi bildirmez.</p>
+<p><strong>Tablo 6. Her adımın gerekçesini ayıran öğretim
+döngüsü</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fırsat</th>
+<th>Öğrencinin katkısı veya görev</th>
+<th>Çıkarım işi</th>
+<th>Sonraki sınırlı karar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kural öner</td>
+<td>Kutu başına altı kitap ve bir boş rezervle 48 ve 54 kitabı düzenle;
+toplam = bölüm + rezerv öner.</td>
+<td>Sonlu örnekler aday kural düşündürür; tam bölünme kalan sorununu
+gizler.</td>
+<td>Gerekçe ve alternatifleri ayırabilecek bir örnek iste.</td>
+</tr>
+<tr class="even">
+<td>Karşı örnekle karşılaş</td>
+<td>50 kitap, altı kapasite ve bir rezervi dene; sekiz dolu taşıma
+kutusu ile kalan iki kitabı ayır.</td>
+<td>Bölünmezlik koşulu, kesirli toplamı tam kutu yanıtı olarak
+çürütür.</td>
+<td>Rezervi eklemeden önce başka taşıma kutusunun neden gerektiğini
+kur.</td>
+</tr>
+<tr class="odd">
+<td>Mevcut açığı bul</td>
+<td>Kullanılabilir yoldan, hedef adımlar sunulmadan M = dokuz ve sonra R
+= sekiz gözle.</td>
+<td>Kararlı kural öngörüleri, dört kural ailesinde (0,1)’i
+belirler.</td>
+<td>Kalan adımını açıkla; erişim düzenlemesini koru.</td>
+</tr>
+<tr class="even">
+<td>Öğretimden sonra incele</td>
+<td>62 kitap, altı kapasite ve sıfır rezerv sun; ilgili açıklamayla
+verilen on bir yanıtı bu fırsatta kalan adımını destekler.</td>
+<td>Belirtilen geçiş üzerinden öngör; yeni yanıtı alternatiflerle
+karşılaştır.</td>
+<td>Desteklenen bileşeni kaydet. Rezerv iddiası kendi dayanağını
+ister.</td>
+</tr>
+<tr class="odd">
+<td>Genişlet ve geri dön</td>
+<td>Rezervin hangi anlamda kullanıldığını sor; sonra uygun gecikmeli
+görev sun ve yoruma itiraz imkânı ver.</td>
+<td>Kuralın kapsamını sına; görev anlamı değişirse öncülü yeniden
+incele.</td>
+<td>Genişlet, desteği sürdür veya yalnız etkilenen iddiayı yeniden
+aç.</td>
+</tr>
+</tbody>
+</table>
+<p>Son genişletme matematiksel olarak önemlidir. Denklem (1)’de r
+rezerv, ek boş kutulardır. Stokta zaten B kutu varsa ve bunların r
+tanesi boş kalacaksa, uygulanabilirlik B ≥ r için (B - r)c ≥ n koşulunu
+sorar. 50 kitap, altı kapasite ve on toplam kutuda bir kutuyu ayırmak
+mümkündür; ikisini ayırmak mümkün değildir. Öğrencinin bu değişimi
+belirleme gerekçesi, o kapsamda yorumlama kanıtı verir. Öğretmen,
+değişen hedefi fark etmeden yeni soruyu eski formülle
+puanlamamalıdır.</p>
+<p>Gelişim ortak çevreyi de ilgilendirebilir. Yeni kullanılabilir cihaz
+sonraki görevi mümkün kılıyorsa erişim kazanımını öğrenme sonucundan
+ayrı kaydet. İki öğrenci aynı anda aynı cihaza ihtiyaç duyuyorsa dersler
+birlikte uygulanabilir plan gerektirir. Duyarlı sınıf, bu kayıtlardan
+sunulan imkânı düzeltebilir; her öğrencinin gerçekleşmiş öğrenmesi ayrı
+soru olarak kalır.</p>
+<p>§3.9-3.10 zamansal genişletmesi de kontrol edildi. Bağıntısal
+görüntüler, 983.040 ayarda açık önceki-sonraki durum sayımıyla eşleşti.
+İleri olay geçmişleri ile sıralı güncelleme, 230.400 geçiş, yoklama ve
+yardım profilinde eşleşti. Ek 36.450 eylem üyeliği karşılaştırması,
+gerekçeyi taşıma koşulunu kontrol etti; aday küme değiştiğinde önceden
+gerekçeli 5.536 eylem örneği gerekçesini korumadı. Bunlar tanımlı sonlu
+yapılandırmaların sayılarıdır; insan öğrenmesi veya başarısızlığı
+oranları değildir.</p>
+<h3 id="fiilen-verilen-yardıma-ilişkin-kayıt-neyi-gösterebilir">3.11
+Fiilen verilen yardıma ilişkin kayıt neyi gösterebilir?</h3>
+<p>Öğretmen doğru toplamı gördüğünde önce o etkinlikte hangi yardımın
+verildiğini inceleyebilir. İlk görev M’de 50 kitap, kutu başına altı
+kitap ve bir boş yedek için ölçüte uygun cevap dokuz olsun. Denklem (2)
+altında bağdaşan kurallar H₉ = {(0,1), (1,0)} kümesidir. Öğrenci sonra
+aynı kapasite ve yedek kutu koşuluyla 52 kitabı yerleştirsin. İkinci
+görevde toplam ondur. Bu karşılaştırma için öğrencinin kuralının ilk
+görevden ikinci cevaba kadar sabit kaldığını, verilen düzeltme adımını
+izlediğini ve cevaptan önce göreve özgü yalnızca bir adımın verildiğini
+varsayalım. Verilen adım ya kalan kitaplar için kutu ekleme adımı Sᵣ =
+(1,0) ya da boş yedek kutu ekleme adımı Sₑ = (0,1) olsun. Her iki
+görevde de kullanılabilir sunum ve cevap yolları korunur.</p>
+<p><strong>Tablo 7. İkinci görevde öngörülen toplamlar ve fiilen verilen
+yardım</strong></p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>M = dokuz sonrasında bağdaşan kural</th>
+<th style="text-align: right;">Kalan adımı verilir Sᵣ</th>
+<th style="text-align: right;">Yedek adımı verilir Sₑ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>(0,1), kalan adımını atlar</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="even">
+<td>(1,0), yedek adımını atlar</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table>
+<p>Bölüm sekizdir ve dört kitap kalır. Denklem (5) dört birleşime
+uygulandığında tablodaki sonuçlar elde edilir. P_s(h), ikinci görevde h
+kuralı ve fiilen verilen s adımı için destekli öngörü olsun. On
+gözlendikten sonra bağdaşan ortak küme şöyledir:</p>
+<ol start="8" type="1">
+<li>C(10) = {(h,s) : h, H₉ içindedir, s, {Sᵣ,Sₑ} içindedir, P_s(h) = 10}
+= {((0,1),Sᵣ), ((1,0),Sₑ)}.</li>
+</ol>
+<p>Kalan adımının verildiğini belirten güvenilir kayıt ilk çifti
+belirler. Yedek adımının verildiğini gösteren kayıt ikinci çifti
+belirler. Belirtilen varsayımlar altında diğer düzeltme adımı o
+etkinlikte öğrencinin kuralına atfedilebilir. Yalnızca on kutuluk
+toplamı veya bir aracın kullanılabilir olduğunu kaydetmek iki çifti de
+mümkün bırakır. Her iki marjinal kümede ikişer değer bulunur. Kartezyen
+çarpımları, gözlenen toplamın dışladığı iki birleşimi geri getirir. İki
+kayıt arasındaki ilişki, ayrı listelerde kaybolan bilgiyi taşır.</p>
+<p>Bu ayrım öğretmene açık soruyu ele almak için iki yol sunar. Soru
+öğrencinin o etkinlikte hangi adımı sağladığıysa mevcut kayıt, tam
+olarak hangi adımın ne zaman verildiğini açıklığa kavuşturabilir.
+Öğrenci adımı işitip işitmediğini, görüp görmediğini veya izleyip
+izlemediğini belirtebilir. Soru öğrencinin şimdi hangi adımı
+seçebildiğiyse ve öğretim boyunca kararlılık doğrulanmamışsa, önceki
+kayıt §3.9’daki geçiş üzerinden yorumlanır. Yeni ve kullanılabilir bir R
+veya E yoklaması, kendi bileşenine ilişkin güncel kanıt verebilir. İki
+bileşen hakkında hüküm vermek için uygun gözlemler ve aralarındaki
+kararlılık veya değişime ilişkin gerekçeli öncüller gerekir. Değişim
+kısıtsızsa, Sᵣ doğrulansa ve toplam on olsa bile destekli görevde (0,1)
+ile (1,1) mümkün kalır. İki adımın da verilmiş olması mümkünse bu yardım
+koşulu da hesaba katılır ve toplam kuralları ayırmaya yetmeyebilir.
+Kalan bütün geçmişlerde aynı açıklama uygunsa öğretmen daha dar bir tanı
+ileri sürmeden o açıklamayı yapabilir. Bu karşılaştırmayı desteklemek
+için kayıtta görevle ilgili adım ve verildiği zaman bulunması
+yeterlidir.</p>
+<h2 id="tartışma">4. Tartışma</h2>
+<h3 id="ipucu-ve-sonraki-öğretime-hazırlanma">4.1 İpucu ve sonraki
+öğretime hazırlanma</h3>
+<p>Gick ve Holyoak’ın analoji usulünde hedef problem önce önceki öyküyü
+kullanmaya yönelik açık ipucu olmadan, ardından böyle bir ipucuyla
+denenir. Bu, analojiyi iki koşulda fark etme ve uygulama kanıtını
+ayırır. İpuçlu girişim önceki denemeden sonra gelir. Buradaki kullanım,
+ipucunun sırasını ve içeriğini kayda dahil etmektir (Gick ve Holyoak
+1983, 10-11 ve 31-33).</p>
+<p>Schwartz ve Bransford, psikoloji öğretiminde öğrencilerin karşıt
+örnekleri incelemesini, sonraki açıklamayı ve daha sonraki tahminlerini
+karşılaştırdı. Çalışmaları, ilgili ayrımları fark ettikten sonra
+öğrencinin açıklamadan ne öğrenebildiğini incelemek için gerekçe verir.
+Sekizin iki anlamını karşılaştırmak, öğrencinin önceden karşılaştığı
+soruya birimler hakkındaki sonraki açıklamanın yanıt olmasını
+sağlayabilir. Önerilen kutulama dersi kendi ortamından kanıt gerektirir
+(Schwartz ve Bransford 1998, 475-476 ve 500-504).</p>
+<p>Deslauriers ve diğerleri, eş içerikle karşılaştırılan giriş düzeyi
+fizik derslerinde bildirilen öğrenme hissi ile hemen yapılan test
+performansının ters yönlerde farklılaştığını buldu. Öğrencinin bildirimi
+güven, çaba veya engel hakkında soru sormaya gerekçe verebilir. Görev ve
+değerlendirmesi başka kanıt sağlar. Bastani ve diğerlerinin lise
+matematik deneyinde sınırsız üretken öğretici verilen öğrenciler
+alıştırmada daha başarılı, araçsız değerlendirmede kontrol grubundan
+daha düşük puanlıydı. Koruyucu sınırlamalar içeren sürüm olumsuz sonucun
+büyük kısmını azalttı. Bu çalışmalar değerlendirme koşullarını
+belirtmeye ve öğrencinin gerçekten kullandığı yardımı sormaya gerekçe
+verir (Deslauriers ve diğerleri 2019; Bastani ve diğerleri 2025).</p>
+<p>Rittle-Johnson, Siegler ve Alibali ondalık kavramları, usulleri ve
+problem temsillerini ayırdı. İlk deneyde bazı büyüklük soruları
+yanıltıcı tam sayı kuralıyla doğru yanıtlanabiliyordu. Yazarlar bunu
+puanlama tasarımında ele aldı; problem temsillerine ilişkin açıklamaları
+da inceledi. Karşılaştırma, iki makul kural arasındaki farkı hangi
+yanıtın açığa çıkaracağını sormayı destekler. Çalışmaları ondalık
+kesirlerle ilgilidir; Tablo 4’ün öngörüleri bu makalenin varsayılan
+kutulama ailesine ilişkindir (Rittle-Johnson, Siegler ve Alibali 2001,
+349-351, Tablo 2).</p>
+<p>Kanıt merkezli değerlendirme tasarımı, iddiaları, görev özelliklerini
+ve gözlenen işin yorumunu bağlar. Mislevy, Steinberg ve Almond’ın
+çerçevesi görev, kanıt ve öğrenci modellerini ayırır; açıklanmamış
+puandan geniş yeterlik çıkarmak yerine bu bağları açmayı destekler
+(2003, görev ve kanıt modelleri bölümleri).</p>
+<p>Koedinger ve Aleven, bilgi verme ve vermeme dengesini yardım ikilemi
+olarak ele alır (2007, öz). Onların sorusu öğrenmeyle ilgilidir.
+Buradaki uyumluluk savı sonraki kararın gerekçesiyle ilgilidir; yanıt
+öngörülerinden en iyi öğretim yardımı miktarını belirleyemez.</p>
+<h3 id="sonraki-karar-öğrencinin-konumu-ve-kullanılabilir-destek">4.2
+Sonraki karar, öğrencinin konumu ve kullanılabilir destek</h3>
+<p>Doğruluk, kapasite ve gerekçeli müdahale farklı soruları yanıtlar. Bu
+inceleme, olaya özgü kapsamda sonraki yoklama veya açıklamaya gerekçe
+sağlar. Genel akıl yürütme kapasitesi hakkında bir sav, görevler ve
+koşullar arasında karşılaştırılabilir kanıt gerektirir. Daha basit
+mevcut değerlendirme modeli aynı gerekçeli kararları sağlıyorsa ek
+ayrımların değeri uygulamadaki katkılarıyla değerlendirilmelidir.</p>
+<p>Bir itiraz, ayrıntılı kayıtların öğretimi iyileştirmeden iş yükü
+getirmesidir. Yalnız açık çıkarım veya eylem açısından önemli farklar
+kaydedilmelidir. C2’de birimler hakkındaki kısa soru yeterli olabilir.
+Sorun yineleniyorsa, verilmiş yanıt bağımsız kanıt sanılıyorsa veya
+erişim başkasının kontrolündeyse daha kapsamlı kayıt yararlı olabilir.
+Öğrencinin yanıtını açıklaması veya yoruma itiraz etmesi için
+kullanılabilir yol bulunmalıdır. Yanlış yanıt kişinin değerini
+azaltmaz.</p>
+<p>Yardım kullanmak meşru öğrenme olabilir. Doğru bildirim; açık
+beklenti altında ve bunu anlama fırsatı varken ilgili katkının
+belirtilip belirtilmediğiyle ilgilidir. Öğreticinin belgelenmemiş
+müdahalesi öğrencinin dürüst olmadığını kanıtlamaz. Öğretmenin gerekçeli
+şüphesi araştırmayı haklı kılabilir; kusur iddiası bilgi, tercih ve
+kontrol hakkında ayrıca kanıt ister. İlk kusurun sorumluluğu açıkken
+bile kaynağı veya ölçütü düzeltme yükümlülüğü sürebilir.</p>
+<h3 id="belirleme-öğrenme-ve-yarışan-eğitsel-gerekçeler">4.3 Belirleme,
+öğrenme ve yarışan eğitsel gerekçeler</h3>
+<p>Yanıtı değerlendirmenin kendisi de biçimlendirir. Açıklama istemek,
+öğrencinin önceden gözden kaçırdığı koşulu fark etmesini sağlayabilir.
+Bu eğitsel açıdan değerli olabilir; sonraki açıklama artık değişmiş
+geçmişe aittir. Sözlü açıklama dil talepleri getirebilir; sessizlik
+kaygıyı, reddi veya kullanılabilir yanıt yolunun yokluğunu yansıtabilir.
+Uygun olduğunda pratik gösterim başka adaydır. Hedefe başvurmadan hiçbir
+biçime ayrıcalık verilmez.</p>
+<p>Başka itiraz, bütün uyumlu geçmişlerde gerekçe arayan katı standardın
+aşırı temkinli olabilmesidir. Standart, olağan öğretimdeki her makul
+eylemi değil, belirtilen öncüller altında sağlam gerekçeyi işaretler.
+Genel yardım, geri alınabilir öğretim denemesi veya olasılığa dayalı
+seçim başka eğitsel gerekçelerle savunulabilir. Bu dayanaklarıyla
+açıklanmalıdırlar. Model başlangıç olasılığı uydurmaya veya belirsizliği
+teşhis edilmiş eksiklik diye adlandırmaya izin vermez.</p>
+<p>Teşhisin de maliyeti olabilir. Yoklama zaman ve dikkat tüketir,
+öğrenciye yük getirebilir ve yararlı öğretimi geciktirebilir. İzin
+verilebilir eylem kalan geçmişler arasında ortaksa ve daha fazla ayrımın
+başka gerekçeli amacı yoksa o anki karar için her varsayımı çözmek
+gereksizdir. Ciddi erişim veya iyilik hali ihtiyacı görünüyorsa bununla
+ilgilenmek daha temiz puan toplamaktan önce gelebilir. Etik öncelik,
+araştırmanın amacını ve tarzını yönlendirir; psikolojik ölçüm sonucu
+değildir.</p>
+<p>Bu nedenle teolojik temel, normatif hüküm, koşullu aritmetik ve
+ampirik öğrenme kanıtı uygun rollerinde kalır. Sınıf modeli manevi
+konumu, nihai hükmü veya kişinin kalıcı değerini ölçmez. Sınırlı ölçütte
+yinelenen başarı kendi kapsamında anlamlı kanıttır; kalıcı aktarım ve
+yöntemin nedensel etkisi hakkında iddia uygun zamanda
+karşılaştırılabilir gözlem gerektirir.</p>
+<h3 id="tamamlanan-geri-besleme-döngüsü-neyi-gösterir">4.4 Tamamlanan
+geri besleme döngüsü neyi gösterir?</h3>
+<p>Öğrenmenin yinelemeli açıklamasının eğitimde yakın öncülleri vardır.
+Rittle-Johnson, Siegler ve Alibali ondalık öğrenmede kavramsal bilgi,
+işlemler ve problem temsili ilişkilerini; Mislevy, Steinberg ve Almond
+iddialar, gözlenebilir çalışma ve değerlendirme modelleri bağını
+inceler. Buradaki ek, daha dar bir gerekçelendirme sorununu ele alır:
+aynı müdahale öğrenciye yardım edebilir ve sonraki kararın uygulandığı
+kanıtsal durumu değiştirebilir. Denklem (6)-(7), kalibre edilmiş geçiş
+olasılıkları vermeden ve bu yaklaşımlara üstünlük göstermeden değişimi
+açık eder.</p>
+<p>Döngünün birden çok meşru sonucu olabilir. Yeni açıklama o anki
+soruyu çözebilir; erişim onarımı gözlem bekleyen fırsat yaratabilir;
+itiraz yanlış ölçütü ortaya çıkarabilir; tutarsız kanıt daha geniş aday
+model gerektirebilir. Bunlar tek başarı puanında birleştirilmemelidir.
+Pratik durma ölçütü, mevcut kaydın uygulanabilir ve izin verilebilir
+sonraki eylemi gerekçelendirip gerekçelendirmediğini ve ek teşhisin
+ayrıca savunulmuş amacı olup olmadığını sorar. Sırf mümkün diye başka
+ayrım toplamak gereksiz yük getirebilir. Gecikmeli yoklama, öğrencinin
+değerini sınırsız kanıtlama talebi olarak değil, kalıcılık iddiası
+önemli olduğunda gerekçelendirilir.</p>
+<p>Gelecekteki ampirik karşılaştırma, sonuçları incelemeden önce hedef
+kararı, mevcut uygulamayı, kaydedilen yardımı ve izlem aralığını
+belirtmelidir. Dayanaksız teşhis iddialarını, kaçırılmış gerekçeli
+eylemleri, kullanılabilir erişimi, iş yükünü ve öğrenci sonuçlarını
+ayırmalıdır. Bir ölçütte iyileşme, hepsinde iyileşmeyi göstermez. Güven
+veren döngü veya daha ayrıntılı kayıt bu gözlemlerin yerini tutmaz.</p>
+<h2 id="sınırlılıklar-ve-sonuç">5. Sınırlılıklar ve sonuç</h2>
+<p>Fiilen verilen yardıma ilişkin kayıt, önceki cevabın hangi bölümünü
+öğrencinin sağladığını açıklığa kavuşturabilir. Kaydın dayanağı göreve,
+zamana ve öğrencinin kuralının hangi koşullarda değişebildiğine
+bağlıdır. Öğretmen buna göre mevcut kaydı netleştirmeye, kullanılabilir
+yeni bir yoklama sunmaya veya kalan olasılıkların hepsinde gerekçeli
+olan öğretimi vermeye karar verebilir.</p>
+<p>Kutulama modeli eş büyüklükte bölünmez kitaplar, pozitif tam sayı
+kapasite ve ek boş rezerv varsayar. Yanıt modeli, dört kuralın bölümü
+doğru hesapladığını ve geçişler açıkça modellenmedikçe belirtilen
+kuralın yoklama dizisinde kararlı kaldığını varsayar. Gerçek öğrenciler
+tahmin edebilir, işlem hatası yapabilir, strateji değiştirebilir,
+sözcükleri yanlış anlayabilir veya başka kural kullanabilir. Koşullu
+teorem ilan edilmiş sonlu geçmiş alanını ele alır; alanın içerik
+bakımından yeterliliği sayımla kanıtlanmaz.</p>
+<p>Kayıt, iki okuyucudan aynı kayıt içinde hedefi, değişen özelliği,
+yardımı, yanıtı ve sonraki gerekçeli eylemi belirlemeleri istenerek
+incelenebilir. Ayrışmaları eksik bilgiyi veya belirsiz ölçütü açığa
+çıkarabilir. Pratik değer çalışması gerçek öğretmenleri ve öğrencileri,
+uygun karşılaştırmayı, önceki karşılaşmaları, yardım zamanını, erişim
+koşullarını, iş yükünü ve izleyen sonuçları gerektirir. Burada böyle
+çalışma yapılmamıştır.</p>
+<p>Olmayan izleme yanıtı, başarı veya başarısızlık uydurmak yerine
+kullanılabilir fırsat kurma çabasını gerekçelendirir. Gözlenen yanıt;
+öğrencinin sağladığına, yardımın sağladığına ve kalan alternatiflere
+göre farklı sonraki adımlara dayanak olabilir. Açık eylem öncülleri
+altında yoklama, erişilebilir her yanıtın uyumlu geçmişlerinde ortak
+izin verilebilir eylem bıraktığında karar için yeterlidir. Bu, her yanıt
+kuralını belirlemekten daha azını, başka bir doğru sayı almaktan daha
+fazlasını gerektirebilir. Savunulabilir sonraki karar öğrencinin onurunu
+korur, kanıtsal kapsamını belirtir ve düzeltmeye açık kalır.</p>
+<p>Doğrusal ve dairesel gelişim, bu karar için ayrı sınamalar sağlar.
+İlki hangi belirli anlayışın veya fırsatın genişlediğini sorar.
+İkincisi, sonuçların ve itirazların ilgili öncülü, sunulan imkânı veya
+eylemi değiştirmek üzere geri dönüp dönmediğini sorar. Tümdengelimsel
+sonuçlar önerilen her kuralı disipline eder; tümevarımsal araştırma
+uygulamayı ve kapsamı ayırt edici örneklere açık tutar. Öğretimden sonra
+önceki gerekçeyi ileri taşımak, erişilebilir sonraki durumların
+gerekçelendirilmiş açıklamasını gerektirir. Ortaya çıkan döngü, yeni
+olay önceki sonucu yalnız onaylamak yerine kararı değiştirebildiği için
+düzeltilebilirdir.</p>
+<h2 id="beyanlar">Beyanlar</h2>
+<p>Karşılaştırmalar kurgusaldır. Katılımcı verisi toplanmadı. Yazım,
+çeviri, seçili kaynak denetimleri ve sonlu hesaplarda yapay zekâ
+araçlarından yararlanıldı.</p>
+<h2 id="kaynakça">Kaynakça</h2>
+<p>Bastani, Hamsa, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı,
+and Rei Mariman. 2025. ‘Generative AI without guardrails can harm
+learning: Evidence from high school mathematics’. <em>Proceedings of the
+National Academy of Sciences</em> 122 (26), e2422633122. <a
+href="https://doi.org/10.1073/pnas.2422633122">Article</a>. <a
+href="https://doi.org/10.1073/pnas.2518204122">Affiliation
+correction</a>.</p>
+<p>Deslauriers, Louis, Logan S. McCarty, Kelly Miller, Kristina
+Callaghan, and Greg Kestin. 2019. ‘Measuring actual learning versus
+feeling of learning in response to being actively engaged in the
+classroom’. <em>Proceedings of the National Academy of Sciences</em> 116
+(39), 19251-19257. <a
+href="https://doi.org/10.1073/pnas.1821936116">DOI</a>.</p>
+<p>Gick, Mary L., and Keith J. Holyoak. 1983. ‘Schema induction and
+analogical transfer’. <em>Cognitive Psychology</em> 15 (1), 1-38. <a
+href="https://doi.org/10.1016/0010-0285(83)90002-6">DOI</a>. <a
+href="https://gwern.net/doc/psychology/1983-gick.pdf">Reading
+copy</a>.</p>
+<p>Koedinger, Kenneth R., and Vincent Aleven. 2007. ‘Exploring the
+Assistance Dilemma in Experiments with Cognitive Tutors’.
+<em>Educational Psychology Review</em> 19, 239-264. <a
+href="https://doi.org/10.1007/s10648-007-9049-0">DOI</a>.</p>
+<p>Mislevy, Robert J., Linda S. Steinberg, and Russell G. Almond. 2003.
+<em>On the Structure of Educational Assessments</em>. CSE Report 597.
+Los Angeles: University of California, Los Angeles, CRESST. <a
+href="https://cresst.org/wp-content/uploads/TR597.pdf">Report</a>.</p>
+<p>Rittle-Johnson, Bethany, Robert S. Siegler, and Martha Wagner
+Alibali. 2001. ‘Developing Conceptual Understanding and Procedural Skill
+in Mathematics: An Iterative Process’. <em>Journal of Educational
+Psychology</em> 93 (2), 346-362. <a
+href="https://doi.org/10.1037/0022-0663.93.2.346">DOI</a> <a
+href="https://siegler.tc.columbia.edu/wp-content/uploads/2020/10/2001-Siegler-Alibali.pdf">Reading
+copy</a>.</p>
+<p>Schwartz, Daniel L., and John D. Bransford. 1998. ‘A time for
+telling’. <em>Cognition and Instruction</em> 16 (4), 475-522. <a
+href="https://aaalab.stanford.edu/papers/time_for_telling.pdf">Author-hosted
+publication</a>.</p>
+</main>
+</body></html>
