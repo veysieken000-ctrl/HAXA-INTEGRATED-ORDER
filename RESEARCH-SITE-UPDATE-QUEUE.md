@@ -6,7 +6,7 @@ Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **52/73**.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-KOTULUK-01@UNVERSIONED.
+**Sıradaki açık kayıt:** Y03-KOTULUK-01@v03-r01.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -114,23 +114,23 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 46. [x] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · Katalog 49 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25471270) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/index.html) · [Yayın](publications/Y03-OPTIMALLIK-01/v03-r01/index.html) · [Yayın alındısı](publications/Y03-OPTIMALLIK-01/v03-r01/SITE-PUBLICATION-RECEIPT.json)
 47. [x] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · Katalog 48 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25471268) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html) · [Yayın](publications/A27/v04-r01/index.html) · [Yayın alındısı](publications/A27/v04-r01/SITE-PUBLICATION-RECEIPT.json)
 48. [x] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html) · [Yayın](publications/Y03-EMEK-EMANET-01/v03-r01/index.html) · [Yayın alındısı](publications/Y03-EMEK-EMANET-01/v03-r01/SITE-PUBLICATION-RECEIPT.json)
-49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_SHOWCASE_HANDOFF`
-50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_SHOWCASE_HANDOFF`
-51. [ ] **A07 — Fıtrî düzen ve iradî etik** · v09 · `AWAITING_SHOWCASE_HANDOFF`
-52. [ ] **A08 — Niyet, eylem, sonuç ve sorumluluk** · v09 · `AWAITING_SHOWCASE_HANDOFF`
-53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_SHOWCASE_HANDOFF`
-54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · v02 · `AWAITING_SHOWCASE_HANDOFF`
+49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · Katalog 56 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498039) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/index.html)
+50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · Katalog 58 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25498117) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html)
+51. [ ] **A07 — Fıtrî düzen ve iradî etik** · Katalog 54 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25497921) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/index.html)
+52. [ ] **A08 — Niyet, eylem, sonuç ve sorumluluk** · Katalog 55 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25498002) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A08/v10-r01/index.html)
+53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · Katalog 60 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25498186) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/index.html)
+54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · Katalog 57 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498176) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html)
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_SHOWCASE_HANDOFF`
-56. [ ] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · v02 · `AWAITING_SHOWCASE_HANDOFF`
-57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
+56. [ ] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · Katalog 59 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498201) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/index.html)
+57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Katalog 53 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25497933) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html)
 58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 61. [x] **A20 — Zanistarast’ta ahlaki ve hukuki talepler çatıştığında** · Katalog 42 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455079) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A20/v08-r01/index.html) · [Yayın](publications/A20/v08-r01/index.html) · [Yayın alındısı](publications/A20/v08-r01/SITE-PUBLICATION-RECEIPT.json)
 62. [x] **A18 — Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet** · Katalog 41 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455077) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html) · [Yayın](publications/A18/v08-r01/index.html) · [Yayın alındısı](publications/A18/v08-r01/SITE-PUBLICATION-RECEIPT.json)
 63. [x] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · Katalog 43 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25455081) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html) · [Yayın](publications/A19/v09-r01/index.html) · [Yayın alındısı](publications/A19/v09-r01/SITE-PUBLICATION-RECEIPT.json)
-64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · v08-r01 · `AWAITING_SHOWCASE_HANDOFF`
-65. [ ] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · v07 · `AWAITING_SHOWCASE_HANDOFF`
+64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · Katalog 62 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25498140) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html)
+65. [ ] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · Katalog 61 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25498203) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/index.html)
 66. [ ] **A17 — İkinci estetik değerlendirme ne ekler?** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 67. [ ] **A16 — Estetik deneyim, sanatsal üretim ve güzellik** · v07 · `AWAITING_SHOWCASE_HANDOFF`
 68. [ ] **ANADOLU-MILLET-01 — Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet** · v03 · `AWAITING_SHOWCASE_HANDOFF`
