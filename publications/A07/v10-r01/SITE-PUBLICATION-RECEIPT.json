@@ -1,0 +1,450 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "A07",
+  "code": "NK-AXIO-21",
+  "queue_position": 51,
+  "scientific_version": "v10-r01",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-21T17:34:33.913355+00:00",
+  "publication_commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+  "deployment": {
+    "id": 50858944109,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/50858944109",
+    "head_sha": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "published_version_doi": "10.5281/zenodo.25497921",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25497921",
+  "doi_link": "https://zenodo.org/records/25497921",
+  "zenodo_version_doi_verification": {
+    "article_id": "A07",
+    "doi": "10.5281/zenodo.25497921",
+    "version": "v10-r01",
+    "language": "eng",
+    "http_status": 200,
+    "record_url": "https://zenodo.org/records/25497921"
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A07.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "file": "article/A07-EN-v10-r01.docx",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.docx",
+      "bytes": 32602,
+      "sha256": "90220476c42b01eb1bb3235f7ca8ba3d20ab07b8a0555da98278c9cc53487dfb",
+      "git_blob": "111830d42fa8546c04bfb742db71a38c2bb82b94",
+      "language": "en",
+      "format": "docx"
+    },
+    {
+      "file": "article/A07-EN-v10-r01.fulltext.json",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.fulltext.json",
+      "bytes": 49693,
+      "sha256": "fe27df4d39cf5a810779c2c8c6d4c881892534f1b2cb6a5bfbca42d556fed273",
+      "git_blob": "a6e0f63480288ca3be4f550458eba1d89f6451b0",
+      "language": "en",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/A07-EN-v10-r01.html",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.html",
+      "bytes": 55977,
+      "sha256": "8072b875580056033c224f91a7a8c744c950a525ce513956c857b4f0e095ae13",
+      "git_blob": "9f99288a179cf50a7b4e00f16867cbdc4285c823",
+      "language": "en",
+      "format": "html"
+    },
+    {
+      "file": "article/A07-EN-v10-r01.md",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.md",
+      "bytes": 47525,
+      "sha256": "6c2100a3c7bea35dedcc8f182e8bb70ba08bb8be6c78dba64f049c4e2a423296",
+      "git_blob": "42b07aaad4baab928e24b039cb9707e441232d25",
+      "language": "en",
+      "format": "md"
+    },
+    {
+      "file": "article/A07-EN-v10-r01.pdf",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.pdf",
+      "bytes": 255020,
+      "sha256": "9d52007f3ea7f86ba68468aea82cabee704509cfc3d8f1ce1d1a61ea1e1a520e",
+      "git_blob": "9e45bf404253a4eac28b233279710b599c1b1b75",
+      "language": "en",
+      "format": "pdf"
+    },
+    {
+      "file": "article/A07-KU-v10-r01.docx",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.docx",
+      "bytes": 32195,
+      "sha256": "3caaa6363c2ff84d4cad6e72865bbfcf4f3ce8763731c5238e2a7ca7426b7548",
+      "git_blob": "c7887560b2470dc2d5bb146acf9d3525f6dd13dd",
+      "language": "kmr",
+      "format": "docx"
+    },
+    {
+      "file": "article/A07-KU-v10-r01.fulltext.json",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.fulltext.json",
+      "bytes": 54352,
+      "sha256": "e6cef7d5a1f18be26caf6f2c8839c024c454c4522270eb0cbb22c82ec8421f1b",
+      "git_blob": "4a6ca5b27d0847cddd8bb51b0cb0cc26c2666c0d",
+      "language": "kmr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/A07-KU-v10-r01.html",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.html",
+      "bytes": 60638,
+      "sha256": "647dd2865badc302173cd19d4b70a60afde8b054e52155e6528820a2a811c021",
+      "git_blob": "e70a5849340726d55185ca74ca6012dac61d9a1b",
+      "language": "kmr",
+      "format": "html"
+    },
+    {
+      "file": "article/A07-KU-v10-r01.md",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.md",
+      "bytes": 52371,
+      "sha256": "25be57b068a691aa680b93dcd424bf93c4134c9c3d5af6294849b78165268442",
+      "git_blob": "54b0c32f8405f8dba2d3586137393289e0429c35",
+      "language": "kmr",
+      "format": "md"
+    },
+    {
+      "file": "article/A07-KU-v10-r01.pdf",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.pdf",
+      "bytes": 249772,
+      "sha256": "07e655c296800dd39151681d848039d5d340fe3ab6a11bcc9820e397321c2d71",
+      "git_blob": "5ada3d24f7ff8ba6d8492508e7ab7edc192b833e",
+      "language": "kmr",
+      "format": "pdf"
+    },
+    {
+      "file": "article/A07-TR-v10-r01.docx",
+      "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.docx",
+      "bytes": 33080,
+      "sha256": "470838ee1b8984a5b383815b7f7332e226cea3fc46cd72ea11cba435a086512e",
+      "git_blob": "98fc7ee8d1f6fa7a0c44e3a52f6208acf33cf627",
+      "language": "tr",
+      "format": "docx"
+    },
+    {
+      "file": "article/A07-TR-v10-r01.fulltext.json",
+      "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.fulltext.json",
+      "bytes": 57493,
+      "sha256": "ae19e755b59a8c5b4c6f02e58876cf7e925dd9fed641c896be14e383770d1ce8",
+      "git_blob": "0d15597f1f1bd8c389c9afd0a7f4457636c7db37",
+      "language": "tr",
+      "format": "fulltext.json"
+    },
+    {
+      "file": "article/A07-TR-v10-r01.html",
+      "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.html",
+      "bytes": 63657,
+      "sha256": "4853904d786aded84f91c2d18a7eab19c74909862f8ddefcc41d7ab1ff6e9881",
+      "git_blob": "bcfec41192389e7356774fe215a03791d94d396e",
+      "language": "tr",
+      "format": "html"
+    },
+    {
+      "file": "article/A07-TR-v10-r01.md",
+      "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.md",
+      "bytes": 54860,
+      "sha256": "3b403100dd74a1e2dd8ef2dcf285174aae276124b4a5ae1c82df5daeb4843f48",
+      "git_blob": "8205ab47f1934a6c73c578439e9b2560e37716f6",
+      "language": "tr",
+      "format": "md"
+    },
+    {
+      "file": "article/A07-TR-v10-r01.pdf",
+      "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.pdf",
+      "bytes": 225021,
+      "sha256": "b192aed50ba7d8a50d5c13f578f2596128607842e5f71a6b603cf01e95cc7f05",
+      "git_blob": "b52531b977f349145222c62b9304e43452898f82",
+      "language": "tr",
+      "format": "pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 30,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "ahlak.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ahlak.html",
+        "http_status": 200,
+        "bytes": 10430,
+        "sha256": "ab84e5b8285d64a738496f4749f3e3a326c7b02a1b57f20c15e91a3c01f389e2",
+        "git_blob": "acfab20185e4944991371395cbbe501fb7d7eef8"
+      },
+      {
+        "path": "hebun.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/hebun.html",
+        "http_status": 200,
+        "bytes": 11625,
+        "sha256": "c27a5b94e2459427e24640f77bc91f3c47fa42f69f641c6bee63e6794c63e0b9",
+        "git_blob": "ae2360775479acd84f74e10e196400f379db9ce6"
+      },
+      {
+        "path": "makaleler/A07.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A07.html",
+        "http_status": 200,
+        "bytes": 3529,
+        "sha256": "08a342b0fe987ac592125dabc650c2c39f4164f8bd308a225e374b84fe125f59",
+        "git_blob": "7a3af61a0841b95fa6644739836cb048c4056e0f"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42850,
+        "sha256": "de7bcb23cb2fb43665b5ccb87b1807c402c1c2a7d31818231b864bdf404a6dd4",
+        "git_blob": "a531493c60c0d3aa6ba7cc13495ad8059decb80a"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 120850,
+        "sha256": "eef827d57e165cf05f188d2fabd7cee2fa8d68df34aafc0124f4debc36faf69f",
+        "git_blob": "7863a075e239797da71e466c91e5d4e6b79c7e95"
+      },
+      {
+        "path": "publications/A07/v10-r01/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/CITATION.bib",
+        "http_status": 200,
+        "bytes": 263,
+        "sha256": "90caab4077e064dcec9245a6ce8cfd1ebf1d23d4495522553ba13ac1162b8f6c",
+        "git_blob": "9d06a20bda621b85c02de85c65aae42d3b35156b"
+      },
+      {
+        "path": "publications/A07/v10-r01/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 9913,
+        "sha256": "d405434ae031a2298929ab9657f3eb9e12f14645f7315247ac39477cafd8e968",
+        "git_blob": "652d02d693f69a9d1c0c798d45738b2aaa65cdc5"
+      },
+      {
+        "path": "publications/A07/v10-r01/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 11041,
+        "sha256": "a142d9f772e7fa1c11a5cb5d38884ae12e3834dbafd0fa3fb0a812f5fc01fe71",
+        "git_blob": "ab2db984673f3eaae4d19ae8acafee99c2916f62"
+      },
+      {
+        "path": "publications/A07/v10-r01/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 16204,
+        "sha256": "5d8016cd3944916b31cd267ec83e1fdb72ccd6c65568c4927d70447bfc2313a7",
+        "git_blob": "29c3d4cefbcf84bc7258eeeb61e52defb4c42b84"
+      },
+      {
+        "path": "publications/A07/v10-r01/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2138,
+        "sha256": "22f4c380206c9e6ea43d3d7a881299d7f47ba221c43fc9ba9e6ebb7320cb9f78",
+        "git_blob": "1a4c8f2e04ac4282c1074dc6686b2be5a02e3321"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.docx",
+        "http_status": 200,
+        "bytes": 32602,
+        "sha256": "90220476c42b01eb1bb3235f7ca8ba3d20ab07b8a0555da98278c9cc53487dfb",
+        "git_blob": "111830d42fa8546c04bfb742db71a38c2bb82b94"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 49693,
+        "sha256": "fe27df4d39cf5a810779c2c8c6d4c881892534f1b2cb6a5bfbca42d556fed273",
+        "git_blob": "a6e0f63480288ca3be4f550458eba1d89f6451b0"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.html",
+        "http_status": 200,
+        "bytes": 55977,
+        "sha256": "8072b875580056033c224f91a7a8c744c950a525ce513956c857b4f0e095ae13",
+        "git_blob": "9f99288a179cf50a7b4e00f16867cbdc4285c823"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.md",
+        "http_status": 200,
+        "bytes": 47525,
+        "sha256": "6c2100a3c7bea35dedcc8f182e8bb70ba08bb8be6c78dba64f049c4e2a423296",
+        "git_blob": "42b07aaad4baab928e24b039cb9707e441232d25"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-EN-v10-r01.pdf",
+        "http_status": 200,
+        "bytes": 255020,
+        "sha256": "9d52007f3ea7f86ba68468aea82cabee704509cfc3d8f1ce1d1a61ea1e1a520e",
+        "git_blob": "9e45bf404253a4eac28b233279710b599c1b1b75"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.docx",
+        "http_status": 200,
+        "bytes": 32195,
+        "sha256": "3caaa6363c2ff84d4cad6e72865bbfcf4f3ce8763731c5238e2a7ca7426b7548",
+        "git_blob": "c7887560b2470dc2d5bb146acf9d3525f6dd13dd"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 54352,
+        "sha256": "e6cef7d5a1f18be26caf6f2c8839c024c454c4522270eb0cbb22c82ec8421f1b",
+        "git_blob": "4a6ca5b27d0847cddd8bb51b0cb0cc26c2666c0d"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.html",
+        "http_status": 200,
+        "bytes": 60638,
+        "sha256": "647dd2865badc302173cd19d4b70a60afde8b054e52155e6528820a2a811c021",
+        "git_blob": "e70a5849340726d55185ca74ca6012dac61d9a1b"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.md",
+        "http_status": 200,
+        "bytes": 52371,
+        "sha256": "25be57b068a691aa680b93dcd424bf93c4134c9c3d5af6294849b78165268442",
+        "git_blob": "54b0c32f8405f8dba2d3586137393289e0429c35"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-KU-v10-r01.pdf",
+        "http_status": 200,
+        "bytes": 249772,
+        "sha256": "07e655c296800dd39151681d848039d5d340fe3ab6a11bcc9820e397321c2d71",
+        "git_blob": "5ada3d24f7ff8ba6d8492508e7ab7edc192b833e"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.docx",
+        "http_status": 200,
+        "bytes": 33080,
+        "sha256": "470838ee1b8984a5b383815b7f7332e226cea3fc46cd72ea11cba435a086512e",
+        "git_blob": "98fc7ee8d1f6fa7a0c44e3a52f6208acf33cf627"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.fulltext.json",
+        "http_status": 200,
+        "bytes": 57493,
+        "sha256": "ae19e755b59a8c5b4c6f02e58876cf7e925dd9fed641c896be14e383770d1ce8",
+        "git_blob": "0d15597f1f1bd8c389c9afd0a7f4457636c7db37"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.html",
+        "http_status": 200,
+        "bytes": 63657,
+        "sha256": "4853904d786aded84f91c2d18a7eab19c74909862f8ddefcc41d7ab1ff6e9881",
+        "git_blob": "bcfec41192389e7356774fe215a03791d94d396e"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.md",
+        "http_status": 200,
+        "bytes": 54860,
+        "sha256": "3b403100dd74a1e2dd8ef2dcf285174aae276124b4a5ae1c82df5daeb4843f48",
+        "git_blob": "8205ab47f1934a6c73c578439e9b2560e37716f6"
+      },
+      {
+        "path": "publications/A07/v10-r01/article/A07-TR-v10-r01.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/article/A07-TR-v10-r01.pdf",
+        "http_status": 200,
+        "bytes": 225021,
+        "sha256": "b192aed50ba7d8a50d5c13f578f2596128607842e5f71a6b603cf01e95cc7f05",
+        "git_blob": "b52531b977f349145222c62b9304e43452898f82"
+      },
+      {
+        "path": "publications/A07/v10-r01/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/en.html",
+        "http_status": 200,
+        "bytes": 56034,
+        "sha256": "1bfe6461b926c49fb5c474a0cc9523125f80d877d8a5d0acf2963a7ad0ef60d2",
+        "git_blob": "526e1dc2205a0eda1a825a83e3484e1d115f1470"
+      },
+      {
+        "path": "publications/A07/v10-r01/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/index.html",
+        "http_status": 200,
+        "bytes": 3841,
+        "sha256": "ab069d3fc24a476da28eb8c6de02169922fe43cda2d4022c36bb37b58b04e530",
+        "git_blob": "143205dcce02e1a8b0e85672b6d153842e5735bc"
+      },
+      {
+        "path": "publications/A07/v10-r01/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/ku.html",
+        "http_status": 200,
+        "bytes": 60695,
+        "sha256": "ef17c1a349765fd38d4c97f75e0114d57dd706d922269d9b7a059427dbcd88ed",
+        "git_blob": "75b8d83bb282e86e9bc003a33ca2174a49900483"
+      },
+      {
+        "path": "publications/A07/v10-r01/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/style.css",
+        "http_status": 200,
+        "bytes": 985,
+        "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+        "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+      },
+      {
+        "path": "publications/A07/v10-r01/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/tr.html",
+        "http_status": 200,
+        "bytes": 63714,
+        "sha256": "d3e6aa084b459c1b699bf31ceaae7edde108bc65fe5cbd9c6db73cb4153aef3c",
+        "git_blob": "66a5dbb93d80fecc59eb9b11512205eca9ccf02f"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/FILE-MANIFEST.json"
+}

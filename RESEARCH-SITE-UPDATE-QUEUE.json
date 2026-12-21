@@ -39,8 +39,8 @@
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "completed": 52,
-    "unchecked": 21
+    "completed": 54,
+    "unchecked": 19
   },
   "ordered_items": [
     {
@@ -9616,8 +9616,8 @@
       "title": "Fıtrî düzen ve iradî etik",
       "scientific_version": "v10-r01",
       "queue_key": "A07@v10-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/A07.html",
       "required_languages": [
@@ -9625,7 +9625,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25497921",
       "zenodo_record_url": "https://zenodo.org/records/25497921",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -9791,7 +9791,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v10-r01",
+      "current_reading_route": "publications/A07/v10-r01/index.html",
+      "site_publication_commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/index.html",
+        "files": 30,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25497921",
+        "checked_at": "2026-12-21T17:34:33.913355+00:00",
+        "receipt_path": "publications/A07/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A07/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "c1ebef3df05341dbeaf81884cfd52ae9ce7ce9fe",
+        "receipt_sha256": "e8baa64a741b30ab147c6aa66af18d9cd91be1c3b0f51a6bab0d1ebf0d920867",
+        "pages_run_id": 50858944109,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 52,
@@ -10572,8 +10591,8 @@
       "title": "Newroza Kawa Aksiyolojisi",
       "scientific_version": "v01-r01",
       "queue_key": "NK-AXIO-C08@v01-r01",
-      "checked": false,
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "article_route": "makaleler/NK-AXIO-C08.html",
       "required_languages": [
@@ -10581,7 +10600,7 @@
         "tr",
         "kmr"
       ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
+      "handoff_state": "TERMINAL_STAGE",
       "published_version_doi": "10.5281/zenodo.25497933",
       "zenodo_record_url": "https://zenodo.org/records/25497933",
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
@@ -10747,7 +10766,26 @@
         "doi_registry_verified": true
       },
       "doi_bearing_publication_language": "en",
-      "matching_turkish_source_verified": false
+      "matching_turkish_source_verified": true,
+      "current_public_version": "v01-r01",
+      "current_reading_route": "publications/NK-AXIO-C08/v01-r01/index.html",
+      "site_publication_commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+      "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-AXIO-C08/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-AXIO-C08/v01-r01/index.html",
+        "files": 29,
+        "downloads": 15,
+        "published_version_doi": "10.5281/zenodo.25497933",
+        "checked_at": "2026-12-21T17:34:33.913355+00:00",
+        "receipt_path": "publications/NK-AXIO-C08/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-AXIO-C08/v01-r01/SITE-PUBLICATION-RECEIPT.json",
+        "receipt_git_blob": "11616c0e3080024a6048b4a676e85244eeb3c9e0",
+        "receipt_sha256": "1b4d0c71ab08f9f7ab88c3d30d478852697bc0a54d77903bfbc89fe1073c51bf",
+        "pages_run_id": 50858944109,
+        "pages_conclusion": "success"
+      }
     },
     {
       "queue_position": 58,
@@ -12218,35 +12256,6 @@
       }
     },
     {
-      "queue_position": 51,
-      "article_id": "A07",
-      "code": "NK-AXIO-21",
-      "scientific_version": "v10-r01",
-      "target_version": "v10-r01",
-      "queue_key": "A07@v10-r01",
-      "title": "Fıtrî düzen ve iradî etik",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/A07/v10-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25497921",
-      "zenodo_record_url": "https://zenodo.org/records/25497921",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 51
-      }
-    },
-    {
       "queue_position": 52,
       "article_id": "A08",
       "code": "NK-AXIO-25",
@@ -12360,35 +12369,6 @@
       "public_files_reference": {
         "collection": "ordered_items",
         "queue_position": 56
-      }
-    },
-    {
-      "queue_position": 57,
-      "article_id": "NK-AXIO-C08",
-      "code": "NK-AXIO-C08",
-      "scientific_version": "v01-r01",
-      "target_version": "v01-r01",
-      "queue_key": "NK-AXIO-C08@v01-r01",
-      "title": "Newroza Kawa Aksiyolojisi",
-      "status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "checked": false,
-      "claim": null,
-      "required_languages": [
-        "en",
-        "tr",
-        "kmr"
-      ],
-      "handoff_state": "ENQUEUED_REQUIRES_SITE_SOURCE_CHECK",
-      "showcase_stage_complete": true,
-      "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-      "source_publication_record": "publications/NK-AXIO-C08/v01-r01/PUBLICATION.json",
-      "published_version_doi": "10.5281/zenodo.25497933",
-      "zenodo_record_url": "https://zenodo.org/records/25497933",
-      "matching_turkish_source_verified": false,
-      "public_files_reference": {
-        "collection": "ordered_items",
-        "queue_position": 57
       }
     },
     {
@@ -13207,15 +13187,39 @@
         "collection": "ordered_items",
         "queue_position": 44
       }
+    },
+    {
+      "queue_position": 57,
+      "article_id": "NK-AXIO-C08",
+      "scientific_version": "v01-r01",
+      "version": "v01-r01",
+      "queue_key": "NK-AXIO-C08@v01-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 57
+      }
+    },
+    {
+      "queue_position": 51,
+      "article_id": "A07",
+      "scientific_version": "v10-r01",
+      "version": "v10-r01",
+      "queue_key": "A07@v10-r01",
+      "checked": true,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 51
+      }
     }
   ],
   "last_completed_task": {
-    "article_id": "A26",
-    "scientific_version": "v04-r01",
-    "queue_position": 44,
-    "publication_commit": "3b96efc16bde4e9ac77bd073634faf3510b5f53f",
-    "receipt_path": "publications/A26/v04-r01/SITE-PUBLICATION-RECEIPT.json",
-    "receipt_git_blob": "63c5587c39fed02f3518a7191d536ba905f151d2",
+    "article_id": "A07",
+    "scientific_version": "v10-r01",
+    "queue_position": 51,
+    "publication_commit": "8b1ddbb3f0fd4bed6201fc8ce3adcabbea536d1b",
+    "receipt_path": "publications/A07/v10-r01/SITE-PUBLICATION-RECEIPT.json",
+    "receipt_git_blob": "c1ebef3df05341dbeaf81884cfd52ae9ce7ce9fe",
     "checked_on": "2026-12-21"
   },
   "historical_slot_publications": [

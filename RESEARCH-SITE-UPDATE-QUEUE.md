@@ -1,6 +1,6 @@
 # .org araştırma sitesi güncelleme listesi · 73 makale
 
-Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **52/73**.
+Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **54/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -116,13 +116,13 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 48. [x] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html) · [Yayın](publications/Y03-EMEK-EMANET-01/v03-r01/index.html) · [Yayın alındısı](publications/Y03-EMEK-EMANET-01/v03-r01/SITE-PUBLICATION-RECEIPT.json)
 49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · Katalog 56 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498039) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/index.html)
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · Katalog 58 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25498117) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html)
-51. [ ] **A07 — Fıtrî düzen ve iradî etik** · Katalog 54 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25497921) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/index.html)
+51. [x] **A07 — Fıtrî düzen ve iradî etik** · Katalog 54 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25497921) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/index.html) · [Yayın](publications/A07/v10-r01/index.html) · [Yayın alındısı](publications/A07/v10-r01/SITE-PUBLICATION-RECEIPT.json)
 52. [ ] **A08 — Niyet, eylem, sonuç ve sorumluluk** · Katalog 55 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25498002) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A08/v10-r01/index.html)
 53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · Katalog 60 · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25498186) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/index.html)
 54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · Katalog 57 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498176) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html)
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_SHOWCASE_HANDOFF`
 56. [ ] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · Katalog 59 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498201) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/index.html)
-57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Katalog 53 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25497933) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html)
+57. [x] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Katalog 53 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25497933) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html) · [Yayın](publications/NK-AXIO-C08/v01-r01/index.html) · [Yayın alındısı](publications/NK-AXIO-C08/v01-r01/SITE-PUBLICATION-RECEIPT.json)
 58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_SHOWCASE_HANDOFF`
 60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
