@@ -2780,14 +2780,27 @@
       "science_order": null,
       "science_section": null,
       "title": "Newroza Kawa Aksiyolojisi",
-      "title_en": "The Axiology of Newroza Kawa",
+      "title_en": "The Axiology of Newroza Kawa: Conflicting Values in Public Decisions",
       "question": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
       "route": "makaleler/NK-AXIO-C08.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-AXIO-C08/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-AXIO-C08/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-AXIO-C08/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-AXIO-C08/v01-r01/index.html",
+      "machine_path": "publications/NK-AXIO-C08/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "Y03-KULTUR-DEGER-01",
         "A07",
@@ -2795,7 +2808,14 @@
         "A20",
         "Y03-OPTIMALLIK-01"
       ],
-      "corpus_order": 53
+      "corpus_order": 53,
+      "title_ku": "Aksiyolojiya Newroza Kawayê: Nirxên ku li hev dikevin û biryara giştî",
+      "doi": "10.5281/zenodo.25497933",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25497933",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A07",
@@ -2814,23 +2834,34 @@
       "question": "Fıtrî düzenden iradî etiğe nasıl geçilir?",
       "route": "makaleler/A07.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A07/v09/en.html"
+          "path": "publications/A07/v10-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A07/v10-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A07/v09/ku.html"
+          "path": "publications/A07/v10-r01/ku.html"
         }
       ],
-      "files_path": "publications/A07/v09/index.html",
-      "machine_path": "publications/A07/v09/MACHINE-READABLE.json",
+      "files_path": "publications/A07/v10-r01/index.html",
+      "machine_path": "publications/A07/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 54
+      "corpus_order": 54,
+      "title_ku": "Rêza Fıtrî û Etîka Îradî: Hukum, Berdewamiya Jiyanê û Erka Bi Sedem",
+      "doi": "10.5281/zenodo.25497921",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25497921",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A08",
