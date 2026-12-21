@@ -1,0 +1,270 @@
+{
+  "article_id": "A26",
+  "scientific_version": "v04-r01",
+  "doi": "10.5281/zenodo.25460626",
+  "version": "v04-r01",
+  "code": "NK-MAB-28",
+  "queue_position": 44,
+  "execution_order": 52,
+  "title": "From Allocation to Timely Usable Support: Needs and Continuity in Mabûn",
+  "titles": {
+    "en": "From Allocation to Timely Usable Support: Needs and Continuity in Mabûn",
+    "tr": "Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik",
+    "kmr": "Ji veqetandinê ber bi piştgiriya di dema xwe de bikaranînbar: Pêdivî û berdewambûn di Mabûnê de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-20",
+  "status": "AUTHOR_PREPRINT",
+  "concept_doi": "10.5281/zenodo.25460625",
+  "zenodo_record_url": "https://zenodo.org/records/25460626",
+  "doi_url": "https://doi.org/10.5281/zenodo.25460626",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "license": "CC-BY-4.0",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "schema": "zanistarast.publication.v2",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/A26/v04-r01/index.html",
+  "readings": {
+    "en": "publications/A26/v04-r01/en.html",
+    "tr": "publications/A26/v04-r01/tr.html",
+    "kmr": "publications/A26/v04-r01/ku.html"
+  },
+  "abstracts": {
+    "en": "An allocation becomes a usable opportunity when the assessed recipient can access all required supports together in the relevant period. I distinguish a right, an assessment, allocation, opportunity, use and continuing outcome within Mabûn. A finite eligibility graph locates unavoidable unmet demand by its largest neighborhood deficit. Rectangular uncertainty allows exact lower and upper bounds. Coupled resources require joint feasibility. I extend that analysis to the time at which adequate evidence and competent authority can change a booking. With two participants and two complete support packages, each admissible history can permit two opportunities, yet an irrevocable booking before the compatibility signal guarantees zero. A joint revision authorized by the cutoff guarantees two. A shared return seat caps coverage at one even when the revision is timely. The five constructed contrasts isolate the role of information, authority and capacity. The underlying calculations also reproduce 13,824 matching settings, 2,916 bounded-uncertainty settings and 256 complementary time-set pairs. An opportunity count records a demonstrable service option within the stated conditions. Real use, experience and outcomes require their own evidence.",
+    "kmr": "Ji bo ku piştgirî pêdiviyeke kesekî di dema wê de pêk bîne, divê çavkanî, destûr û şertên bikaranînê bi hev re peyda bibin. Ez maf, nirxandina pêdiviyê, veqetandin, derfeta bikaranînbar, bikaranîn û encama berdewam bi tomarên wan ên cuda dişopînim. Mînakên perwerdeyê nîşan didin ku heman kom dikare vegirtina kesan bi awayên cuda çêbike û ku kapasîteya paşerojê nikare xizmeta dema derbasbûyî di dema wê de peyda bike. Di modelekî bisînor de, kêmberiya herî mezin a cihên guncaw ên cîran qasê daxwaza bêpiştgirî diyar dike. Tomarên jêrîn û jorîn, di nav şertên nediyariyê yên diyarkirî de, piştgiriya temam a misogerkirî, negengaz û hîn nebiryardar ji hev cuda dikin. Her wiha ez dipîvim ka tomareke ku digihîje kesê destûrdar berî sînorê demê rê dide ku veqetandina pakêtên temam were guhertin. Di her du dîrokên mînakê de du derfet hene. Veqetandina sabît di rewşa herî dijwar de sifir derfetan dide. Bi agahiya guncaw û guhertina destûrdar a di dema xwe de her du derfet misoger dibin. Heke guhertin dereng bimîne encam dîsa sifir e. Kontrolên hejmarî şertên modelê dinirxînin. Tomarên cuda yên maf, bikaranîna rastîn û encama berdewam piştgiriyê bi jiyana kesan ve girê didin.",
+    "tr": "Bu makale, Mabûn’da değerlendirilmiş bir ihtiyacın hangi koşullarda zamanında kullanılabilir desteğe dönüştüğünü inceler. Hak ve görev, ihtiyaç değerlendirmesi, tahsis, kullanılabilir fırsat, fiilî kullanım ve süreklilik kendi kanıtıyla değerlendirilir. Kurgusal eğitim örnekleri, eşit ulaşım toplamlarıyla kısmi ve tam kapsamanın değişebildiğini ve sonraki kapasitenin önceki dönemin açığını kendi zamanında karşılayamadığını gösterir. Sonlu kapasiteli uygunluk çizgesinde en büyük komşuluk açığı, atanamayan talebin asgari miktarını verir. Açıklanmış dikdörtgensel belirsizlik altında alt ve üst kayıtlar mümkün desteğin kesin sınırlarını belirler. Tamamlayıcı destek için ortak zamanın yanında, uyumu belirleyen kaydın doğrulanması ve rezervasyon değişikliğinin kesim zamanına yetişmesi de gerekir. Beş sentetik karşılaştırmada her geçmişte ayrı ayrı iki paketin mümkün olduğu durumlarda, fiilen karar verebilen planın güvence altına aldığı sayı sıfır, bir ya da iki olabilir. Ortak dönüş kapasitesi bire indiğinde, zamanında düzenleme de ancak bir paket sağlar. Üç yöntem 13.824 çizge-kapasite durumunda uyuşur. Belirsizlik, ortak zaman ve karar sırası sonuçları ayrıca sınanır. Model karşılanmamış ihtiyacı görünür kılar. Fiilî kullanım ve süreklilik için ayrı kanıt gerekir."
+  },
+  "translation": {
+    "languages": [
+      "tr",
+      "kmr"
+    ],
+    "source_doi": "10.5281/zenodo.25460626",
+    "separate_doi": null
+  },
+  "machine_readable": "publications/A26/v04-r01/MACHINE-READABLE.json",
+  "file_manifest": "publications/A26/v04-r01/FILE-MANIFEST.json",
+  "peer_reviewed": false,
+  "independent_language_review_complete": false,
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/A26/v04-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 242,
+      "sha256": "6cfe3cfdb3964af359d202223a3f2af95fb5c49b4694e5318745849143d27628",
+      "git_blob": "58365e83011fa2d9c3267ddcfd74a240b4962d1d"
+    },
+    {
+      "file": "article/A26-EN-v04-r01.docx",
+      "path": "publications/A26/v04-r01/article/A26-EN-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-EN-v04-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 32634,
+      "sha256": "43d08cd31dbf17df095fe9e0fa4bddb04a15e987b5d7c1aaa5b368d90833473d",
+      "git_blob": "e33f742e33ccecbbfda1f865e9a2d2b78b17d590"
+    },
+    {
+      "file": "article/A26-EN-v04-r01.fulltext.json",
+      "path": "publications/A26/v04-r01/article/A26-EN-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-EN-v04-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 44828,
+      "sha256": "c439b0b8b73bd01472014fb93d7506784bcb3274f63c0f5d39be1863e5b43e57",
+      "git_blob": "4d785251f3eed41c51674bf6ee2b99cfb18edc0e"
+    },
+    {
+      "file": "article/A26-EN-v04-r01.html",
+      "path": "publications/A26/v04-r01/article/A26-EN-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-EN-v04-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 51754,
+      "sha256": "6c5e647a80bda9a8fdc594be7dabdfbb53c81f69652764d30945ae4359f1f952",
+      "git_blob": "7e0366b465ed13cc3eead8b91c513b38dbe0d895"
+    },
+    {
+      "file": "article/A26-EN-v04-r01.md",
+      "path": "publications/A26/v04-r01/article/A26-EN-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-EN-v04-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 42852,
+      "sha256": "4ed4ef3eafd0355ecc4d658f36279f111d284e40443b765ad7e4fb6cdd546f11",
+      "git_blob": "75fd258938452216123b3fde36bcc1a98fec4805"
+    },
+    {
+      "file": "article/A26-EN-v04-r01.pdf",
+      "path": "publications/A26/v04-r01/article/A26-EN-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-EN-v04-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 264362,
+      "sha256": "ddfd26cdca975e48b6ece3efc4e3150536c84e457ff179d335fdbac2612022ba",
+      "git_blob": "ae253dc3174b5e475d2df9575ed189b6021ba86a"
+    },
+    {
+      "file": "article/A26-KU-v04-r01.docx",
+      "path": "publications/A26/v04-r01/article/A26-KU-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-KU-v04-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 29676,
+      "sha256": "9798c253a7ff6a8156d29ee95aa6bcbf0522e13d80c0a0c46886f41e7a0c688e",
+      "git_blob": "ffabf1ac0a6c3a5d5d52f94eb909605151b4a089"
+    },
+    {
+      "file": "article/A26-KU-v04-r01.fulltext.json",
+      "path": "publications/A26/v04-r01/article/A26-KU-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-KU-v04-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 45141,
+      "sha256": "93bb62adf26e80c629151f97aa57577cd9a72470f9ac417133789812388b473d",
+      "git_blob": "3013d12022a81977bd5fb74c1ad28f2f3ba9e09b"
+    },
+    {
+      "file": "article/A26-KU-v04-r01.html",
+      "path": "publications/A26/v04-r01/article/A26-KU-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-KU-v04-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 51467,
+      "sha256": "4ef7e62cbbbab5eaf115f45746d9af192bfbdcdbb00ca329f79bcc7e67f80dc6",
+      "git_blob": "79445a613b9c03cbff4c8d1eafca56fc0f2350f5"
+    },
+    {
+      "file": "article/A26-KU-v04-r01.md",
+      "path": "publications/A26/v04-r01/article/A26-KU-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-KU-v04-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 43106,
+      "sha256": "3ed75d391d04d4330ba2b644c17826d3aa74d0c2f0df346e5275c6db2246e495",
+      "git_blob": "e47b82f09d591f47bfd24de4d18689bc7438a255"
+    },
+    {
+      "file": "article/A26-KU-v04-r01.pdf",
+      "path": "publications/A26/v04-r01/article/A26-KU-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-KU-v04-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 244277,
+      "sha256": "24710bce4c1dc5cea4b03782ef4d430682c86727bd6c71fea9ab036298f862b6",
+      "git_blob": "828bfd129690c2a861f3b197a5ae1f9e5e1cdfbc"
+    },
+    {
+      "file": "article/A26-TR-v04-r01.docx",
+      "path": "publications/A26/v04-r01/article/A26-TR-v04-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-TR-v04-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 30158,
+      "sha256": "74f11524b6e60bcaf26fc55dc2c7420b0d715ec2891422368c4bef4785ed609a",
+      "git_blob": "8d30b06921285dffce97df9a50233c17bb6b03c5"
+    },
+    {
+      "file": "article/A26-TR-v04-r01.fulltext.json",
+      "path": "publications/A26/v04-r01/article/A26-TR-v04-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-TR-v04-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 46543,
+      "sha256": "b6fe6b359c16d5965a99a05fffa036ccb5bcbc4aa0c24dfdf6ad102f00d9e154",
+      "git_blob": "d0faa7402f4fe94af69f31b570020af6697efa3f"
+    },
+    {
+      "file": "article/A26-TR-v04-r01.html",
+      "path": "publications/A26/v04-r01/article/A26-TR-v04-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-TR-v04-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 53026,
+      "sha256": "36b142bf9a30870e533ed8c3db2324b9f85fa7af5b51a7be353a528ce514d464",
+      "git_blob": "a771f1a51a2221c9abf5ec3ac7fc84e31746c659"
+    },
+    {
+      "file": "article/A26-TR-v04-r01.md",
+      "path": "publications/A26/v04-r01/article/A26-TR-v04-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-TR-v04-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 44383,
+      "sha256": "949842c70d845be49d630b46863af5a2976534b1ba31b621b3eaf967aebe4f75",
+      "git_blob": "501aaa41dad48451400781ac766c8300739fef85"
+    },
+    {
+      "file": "article/A26-TR-v04-r01.pdf",
+      "path": "publications/A26/v04-r01/article/A26-TR-v04-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/article/A26-TR-v04-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 178929,
+      "sha256": "5b298b6f04f0ffc9abc3eec885da5b68356ddb9e7218ffb2547f910fc84e720e",
+      "git_blob": "803b2639cd089433b589f618e8392709f33fd717"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/A26/v04-r01/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 51811,
+      "sha256": "420731ced3e99444c27f3d7e03900f1b4fc03f44849c5385d96da220039c1b6c",
+      "git_blob": "27f7f91c9936a830e7c47ea1006f89b0bb4c1eb4"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/A26/v04-r01/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/index.html",
+      "language": "und",
+      "format": "html",
+      "bytes": 3839,
+      "sha256": "aa4381d218fee12619a07fd740a46331857806df74113e7a679db4ae2d0d0b5f",
+      "git_blob": "8b526f7a322b2a8197fc6af9efa84fd04a26a281"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/A26/v04-r01/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 51524,
+      "sha256": "063a274a4c423086b772acb33d8cb38f2d622ad0f6c31ac0fcde609a5085c2f9",
+      "git_blob": "0a300429026d09e2f3964b8ba0ef0c13786e62d9"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/A26/v04-r01/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 985,
+      "sha256": "414079743ce7bb5b5704b604fcd71dc962853688ec71e8927a2e6ea0f8fc38d2",
+      "git_blob": "fb4545908e29824ff064a742d92d650b1a804b49"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/A26/v04-r01/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 53083,
+      "sha256": "74af01c4852ab1e97083a9e58384fceba454a33f38cd890c575b3dc06fb87625",
+      "git_blob": "ece9ce9d6ed89fe2d247b52f274864ad816731e5"
+    }
+  ]
+}

@@ -2423,23 +2423,34 @@
       "question": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
       "route": "makaleler/A25.html",
       "reading_status": "public_full_text",
-      "public_version": "v04",
+      "public_version": "v05-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A25/v04/en.html"
+          "path": "publications/A25/v05-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A25/v05-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/A25/v04/ku.html"
+          "path": "publications/A25/v05-r01/ku.html"
         }
       ],
-      "files_path": "publications/A25/v04/index.html",
-      "machine_path": "publications/A25/v04/MACHINE-READABLE.json",
+      "files_path": "publications/A25/v05-r01/index.html",
+      "machine_path": "publications/A25/v05-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 45
+      "corpus_order": 45,
+      "title_ku": "Modela Aboriyê ya Mabûnê: Dem, cih, pêşveçûna saziyan û parastina şiyana takekesî",
+      "doi": "10.5281/zenodo.25460554",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25460554",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A21",
@@ -2457,16 +2468,36 @@
       "title_en": "Needs and the Reciprocal Development of Person and Society",
       "question": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
       "route": "makaleler/A21.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A21/v09-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A21/v09-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A21/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A21/v09-r01/index.html",
+      "machine_path": "publications/A21/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
       ],
-      "corpus_order": 46
+      "corpus_order": 46,
+      "title_ku": "Pêdivî û pêşveçûna du alî ya kes û civakê",
+      "doi": "10.5281/zenodo.25460620",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25460620",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-EMEK-EMANET-01",
@@ -2482,16 +2513,36 @@
       "title_en": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
       "question": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
       "route": "makaleler/Y03-EMEK-EMANET-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-EMEK-EMANET-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-EMEK-EMANET-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-EMEK-EMANET-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
       ],
-      "corpus_order": 47
+      "corpus_order": 47,
+      "title_ku": "Ked, emanet û mafê pêdiviyên bingehîn di Mabûnê de",
+      "doi": "10.5281/zenodo.25460622",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25460622",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A27",
@@ -2507,16 +2558,36 @@
       "title_en": "The Mabûn Economy Council: Expertise, Participation and Responsibility",
       "question": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
       "route": "makaleler/A27.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A27/v04-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A27/v04-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A27/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A27/v04-r01/index.html",
+      "machine_path": "publications/A27/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
       ],
-      "corpus_order": 48
+      "corpus_order": 48,
+      "title_ku": "Meclîsa Aboriyê ya Mabûnê: Pisporî, Beşdarî û Berpirsiyarî",
+      "doi": "10.5281/zenodo.25471268",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25471268",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-OPTIMALLIK-01",
@@ -2532,16 +2603,36 @@
       "title_en": "Admissibility, Pareto Efficiency and Fair Choice in Mabûn",
       "question": "Pareto etkinliği adil tercih için ne sağlar?",
       "route": "makaleler/Y03-OPTIMALLIK-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-OPTIMALLIK-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-OPTIMALLIK-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-OPTIMALLIK-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-OPTIMALLIK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
       ],
-      "corpus_order": 49
+      "corpus_order": 49,
+      "title_ku": "Di Mabûnê de pejirandinbarî, karîgeriya Pareto û hilbijartina adil",
+      "doi": "10.5281/zenodo.25471270",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25471270",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-RABUN-HOLDING-01",
@@ -2557,16 +2648,36 @@
       "title_en": "Ownership, Oversight and Conflicts of Interest in Council Holdings",
       "question": "Meclis holdinginde mülkiyet ve gözetim çatışması nasıl saptanır?",
       "route": "makaleler/Y03-RABUN-HOLDING-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-RABUN-HOLDING-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-RABUN-HOLDING-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
       ],
-      "corpus_order": 50
+      "corpus_order": 50,
+      "title_ku": "Xwedîtî, çavdêrî û nakokiyên berjewendiyê di holdîngên meclîsan de",
+      "doi": "10.5281/zenodo.25460624",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25460624",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "Y03-MABUN-FIN-01",
@@ -2583,24 +2694,35 @@
       "question": "Gelir üreten varlıklar uzun vadeli hizmet yükünü ne zaman karşılar?",
       "route": "makaleler/Y03-MABUN-FIN-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02",
+      "public_version": "v03-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-MABUN-FIN-01/v02/en.html"
+          "path": "publications/Y03-MABUN-FIN-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-MABUN-FIN-01/v03-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-MABUN-FIN-01/v02/ku.html"
+          "path": "publications/Y03-MABUN-FIN-01/v03-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-MABUN-FIN-01/v02/index.html",
-      "machine_path": "publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
       ],
-      "corpus_order": 51
+      "corpus_order": 51,
+      "title_ku": "Erkên çenddemî û berxwedêrî di dabînkirina darayî ya xizmetên bê bac de",
+      "doi": "10.5281/zenodo.25460555",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25460555",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "A26",
@@ -2616,16 +2738,36 @@
       "title_en": "From Allocation to Timely Usable Support: Needs and Continuity in Mabûn",
       "question": "Tahsis ne zaman zamanında kullanılabilir desteğe dönüşür?",
       "route": "makaleler/A26.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A26/v04-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A26/v04-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A26/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A26/v04-r01/index.html",
+      "machine_path": "publications/A26/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
       ],
-      "corpus_order": 52
+      "corpus_order": 52,
+      "title_ku": "Ji veqetandinê ber bi piştgiriya di dema xwe de bikaranînbar: Pêdivî û berdewambûn di Mabûnê de",
+      "doi": "10.5281/zenodo.25460626",
+      "doi_language": "en",
+      "doi_state": "REGISTERED",
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25460626",
+      "publication_status": "AUTHOR_PREPRINT"
     },
     {
       "key": "NK-AXIO-C08",

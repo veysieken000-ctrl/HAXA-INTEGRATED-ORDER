@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik</title>
+<meta name="author" content="Veysi yê MALA SAF">
+<meta name="description" content="Bu makale, Mabûn’da değerlendirilmiş bir ihtiyacın hangi koşullarda zamanında kullanılabilir desteğe dönüştüğünü inceler. Hak ve görev, ihtiyaç değerlendirmesi, tahsis, kullanılabilir fırsat, fiilî kullanım ve süreklilik kendi kanıtıyla değerlendirilir. Kurgusal eğitim örnekleri, eşit ulaşım toplamlarıyla kısmi ve tam kapsamanın değişebildiğini ve sonraki kapasitenin önceki dönemin açığını kendi zamanında karşılayamadığını gösterir. Sonlu kapasiteli uygunluk çizgesinde en büyük komşuluk açığı, atanamayan talebin asgari miktarını verir. Açıklanmış dikdörtgensel belirsizlik altında alt ve üst kayıtlar mümkün desteğin kesin sınırlarını belirler. Tamamlayıcı destek için ortak zamanın yanında, uyumu belirleyen kaydın doğrulanması ve rezervasyon değişikliğinin kesim zamanına yetişmesi de gerekir. Beş sentetik karşılaştırmada her geçmişte ayrı ayrı iki paketin mümkün olduğu durumlarda, fiilen karar verebilen planın güvence altına aldığı sayı sıfır, bir ya da iki olabilir. Ortak dönüş kapasitesi bire indiğinde, zamanında düzenleme de ancak bir paket sağlar. Üç yöntem 13.824 çizge-kapasite durumunda uyuşur. Belirsizlik, ortak zaman ve karar sırası sonuçları ayrıca sınanır. Model karşılanmamış ihtiyacı görünür kılar. Fiilî kullanım ve süreklilik için ayrı kanıt gerekir.">
+<meta name="citation_title" content="Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik">
+<meta name="citation_author" content="Veysi yê MALA SAF">
+<meta name="citation_publication_date" content="2026-12-20">
+<meta name="citation_language" content="tr">
+<meta name="citation_reference" content="10.5281/zenodo.25460626">
+<link rel="canonical" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/tr.html">
+<link rel="alternate" hreflang="en" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/en.html">
+<link rel="alternate" hreflang="tr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/tr.html">
+<link rel="alternate" hreflang="kmr" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/ku.html">
+<link rel="alternate" hreflang="x-default" href="https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/A26/v04-r01/index.html">
+<link rel="alternate" type="application/json" href="../MACHINE-READABLE.json">
+<link rel="stylesheet" href="../style.css">
+
+</head><body>
+<nav aria-label="Yayın / Publication"><a href="../../../../makaleler/A26.html">Makale girişi</a><a href="../index.html">Dosyalar / Files</a><a href="../en.html" lang="en" hreflang="en">English</a><a href="../tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="../ku.html" lang="kmr" hreflang="kmr">Kurmancî</a><a href="https://doi.org/10.5281/zenodo.25460626">DOI 10.5281/zenodo.25460626</a></nav>
+<main class="manuscript"><p class="version">Türkçe tam metin · <a href="https://doi.org/10.5281/zenodo.25460626">DOI 10.5281/zenodo.25460626</a> · v04-r01</p>
+<h1
+id="tahsisattan-zamanında-kullanılabilir-desteğe-mabûnda-ihtiyaç-ve-süreklilik">Tahsisattan
+Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik</h1>
+<p><strong>Veysi yê MALA SAF</strong></p>
+<h2 id="öz">Öz</h2>
+<p>Bu makale, Mabûn’da değerlendirilmiş bir ihtiyacın hangi koşullarda
+zamanında kullanılabilir desteğe dönüştüğünü inceler. Hak ve görev,
+ihtiyaç değerlendirmesi, tahsis, kullanılabilir fırsat, fiilî kullanım
+ve süreklilik kendi kanıtıyla değerlendirilir. Kurgusal eğitim
+örnekleri, eşit ulaşım toplamlarıyla kısmi ve tam kapsamanın
+değişebildiğini ve sonraki kapasitenin önceki dönemin açığını kendi
+zamanında karşılayamadığını gösterir. Sonlu kapasiteli uygunluk
+çizgesinde en büyük komşuluk açığı, atanamayan talebin asgari miktarını
+verir. Açıklanmış dikdörtgensel belirsizlik altında alt ve üst kayıtlar
+mümkün desteğin kesin sınırlarını belirler. Tamamlayıcı destek için
+ortak zamanın yanında, uyumu belirleyen kaydın doğrulanması ve
+rezervasyon değişikliğinin kesim zamanına yetişmesi de gerekir. Beş
+sentetik karşılaştırmada her geçmişte ayrı ayrı iki paketin mümkün
+olduğu durumlarda, fiilen karar verebilen planın güvence altına aldığı
+sayı sıfır, bir ya da iki olabilir. Ortak dönüş kapasitesi bire
+indiğinde, zamanında düzenleme de ancak bir paket sağlar. Üç yöntem
+13.824 çizge-kapasite durumunda uyuşur. Belirsizlik, ortak zaman ve
+karar sırası sonuçları ayrıca sınanır. Model karşılanmamış ihtiyacı
+görünür kılar. Fiilî kullanım ve süreklilik için ayrı kanıt gerekir.</p>
+<p><strong>Anahtar sözcükler</strong> Mabûn, ihtiyaç, kullanılabilir
+destek, tamamlayıcı kaynaklar, eşleştirme, karar zamanı, süreklilik.</p>
+<h2 id="ekonomik-toplamın-ötesindeki-soru">1. Ekonomik toplamın
+ötesindeki soru</h2>
+<p>Bir öğrenme programı dört uygun cihaz teslim eder. Dört katılımcının
+her birinin iki planlı oturuma ihtiyacı vardır. Teslim kaydı tamken
+ulaşım yetersiz kalabilir. Toplam yolculuk yeterli olduğunda bile bunlar
+bazı kişilerin kullanamadığı zamanlarda bulunabilir. Kaynak hesabı,
+birimlerinin destek iddiasında bulunduğu kişi ve dönemlerle nasıl
+bağlandığını açıklamalıdır.</p>
+<p>Bu çalışma, değerlendirilmiş hizmet talebinin zamanında
+kullanılabilir desteğe bağlanma koşullarını ve bağlantı kurulmadığında
+karşılanmamış kalan ihtiyacı inceler. Analiz birimi, kişi veya
+topluluğun belirli bir yer ve dönemdeki tanımlı hizmet ihtiyacıdır.
+Rezervasyonun değişebildiği durumlarda hangi bilginin ne zaman bilindiği
+ve yetkinin ne zaman kullanıldığı aynı sorunun parçasıdır.</p>
+<p>Normatif gerekçe ihtiyaç hakkını mevcut yapılabilirlikten ayırır.
+Analiz, toplam kapasiteyi, uygun atamayı, kullanılabilir fırsatı ve
+gözlenen sonucu kendi dayanaklarıyla değerlendirir. Tek destek için
+komşuluk açığının neden kesin bir ölçü verdiğini gösteriyorum.
+Tamamlayıcı desteklerde ortak kapasite, doğrulanmış bilgi ve geçerli
+yetkiyi birlikte sınayarak, ayrı ayrı mümkün görünen programların hangi
+koşullarda gerçekten kurulabildiğini belirliyorum.</p>
+<h2 id="temeller-kanıt-ve-yöntem">2. Temeller, kanıt ve yöntem</h2>
+<h3 id="bütünleşik-kişi-ve-ekonomik-sorumluluk">2.1 Bütünleşik kişi ve
+ekonomik sorumluluk</h3>
+<p>Mabûn ihtiyaç, emek, üretim, paylaşım ve kaynak sürekliliğini ele
+alır. Kurucu çerçevede rızık, gelirden geniş teolojik ve süreklilik
+anlamı taşır. Ekonomik inceleme beslenme, su, barınma, bakım, öğrenme,
+ulaşım ve gelişmenin maddi ve kurumsal koşullarına yönelir. Asgari yaşam
+güvencesini daha geniş varoluş imkânıyla birlikte ele alır (Veysi yê
+MALA SAF, <em>Ekonomik Düzenin Varoluşsal Nedeni</em>, <em>Core 12</em>
+ve <em>Minimum Yaşam, Maksimum Varoluş İlkesi</em>). Zanistarast
+sentezindeki amaç, yetki, kaynak ve ortak kullanıma ilişkin ayrım, bu
+maddi koşulların hangi kurumsal görevle inceleneceğini belirler
+(ANA-SENTEZ-01, v08-r01, §§8.1–8.3).</p>
+<p>İnsan değeri servete, sınav notuna veya gelir getiren çıktıya bağlı
+değildir. Çocuk, yaşlı veya bakım gereksinimi olan kişi ihtiyaç hakkını
+korur. Mümkün katkının biçimi ayrıca incelenir. Kişi fiziksel,
+biyolojik, zihinsel, ruhsal ve ahlaki ilişkilerle değerlendirilir. İradî
+öz-akıl-duygu ile fıtrî zihin-bilgi-güç üçlüleri bu kurucu çerçevede
+farklı görevler taşır. Hizmet hesabının dayanağı tanımlı ihtiyaç,
+uygunluk ve kaynak kanıtıdır. Kozmik boyutlar, insan katmanları ve
+araştırma katmanları ayrı eksenlerdir.</p>
+<p>Kurucunun teolojik yöneliminde Ehad yaratılmamıştır. İhtiyaç ve
+tahsis hakkındaki insan hükümleri gerekçeli düzeltmeye açıktır.
+Hüküm-ahlak-hüküm ilişkisi, kişiye karşı yükümlülüğün yönünü belirler.
+Kapasite ve uygunluk kendi kanıtlarıyla belirlenir. Kur’an 4:58,
+emanetin ehline verilmesini ve adaletle hükmetmeyi birlikte ele alır.
+4:135, çıkar karşısında da adalet ve doğru tanıklık sorumluluğunu korur.
+<em>Hutbe-i Şâmiye</em>’nin Üçüncü Kelime’sindeki sıdk, işe yaradığı
+bildirilen bir olanak için doğru kayıt istemeyi temellendirir. Buhârî
+2444’te zulmü engellemek yardımın bir biçimidir. Firdevsî’nin Kawa
+anlatısındaki Dehak’ın adalet beyanına tanıklığı reddetme örneği de
+destek kaydını çıkar baskısına karşı sınama sorumluluğunu açıklar
+(<em>Şahnâme</em>, V.47). Bu metinler normatif yönelimi ve tanıklık
+sorumluluğunu aydınlatır. Hizmet hesabı ise gözlenen kapasite, erişim ve
+zaman kayıtlarına dayanır.</p>
+<p>Hebûn kişiyi ve ilişkileri görünür tutar. Büyük bütünün sürekliliği,
+ilişki içindeki küçük bütünlerin koşullarını korumaya bağlıdır. Sonraki
+bir yardımın hangi ihtiyacı ve dönemi etkilediği ayrıca belirlenir (H01,
+v15-r01, §§4.2, 6.1, 6.4). Zanabûn, ihtiyaç ve hizmet savlarının
+dayanağını, geçerli olduğu zamanı ve eylem yetkisini ayrı değerlendirir
+(H02, v13-r01, §§5.3, 8.4). Rasterast’ta Xwendin ihtiyaç anlatımını
+okur. Şopandin kişi, kaynak ve dönemi izler. Rexne dışlamaları ve
+alternatif açıklamaları inceler. Nirxandin belirtilen dayanakları
+değerlendirir. Sererastkirin gerekçeli düzeltmeyi etkilenen kayda ve
+eyleme taşır. Yetkili değişiklik ile değişikliğin fiilî sonucu ayrı ayrı
+saptanır (H03, v14-r01, §§8.3, 10.4–10.5).</p>
+<p>Rabûn’un Ahlak, Hüküm ve Ekonomi meclisleri ayrı sorumluluklarını
+korur. Ortak yöndeki en üst kurumsal görev Ahlak’tadır. Eğitim ve sağlık
+esas olarak Ahlak’la ilişkilidir. Hüküm ve Ekonomi’nin uzmanlık, hukuki
+yetki ve maddi süreklilik görevleri sürer. Bağımsız Tek görevleri kendi
+sorumluluğunu koruyarak Yek’e katılır. Meclis vakıf ve holdingleri, grup
+holdingleri ve özel teşebbüs ayrı işlev taşır (Veysi yê MALA SAF,
+<em>Rabûn-Mabûn</em>, §§1–6; A10, v11-r03, §§3, 5–6). Mali bağımsızlık
+ve vergisiz toplum hedefi kendi kaynak ve finansman dayanağını
+gerektirir. Ekonomik süreklilik için ayrılan bütçenin yanında, aynı
+tamamlayıcı girdilerin belirli yükümlülükler için birlikte
+kullanılabildiği de incelenmelidir (A25, v05-r01, §§3–5).</p>
+<h3 id="ayrı-kayıt-gerektiren-altı-sav">2.2 Ayrı kayıt gerektiren altı
+sav</h3>
+<p><strong>Tablo 1. İhtiyaç desteğine ilişkin farklı savlar</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kayıt</th>
+<th>Destekli kanıtın gösterdiği</th>
+<th>Ayrı kalan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hak ve görev</td>
+<td>Gerekçelendirilmiş amaç veya yük</td>
+<td>Mevcut hizmet kapasitesi</td>
+</tr>
+<tr class="even">
+<td>İhtiyaç değerlendirmesi</td>
+<td>Bu destek ve dönem için dayanak</td>
+<td>Sunulan tek ürünün tek çözüm olması</td>
+</tr>
+<tr class="odd">
+<td>Tahsis veya teslim</td>
+<td>Ayrılan veya sağlanan para, araç, hizmet</td>
+<td>Bu kişi için kullanılabilirliği</td>
+</tr>
+<tr class="even">
+<td>Kullanılabilir fırsat</td>
+<td>Uygunluk, erişim ve tamamlayıcı destek</td>
+<td>Gerçek tercih veya kullanım</td>
+</tr>
+<tr class="odd">
+<td>Kullanım</td>
+<td>Belirtilmiş hizmetin fiilen kullanılması</td>
+<td>Tam veya kalıcı karşılanma</td>
+</tr>
+<tr class="even">
+<td>Sonuç ve süreklilik</td>
+<td>İlgili değişim ve desteğin sürmesi</td>
+<td>Kişinin değeri veya bütün toplumun başarısı</td>
+</tr>
+</tbody>
+</table>
+<p>Sağlayıcı, ihtiyacı yalnız sunabildiği ürün diye yeniden
+tanımlamamalıdır. Kişinin beyanı, şartları, ilgili uzmanlık ve
+alternatifler değerlendirmeye katılmalıdır. Bu, her tercihi hemen
+yapılabilir hizmete dönüştürmez. Uyuşmazlık gerekçe ve kullanılabilir
+düzeltme yolu ister.</p>
+<p>Para, cihaz, dönüşlü yolculuk, personel saati ve enerji kendi
+birimini korur. Bir personel saati iki eşzamanlı hizmete tam
+kullanılabilir yazılamaz. Pozitif bakiye fiziksel kapasiteyi, kayıtlı
+kapasite uygun kullanımı göstermez. Kullanmama, uygun olmayan hizmet,
+erişilemeyen çevre, başka yükümlülük, alternatif tercihi veya eksik
+kanıtla ilgili olabilir. Bunlar farklı incelemeler gerektirir.</p>
+<h3 id="seçilmiş-birincil-karşılaştırmalar">2.3 Seçilmiş birincil
+karşılaştırmalar</h3>
+<p>Sen’in <em>Equality of What?</em> metni, malların farklı kişiler için
+neleri yapabilmeye bağlandığını inceler ve endeksleme ile
+ağırlıklandırmayı açık tutar. Kaynak paketini tam avantaj ölçüsü saymak
+yerine dönüştürme ve kişiye özgü koşulları sormaya dayanak sağlar.
+Evrensel Mabûn ihtiyaç endeksi vermez (Sen 1979, §§4-5).</p>
+<p>Levesque, Harris ve Russell (2013), erişimi hizmetin özellikleriyle
+kişinin bakımı elde etme ve yararlanma imkânının etkileşiminde
+kavramsallaştırır. Buradaki karşılaştırma bu arayüzle ilgilidir. Sağlığa
+erişim çerçevesi, eğitim örneğinin veya bütün Mabûn tasarımının ölçülmüş
+sonucu değildir.</p>
+<p>ILO’nun 202 sayılı Tavsiye Kararı, temel sağlık hizmetine erişimle
+temel gelir güvencesini ayırır ve farklı yardım ve finansman
+yöntemlerini ve koordinasyonu ele alır. Son tavsiye metni temel
+güvencenin kapsamı için normatif bir karşılaştırma sunar (ILO 2012,
+¶¶3-5, 9-12).</p>
+<p>Hall teoremi, farklı temsilciler için klasik komşuluk ölçütünü verir
+(Hall 1935, Teorem 1). Sonlu kapasite sonucunu bu çalışmada kullanılan
+hizmet birimleri için doğrudan ispatlıyorum. Ben-Tal ve arkadaşları,
+kararların eldeki bilgiye bağlı olarak ayarlanmasını ve henüz görülmemiş
+verilere bağlanmamasını formüle eder (2004, §1, Örnek 1.1). Fischer ve
+arkadaşları, iki eşleştirme arasında korunacak ortak kenar sayısıyla
+sınırlı bir yeniden düzenleme problemini araştırır (2021, §§1–2).
+Buradaki uygulama, her kişi için tamamlayıcı hizmet paketini, yetkili
+değişiklik anını ve o anda doğrulanmış kaydı bir arada
+değerlendirir.</p>
+<p>Birleşmiş Milletler Engelli Hakları Sözleşmesi erişilebilir ulaşım ve
+bilgiyi, eğitimde makul düzenleme ve bireysel desteği, istatistik
+toplarken gizlilik ve engellerin saptanmasını düzenler (2006, md. 9(1),
+24(2)(c)–(e), 31). Bu maddeler erişilebilirlik ve veri koruma için
+kurumsal karşılaştırma sağlar. Belirli bir hizmet sağlayıcısının hukuki
+durumunu belirlemek için kendi yetki ve uygulama kayıtları gerekir.</p>
+<h3 id="hesabın-kapsamı">2.4 Hesabın kapsamı</h3>
+<p>Yöntem kavramsal çözümleme, seçilmiş kaynak karşılaştırması, koşullu
+ispat, karşı örnek ve sonlu sayımı birleştirir. Katılımcı toplanmaz.
+Örneklerin talep birimleri, zamanları, kapasiteleri ve uygunluk
+ilişkileri varsayılmıştır. Çizge modeli, seçilen her talep biriminin
+gerektirdiği, bağımsız sayılabilir tek desteği ele alır. Diğer şartlar
+ya sağlanmış ve bağlayıcı olmayan kabul edilir ya açıkça bu hesabın
+dışında tutulur.</p>
+<p>Kayıt alanları, çizgeye çeviri ve önerilen kurumsal yanıt analitik
+öneridir. Kurucu ilkeler yönelimi sağlar. Çizelgeleme ve itiraz
+yetkileri ilgili kurumun kendi kurallarına dayanır. Kaynak savı, yorum,
+matematiksel sonuç ve gözlem ayrı kanıt görevini korur. Sayının
+yorumlanmasından önce hizmet standardı ve son zamanı
+gerekçelendirilmelidir.</p>
+<h2 id="aynı-toplamla-farklı-kapsama-ve-zamanlama">3. Aynı toplamla
+farklı kapsama ve zamanlama</h2>
+<h3 id="dört-cihaz-ve-altı-dönüşlü-yolculuk">3.1 Dört cihaz ve altı
+dönüşlü yolculuk</h3>
+<p>Dört kişinin her biri haftada iki planlı oturum ister. Uygun cihaz,
+erişilebilir içerik ve ulaşımın birlikte gerekli, ilk ikisinin herkes
+için sağlanmış olduğunu varsayalım. Bir ulaşım birimi, bir kişinin bir
+oturuma kullanılabilir gidiş-dönüş hizmetini ifade eder. Hesap bu hizmet
+birimi üzerinden yapılır.</p>
+<p>Talep sekiz, kullanılabilir haftalık kapasite altı birimdir. Şu
+atamalar karşılaştırılsın.</p>
+<p><strong>Tablo 2. Aynı ulaşım toplamıyla farklı bireysel
+kapsama</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Kişi</th>
+<th>Talep</th>
+<th>Atama A</th>
+<th>Atama B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>Toplam</td>
+<td>8</td>
+<td>6</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>A’da üç kişinin en az bir fırsatı, üç kişinin tam talep karşılanması
+vardır. B’de en az bir fırsatı olan dört, tam karşılanan iki kişi
+vardır. İkisinde de dört cihaz teslim edilmiştir. Teslim, kısmi fırsat
+ve tam talep kapsamı farklı sorulardır. Aritmetik hiçbir dağılımı adil
+seçmez. İhtiyaç, aciliyet, alternatif, hak, karar yetkisi ve savunulmuş
+öncelik kuralı önemini korur. Kayıtlar fırsatı gösterir. Katılım ve
+öğrenme için ayrıca kanıt gerekir.</p>
+<h3 id="toplam-kapasitesi-yeterli-iki-dönem">3.2 Toplam kapasitesi
+yeterli iki dönem</h3>
+<p>Haftalık kapasite altı ve on, her haftanın talebi sekiz olsun. Toplam
+kapasite ve talep 16’dır. Talepler kendi haftasına özgüyse zamanında en
+çok min(6,8)+min(10,8)=14 birim sunulabilir. İkinci haftanın fazlası ilk
+haftada teslim edilmiş hizmete dönüşmez.</p>
+<p>Sonraki ikame veya telafi hizmeti kendi hedefi, zamanı ve kullanım
+kanıtıyla kaydedilir. Yenilenen değerlendirme bir sonraki uygun son
+zamanı belirleyebilir. Önceki dönemin kaydı o dönemde gerçekleşen
+hizmeti gösterir. Öğrenme fırsatının sonradan açılması ayrı bir kullanım
+olayına karşılık gelir (A23, v07, §§2.2, 3.1, 4.2).</p>
+<p>Negatif olmayan tam sayı talep n(i,t), fırsat x(i,t) ve kapasite C(t)
+denklem (1)’deki gerekli koşulları karşılar.</p>
+<p><strong>(1)</strong> 0 ≤ x(i,t) ≤ n(i,t), ∑_i x(i,t) ≤ C(t).</p>
+<p>Bunlar bireysel zaman uygunluğunu veya uygulanabilir güzergâhı
+belirlemez. Sonraki model her talep birimiyle mevcut destek arasındaki
+bağı eklerken bu sınırlı kapsamı korur.</p>
+<h2 id="zamanlı-uygunluk-çizgesi-ve-darboğazı">4. Zamanlı uygunluk
+çizgesi ve darboğazı</h2>
+<h3 id="talep-birimleri-destek-zamanları-ve-uygun-bağlantılar">4.1 Talep
+birimleri, destek zamanları ve uygun bağlantılar</h3>
+<p>U, ayırt edilebilir hizmet talebi birimlerinin sonlu kümesidir. S,
+destek zamanlarının sonlu kümesidir. Destek düğümü zamanı, yeri,
+erişilebilir biçimi ve sunulan destek türünü içerebilir. Düğümün
+bilinen, negatif olmayan tam sayı kapasitesi b(s)’dir. (u,s) kenarı E’ye
+ancak düğüm belirtilen koşullarda bu talebe uygunsa eklenir. Uygun
+atama, her u için en fazla bir komşu seçer. Destek düğümü en fazla b(s)
+birimde kullanılır.</p>
+<p>Atanan her talep, bu desteğin bir birimini tüketir. İşlerin kaynak
+gereksinimleri farklıysa keyfî yeniden adlandırmayla eşit birime
+çevrilemezler. Kesintisiz iki saatlik hizmet, kendiliğinden birer
+saatlik iki ayrı ziyaretle eşdeğer değildir. İlgili birim, bölünmezlik
+ve bağımlılık açıklanmalıdır. Kapasite, ortak kaynağın iki kez
+sayılmasını da dışlamalıdır.</p>
+<p>U’nun X altkümesi için N(X), X’in en az bir talep birimine komşu
+bütün destek düğümlerini göstersin. b(N(X)), bunların kapasite
+toplamıdır. Denklem (2), boş altküme dâhil en büyük komşuluk açığını
+tanımlar.</p>
+<p><strong>(2)</strong> δ = max_{X⊆U} (|X| − b(N(X))).</p>
+<p>Boş altküme sıfır verdiğinden δ negatif değildir. Genel toplam yalnız
+X=U’yu sınar. Küçük altkümeler daha sıkı kısıt gösterebilir. Çizge
+yalnızca belirtilmiş desteği kullanabilme koşullarını temsil eder.</p>
+<h3 id="koşullu-en-fazla-hizmet-sonucu">4.2 Koşullu en fazla hizmet
+sonucu</h3>
+<p><strong>Önerme 1 - Açıklanmış modelde zorunlu karşılanmamış
+talep.</strong> M, sonlu çizge ve tam sayı kapasite varsayımları altında
+atanabilen en fazla talep birimi olsun. Bu durumda denklem (3)
+geçerlidir.</p>
+<p><strong>(3)</strong> M = |U| − δ.</p>
+<p>Sonuç olarak her talep birimi, ancak ve ancak U’nun bütün X
+altkümeleri için |X| ≤ b(N(X)) sağlanırsa bu desteği alabilir. Bu,
+verilen çizgenin yapılabilirlik ölçütüdür. Kişiler arasında adil seçim,
+fiilî yürütme, öğrenme veya genel ulaşım çizelgesi sağlamaz.</p>
+<p>Seçilen her X’te en fazla b(N(X)) birim atanır. En az |X|−b(N(X))
+atanamaz. Dolayısıyla her atamada en az δ birim açık kalır. Böylece M ≤
+|U|−δ. Ters eşitsizlik aşağıdaki en büyük atama gerekçesinden çıkar.</p>
+<h3 id="değişmeli-yolla-doğrudan-ispat">4.3 Değişmeli yolla doğrudan
+ispat</h3>
+<p>Bir en büyük atama seçelim. W, bu atamadaki atanmamış talep
+birimlerini içersin. W’den başlayıp talepten desteğe uygunluk
+kenarlarıyla, destekten ona atanmış talebe atama bağlantılarıyla
+ilerleyelim. Erişilen talep ve destek kümeleri X ve Y olsun. Erişilen
+talebin bütün komşuları erişildiğinden Y=N(X)’tir.</p>
+<p>Y’deki her destek dolu olmalıdır. Aksi halde atanmamış talepten boş
+kapasiteye değişmeli yol bulunur. Yol boyunca yeniden atama sayıyı
+artırır ve en büyüklükle çelişir. Erişilen desteğe atanmış bütün talep
+birimleri de erişilir. Tersine X’te atanmış her talebin atandığı destek
+Y’dedir. X’teki atanmış birim sayısı tam olarak b(Y)’dir.</p>
+<p>W bütün atanmamış birimleri içerip X’te bulunduğu için |X|−b(Y)=|W|
+olur. Bu açık, δ’yı tanımlayan altkümeler arasındadır. Üst sınırla
+birlikte δ=|W| ve M=|U|−δ verir. Atama tamsa her altkümenin komşu
+kapasitesi yeterlidir; boş altküme δ=0 verir. Gerekçe sıfır kapasiteli
+düğümlere ve boş çizgeye de izin verir.</p>
+<p>En büyük açığı veren altküme incelenebilir darboğazdır; tek olmak
+zorunda değildir. Tek ahlaken üstün düzeltmeyi de seçmez. Ek destek
+zamanı, gerekçeli alternatif hizmet, başka yer veya kapasite değişimi
+farklı uygunluk ilişkilerini değiştirebilir.</p>
+<h3 id="dört-birim-kapasite-yalnız-üç-talebi-destekleyebilir">4.4 Dört
+birim kapasite yalnız üç talebi destekleyebilir</h3>
+<p>U={u1,u2,u3,u4}, S ise erken ve geç destek olsun. u1 ve u2 yalnız
+erkene; u3 ve u4 yalnız geçe uygundur. Kapasiteler b(erken)=1,
+b(geç)=3’tür. Toplam kapasite ve talep dört olsa da X={u1,u2} iki birime
+ve bir komşu kapasiteye sahiptir. Dolayısıyla δ=1 ve M=3’tür.</p>
+<p>Kullanılmayan geç kapasite varsayılmış uygunlukta erken darboğazı
+karşılayamaz. Kapasite (2,2) olarak gerekçelendirilebiliyorsa dört talep
+de sığar. Kapasite taşıma kaynak ve yetki sorusudur; alternatif vektör
+gerçek sağlayıcının değişimi yapabildiğini göstermez. (1,3) korunurken
+erken talep sahiplerinden birine gerçekten kullanılabilir geç seçenek
+eklemek de çizgeyi değiştirebilir. Plana satır eklemek yeni fırsatı
+kanıtlamaz.</p>
+<h3 id="uygunluk-ve-kapasite-belirsizliği">4.5 Uygunluk ve kapasite
+belirsizliği</h3>
+<p>E_low, uygunluğu gösterilmiş kenarları; E_high, sınırlandırılmış
+kanıtla hâlâ bağdaşan bütün kenarları içersin; E_low, E_high’ın
+altkümesi olsun. b_low ve b_high gerekçeli tam sayı kapasite sınırları
+olsun. Aradaki her çizge ve kapasite birleşiminin mümkün olduğunu
+varsayalım. Bu modelde dikdörtgensel belirsizliktir; istatistiksel
+bağımsızlık değildir.</p>
+<p><strong>Önerme 2 - Açıklanmış belirsizlik altında kesin
+sınırlar.</strong> M_low=M(E_low,b_low), M_high=M(E_high,b_high) olsun.
+Bağdaşan durumlarda atanabilir talebin en küçüğü ve en büyüğü tam olarak
+M_low ve M_high’dır. Kenar veya kapasite eklemek mevcut atamayı geçersiz
+kılamaz; iki uç durum mümkündür ve sınırlara ulaşır.</p>
+<p>M_low=|U| ise tam sunum güvence altındadır. M_high&lt;|U| ise bütün
+modelde imkânsızdır; diğer durumda belirsizdir. Gösterilmiş kenarlar ve
+alt kapasitelerle atama, izin verilen bütün genişlemelerde ortak
+yapılabilir atamadır; yürütüldüğünü göstermez. Kanıt, kapasiteleri veya
+uygunluğu bağlayıp uç birleşimlerini imkânsız kılıyorsa dikdörtgensel
+sınama tutucu kalabilir; gerçek bağdaşır durumlar incelenmelidir.</p>
+<p><strong>Tablo 3. Birer birim kapasiteli a ve b desteğiyle iki birim
+talep</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Durum</th>
+<th>Gösterilmiş ve mümkün uygunluk</th>
+<th>Tam destek bulgusu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>K1</td>
+<td>u1-a ve u2-b gösterilmiş</td>
+<td>Verilen modelde güvence altında</td>
+</tr>
+<tr class="even">
+<td>K2</td>
+<td>u1-a gösterilmiş; u2-b yalnız mümkün</td>
+<td>Belirsiz; alt en fazla 1, üst en fazla 2</td>
+</tr>
+<tr class="odd">
+<td>K3</td>
+<td>Mümkün kenarlar bile yalnız u1-a ve u2-a</td>
+<td>İmkânsız; üst en fazla 1</td>
+</tr>
+</tbody>
+</table>
+<p>Doğrulanmamış kayıt gösterilmiş kapasite değildir. Tamamlanma
+kaydının yokluğu da destek fırsatının hiç bulunmadığını kanıtlamaz.
+Belirsiz savın uygunluk, arz, teslim veya kullanım olduğu
+açıklanmalıdır. Sınırlar olasılık vermez; bilinmeyen kişileri başarılı
+veya başarısız diye doldurmaz.</p>
+<h2 id="tamamlayıcı-destekler-birlikte-kullanılabilmeli">5. Tamamlayıcı
+destekler birlikte kullanılabilmeli</h2>
+<h3 id="ayrı-bulunabilirlik-ortak-zamanı-kaçırabilir">5.1 Ayrı
+bulunabilirlik ortak zamanı kaçırabilir</h3>
+<p>Bir oturum 1 veya 2 zamanında yapılabilsin. Ulaşım yalnız 1’de,
+öğretim desteği yalnız 2’de kullanılabilir olsun. Her destek ayrı ayrı
+bir kez atanabilir; gerekli birleşimin bulunduğu zaman yoktur.
+T_transport ve T_teaching bu oturumun kullanılabilir zaman kümeleriyse
+ortak yapılabilirlik kesişimlerinde bir zaman gerektirir; burada kesişim
+boştur.</p>
+<p>Örnek iki desteğin aynı oturumda gerekli olduğunu varsayar. Biri
+depolanabiliyor, önce gerçekleştirilebiliyor veya geçerli biçimde ikame
+edilebiliyorsa bağımlılık değiştirilip gerekçelendirilmelidir. Kesişim
+sonucu her desteğe eşzamanlılık dayatmaz. Ortak zaman gerektiren
+hizmetin ayrı bulunabilirlikle doğrulanmasındaki eksik çıkarımı
+gösterir.</p>
+<h3 id="ortak-kaynaklar-ek-kısıt-ister">5.2 Ortak kaynaklar ek kısıt
+ister</h3>
+<p>Tek-destek çizgesi yalnız açıklanmış kapsamında yeterlidir. Diğer
+şartlar sağlanmış ve bağlayıcı değilse atama kalan desteği sağlar.
+Destek düğümü, paylaşılan kaynaklar tekrar sayılmamak koşuluyla bağımsız
+mevcut tam paket de temsil edebilir. İki görünür paket aynı personel
+saatinin tamamını aynı zamanda kendine yazamaz.</p>
+<p>Bağlı kaynaklarda z(u,t), t’de tam hizmet adayının ikili seçimi;
+a(r,u,t), r kaynağından kullanımı; B(r,t), kullanılabilir kaynak
+kapasitesi olsun. Uygunluk ve her talep için en fazla tek seçim yanında
+denklem (4) ortak kaynağın gerekli kapasite sınırını belirtir.</p>
+<p><strong>(4)</strong> ∑_u a(r,u,t) z(u,t) ≤ B(r,t), ∀ r,t.</p>
+<p>Bu bağlı kısıtlar ek yapı olmadan basit komşuluk ölçütünü devralmaz.
+Gerçek yolculuklar güzergâh, yol süresi, güvenlik ve bağlantılı seferler
+içerebilir. Sınırlı eşleştirme sonucu bu işletimleri doğrulamaz. Para,
+cihaz, personel ve gerçek ulaşım, ortak hizmet ilişkisi gösterilene
+kadar ayrı hesaplarını korur.</p>
+<h3 id="karar-anında-doğrulanan-bilgi-ve-kullanılabilen-yetki">5.3 Karar
+anında doğrulanan bilgi ve kullanılabilen yetki</h3>
+<p>Her gerçekleşmede tam bir paket atamasının mümkün olması, hangi
+atamanın zamanında seçilebildiği sorusunu açık bırakır. Olası geçmiş,
+kişiye ilişkin uyum koşullarını, kullanılabilir kapasiteyi ve karar
+makamına ulaşan kaydın zamanını birlikte taşır. Kesim zamanı c,
+bağlayıcı rezervasyon veya yetkili değişiklik için son andır.
+Doğrulanmış kaydın yetkili birime ulaşma anı t_record, gerekli karar ve
+uygulama gecikmesi lag olsun. Yetkili değişiklik ancak etkili olabilmek
+için denklem (5)’teki zaman koşulunu karşılamalıdır.</p>
+<p><strong>(5)</strong> t_auth = t_record + lag ≤ c.</p>
+<p>Zaman koşulu, ilgili değişiklik yetkisinin ve uygulama imkânının
+varlığıyla birlikte anlam kazanır. Karar makamına ulaşan kaydı, o
+kişinin seçtiği bağlayıcı işlemi ve işlemin geçerli hâle geldiği anı
+ayrı kaydetmek gerekir. Bir kaydın kesim anına kadar görülebilmesi,
+ardından gerekli işlemin de o ana yetiştiğini göstermez. A11, kararın
+kapanışı ile etkili giderim süresini ayrı ele alır (v09-r02, §§5.1–5.2).
+Ortak delilin açılış tarihi ile yetkili incelemenin yetişmesi arasındaki
+ilişki Y03-RABUN-HOLDING-01’de incelenir (v03-r01, §§3.3–3.4, 4.3).
+Y03-MABUN-FIN-01, ödeme eşiğinde fiilen kullanılabilir kaynağın etkisini
+ayrı hesaplar (v03-r01, §§6, 10).</p>
+<p>Bağdaşır geçmişleri, bağlayıcı işlemin yapılabildiği anda karar
+vericinin elindeki doğrulanmış kayıt bakımından ayırt edilemeyen C
+sınıflarına ayırıyorum. A(C), ortak kapasiteyi ve yetkiyi koruyan sonlu,
+boş olmayan izinli planlar kümesidir. Yer ayırmama seçeneği de bu
+kümededir. Her plan, ilgili hizmet dönemi için birbirine bağlı
+rezervasyonları birlikte belirler. q(m,h), m planının h geçmişinde
+zamanında kullanılabilir tam paket sağladığı kişi sayısıdır. G, yetkili
+karar sınırları içinde güvence altına alınan en büyük asgari
+sayıdır.</p>
+<p><strong>(6)</strong> G = min_C max_{m∈A(C)} min_{h∈C} q(m,h).</p>
+<p>Aynı sınıftaki geçmişlerde ayırt edici kayıt bulunmadığından bir plan
+seçilir. Her sınıfta ortak kapasiteye uyan ve sınıfın en elverişsiz
+geçmişinde en fazla desteği veren plan seçilir. Hizmet dönemi başına bu
+sınıflardan yalnız biri gerçekleştiğinden her sınıf için ayrı bir plan
+belirlemek uygulanabilirdir. Bu sonuçların en küçüğü güvenceyi verir.
+Daha yüksek bir güvence, en küçük sonuca sahip sınıfta o sınıfın kendi
+azamisini aşmayı gerektirir. Sonuç, bu tek karara ilişkin sonlu bilgi ve
+yetki koşullarına dayanır. Dönemler boyunca süren taahhütler veya
+seçilen eyleme göre değişen gözlemler için durum ve kaynak kısıtları
+ayrıca tanımlanmalıdır. Geçmiş bütünüyle bilindiğinde hesaplanan
+noktasal azami M(h), her h için yalnız o geçmişte mümkün atamayı
+gösterir. Küçük sınıflar güvenceyi artırabilecek bilgiyi temsil eder.
+Artış için bilgiyi kullanarak zamanında seçilebilen yetkili ve
+uygulanabilir bir plan gerekir. Dikdörtgensel uçlar gerçekleşen zaman ve
+uyum ilişkilerini birlikte taşımadığında bağdaşır geçmişlerin kendileri
+esas alınır (H03, v14-r01, §§10.4–10.5; A26, v03, §§4.1–4.5,
+5.1–5.2).</p>
+<h3 id="beş-zaman-ve-yetki-karşılaştırması">5.4 Beş zaman ve yetki
+karşılaştırması</h3>
+<p>İki başvuran a ve b, birer bölünmez gidiş, oturum ve dönüş paketi
+ister. İki paket yeri x ve y birer kişiliktir. H1 geçmişinde a–x ve b–y,
+H2 geçmişinde a–y ve b–x uyumludur. Gözlem öncesinde rezervasyonlar
+mümkün kenarların birleşiminden yapılabilir. Bir rezervasyon ancak
+gerçekleşen geçmişte kişinin gidiş, oturum ve dönüşü birlikte
+kullanılabilirse q sayısına girer. Kesim anı c = 2 dâhildir ve yeni
+kayıttan yetkili değişikliğin işlemesine kadar gecikme bir zaman
+birimidir.</p>
+<p><strong>Tablo 4. Zamanında kullanılabilir tam paket
+güvenceleri</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Durum</th>
+<th>Gözlem ve bağlayıcı işlem</th>
+<th>Noktasal azamiler (H1,H2)</th>
+<th style="text-align: right;">Güvence altındaki kullanılabilir fırsat
+G</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T1</td>
+<td>Ayırt edici kayıt öncesinde bağlayıcı rezervasyon, değişiklik
+yetkisi yok</td>
+<td>(2,2)</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>T2</td>
+<td>Kayıt t = 1 anında ulaşır, ortak yetkili değişiklik t = 2 anında
+işler</td>
+<td>(2,2)</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>T3</td>
+<td>Kayıt t = 2 anında ulaşır, yetkili değişiklik ancak t = 3 anında
+işler</td>
+<td>(2,2)</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>T4</td>
+<td>T3 ile aynı karar zamanı, x yerine iki kişiyle de uyumlu tek kişilik
+z</td>
+<td>(2,2)</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>T5</td>
+<td>T2 ile aynı karar zamanı, iki paketin paylaştığı dönüş yerinin
+kapasitesi bir</td>
+<td>(1,1)</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>T1’de iki kişinin birden rezervasyonu, iki çapraz atamadan birini
+seçer. Her atama yalnız bir geçmişte bütünüyle çalışır ve diğerinde
+sıfır uyumlu paket bırakır. Tek rezervasyon da en elverişsiz geçmişte
+sıfır sonuç verir. T2’de kaydın t = 1 anında ulaşması ve ortak
+değişikliğin t = 2 anında işlemesi, H1 ile H2’yi karar anında ayırır.
+Hangi geçmiş gerçekleşirse gerçekleşsin iki uyumlu tam paket
+seçilebilir. T3’te aynı bilgi kesim anında görünse de gecikme yüzünden
+mevcut rezervasyon bağlayıcı kalır. Noktasal azamiler iki kalırken
+güvence sıfırdır.</p>
+<p>T4’te tek kişilik z, H1 ve H2’de a ve b’nin ikisine de uygundur. y,
+H1’de yalnız b, H2’de yalnız a için uygundur. z’ye bir kişi
+yerleştirildiğinde o kişinin desteği iki geçmişte de güvence altındadır.
+İkinci kişi için kullanılan y’nin uyumu bir geçmişte kaybolur. Bu
+nedenle G = 1 olur. z’nin kime ayrılacağı ayrıca gerekçeli öncelik ve
+yetki gerektirir. T5’te x ve y paketleri aynı tek kişilik dönüş yerini
+ister. Yetkili karar zamanında değişse de ortak kapasite en fazla bir
+tam pakete izin verir. Her iki geçmişte de bir kişi için paket
+kurulabildiğinden G = 1 olur.</p>
+<p>Garanti edilen toplam sayı, belirli bir kişinin her geçmişte destek
+alacağının kanıtı olarak kullanılamaz. Örneğin bir geçmişte yalnız a,
+diğerinde yalnız b için paket kurulabilirse, zamanında bilgiyle her
+geçmişte bir kişi destek alır. Bireysel güvence için aynı kişinin bütün
+ilgili geçmişlerde uygun paket bulması gerekir. Kullanılabilir paket
+güvencesi, kişinin hizmeti fiilen kullanıp kullanmadığından ve
+kullanımın sonucundan ayrı kaydedilir.</p>
+<h2 id="süreklilik-haklar-ve-kurumsal-sorumluluk">6. Süreklilik, haklar
+ve kurumsal sorumluluk</h2>
+<h3 id="süren-hizmet-ve-değişen-koşulları">6.1 Süren hizmet ve değişen
+koşulları</h3>
+<p>Teslim edilmiş ürün bakım kesintisi, eksik enerji, değişen koşul veya
+tamamlayıcı görevlinin yokluğuyla kullanılamaz olabilir. Süreklilik
+hizmetle kişinin zaman içindeki uyumudur; aynı ürünü sonsuza dek vermek
+değildir. Yenilenen değerlendirme neyin değiştiğini, hangi dönemin
+etkilendiğini ve hangi desteğin gerekçeli kaldığını tanımlamalıdır.
+İnsan ile hizmet arasındaki bu ilişki hak, değerlendirme, fırsat ve
+süreklilik kayıtlarıyla izlenir (A26, v03, §§2.2, 6.1–6.4).</p>
+<p>Depolanabilir mal; saklama, bozulma, bakım ve erişim koşullarıyla
+dönemler arası stok sağlayabilir. Bu, fırsatı geçmiş hizmetten farklı
+modeldir. Devreden para veya sonraki katılım önceki katılımı kanıtlamaz.
+Ek gelecek hizmet, kendi kullanım ve sonuç kanıtıyla ek veya telafi
+fırsatı olarak kaydedilmelidir.</p>
+<h3 id="eksiklik-görevi-görünür-bırakır">6.2 Eksiklik görevi görünür
+bırakır</h3>
+<p>Gerekçeli ihtiyaç hakkı kapasite açığıyla silinmez. Açık, görevle
+belirli yapılabilir sunum modeli arasındaki farkı gösterir; eksik
+desteği de yaratmaz. Kurum etkilenen kişi ve dönemleri, düşünülen
+darboğazı, alternatifleri, sorumlu görev sahiplerini ve yanıt
+gerekçesini kaydetmelidir.</p>
+<p>Ölçüt genel hacim eksikliğiyle yerel zaman veya uygunluk darboğazını
+ayırmaya yardımcı olabilir. Yeniden tahsis, kapasite büyütme, kabul
+edilebilir ikame veya tartışmalı önceliği koruma kararını tek başına
+vermez. Aciliyet ve haklar savunulmuş kural ister. Atanan birimi en çoğa
+çıkarmak tam dağıtım ahlakı değildir; en büyük atamalar bile farklı
+kişileri desteksiz bırakabilir.</p>
+<h3 id="bilgi-yetki-ve-pratik-düzeltme">6.3 Bilgi, yetki ve pratik
+düzeltme</h3>
+<p>Uzman kurum hizmet değerlendirmesini ve ilgili koşulları kurar. Ahlak
+ortak amaç ve hakkaniyeti ele alır. Hüküm yetki, yükümlülük ve
+uyuşmazlık usulünü ele alır. Ekonomi maddi kapasite, emek ve sürekliliği
+ele alır. İlişkiler belirli değişiklikten sorumlu aktörü tanımlamalıdır.
+İnceleyen, giderimi uygulama yetkisi veya kaynağı olmadan hata
+bulabilir.</p>
+<p>Eğitim desteğinde kurucunun edep, hayâ, terbiye, erdem, saygı,
+dayanışma, çalışkanlık ve yardımseverlik öncelikleri hem amacı hem
+sunumu ilgilendirir. Hizmet sayısı veya öğrencinin görev puanı,
+öğrenenin ahlaki değerini ölçmez. Kullanılabilir öğrenme şansı, öğrenme
+kanıtı ve kişinin hükmü ayrı inceleme konularıdır (A23, v07, §§2.2, 3.1,
+4.2).</p>
+<p>Yeni erişilebilir yol doğrusal kapasiteyi artırabilir; bakım,
+dışlanma, değişen ihtiyaç ve düzeltme etkisini izlemek dairesel gelişimi
+destekler. İtirazın kaydı, incelemesi ve giderimin uygulanması kendi
+olaylarını ister. Kişi gerekçeyi, itiraz yolunu ve düzeltmenin hangi
+zamana kadar yürürlüğe girebildiğini anlayabilmelidir (A11, v09-r02,
+§§5.1–5.2). Matematiksel darboğaz, tartışılacak hizmet koşulunu
+gösterir.</p>
+<h3 id="bilinmeyen-ihtiyaç-paydalar-ve-kullanmama">6.4 Bilinmeyen
+ihtiyaç, paydalar ve kullanmama</h3>
+<p>Dört kişiden üçünün erişim kaydı biliniyor ve üçü destekliyse
+gözlenen oran 3/3, kapsam 3/4’tür. Sabit grupta ikili erişim sorusu için
+nüfus oranı 3/4 ile 4/4 arasında olabilir. Bu eksik gözlem sınırıdır;
+olasılık tahmini değildir. Gözlenmeyenin ihtiyacı sıfır yapılmaz.</p>
+<p>Kayıt, içine giremeyenleri de korumalıdır. Yalnız kabul edilmiş
+başvuruları sayan program; eleme engellerini, uygunsuz birimleri veya
+değerlendirme öncesi dışlananları saklayabilir. Boş talep çizgesi
+matematiksel olarak yapılabilirdir; boş kayıt herkesin ihtiyacının
+karşılandığını göstermez. Kullanılabilir fırsatı reddetmek, kullanılamaz
+ürün almak ve belgelenmiş kayda sahip olmamak farklı kalmalıdır.</p>
+<h2 id="sonlu-doğrulama-itirazlar-ve-araştırma">7. Sonlu doğrulama,
+itirazlar ve araştırma</h2>
+<h3 id="ne-denetlendi">7.1 Ne denetlendi?</h3>
+<p>Çalıştırılabilir model tam sayı kapasite ve açık uygunluk kullanır.
+Dinamik programlama, atamaların tam sayımı ve altküme açığı hesabı; üç
+talep, üç destek düğümü, 512 uygunluk çizgesinin tamamı ve {0,1,2}
+kapasitelerle 13.824 durumda uyuşur. 3.938 durumda tam destek mümkün,
+9.886 durumda eksiktir. Bunlar kişi veya gözlenmiş kurum değil, model
+durumudur.</p>
+<p>İki talep ve iki destekte 2.916 dikdörtgensel uygunluk-kapasite
+durumu, 25.600 bağdaşır tam duruma karşı sınanır. Tam sunum 231 durumda
+güvence altında, 1.180 durumda imkânsız, 1.505 durumda belirsizdir. Dört
+olası zamanda 256 destek zaman kümesi çiftinden 50’sinde her destek ayrı
+vardır, ortak zaman yoktur. Diğer 400 iki dönemli talep-kapasite durumu
+dönem içi minimumlar toplamıyla uyuşur. Dört kişilik atamalar ve iki
+haftalık 14 sınırı, açıklayıcı kurgu olarak yeniden üretilir.</p>
+<p><strong>Tablo 5. İç denetimlerin kapsamı</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Denetim</th>
+<th>Açıklanmış karşılaştırma</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Eşleştirme ve açık</td>
+<td>13.824 durumda üç bağımsız hesap</td>
+<td>Tam uyuşma</td>
+</tr>
+<tr class="even">
+<td>Sınırlı belirsizlik</td>
+<td>2.916 durum, 25.600 bağdaşır durum</td>
+<td>Uç sınırlara ulaşıldı</td>
+</tr>
+<tr class="odd">
+<td>Ortak zamanlı destek</td>
+<td>256 zaman kümesi çifti</td>
+<td>50 ayrı-var/birlikte-yok durumu</td>
+</tr>
+<tr class="even">
+<td>Döneme özgü destek</td>
+<td>400 durum</td>
+<td>Dönem içi sınır eşleşti</td>
+</tr>
+<tr class="odd">
+<td>Bilgi ve yetki altında kullanılabilir paket</td>
+<td>5 karşılaştırmada 35 plan ve bilgi sınıfı çifti</td>
+<td>T1–T5 güvenceleri sırasıyla 0, 2, 0, 1 ve 1</td>
+</tr>
+</tbody>
+</table>
+<p>Açıklayıcı kurgularla geçersiz birim, kapasite ve kenar denetimleri
+dâhil altı model grubu sınamayı geçti. Beş yeni karşılaştırmada 35 plan
+ve bilgi sınıfı çifti doğrudan sayıldı ve her geçmişteki azami paket
+sayısıyla zamanında yetki kullanılabildiğinde sağlanan güvence
+karşılaştırıldı. Bulgular, açıklanan sonlu alanın iç denetimidir.
+İhtiyaç standardı, gözlenen hizmet ve öngörü olasılığı başka dayanaklar
+gerektirir.</p>
+<h3 id="yerleşik-literatür-itirazı">7.2 Yerleşik literatür itirazı</h3>
+<p>Kaynak ile kullanılabilir erişim ayrımı, yapabilirlik ve hizmet
+araştırmalarında yerleşiktir. Eşleştirme ölçütü ve eldeki bilgiyle
+değişiklik yapma ilkesi de mevcut yöntemlere dayanır. Bu çalışmanın
+katkısı, bu ilkeleri Mabûn ihtiyaç kaydına uygulayarak bir kişi için
+birlikte gereken girdileri, noktasal yapılabilirliği, zamanında yetkiyle
+kurulabilen programı ve karşılanmamış ihtiyacı aynı incelemede
+izlenebilir kılmaktır.</p>
+<p>Çerçeve daha çok belgelemenin bakım veya öğrenmeyi her zaman
+iyileştirdiğini çıkarmaz. Kayıt maliyeti, yanlış sınıflama, geciken
+eylem ve erişilemeyen usul de önemlidir. Orantılı kayıt, gereksiz
+kişisel veri toplama ve açıklamadan kaçınırken savı incelemeye yeter
+kanıtı korumalıdır.</p>
+<h3 id="çizge-gerekçesiz-dışlamayı-kodlayabilir">7.3 Çizge gerekçesiz
+dışlamayı kodlayabilir</h3>
+<p>Yapılabilir eşleştirme kötü değerlendirmeden kurulabilir. İstenmeyen
+kişileri dışarıda bırakmak, talebi sunulan ürüne göre tanımlamak veya
+erişilemeyen zamanı uygun etiketlemek sayıyı iyi gösterebilir. Darboğaz
+belgesi verilen çizgeyi sınar; çizgenin dayanağı eleştiri ister.
+Varsayılmış yetersizliğe dayanan uygunluk, erişilebilir alternatifi veya
+kişinin kendi beyanını araştırmanın yerine geçmemelidir.</p>
+<p>E_high’ı dayanaksız imkânlarla genişletmek de bilinen arz sorununu
+saklayabilir. Alt ve üst kümeler gerekçelendirilmelidir. Kuramsal üst en
+büyük, kurumun girdilerini kurmadan vaat edebileceği hedef değildir.
+Düzeltilmiş öncül bağlı hizmet ve kapasite savlarını açar; ilgisiz
+kayıtlar aynı dosya veya kurumu paylaştığı için yanlışlaşmaz.</p>
+<h3 id="mümkün-bir-ampirik-inceleme">7.4 Mümkün bir ampirik
+inceleme</h3>
+<p>Saha araştırması önce nüfusunu, dönemini, hizmetleri, ihtiyaç
+değerlendirme usulünü ve yükümlülüklerini tanımlamalıdır. Tahsis ve
+teslim kayıtlarını kişinin kullanılabilir fırsatı, fiilî kullanımı,
+süren sonucu ve kullanmama gerekçesiyle karşılaştırmalıdır. Kapasite ve
+uygunluk savları hizmete uygun bağımsız denetim ister. İhtiyaç uygunluk
+kaydının ne zaman doğrulandığı, yetkili kişiye ne zaman ulaştığı,
+rezervasyonun ne zaman bağlayıcı hâle geldiği ve ortak dönüş
+kapasitesinin nasıl ölçüldüğü ayrı ayrı belgelenmelidir. Katılımcı
+beyanı ve uyuşmazlıklar için yalnız gerekli bilgi tutulur. Kimlik
+bilgileri çözümleme kaydından ayrılır, erişim yetkisiyle korunur ve kişi
+ilgili kaydın düzeltilmesini isteyebilir (Birleşmiş Milletler 2006, md.
+31, ILO 2012, ¶¶19–23).</p>
+<p>Kurgu çizgesi, belgelenmiş yapılabilir atama veya yanlış
+uygunluk/kapasite öncülüyle itiraz edilebilen model öngörüsü sağlar.
+Kurum karşılaştırması ayrıca gerekçeli tasarım, rakip açıklamalar ve
+farklı nüfuslara dikkat ister. Öğrenme veya esenlik etkisi tamamlanmış
+çizelgeden fazla sonuç kanıtı gerektirir. Bu önerilen araştırma yoludur;
+yürütülmüş çalışma değildir.</p>
+<h2 id="sınırlılıklar-ve-sonuç">8. Sınırlılıklar ve sonuç</h2>
+<h3 id="sınırlılıklar">8.1 Sınırlılıklar</h3>
+<p>Kaynak yorumu, seçilmiş kurucu pasajlar ve birincil
+karşılaştırmalarla sınırlıdır. Çizge, ilgili talebin sonlu envanterini,
+gerekçeli birim kapasiteleri ve belirli uygunluğu varsayar. Beş
+rezervasyon karşılaştırması yalnız açıklanan eğitim örneği ve karar
+koşulları için geçerlidir. Daha geniş bağıntılı belirsizlik, birden
+fazla ortak destek, bölünmez süre, güzergâh işletimi, değişen ihtiyaç ve
+tartışmalı öncelik kendi model ve kanıtını gerektirir. Gerçek insan
+tercihleri ve hizmet sonuçları, matematiksel yapılabilirlikten ayrı
+incelenir.</p>
+<h3 id="sonuç">8.2 Sonuç</h3>
+<p>Mabûn’un ihtiyaç yönelimi, hangi kişinin hangi desteği nerede ve ne
+zaman kullanabildiğini sorarken hakkı mevcut kapasiteden ayrı tutar.
+Eşit toplamlar farklı kısmi kapsamı, kaçırılmış dönemi veya uyuşmayan
+tamamlayıcıları saklayabilir. Tek-destek uygunluk çizgesinde en büyük
+komşuluk açığı, zorunlu atanmamış talebi kesin belirler. Açıklanmış
+dikdörtgensel belirsizlikte alt ve üst kayıtlar, güvence altındaki,
+imkânsız ve açık kalan sunumu ayırır. Tam paket karşılaştırması, bir
+geçmişe özgü mümkün atamayla doğrulanmış bilgilerle zamanında
+kurulabilen plan arasındaki farkı gösterir. Kaydın yetkili değişikliğe
+yetişmesi, aynı kaynaklarla daha geniş kullanılabilir fırsat
+sağlayabilir. Ortak fiziksel kapasite daraldığında karar yetkisi bu
+sınırı aşamaz. Kurum, karşılanmamış ihtiyacı, destek için kimin sorumlu
+olduğunu, kişinin fiilî kullanımını ve devam eden sonucu ayrı
+gerekçelerle izler.</p>
+<h2 id="araştırma-ve-katkı-beyanı">Araştırma ve katkı beyanı</h2>
+<p>Veysi yê MALA SAF tek insan yazardır. Yapay zekâ desteği kaynak
+karşılaştırmasına, yazıma, çeviriye, biçimsel çözümlemeye ve sonlu hesap
+denetimine yardımcı olmuştur. Model, sentetik hizmet ve rezervasyon
+kayıtları kullanır.</p>
+<h2 id="kaynakça">9. Kaynakça</h2>
+<ol type="1">
+<li>Hall, Philip. 1935. “On Representatives of Subsets.” <em>Journal of
+the London Mathematical Society</em> s1-10(1):26-30. <a
+href="https://doi.org/10.1112/jlms/s1-10.37.26">DOI:10.1112/jlms/s1-10.37.26</a>.</li>
+<li>International Labour Organization. 2012. <em>Social Protection
+Floors Recommendation, 2012 (No. 202)</em>. Kabul: 14 Haziran 2012.
+Seçilmiş son tavsiye metni, ¶¶3-5 ve 9-12; <a
+href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_protect/%40soc_sec/documents/publication/wcms_538987.pdf">ILO’nun
+resmî yeniden basımı, ek</a>.</li>
+<li>Levesque, Jean-Frederic, Mark F. Harris ve Grant Russell. 2013.
+“Patient-centred access to health care: conceptualising access at the
+interface of health systems and populations.” <em>International Journal
+for Equity in Health</em> 12:18. <a
+href="https://doi.org/10.1186/1475-9276-12-18">DOI:10.1186/1475-9276-12-18</a>.</li>
+<li>Sen, Amartya. 1979. <em>Equality of What?</em> Tanner Lecture on
+Human Values, Stanford Üniversitesi, 22 Mayıs 1979. <a
+href="https://tannerlectures.org/documents/sen80/">Resmî elektronik
+konuşma metni</a>, seçilmiş §§4-5.</li>
+<li>Veysi yê MALA SAF. t.y.-a. <em>Ekonomik Düzenin Varoluşsal Nedeni /
+Toplumlarda Rızık Tesisi</em>. Kurum, ihtiyaç ve paylaşım hakkında
+seçilmiş pasajlar. <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/9a1e2f00f34ed2c1cf23d6f02b369ce1ec1f1852/articles/makale-12.md">Kaynak
+metin</a>.</li>
+<li>Veysi yê MALA SAF. t.y.-b. <em>Core 12: Yaşam Temelli Ekonomi</em>,
+§§1-9 ve 11-15. <a
+href="https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/2f9cf84dc04033c6bd40ad7359d682a21d19abc0/core-12-yasam-temelli-ekonomi.html">Kaynak
+metin</a>.</li>
+<li>Veysi yê MALA SAF. t.y.-c. <em>Minimum Yaşam, Maksimum Varoluş
+İlkesi</em> ve <em>Dezavantajlıların Holdingleri Modeli</em>. <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/3297457ec00995740f9e2c226b3713edd43266ae/mabun/01_ilke_minimum-yasam_maksimum-varolus.md">İhtiyaç
+ve insan değeri</a>; <a
+href="https://github.com/veysieken000-ctrl/hebun-zanabun/blob/3297457ec00995740f9e2c226b3713edd43266ae/mabun/02_dezavantajlilarin_holdingleri_model.md">grup
+holdingleri</a>. Tarihsel benzetmeler güncel kurucu çerçevede okunur;
+kurulmuş nedensel mekanizma sayılmaz.</li>
+<li>Veysi yê MALA SAF. 2026. <em>Rabûn-Mabûn: Sabit Kavramsal ve
+Kurumsal İlkeler</em>. 15 Ekim, §§1-6. <a
+href="https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/2f9cf84dc04033c6bd40ad7359d682a21d19abc0/civilizational-knowledge/RABUN_MABUN_SABIT_ILKELER_2026-10-15.md">Kaynak
+metin</a>.</li>
+<li>Ben-Tal, Aharon, Alexander Goryashko, Elana Guslitzer ve Arkadi
+Nemirovski. 2004. “Adjustable Robust Solutions of Uncertain Linear
+Programs.” <em>Mathematical Programming</em> 99:351–376. §1, Örnek 1.1.
+<a href="https://doi.org/10.1007/s10107-003-0454-y">DOI</a>.</li>
+<li>Fischer, Dennis, Tim A. Hartmann, Stefan Lendl ve Gerhard J.
+Woeginger. 2021. “An Investigation of the Recoverable Robust Assignment
+Problem.” <em>IPEC 2021</em>, LIPIcs 214, 19:1–19:14. §§1–2. <a
+href="https://doi.org/10.4230/LIPIcs.IPEC.2021.19">DOI</a>.</li>
+<li>Birleşmiş Milletler. 2006. <em>Engelli Hakları Sözleşmesi</em>. Md.
+9(1), 24(2)(c)–(e), 31. <a
+href="https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf">Resmî
+metin</a>.</li>
+<li>Veysi yê MALA SAF. <em>Zanistarast Sentezi</em>. ANA-SENTEZ-01
+v08-r01, §§8.1–8.3.</li>
+<li>Veysi yê MALA SAF. <em>Hebûn</em>. H01 v15-r01, §§4.2, 6.1,
+6.4.</li>
+<li>Veysi yê MALA SAF. <em>Zanabûn</em>. H02 v13-r01, §§5.3, 8.4.</li>
+<li>Veysi yê MALA SAF. <em>Rasterast</em>. H03 v14-r01, §§8.3,
+10.4–10.5.</li>
+<li>Veysi yê MALA SAF. <em>Mabûn Ekonomi Modeli</em>. A25 v05-r01,
+§§3–5.</li>
+<li>Veysi yê MALA SAF. <em>Rabûn Yönetim Modeli</em>. A10 v11-r03, §§3,
+5–6.</li>
+<li>Veysi yê MALA SAF. <em>Rabûn’da Temsil ve İtiraz Edilebilir
+Karar</em>. A11 v09-r02, §§5.1–5.2.</li>
+<li>Veysi yê MALA SAF. <em>Bütünleşik Eğitim</em>. A23 v07, §§2.2, 3.1,
+4.2.</li>
+<li>Veysi yê MALA SAF. <em>Meclis Holdinglerinde Mülkiyet, Gözetim ve
+Çıkar Çatışmaları</em>. Y03-RABUN-HOLDING-01 v03-r01, §§3.3–3.4,
+4.3.</li>
+<li>Veysi yê MALA SAF. <em>Vergisiz Hizmet Finansmanında Çok Dönemli
+Yükümlülükler ve Dayanıklılık</em>. Y03-MABUN-FIN-01 v03-r01, §§6,
+10.</li>
+<li>Veysi yê MALA SAF. <em>Mabûn’da Tahsisten Zamanında Kullanılabilir
+Desteğe</em>. A26 v03, §§2.2, 4.1–4.5, 5.1–5.2, 6.1–6.4.</li>
+<li>Kur’an. Nisâ <a
+href="https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=58">4:58</a>
+ve <a
+href="https://corpus.quran.com/translation.jsp?chapter=4&amp;verse=135">4:135</a>.</li>
+<li>Nursî, Bediüzzaman Said. <em>Hutbe-i Şâmiye</em>, Üçüncü Kelime. <a
+href="https://www.saidnursi.de/hutbe-i-samiyesinin-tam-metni/">Metin</a>.</li>
+<li>Buhârî, Muhammed b. İsmail. <em>Ṣaḥîḥ</em>, hadis <a
+href="https://sunnah.com/bukhari:2444">2444</a>.</li>
+<li>Firdevsî. <em>Şahnâme</em>, çev. Arthur George Warner ve Edmond
+Warner, c. 1, 1905, Dehak devri §5, s. 156, V.47. <a
+href="https://theshahnameh.org/zahhak/kaveh-the-smith/">Warner ve Warner
+çevirisi</a>.</li>
+</ol>
+</main>
+</body></html>
