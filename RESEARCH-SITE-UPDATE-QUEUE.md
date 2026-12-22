@@ -158,3 +158,8 @@ Kullanıcının açık talimatıyla onaylı Corpus v03-r01 dosyaları ve yayıml
 ## 8. makale · canlı site doğrulandı · 16 Aralık 2026
 
 Y03-GECIS-01 v03-r01 üç dilde yayımlandı; 49/49 canlı dosya eşleşti. 8. satır tamamlandı. [Yayın ve doğrulama alındısı](publications/Y03-GECIS-01/v03-r01/SITE-PUBLICATION-RECEIPT.json). Önceki bekleme ve aktarım notları tarihçedir.
+
+## Katalog numarasıyla yayın devirleri
+
+- [ ] Katalog 68 · **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · v01-r01 · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [DOI](https://doi.org/10.5281/zenodo.25531905) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ART-C15/v01-r01/index.html)
+- [ ] Katalog 71 · **NK-ECO-C16 — Temel Altyapı ve Afet Dayanıklılığı** · v01-r01 · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [DOI](https://doi.org/10.5281/zenodo.25531890) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/index.html)
