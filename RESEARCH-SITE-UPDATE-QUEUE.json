@@ -23,7 +23,7 @@
     ]
   },
   "downstream_queue": null,
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "timezone": "Europe/Istanbul",
   "protocol": "PUBLICATION-PIPELINE.json",
   "authoritative_rows": "ordered_items",
@@ -36,11 +36,11 @@
   "next_item": "Y03-TASIYICI-OZERKLIK-01@UNVERSIONED",
   "next_ready_queue_key": null,
   "counts": {
-    "total": 73,
+    "total": 75,
     "ZS": 36,
-    "NK": 37,
+    "NK": 39,
     "completed": 62,
-    "unchecked": 11
+    "unchecked": 13
   },
   "ordered_items": [
     {
@@ -12346,6 +12346,48 @@
         "pages_run_id": 50649927890,
         "pages_conclusion": "success"
       }
+    },
+    {
+      "queue_position": 74,
+      "execution_order": 68,
+      "article_id": "NK-ART-C15",
+      "code": "NK-ART-C15",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
+      "scientific_version": null,
+      "queue_key": "NK-ART-C15@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "article_route": "makaleler/NK-ART-C15.html",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
+    },
+    {
+      "queue_position": 75,
+      "execution_order": 71,
+      "article_id": "NK-ECO-C16",
+      "code": "NK-ECO-C16",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Temel Altyapı ve Afet Dayanıklılığı",
+      "scientific_version": null,
+      "queue_key": "NK-ECO-C16@UNVERSIONED",
+      "checked": false,
+      "status": "AWAITING_SHOWCASE_HANDOFF",
+      "claim": null,
+      "article_route": "makaleler/NK-ECO-C16.html",
+      "required_languages": [
+        "en",
+        "tr",
+        "kmr"
+      ],
+      "handoff_state": "AWAITING_SHOWCASE_HANDOFF"
     }
   ],
   "pending_items": [],
