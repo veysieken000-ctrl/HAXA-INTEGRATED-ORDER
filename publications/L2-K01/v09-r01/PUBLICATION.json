@@ -1,0 +1,296 @@
+{
+  "article_id": "L2-K01",
+  "code": "NK-RAS-23",
+  "execution_order": 73,
+  "queue_position": 58,
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "From a Recorded Warning to an Implemented Correction",
+  "titles": {
+    "en": "From a Recorded Warning to an Implemented Correction",
+    "tr": "Kayıtlı Uyarıdan Uygulanmış Düzeltmeye",
+    "kmr": "Ji Hişyariyeke Tomarkirî ber bi Rastkirineke Cîbicîkirî ve"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522017",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522017",
+  "zenodo_record_url": "https://zenodo.org/records/25522017",
+  "concept_doi": "10.5281/zenodo.24974585",
+  "license": "CC-BY-4.0",
+  "schema": "zanistarast.publication.v2",
+  "doi_bearing_publication_language": "en",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/L2-K01/v09-r01/index.html",
+  "readings": {
+    "en": "publications/L2-K01/v09-r01/en.html",
+    "tr": "publications/L2-K01/v09-r01/tr.html",
+    "kmr": "publications/L2-K01/v09-r01/ku.html"
+  },
+  "english": "publications/L2-K01/v09-r01/en.html",
+  "turkish": "publications/L2-K01/v09-r01/tr.html",
+  "kurmanci": "publications/L2-K01/v09-r01/ku.html",
+  "machine_readable": "publications/L2-K01/v09-r01/MACHINE-READABLE.json",
+  "abstracts": {
+    "en": "An institution can confirm an error while the affected service continues to display it. This article distinguishes warning, justified confirmation, authority, usable means, implementation and verification within one decision episode. In a fictional library case, the same confirmation and administrative closure coexist with different conditions for correction. An effective assignment and usable access must overlap long enough for the same actor to perform the remedy by its deadline. Separate records distinguish late authority, late access, an unused opportunity, an implemented remedy awaiting verification and incomplete observation. Additional cases also show how shared communication links can coexist with different correction times and how a fixed horizon distinguishes known outcomes from incomplete follow-up. The findings are conditional on stipulated events and illustrate what an institutional comparison would need to establish. The analysis uses stipulated event histories, an explicit interval criterion and a finite-grid check. It separates a modelled opportunity to act from evidence of actual implementation.",
+    "tr": "Bir kurum hatayı teyit ettiği halde ilgili hizmet aynı hatayı göstermeye devam edebilir. Bu makale tek bir karar olayı içinde uyarıyı, gerekçeli teyidi, yetkiyi, kullanılabilir imkânı, uygulamayı ve doğrulamayı ayırır. Kurgusal kütüphane örneğinde aynı teyit ve idari kapanış, farklı düzeltme koşullarıyla birlikte bulunur. Yürürlüğe girmiş görevlendirme ile kullanılabilir erişim, aynı kişinin işlemi son tarihe kadar tamamlayabilmesine yetecek süre boyunca örtüşmelidir. Ayrı kayıtlar geç yetkiyi, geç erişimi, kullanılmamış fırsatı, uygulanıp doğrulanması beklenen düzeltmeyi ve eksik gözlemi ayırt eder. Diğer örnekler, aynı olası iletişim bağlantılarında farklı düzeltme sürelerinin bulunabileceğini ve sabit bir ufkun bilinen sonuçları eksik takipten ayırdığını gösterir. Bulgular, kurulmuş olayların açık koşullarına bağlıdır ve bir kurum karşılaştırmasının hangi gerekçeleri sağlaması gerektiğini ortaya koyar. Çözümleme kurulmuş olay geçmişlerini, açık bir zaman aralığı ölçütünü ve sonlu bir ızgara denetimini kullanır. Modelin gösterdiği eylem fırsatını fiilî uygulama kanıtından ayırır.",
+    "kmr": "Saziyek dikare xeletiyekê tesdîq bike dema ku xizmeta bandorlêbûyî hîn jî wê nîşan dide. Ev nivîsar ji bo bûyereke biryargirtinê hişyarî, tesdîqkirina bi sedem, desthilat, amrazên bikaranînbar, cîbicîkirin û piştrastkirinê ji hev cuda dike. Di rewşeke xeyalî ya pirtûkxaneyê de, heman tesdîqkirin û girtina îdarî ligel şertên cuda yên rastkirinê hene. Erkdayîneke karîger û gihîştina bikaranînbar divê bi qasî têr li hev werin da ku heman kirde heta dema dawî rastkirinê pêk bîne. Tomarên cuda desthilata dereng, gihîştina dereng, derfeteke bikarnenî, rastkirineke cîbicîkirî ya ku li benda piştrastkirinê ye û çavdêriya netemam ji hev cuda dikin. Rewşên zêde jî nîşan didin ku girêdanên hevpar ên ragihandinê dikarin ligel demên cuda yên rastkirinê hebin û çawa asoyeke sabît encamên zanînî ji şopandina netemam cuda dike. Dîtin bi bûyerên hatine şertkirin ve girêdayî ne û nîşan didin ku berawirdkirineke sazî divê çi saz bike. Analîz dîrokên bûyeran ên hatine şertkirin, pîvaneke eşkere ya navberê û kontroleke torê ya sînordar bi kar tîne. Derfeta kirinê ya di modelê de ji delîla cîbicîkirina rastîn cuda dike."
+  },
+  "source_showcase": {
+    "repository": "veysieken000-ctrl/hebun-zanabun",
+    "commit": "da273f36b186994be0d092105e65cdc97819b83f",
+    "publication_record": "publications/L2-K01/v09-r01/PUBLICATION.json"
+  },
+  "turkish_source_verification": {
+    "scientific_version": "v09-r01",
+    "bytes": 28786,
+    "sha256": "791a8dcd1902a7676e99d09a6fc7a27082107c7008cda15809ece07b73b4f77f",
+    "git_blob": "596d7bdb3e70789ad519137f640531ced6f92ac3",
+    "matching_english_and_kurmanji": true
+  },
+  "previous_version_doi": "10.5281/zenodo.24974586",
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/L2-K01/v09-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 225,
+      "sha256": "0d78c14ffa7773ab8202a47419b7140428436c9edb972d74e4d6e60296d036f7",
+      "git_blob": "5e22cb3809ab474a3e51e3539192e9db1584425c",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.docx",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 22957,
+      "sha256": "be57a7c9725f2d100f3dc06bb225e9967dc4aeac3bffb2399484167f47d4efd1",
+      "git_blob": "2f4937233748dc72e519bde7ca3cc94154fc8c2f",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.fulltext.json",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 31430,
+      "sha256": "58e81fe3bb1fcfddf8016f35397236f8b03af818c4fb50a94c2cef4a04a78fcc",
+      "git_blob": "a1f758d727f88dffd166069726e5306372a2cc06",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.html",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 37265,
+      "sha256": "b778f10e528b3a7b28175255921aa191e0a69055fc1730b2e5671a9686698d06",
+      "git_blob": "a47778128b03321ba1bb3cd9bf442b5115bfa889",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.md",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 29721,
+      "sha256": "82150b0914a245aa1e4ecf8c2e29ea995a6aa801815ccb2804b3ca8737498ea5",
+      "git_blob": "e713e06fa934c21c37d5c2d64bf479f214ca9103",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.pdf",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 197061,
+      "sha256": "0835818e133f470cbf29af07ace2ed2ade09ab84f16782637e7f7231624bf11e",
+      "git_blob": "4f5c32bd985afec92d8d3091f97cd6ebfd160597",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.docx",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 22618,
+      "sha256": "c9c3382c258db155abc89f2ea1adee3d30a6796f9f1880c7e5e33a94e504b267",
+      "git_blob": "de1b328969000e65a295b27dd57c38b7259ba287",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.fulltext.json",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 33895,
+      "sha256": "0447366770b53e42553d429c596ca0bad5143d8ef0e01971400c8fc8e64634c5",
+      "git_blob": "b4e9ecbdbc102fd38d1a8d563f4a533b174c8108",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.html",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 39787,
+      "sha256": "f4c38ca664aa1b12725c490449566d6d7778a9286fc72f5d92c45d84f6dc000f",
+      "git_blob": "2958861510aba9bb81f0d7490102491035ac183a",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.md",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 32077,
+      "sha256": "10b8e29066adef1892e51b3932f2cd99ef3539d962182c51ff7b427b851d5cae",
+      "git_blob": "b8fcb69054458c5f56e7a86e1f905a69eb5ee2a6",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.pdf",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 168293,
+      "sha256": "95c63eedbe5fb5ca8433397f10bc08bb75a220d119ffa097617d199edd7eb2b8",
+      "git_blob": "4bf9017757ccb66ec92012ff4a9b680141a73ece",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-TR-v09-r01.docx",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 22060,
+      "sha256": "494e2369d7b7c4dc51400ec0f16aa318bda0a217ebf900ec91e20749e5f19d0a",
+      "git_blob": "aa2de8c0cc19f74e9e8373a8681c75485268495e",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-TR-v09-r01.fulltext.json",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 30583,
+      "sha256": "7f9098a36410d39cbf16bd8e2f109da5c09b936d47731357fb21e9746ba1e67c",
+      "git_blob": "a75a5439c5b98ff2acd6248ec9d38f0c96d12018",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-TR-v09-r01.html",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 36351,
+      "sha256": "df25f2ce8ae753a6686204e5a5dc0ce58a87687ba2ceeada396be3cd9a744c83",
+      "git_blob": "4ca5547373beb92e0a8312b48792376294e695fa",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/L2-K01-TR-v09-r01.md",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 28786,
+      "sha256": "791a8dcd1902a7676e99d09a6fc7a27082107c7008cda15809ece07b73b4f77f",
+      "git_blob": "596d7bdb3e70789ad519137f640531ced6f92ac3",
+      "origin": "EXACT_APPROVED_TURKISH_FILE"
+    },
+    {
+      "file": "article/L2-K01-TR-v09-r01.pdf",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/article/L2-K01-TR-v09-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 161312,
+      "sha256": "9abd8eaf9b761116bdb0c200ba26de7e35af25db7b8e8dc6d3155112199ab7fa",
+      "git_blob": "c23781c520aefb69fd8e69280b8c6f64546884aa",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/L2-K01/v09-r01/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 37253,
+      "sha256": "8eb06c99880e9cd99eb423d7b1139baf549ea8683a356ff2bec0ffb81c0126a9",
+      "git_blob": "a4a66a5a4a947e0e931ae0874b8dfdcb722a9419",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/L2-K01/v09-r01/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/index.html",
+      "language": "und",
+      "format": "html",
+      "bytes": 5639,
+      "sha256": "94152dc30d8d989d0e4ed762d18a1b85a51dfae4f4f57df05257e6982ca84601",
+      "git_blob": "b3a5a1b619685dc8f2c2b31aec96165950e8d127",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/L2-K01/v09-r01/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 39775,
+      "sha256": "19a78282de6060979e6e32c34523356aee0a769496d3485cde50d4d56916cb1b",
+      "git_blob": "82d3fa5b8c5a3e8cbb3910639094c8299c7ecf15",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/L2-K01/v09-r01/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 1146,
+      "sha256": "7a9c52a77a6e583e48653c283abb4f6ee82cf5ff58455bccbefee94355f4dd2a",
+      "git_blob": "ad1f64e399ea0635308deb49075e1d481286c08c",
+      "origin": "EXISTING_SITE_PRESENTATION"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/L2-K01/v09-r01/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/L2-K01/v09-r01/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 36339,
+      "sha256": "e60922efc9686cb479a16d5dba232c94bae001c876adbae7337ffa4aa5295ee5",
+      "git_blob": "e274756adfb13609ccc754b5915627bcb6322ec7",
+      "origin": "SITE_READING_PRESENTATION"
+    }
+  ]
+}

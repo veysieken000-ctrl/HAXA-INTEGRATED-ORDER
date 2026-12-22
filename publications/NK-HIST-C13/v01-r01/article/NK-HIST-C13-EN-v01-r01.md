@@ -1,0 +1,61 @@
+# History of Civilization: Institutional Breakdown and Reorganization at Pylos and Tiryns
+
+**Veysi yê MALA SAF**  
+[ORCID 0009-0000-8560-6826](https://orcid.org/0009-0000-8560-6826)
+
+## Abstract
+
+The destruction of a palace interrupts a material and organizational center. The historical question is which activities end there and which acquire a durable form after the disruption. I compare the Mycenaean sites of Pylos and Tiryns near the transition to Late Helladic IIIC. The comparison distinguishes operation of the former palace, coordination of building across multiple units, and use of particular spaces. At Pylos, destruction ended the documented operation of the palace complex, and occupation evidence supports limited subsequent use. The available record leaves the scale of successor coordination open. At Tiryns, a new settlement district retained a coordinated building layout through two postpalatial horizons. Its later contraction and abandonment mark distinct changes at the scale of that district. The comparison gives a replicable rule for classifying institutional change when evidence for different activities survives unevenly.
+
+**Keywords** institutional breakdown, postpalatial reorganization, Pylos, Tiryns, archaeological evidence, Rasterast.
+
+## 1. Question and contribution
+
+An archive, a settlement plan, and a reused room preserve evidence about different activities. An archive can reveal a palace's administrative operation. A sustained settlement plan can establish that decisions about space coordinated several buildings. Reuse of one room establishes activity where earlier organization may have ceased. Which of these observations supports a claim that an institution ended, and which supports a claim that people re-established a collective function?
+
+The units compared here are Pylos at Epano Englianos, in Messenia, and Tiryns, in the Argolid, with observations assigned to the specific buildings and districts for which the excavation records speak. The temporal baseline is each site's latest palatial arrangement. Subsequent contexts are compared using published ceramic and stratigraphic sequences. The association of both changes with the palatial transition around 1200 BCE supplies a comparative setting. It leaves the exact calendar relation and the causes of the destructions open.
+
+The main contribution is a rule that distinguishes the documented end of a coordinating center from the positive reappearance of coordinated activity and from the reuse of particular spaces. Maran and Papadimitriou already identify the extent and later failure of the Tiryns building project [T1]. Hogue establishes multiple episodes of post-destruction reuse at the Pylos Main Building [P3]. The comparison takes these site findings as input, preserves their spatial and chronological limits, and tests which conclusions each kind of evidence warrants.
+
+## 2. Classification and evidence
+
+I assess three observations for each chronological interval at each site. **Palatial operation** requires contextually associated evidence for the former complex's administrative use, for example the tablets in its operational archive. A terminal destruction horizon records its interruption. **Coordination across buildings** requires positive evidence of linked activity across distinct units. Reorganization of the built environment receives the designation *sustained* when the organizational arrangement recurs across two successive, stratigraphically distinguished building horizons, showing a shared layout in use beyond its first construction. **Local use** requires positive evidence of an activity in a specified space, for example rebuilding a room or activity on a dated surface. Local use can recur without meeting the test for coordination across buildings.
+
+The indicators are distinct observations. They can depend on the same excavation and are not statistically independent. For the stated interval and spatial unit, each activity is classified on the evidence as observed, interrupted, or unresolved. A destruction layer establishes a discontinuity in the operation that it directly affects. A preservation gap is coded as unresolved. For a broader judgment of institutional collapse, the geographic scope must expand and evidence must cover multiple relevant activities as well as plausible successor centers. The current comparison stops at the historical scope of the excavated records.
+
+In Hebûn, the object of historical inquiry is the activity sustained by the relations constituting a whole. Walls that remain standing and people who later inhabit a space sustain different relations from those of a functioning palace. In Zanabûn, what establishes the historical claim is the correspondence between the proposed activity and traces in a context that identifies that activity. Rasterast connects reading the traces, tracing their contexts, testing alternatives, evaluating the stated scale, and revising the conclusion when the evidence changes. The test below asks which activity can still be established when the surviving evidence changes.
+
+## 3. Pylos
+
+The settlement sequence at the Palace of Nestor is anchored by the terminal destruction deposit. Vitale, Stocker, and Davis reassess the ceramic assemblages in their depositional settings and place the final destruction at the beginning of Late Helladic IIIC [P1]. Davis and colleagues defend a date in LH IIIC Early 1 for the main group of tablets in Rooms 7 and 8, using the contexts of the tablets and the associated stratigraphic and ceramic evidence [P2, pp. 528–529, 540–541]. The archive and the destruction horizon together establish the local end of the palace in its documented operating form. The fire also affected tablet survival, so the contrast in preserved records cannot serve as a census of administration before and after it.
+
+Hogue distinguishes early reuse inside some surviving portions of the Main Building from a later deposit above and around its ruins. The first use postdates the palace destruction and precedes the overlying deposit. Its dating depends on the uncertain association of later pottery with that deposit. Hogue dates the second episode to the early tenth century BCE or later [P3, pp. 152–156]. A possible early ritual use of a pantry room is discussed separately in the excavation team's synthesis [P2, pp. 540–541]. The repeated stratigraphic evidence of use answers the local question. The dates and spatial distribution of these observations leave sustained postpalatial coordination across buildings unresolved. A later regional authority, if demonstrated elsewhere, would change the regional interpretation while preserving the local result about the former palace.
+
+## 4. Tiryns
+
+At Tiryns the later palatial landscape included river diversion and preparation of ground suitable for building north of the citadel. Excavation and sediment analysis link the fluvial deposits to recurring events through time. The relation between diversion and the intention to build is an archaeological interpretation of those works and the leveling deposits [T1, §§1–2 and 110–117]. In the northwestern Lower Town, building began in LH IIIC Early. Repeated rectangular units used common alignments for houses and courtyards, and that organization survived in the basic layout of two successive building horizons of the twelfth century BCE [T1, §§16–17, figs. 29–30].
+
+The documented settlement meets the sustained-coordination test. The inference concerns an arrangement maintained across several building units over two horizons. The institutional form of the authority, the identity of its occupants, and whether former palatial officials led the project remain open. Existing terrain and inherited knowledge may explain common orientations, while the recurring relation between houses and courtyards across dated horizons supports the judgment that people maintained an organized layout. The narrower claim remains valid under an interpretation in which households coordinated the work.
+
+Following destruction at the end of the first postpalatial building horizon, rebuilding in the second horizon occupied only part of the earlier northwestern district. Excavators then infer abandonment of the investigated northwestern area after the second horizon. The northeastern Lower Town followed a different trajectory. Rebuilding initially had a density comparable to that of the preceding phase, and buildings later became more dispersed [T1, §§68, 94–96]. The assessment thus identifies a palatial disruption, a period of sustained postpalatial coordination, and subsequent district contraction. The recorded contraction changes the assessment for the later interval.
+
+## 5. Comparative result and tests for revision
+
+| Observation | Pylos | Tiryns |
+|---|---|---|
+| Former palatial operation at the transition | Local cessation at the documented palace after its terminal destruction [P1, P2] | Palatial destruction and material inheritance in the subsequent settlement landscape [T1, §§1–2] |
+| Postpalatial coordination across buildings | Unresolved with the reuse contexts analyzed here [P2, P3] | Sustained through two LH IIIC horizons in the northwestern Lower Town [T1, §§16–17] |
+| Later use or contraction | Limited reuse with unequal chronological resolution [P2, P3] | Partial rebuilding followed by abandonment in the investigated northwestern district. Northeastern trajectory differs [T1, §§68, 94–96] |
+
+Three revisions follow directly from the rule. A securely dated complex at Pylos that shows a linked arrangement sustained across successive postpalatial horizons would change its coordination assessment. Evidence that the second Tiryns plan was a reused wall alignment without linked use across units would weaken its positive classification. Evidence of comparable layouts in independently surveyed districts would extend the affirmed geographic scope of coordination or identify a plausible destination for activities that ceased in the northwest. Dependencies among reanalyses of the same Pylos excavation records should be retained when weighing these alternatives. The two cases were chosen because they exhibit different documented trajectories. They do not estimate their prevalence.
+
+## 6. Conclusion
+
+Pylos establishes the local end of a documented palatial organization together with subsequent reuse of selected spaces. Tiryns establishes that coordinated building persisted across successive horizons after palatial destruction and later contracted within the investigated district. The same transition can end a particular institution, leave material and practical resources available, and permit the reorganization of selected activities. Historical comparison becomes more precise when it assigns each change to the function, place, and interval that the evidence identifies.
+
+## References
+
+- [P1] Vitale, Salvatore, Sharon R. Stocker, and Jack L. Davis. 2022. “The Destructions of the Palace of Nestor at Pylos and Its LH IIIA Predecessor as a Methodological Case Study.” In *Synchronizing the Destructions of the Mycenaean Palaces*, edited by Reinhard Jung and Eleftheria Kardamaki, 121–148. [Publisher edition](https://austriaca.at/?arp=0x003de486).
+- [P2] Davis, Jack L., Sharon R. Stocker, Salvatore Vitale, John Bennet, Hariclia Brecoulaki, and Anna P. Judson. 2024. “The Date of the Final Destruction of the Palace of Nestor at Pylos.” In *Ko-ro-no-we-sa: Proceedings of the 15th International Colloquium on Mycenaean Studies*, edited by John Bennet, Artemis Karnava, and Torsten Meißner. Ariadne Supplement 5, 527–543. University of Crete, Faculty of Philosophy. [DOI 10.26248/ariadne.vi.1872](https://doi.org/10.26248/ariadne.vi.1872).
+- [P3] Hogue, Shannon LaFayette. 2016. “New Evidence of Post-Destruction Reuse in the Main Building of the Palace of Nestor at Pylos.” *American Journal of Archaeology* 120 (1), 151–157. [DOI 10.3764/aja.120.1.0151](https://doi.org/10.3764/aja.120.1.0151).
+- [T1] Maran, Joseph, and Alkestis Papadimitriou. 2021. “Der lange Schatten der Palastzeit. Die nördliche Unterstadt von Tiryns: Ein Großbauprojekt palast- und nachpalastzeitlicher Entscheidungsträger.” *Archäologischer Anzeiger* 2021/1, §§1–141. [DOI 10.34780/v26c-v2o5](https://doi.org/10.34780/v26c-v2o5).

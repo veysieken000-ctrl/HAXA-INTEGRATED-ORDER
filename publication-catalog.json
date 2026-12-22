@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-20-v3",
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-22",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 75,
@@ -278,25 +278,25 @@
       "question": "Öz, varlık ile bilme ve sorumlu uygulamayı nasıl bağlar?",
       "route": "makaleler/ANA-SENTEZ-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v07-r01",
+      "public_version": "v08-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ANA-SENTEZ-01/v07-r01/en.html"
+          "path": "publications/ANA-SENTEZ-01/v08-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ANA-SENTEZ-01/v07-r01/tr.html"
+          "path": "publications/ANA-SENTEZ-01/v08-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ANA-SENTEZ-01/v07-r01/ku.html"
+          "path": "publications/ANA-SENTEZ-01/v08-r01/ku.html"
         }
       ],
-      "files_path": "publications/ANA-SENTEZ-01/v07-r01/index.html",
-      "machine_path": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+      "files_path": "publications/ANA-SENTEZ-01/v08-r01/index.html",
+      "machine_path": "publications/ANA-SENTEZ-01/v08-r01/MACHINE-READABLE.json",
       "related_articles": [],
-      "doi": "10.5281/zenodo.25201252",
+      "doi": "10.5281/zenodo.25538703",
       "corpus_order": 1
     },
     {
@@ -3229,18 +3229,32 @@
       "title_en": "Health and Human Wholeness",
       "question": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
       "route": "makaleler/NK-HEALTH-C12.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-HEALTH-C12/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-HEALTH-C12/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-HEALTH-C12/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-HEALTH-C12/v01-r01/index.html",
+      "machine_path": "publications/NK-HEALTH-C12/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "A13",
         "A12",
         "Y03-TASIYICI-OZERKLIK-01",
         "A26"
       ],
-      "corpus_order": 63
+      "corpus_order": 63,
+      "doi": "10.5281/zenodo.25522001"
     },
     {
       "key": "NK-SOC-C10",
@@ -3256,17 +3270,31 @@
       "title_en": "Family and Social Development",
       "question": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
       "route": "makaleler/NK-SOC-C10.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-SOC-C10/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-SOC-C10/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-SOC-C10/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-SOC-C10/v01-r01/index.html",
+      "machine_path": "publications/NK-SOC-C10/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "Y03-TASIYICI-OZERKLIK-01",
         "A21",
         "A23"
       ],
-      "corpus_order": 64
+      "corpus_order": 64,
+      "doi": "10.5281/zenodo.25522082"
     },
     {
       "key": "Y03-TASIYICI-OZERKLIK-01",
@@ -3280,19 +3308,33 @@
       ],
       "science_order": null,
       "science_section": null,
-      "title": "Destekleyici düzenlemeler, bağımlılık ve özerklik",
+      "title": "Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği",
       "title_en": "Supportive Arrangements and Dependency: Support, Options and the Continuity of Autonomy",
       "question": "Destek düzeni hangi koşullarda özerkliği korur?",
       "route": "makaleler/Y03-TASIYICI-OZERKLIK-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 65
+      "corpus_order": 65,
+      "doi": "10.5281/zenodo.25522145"
     },
     {
       "key": "A16",
@@ -3304,19 +3346,33 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Estetik deneyim, sanatsal üretim ve güzellik",
+      "title": "Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik",
       "title_en": "Aesthetic Experience, Artistic Production, and Beauty in Zanistarast",
       "question": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?",
       "route": "makaleler/A16.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A16/v08-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A16/v08-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A16/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A16/v08-r01/index.html",
+      "machine_path": "publications/A16/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 66
+      "corpus_order": 66,
+      "doi": "10.5281/zenodo.25522147"
     },
     {
       "key": "A17",
@@ -3328,19 +3384,33 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "İkinci estetik değerlendirme ne ekler?",
+      "title": "İkinci Estetik Değerlendirme Ne Ekler?",
       "title_en": "What a Second Aesthetic Assessment Adds",
       "question": "İkinci değerlendirme estetik yargıya ne ekler?",
       "route": "makaleler/A17.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A17/v09-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/A17/v09-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A17/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A17/v09-r01/index.html",
+      "machine_path": "publications/A17/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 67
+      "corpus_order": 67,
+      "doi": "10.5281/zenodo.25522010"
     },
     {
       "key": "NK-ART-C15",
@@ -3353,16 +3423,30 @@
       "science_order": null,
       "science_section": null,
       "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
-      "title_en": null,
+      "title_en": "Artistic Freedom, Cultural Production and Public Access",
       "question": "Sanatın özgürce üretilmesini, bağımsız ölçütlerle desteklenmesini ve farklı dillerde kamusal erişimi hangi kurumlar sağlar?",
       "route": "makaleler/NK-ART-C15.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-ART-C15/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-ART-C15/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-ART-C15/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-ART-C15/v01-r01/index.html",
+      "machine_path": "publications/NK-ART-C15/v01-r01/MACHINE-READABLE.json",
       "related_articles": [],
-      "corpus_order": 68
+      "corpus_order": 68,
+      "doi": "10.5281/zenodo.25531905"
     },
     {
       "key": "ANADOLU-MILLET-01",
@@ -3374,19 +3458,33 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet",
-      "title_en": "Anadolu Milleti: Historical Plurality, Language Rights and Institutional Legitimacy",
+      "title": "Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı",
+      "title_en": "The Anatolia Civic Nation: Conditions for Joining Newroza Kawa and a Plan for Institutional Transition",
       "question": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?",
       "route": "makaleler/ANADOLU-MILLET-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/ANADOLU-MILLET-01/v04-r03/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/ANADOLU-MILLET-01/v04-r03/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ANADOLU-MILLET-01/v04-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/ANADOLU-MILLET-01/v04-r03/index.html",
+      "machine_path": "publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
       ],
-      "corpus_order": 69
+      "corpus_order": 69,
+      "doi": "10.5281/zenodo.25522041"
     },
     {
       "key": "NK-ECO-C11",
@@ -3402,18 +3500,32 @@
       "title_en": "Ecology and Civilization",
       "question": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
       "route": "makaleler/NK-ECO-C11.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-ECO-C11/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-ECO-C11/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-ECO-C11/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-ECO-C11/v01-r01/index.html",
+      "machine_path": "publications/NK-ECO-C11/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "A25",
         "Y03-OPTIMALLIK-01",
         "Y03-EMEK-EMANET-01",
         "JEOLOJI-01"
       ],
-      "corpus_order": 70
+      "corpus_order": 70,
+      "doi": "10.5281/zenodo.25522037"
     },
     {
       "key": "NK-ECO-C16",
@@ -3426,16 +3538,30 @@
       "science_order": null,
       "science_section": null,
       "title": "Temel Altyapı ve Afet Dayanıklılığı",
-      "title_en": null,
+      "title_en": "Essential Infrastructure and Disaster Resilience",
       "question": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?",
       "route": "makaleler/NK-ECO-C16.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-ECO-C16/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-ECO-C16/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-ECO-C16/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-ECO-C16/v01-r01/index.html",
+      "machine_path": "publications/NK-ECO-C16/v01-r01/MACHINE-READABLE.json",
       "related_articles": [],
-      "corpus_order": 71
+      "corpus_order": 71,
+      "doi": "10.5281/zenodo.25531890"
     },
     {
       "key": "NK-RAS-C09",
@@ -3451,18 +3577,32 @@
       "title_en": "The Rasterast Social Approach",
       "question": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
       "route": "makaleler/NK-RAS-C09.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-RAS-C09/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-RAS-C09/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-RAS-C09/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-RAS-C09/v01-r01/index.html",
+      "machine_path": "publications/NK-RAS-C09/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "H03",
         "L2-K01",
         "L3-01",
         "A11"
       ],
-      "corpus_order": 72
+      "corpus_order": 72,
+      "doi": "10.5281/zenodo.25522076"
     },
     {
       "key": "L2-K01",
@@ -3474,29 +3614,34 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Kayıtlı uyarıdan uygulanmış düzeltmeye",
+      "title": "Kayıtlı Uyarıdan Uygulanmış Düzeltmeye",
       "title_en": "From a Recorded Warning to an Implemented Correction",
       "question": "Kayıtlı uyarı ne zaman düzeltmeyle sonuçlanır?",
       "route": "makaleler/L2-K01.html",
       "reading_status": "public_full_text",
-      "public_version": "v08",
+      "public_version": "v09-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-K01/v08/en.html"
+          "path": "publications/L2-K01/v09-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/L2-K01/v09-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-K01/v08/ku.html"
+          "path": "publications/L2-K01/v09-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-K01/v08/index.html",
-      "machine_path": "publications/L2-K01/v08/MACHINE-READABLE.json",
+      "files_path": "publications/L2-K01/v09-r01/index.html",
+      "machine_path": "publications/L2-K01/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "H03"
       ],
-      "corpus_order": 73
+      "corpus_order": 73,
+      "doi": "10.5281/zenodo.25522017"
     },
     {
       "key": "L3-01",
@@ -3508,20 +3653,34 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Düzeltilmiş kanıttan kurumsal telafiye",
+      "title": "Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı",
       "title_en": "From Revised Evidence to Institutional Remedy: A Versioned Decision Account",
       "question": "Kanıt düzeltmesi ne zaman kurumsal telafi gerektirir?",
       "route": "makaleler/L3-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/L3-01/v09-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/L3-01/v09-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/L3-01/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/L3-01/v09-r01/index.html",
+      "machine_path": "publications/L3-01/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "H03"
       ],
-      "corpus_order": 74
+      "corpus_order": 74,
+      "doi": "10.5281/zenodo.25522128"
     },
     {
       "key": "NK-HIST-C13",
@@ -3533,22 +3692,36 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş",
-      "title_en": "History of Civilization: Formation, Development and Collapse",
+      "title": "Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme",
+      "title_en": "History of Civilization: Institutional Breakdown and Reorganization at Pylos and Tiryns",
       "question": "Kurumsal dönüşümle çöküş hangi bağımsız göstergelerde ayrılır?",
       "route": "makaleler/NK-HIST-C13.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-HIST-C13/v01-r01/en.html"
+        },
+        {
+          "language": "tr",
+          "path": "publications/NK-HIST-C13/v01-r01/tr.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-HIST-C13/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-HIST-C13/v01-r01/index.html",
+      "machine_path": "publications/NK-HIST-C13/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "INSAN-TARIHI-01",
         "L2-K03",
         "ANADOLU-MILLET-01",
         "VARLIK-TARIHI-01"
       ],
-      "corpus_order": 75
+      "corpus_order": 75,
+      "doi": "10.5281/zenodo.25522089"
     }
   ],
   "navigation_groups": {

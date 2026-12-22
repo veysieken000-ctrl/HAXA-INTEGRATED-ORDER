@@ -1,0 +1,275 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "NK-ECO-C11",
+  "scientific_version": "v01-r01",
+  "version": "v01-r01",
+  "doi": "10.5281/zenodo.25522037",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "title": "Ecology and Civilization",
+      "html": "en.html",
+      "markdown": "article/NK-ECO-C11-EN-v01-r01.md",
+      "full_text_json": "article/NK-ECO-C11-EN-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25522037",
+      "separate_doi": null
+    },
+    {
+      "language": "tr",
+      "title": "Ekoloji ve Uygarlık",
+      "html": "tr.html",
+      "markdown": "article/NK-ECO-C11-TR-v01-r01.md",
+      "full_text_json": "article/NK-ECO-C11-TR-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25522037",
+      "separate_doi": null
+    },
+    {
+      "language": "kmr",
+      "title": "Ekolojî û Şaristanî",
+      "html": "ku.html",
+      "markdown": "article/NK-ECO-C11-KU-v01-r01.md",
+      "full_text_json": "article/NK-ECO-C11-KU-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25522037",
+      "separate_doi": null
+    }
+  ],
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-ECO-C11/v01-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 201,
+      "sha256": "fef64a71c5df4d4d2c59273bc1ea8f69e25b54b8600721b4441589ff297564a5",
+      "git_blob": "ffedb6c163d8e129f8d529048792c8101ee5f0f2",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.docx",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 19947,
+      "sha256": "120d8332a684116f56b6933395220eff079024fff87acadfca7c19e3605e2091",
+      "git_blob": "68ff260717c4da15e505d64e09f39dc4769aa435",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 21912,
+      "sha256": "e9ec8bcfda4037687a90fa4d7ed477dda747bd7b6953a394692345c3193a968b",
+      "git_blob": "63665da37c94725a384dabcfd44f2eb051112d30",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.html",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 27233,
+      "sha256": "5eabad7eda6809284b346466b1a35451b41e42e51ae336e0c337921bd84573ca",
+      "git_blob": "4f669983e1c3f884b71db6819e452248220caaf2",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.md",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 20213,
+      "sha256": "ed0befb7f8542a7dfc31f313f722d33de24d8c4643fbceca15cbf4fdef920934",
+      "git_blob": "c6203477172e8bc9f34f8013a930349f5a6b8d14",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.pdf",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 159008,
+      "sha256": "e410a9191dd6428c92ac6c84845253e8e3a69246948bb87368123bf32cb7a46a",
+      "git_blob": "8565c01ec7c9aac6ef5e54865493dfe9d879df9b",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.docx",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 17948,
+      "sha256": "7444a097d4207704eb6d50d65e3e60ae4d332ecc8d1870d55ae28ecc9b748d24",
+      "git_blob": "f4abce99dab2bb39852ace74752a1e05596f6430",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 18212,
+      "sha256": "7e83e18146eaa736c7644620f972ba79832e523f7ddce5126df1f75e41816525",
+      "git_blob": "76bbdbecb00aeb32e533cadfafff96c866157929",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.html",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 24612,
+      "sha256": "1ac8120d17e5291848a9e0830fc3dd8b884c6b16fe06e697599c54c3812e5203",
+      "git_blob": "133567c784dfe485d66680fe394bad36fa24a66b",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.md",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 16736,
+      "sha256": "9b388fa99d51cfa9377b98eba162715575de1441231a1a74877b2e04930d721a",
+      "git_blob": "0ae85deb228691b7e1cf5ac604b7d4c114c9bcf5",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.pdf",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 133988,
+      "sha256": "9e5d07f068f53a9b1af990a8bbad9a515cfbc479a65d2f995a0662a08e22ee16",
+      "git_blob": "a674b38e81e95d645764558aad22a1c53aa2d156",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-TR-v01-r01.docx",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 19148,
+      "sha256": "566177ba6708dcabe49a7a756300d461acc1ed6a1e10d0bfd1f2615d6f4e0ed1",
+      "git_blob": "3294ce99ef9d9d7bf59e434f17d1e2842e89e497",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-TR-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 21285,
+      "sha256": "dee5925e4ba1841541820411578ed158920797840ff98c98212c2652e84569aa",
+      "git_blob": "4a84bbaa49eb6a41bfbb1d130ccac8dae1ea5122",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-TR-v01-r01.html",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 30800,
+      "sha256": "5f9865e21ca23580332d1a92d00b8dfa415f59a0bc5d23c17b57651def079403",
+      "git_blob": "c0e2d1678de37227a31484595e572646efd077bc",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-ECO-C11-TR-v01-r01.md",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 19693,
+      "sha256": "0ee267481115a6b2377fa67cc7e4ca6cbfba4175e359fad3d75f4c91027cc1e7",
+      "git_blob": "23321c8a1fbff279658e9ab718f2834158aae663",
+      "origin": "EXACT_APPROVED_TURKISH_FILE"
+    },
+    {
+      "file": "article/NK-ECO-C11-TR-v01-r01.pdf",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-TR-v01-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 131851,
+      "sha256": "540ac9a90abcb8858adbbbc918ebcf5418d5ee2ff94f6485d22efa5e4be5519d",
+      "git_blob": "49a9720c618dd04b1ad97bed50f4efca1e9260b5",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-ECO-C11/v01-r01/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 27221,
+      "sha256": "c29817ec742ab8d20df48448bacaa1646d1c0897f6d974d080dd44d54aff25fe",
+      "git_blob": "b63d68d61f2e6da9bc30c1c23981a72da7f8d822",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-ECO-C11/v01-r01/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/index.html",
+      "language": "und",
+      "format": "html",
+      "bytes": 5460,
+      "sha256": "a8107494b32c9155a295807adaa4e3e75aef16827481406a3b72ad6dc749f5e2",
+      "git_blob": "6e75242c4ecef19d37abec7927bac63686c5e853",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-ECO-C11/v01-r01/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 24600,
+      "sha256": "90fa33727c4b7cfce37be2d6aa75af7a758fd8cf461c31b6c442ca6b9d308c80",
+      "git_blob": "5a3d29111bc57c263b14c6362f18d76b6c34ae95",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/NK-ECO-C11/v01-r01/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 1146,
+      "sha256": "7a9c52a77a6e583e48653c283abb4f6ee82cf5ff58455bccbefee94355f4dd2a",
+      "git_blob": "ad1f64e399ea0635308deb49075e1d481286c08c",
+      "origin": "EXISTING_SITE_PRESENTATION"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/NK-ECO-C11/v01-r01/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-ECO-C11/v01-r01/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 30788,
+      "sha256": "2f5e7a7c7160fd69ec8438b093c9a6e9187cd0226cad9790fac63f019661549b",
+      "git_blob": "3c4ac69ed1265b46b59551425b616ef04d7d61e8",
+      "origin": "SITE_READING_PRESENTATION"
+    }
+  ]
+}

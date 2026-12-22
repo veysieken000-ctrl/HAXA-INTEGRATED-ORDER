@@ -1,0 +1,275 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "NK-HIST-C13",
+  "scientific_version": "v01-r01",
+  "version": "v01-r01",
+  "doi": "10.5281/zenodo.25522089",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "title": "History of Civilization: Institutional Breakdown and Reorganization at Pylos and Tiryns",
+      "html": "en.html",
+      "markdown": "article/NK-HIST-C13-EN-v01-r01.md",
+      "full_text_json": "article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25522089",
+      "separate_doi": null
+    },
+    {
+      "language": "tr",
+      "title": "Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme",
+      "html": "tr.html",
+      "markdown": "article/NK-HIST-C13-TR-v01-r01.md",
+      "full_text_json": "article/NK-HIST-C13-TR-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25522089",
+      "separate_doi": null
+    },
+    {
+      "language": "kmr",
+      "title": "Dîroka Şaristaniyê: Hilweşîna Sazî û Ji Nû Ve Rêxistin li Pylos û Tiryns",
+      "html": "ku.html",
+      "markdown": "article/NK-HIST-C13-KU-v01-r01.md",
+      "full_text_json": "article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "source_doi": "10.5281/zenodo.25522089",
+      "separate_doi": null
+    }
+  ],
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-HIST-C13/v01-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 265,
+      "sha256": "aeb8706afad3282b51aa1faf635d8291260b1b83fc745115f02267e39c63ccdd",
+      "git_blob": "a796901e700d5be5a0c0b73953f80b9f1c9af57e",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.docx",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 16407,
+      "sha256": "b41fbae1926bb607c6ebab62643bd7d4361790c674f5904312616649ea18c1d3",
+      "git_blob": "c3b407743b2ac3268731e12f6def041ebb1a4dd1",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 13801,
+      "sha256": "c8c9c6a2e5cb23fa955f1fb977f62efe8dcc3ef33fe179334da90deeeb8aa51b",
+      "git_blob": "d07b5124eb6684a3ae2f35933c1d69b1424bbd1b",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.html",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 16832,
+      "sha256": "8f829f98cfde473b4abd9c72267c3a9b93b92941a65a1e490dee2ebaff0c6408",
+      "git_blob": "4fc27b74143e8e73809b56962a5aab6232bf0f49",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.md",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 12358,
+      "sha256": "4da3f2ac1926e6e2eb3f6b08371b81527b7accd59d2c8a0a66c85d7fb63d091d",
+      "git_blob": "02503fb8b6053f501171a21289e31bd856510c78",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.pdf",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 113922,
+      "sha256": "ee02f1621050b74c26c263e219092d7f060622fb72ce3d15f67ad3d7fc605644",
+      "git_blob": "a13c293ec3105a03b5afd20b6607c0662f6a5081",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.docx",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 15639,
+      "sha256": "8f2b861074f13afba3f4c21e6f10b7873b3198e100088e573ad1931a878c9aec",
+      "git_blob": "2bc85d890746294a75ffcffdeaea83be989b16f9",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 14262,
+      "sha256": "a0072cd89add17f7f93afdb793053c66ec3100072c2cea6e451b2661c24ee785",
+      "git_blob": "183f15ee81466919c29065a34556fdb11cccead4",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.html",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 17282,
+      "sha256": "519f241ae98d2f4621f77cab21b5d6a67f758fc55c57f7f0ee24521f7aee9ceb",
+      "git_blob": "4a17890133c5237cb9ff2726f47b3f0a0ff2825c",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.md",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 12760,
+      "sha256": "3de5b3ab76d9088348e7c903b522b8dc74b0b8acf690bddf2b114bd736437a03",
+      "git_blob": "cb3f382c738338720c3b32bc8ef14c0e61c81e56",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.pdf",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 69487,
+      "sha256": "1a6a7c1744e8c4e111d8a10070310b10fa4d9301db751151b51a34f947d6d8b3",
+      "git_blob": "962672a86f215f051471a680256105f9848efb8c",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-TR-v01-r01.docx",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 15864,
+      "sha256": "d201a0c067b6912db42fcbb80fd6c002203efcc7358f138ba803d603d54d0e3b",
+      "git_blob": "fc5a4f116026a7a4bbbf7979e9f9d5ca54343c0b",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-TR-v01-r01.fulltext.json",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 14661,
+      "sha256": "f889ccd0fac0e91361073e54906fc77cf5d042d61366930fda9764e79533c974",
+      "git_blob": "cc0ec592f7bf99fc2b4a3e42c51377ba43ead9fa",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-TR-v01-r01.html",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 17675,
+      "sha256": "d8f515941664f625b2e3660441c91ab3cb5d48534456ec6e4a00bc9f4f1fdecc",
+      "git_blob": "56c62b8cfeaa57591edbb6845ddf055d3d81da0c",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-HIST-C13-TR-v01-r01.md",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 13066,
+      "sha256": "5662b429383b07192763c6f1c66517ddcdb3e6e9f9cb1ea85c626716fba158dd",
+      "git_blob": "9580f55c795126ba4b7c507b0bc2063dce472f56",
+      "origin": "EXACT_APPROVED_TURKISH_FILE"
+    },
+    {
+      "file": "article/NK-HIST-C13-TR-v01-r01.pdf",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-TR-v01-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 69576,
+      "sha256": "4c13789ff03d4ff6500669a8c4cb54af84cf1c5bc0b2db6878fcc286b29b5b01",
+      "git_blob": "cf116612a6f3c7c2a8372aafb469f67be82b6666",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-HIST-C13/v01-r01/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 16820,
+      "sha256": "8221a82b659468d0f8114e7c06547d2051190237874007df825a677ca1d44a1a",
+      "git_blob": "ecca72a32eed8f35fe191dcb25a962c3e50478fa",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-HIST-C13/v01-r01/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/index.html",
+      "language": "und",
+      "format": "html",
+      "bytes": 5858,
+      "sha256": "c1f430956bb048ba0ed9374b88ff48948eb4f912cf74ff4f87caec4e8dd6e156",
+      "git_blob": "6671bb619a74615b074ba0cfc3742b41575eecd3",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-HIST-C13/v01-r01/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 17270,
+      "sha256": "7236a8f0ffdec675f2ca4dc1086989d361e7ab6420a2bedd05d4e0949dda15e5",
+      "git_blob": "84ca7cd952459fd9aaf378a7f1933179d30328fa",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/NK-HIST-C13/v01-r01/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 1146,
+      "sha256": "7a9c52a77a6e583e48653c283abb4f6ee82cf5ff58455bccbefee94355f4dd2a",
+      "git_blob": "ad1f64e399ea0635308deb49075e1d481286c08c",
+      "origin": "EXISTING_SITE_PRESENTATION"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/NK-HIST-C13/v01-r01/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-HIST-C13/v01-r01/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 17663,
+      "sha256": "34e33725a15bd6d516243749ef8f266a28684489a8c5b84293ce8ddee33f4e24",
+      "git_blob": "b7181c8acd0c4323c4ed85e1ade29f572e22dcc7",
+      "origin": "SITE_READING_PRESENTATION"
+    }
+  ]
+}

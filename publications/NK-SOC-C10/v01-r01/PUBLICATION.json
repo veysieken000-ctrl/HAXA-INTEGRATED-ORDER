@@ -1,0 +1,295 @@
+{
+  "article_id": "NK-SOC-C10",
+  "code": "NK-SOC-C10",
+  "execution_order": 64,
+  "queue_position": 69,
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "title": "Family and Social Development",
+  "titles": {
+    "en": "Family and Social Development",
+    "tr": "Aile ve Toplumsal Gelişim",
+    "kmr": "Malbat û Pêşketina Civakî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522082",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522082",
+  "zenodo_record_url": "https://zenodo.org/records/25522082",
+  "concept_doi": "10.5281/zenodo.25522081",
+  "license": "CC-BY-4.0",
+  "schema": "zanistarast.publication.v2",
+  "doi_bearing_publication_language": "en",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "reading_page": "publications/NK-SOC-C10/v01-r01/index.html",
+  "readings": {
+    "en": "publications/NK-SOC-C10/v01-r01/en.html",
+    "tr": "publications/NK-SOC-C10/v01-r01/tr.html",
+    "kmr": "publications/NK-SOC-C10/v01-r01/ku.html"
+  },
+  "english": "publications/NK-SOC-C10/v01-r01/en.html",
+  "turkish": "publications/NK-SOC-C10/v01-r01/tr.html",
+  "kurmanci": "publications/NK-SOC-C10/v01-r01/ku.html",
+  "machine_readable": "publications/NK-SOC-C10/v01-r01/MACHINE-READABLE.json",
+  "abstracts": {
+    "en": "Families can share the same number of care hours equally while giving their members different opportunities to learn, work or rest. This study asks how the timing of care across generations shapes these opportunities and when support outside the household can preserve them. Within Zanistarast’s account of development, the method records a family relationship, a required care window, a legitimate assignment and each person’s chosen activity separately. A finite model compares two adult relatives, a third person who receives care, and a possible outside provider. Of six schedules that divide four hours equally between the relatives, one preserves both specified development activities. In a second case, one hour of accepted outside support makes joint participation feasible when it covers the conflicting window. An hour at a different time leaves a gap. A criterion identifies when two relatives can cover the remaining care within their accepted limits. The examples show why measuring care and judging whether its distribution preserves people’s opportunities require different evidence.",
+    "tr": "Bakım için ayrılan saatleri eşit bölüşen aileler, üyelerine öğrenme, çalışma veya dinlenme bakımından farklı olanaklar sağlayabilir. Bu çalışma, bakımın kuşaklar arasında hangi saatlere dağıtıldığının bu olanakları nasıl biçimlendirdiğini ve hane dışı desteğin bunları hangi koşullarda koruyabildiğini araştırır. Yöntem, Zanistarast’ın gelişim anlayışı içinde aile ilişkisini, bakımın gerekli olduğu zaman aralığını, geçerli görevlendirmeyi ve her kişinin seçtiği etkinliği ayrı kaydeder. Sonlu model, iki yetişkin akrabayı, bakım alan üçüncü bir kişiyi ve bakımın bir bölümünü üstlenebilecek bir hane dışı kişiyi karşılaştırır. Dört saatlik bakımı akrabalar arasında eşit bölen altı çizelgeden biri, belirtilen iki gelişim etkinliğini de korur. İkinci örnekte, kabul edilmiş bir saatlik hane dışı destek, çakışmanın yaşandığı zaman aralığını karşıladığında iki kişinin de katılımını mümkün kılar. Başka bir saate ayrılan destek bir boşluk bırakır. Bir ölçüt, iki akrabanın kalan bakımı kabul ettikleri sınırlar içinde hangi koşullarda karşılayabileceğini belirler. Örnekler, bakım süresini ölçmenin ve bakımın dağılımının kişilerin olanaklarını koruyup korumadığına karar vermenin neden farklı kanıtlar gerektirdiğini gösterir.",
+    "kmr": "Malbat dikarin heman hejmara saetên lênêrînê bi awayekî wekhev parve bikin û dîsa derfetên cuda yên fêrbûn, xebat an bêhnvedanê ji endamên xwe re bihêlin. Ev lêkolîn dipirse demkirina lênêrîna di navbera nifşan de van derfetan çawa ava dike û piştgiriya ji derveyî malê kengî dikare wan biparêze. Di raveya Zanistarastê ya pêşketinê de rêbaz têkiliya malbatî, navbera demî ya lênêrîna hewce, erkdayîneke destûrdar û çalakiya ku her kesî hilbijartiye cuda tomar dike. Modeleke sînordar du xizmên mezin, kesekî sêyem ku lênêrînê werdigire û kesekî mimkun ku ji derveyî malê lênêrîn pêşkêş dike berawird dike. Ji şeş bernameyên ku çar saetan bi awayekî wekhev di navbera her du xizman de parve dikin, yek her du çalakiyên diyarkirî yên pêşketinê diparêze. Di bûyera duyem de saetek piştgiriya pejirandî ya ji derveyî malê, dema ku navbera demî ya bi nakokî digire, beşdariya her du kesan mimkun dike. Saetek di demeke din de kêmasiyê dihêle. Pîvanek diyar dike kengî du xizm dikarin di nav sînorên ku pejirandine de lênêrîna mayî pêk bînin. Mînak nîşan didin çima pîvandina lênêrînê û nirxandina ku parvekirina wê derfetên kesan diparêze an na, delîlên cuda dixwazin."
+  },
+  "source_showcase": {
+    "repository": "veysieken000-ctrl/hebun-zanabun",
+    "commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9",
+    "publication_record": "publications/NK-SOC-C10/v01-r01/PUBLICATION.json"
+  },
+  "turkish_source_verification": {
+    "scientific_version": "v01-r01",
+    "bytes": 19834,
+    "sha256": "6a64e80cbba20bfc49eecafe886ab9143407f62d5213dd39f8a587fe564fa94c",
+    "git_blob": "9237547d7231f2c37dc5ad723996e78a7cf08f37",
+    "matching_english_and_kurmanji": true
+  },
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-SOC-C10/v01-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/CITATION.bib",
+      "language": "und",
+      "format": "bib",
+      "bytes": 206,
+      "sha256": "7730dd0b2ccbc6a94aa06192d474ef79184e232b595b4fa69b24ce8a6a348382",
+      "git_blob": "e8494e4a5425f47878fab10c38832634160e6b48",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.docx",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 17719,
+      "sha256": "2ff511cf95781b899d1c8f75b829e8ceb00e4ae466c1d71984cb0b2cf6b399c7",
+      "git_blob": "1a8494d2e4fdd5773c5df3d6b1a0a82dfdc8477a",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 17629,
+      "sha256": "dd808794590f4eb0f7b2ad89b8696690d4673c5b36e1aabbecb478a8980ebabb",
+      "git_blob": "7bf619cd5aadacad2aef99b579c69838fd22db23",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.html",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 21137,
+      "sha256": "45d2612f590d9e70543ed2c2f1a6f9f92ccf8d707d24c76c1155a39aa941724a",
+      "git_blob": "8b8198c8900de794dc368ac426cd9c1f9e0030c0",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.md",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 16053,
+      "sha256": "d23777e54445595e8b9889cf7092f3329bb59616782cd3ed87cf386731cac5fa",
+      "git_blob": "8e93e0e8f382849b24b49a24d956cf62debf4f26",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.pdf",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 130907,
+      "sha256": "e22646878a315c3997dff0ef756dcf1e5d9a0d0b2b16ff40deaef002589cf556",
+      "git_blob": "0323d278a80753c1c1bc45a08113780deadb4cd0",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.docx",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 17715,
+      "sha256": "4a07500d10e71cc03e40a354d8c4769838172cf80404785d2d0aa4bd05bd95ab",
+      "git_blob": "e70bbd27b305e16ca21a0c3bece5aa2d60690261",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 19869,
+      "sha256": "5b28a6c377864afa2eaf254241932eab8aaec8ead076fa561e609c4b9a253136",
+      "git_blob": "fcf15ee1b05e0b2f4db132514064f286c29ba9ca",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.html",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 23393,
+      "sha256": "df223240c099d151a59029e75a9cdb44c52a0d8305826956cdb5bc1b013a927f",
+      "git_blob": "51a1a9070139a9a806fd11664d19cc50d28a29ad",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.md",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 18120,
+      "sha256": "4a4b60c45209d2f7f9d359ab2db8d21e91de2ba3b433dd824da0373e76d01338",
+      "git_blob": "cf81bb9806e72a78be7a2b186cb31d186605b540",
+      "origin": "EXACT_PUBLIC_SHOWCASE_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.pdf",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 98312,
+      "sha256": "fa784a1c9a2c84713ddfe62602181358f2ce94c2b27c50940a25dffb4b53c419",
+      "git_blob": "52bf84f27a63792b4a6c51a55ad679f35d383d0d",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-TR-v01-r01.docx",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.docx",
+      "language": "tr",
+      "format": "docx",
+      "bytes": 18147,
+      "sha256": "d986d380af8f6ebefa5edaf43075a0b859249bc7a00ed1b453d3f94958aca3a7",
+      "git_blob": "407460491641648277f9d5c2deaf5feb42deef69",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-TR-v01-r01.fulltext.json",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.fulltext.json",
+      "language": "tr",
+      "format": "fulltext.json",
+      "bytes": 21704,
+      "sha256": "a81ac3b71912b15a2f573e01c4db9ef76ae2d9a58649435b89c2d212939b38fe",
+      "git_blob": "0376d0b85e83b05f640c3c7db2f8cc89632f2b58",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-TR-v01-r01.html",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 25270,
+      "sha256": "c39b4ff854cfe12f55fcdfdfbd949630abcd7a66db184e096345fcee4294ec35",
+      "git_blob": "636f5320ade988baba72d969e9547255f9b99c6e",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "article/NK-SOC-C10-TR-v01-r01.md",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.md",
+      "language": "tr",
+      "format": "md",
+      "bytes": 19834,
+      "sha256": "6a64e80cbba20bfc49eecafe886ab9143407f62d5213dd39f8a587fe564fa94c",
+      "git_blob": "9237547d7231f2c37dc5ad723996e78a7cf08f37",
+      "origin": "EXACT_APPROVED_TURKISH_FILE"
+    },
+    {
+      "file": "article/NK-SOC-C10-TR-v01-r01.pdf",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-TR-v01-r01.pdf",
+      "language": "tr",
+      "format": "pdf",
+      "bytes": 98811,
+      "sha256": "809dfda521bc36b43cb26990c7f9d606c49c3fcef5ed27de3353421701b524da",
+      "git_blob": "72568467a01a8adaf81edcc898dcc5c475414ef8",
+      "origin": "FORMATTED_FROM_EXACT_MARKDOWN"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-SOC-C10/v01-r01/en.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/en.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 21125,
+      "sha256": "22abde4a663009fcca1399d1b6d49713d05e0507536f6e826a8e6d5a89199acf",
+      "git_blob": "0ba8e760388be3e9ebfc378860ec8d53ac3b10ea",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-SOC-C10/v01-r01/index.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/index.html",
+      "language": "und",
+      "format": "html",
+      "bytes": 5787,
+      "sha256": "34a83f05f4dab8ab6c0497dcca2a07870ea4566ca410cb460c5209ac2b7747ca",
+      "git_blob": "c7ebfb31370d5da000b759b3edea77b949fd9089",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-SOC-C10/v01-r01/ku.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/ku.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 23381,
+      "sha256": "1905f6511f7bda81c2a2e1732c4472b3d3f38b2ed5ee6092ce0abb9e8577469b",
+      "git_blob": "b61de47e5a0255618b68b66e61d4c5ae9e702c4e",
+      "origin": "SITE_READING_PRESENTATION"
+    },
+    {
+      "file": "style.css",
+      "path": "publications/NK-SOC-C10/v01-r01/style.css",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/style.css",
+      "language": "und",
+      "format": "css",
+      "bytes": 1146,
+      "sha256": "7a9c52a77a6e583e48653c283abb4f6ee82cf5ff58455bccbefee94355f4dd2a",
+      "git_blob": "ad1f64e399ea0635308deb49075e1d481286c08c",
+      "origin": "EXISTING_SITE_PRESENTATION"
+    },
+    {
+      "file": "tr.html",
+      "path": "publications/NK-SOC-C10/v01-r01/tr.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/NK-SOC-C10/v01-r01/tr.html",
+      "language": "tr",
+      "format": "html",
+      "bytes": 25258,
+      "sha256": "b0b2cd4b255746570e4031ff6939ae33e18add5883354e3073cfe9a2987413a4",
+      "git_blob": "3b42eba4f8e48e56fd7782336ff61c237182e1a2",
+      "origin": "SITE_READING_PRESENTATION"
+    }
+  ]
+}
