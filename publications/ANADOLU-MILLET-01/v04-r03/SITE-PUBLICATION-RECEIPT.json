@@ -1,0 +1,611 @@
+{
+  "schema": "zanistarast.research-site-publication-receipt.v1",
+  "article_id": "ANADOLU-MILLET-01",
+  "code": "NK-SOC-39",
+  "execution_order": 69,
+  "queue_position": 68,
+  "scientific_version": "v04-r03",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "branch": "main",
+  "state": "LIVE_PUBLICATION_VERIFIED",
+  "checked_at": "2026-12-22T23:48:38+03:00",
+  "publication_commit": "62baeb24f577a8ddba795961e3dc03706e62a6b2",
+  "publication_commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/62baeb24f577a8ddba795961e3dc03706e62a6b2",
+  "deployment": {
+    "id": 51165346342,
+    "name": "pages build and deployment",
+    "html_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/actions/runs/51165346342",
+    "head_sha": "62baeb24f577a8ddba795961e3dc03706e62a6b2",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T20:44:43Z",
+    "updated_at": "2026-12-22T20:46:03Z"
+  },
+  "published_version_doi": "10.5281/zenodo.25522041",
+  "doi_bearing_publication_language": "en",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522041",
+  "doi_link": "https://zenodo.org/records/25522041",
+  "zenodo_version_doi_verification": {
+    "doi": "10.5281/zenodo.25522041",
+    "version": "v04-r03",
+    "record_url": "https://zenodo.org/records/25522041",
+    "upstream_publication_verified": true
+  },
+  "languages": [
+    "en",
+    "tr",
+    "kmr"
+  ],
+  "stable_article_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANADOLU-MILLET-01.html",
+  "reading_page": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/index.html",
+  "readings": {
+    "en": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/en.html",
+    "tr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/tr.html",
+    "kmr": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/ku.html"
+  },
+  "machine_readable": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json",
+  "published_downloads": 15,
+  "published_manuscript_downloads": [
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+      "bytes": 32188,
+      "sha256": "b628d05c21f3205ba604b298b82de8a511a10ee6dc2da63b3573962b67b07a8c",
+      "git_blob": "c8dc8019846f8c2d167869304d70db168ee0cc1c",
+      "language": "en",
+      "format": "docx",
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.docx"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json",
+      "bytes": 48252,
+      "sha256": "45245fb46e7deb1c4c47a17b0b350ac8e7f2ab00a44486c23147d6bfbd5e1390",
+      "git_blob": "c3048782d1421da6400f31a0812c2e8df5fc892d",
+      "language": "en",
+      "format": "fulltext.json",
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.html",
+      "bytes": 55827,
+      "sha256": "97dbb36df15774c84870b350231632323d9dd3a581c4dfff0f9fde0a8875802b",
+      "git_blob": "1fe85b1acb4827e7db6d73e10d1427ce657f7575",
+      "language": "en",
+      "format": "html",
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.html"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.md",
+      "bytes": 45985,
+      "sha256": "77f72575e6a72c473c752b9bfb3f679ec9a16042afb4ac5d4aca6be9c2f830fd",
+      "git_blob": "02a2bd212b774600384b9d7ae4055d97b6e009f7",
+      "language": "en",
+      "format": "md",
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.md"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+      "bytes": 235937,
+      "sha256": "2cc1e49d419bb79ccc2d9f61fc0b3fc8f9cef5e74081a6825b253a16c6d05adf",
+      "git_blob": "786c4c5effd71689693cf2465409dedb52195dde",
+      "language": "en",
+      "format": "pdf",
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.pdf"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.docx",
+      "bytes": 32470,
+      "sha256": "1f04ac65e3f074fae89f6eef454384a7a25aa33801380207dc373d256c6f0423",
+      "git_blob": "2a52e6e83337240af9deb42baac91ff4b57d39c0",
+      "language": "kmr",
+      "format": "docx",
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.docx"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json",
+      "bytes": 51994,
+      "sha256": "ff01c371d06216e729749c980826c86b21943dd3ace4bf9de68647b9bf4e7db6",
+      "git_blob": "c6363db11549c52d213636b74553ce7e58b52787",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.html",
+      "bytes": 59440,
+      "sha256": "5409295e29d8807d010f94c6fdcb529047eeb6d74bba36954e25e351ab3783e5",
+      "git_blob": "0d444c9e807f498b734d67e33376f9bb61af31d1",
+      "language": "kmr",
+      "format": "html",
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.html"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.md",
+      "bytes": 49571,
+      "sha256": "f08981ba6bf494813085bf2d7f91105f080d7ab268a1ee340318a553df4c4bb8",
+      "git_blob": "01b428a1280051fc9831d3811bdee16172bca3dd",
+      "language": "kmr",
+      "format": "md",
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.md"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.pdf",
+      "bytes": 205272,
+      "sha256": "a8c95df5714c35985860a1954e8ac0d6cc5f39c098db48485b63cc0e4f60f752",
+      "git_blob": "f82248bcf029023776232ad97825d581ccd016de",
+      "language": "kmr",
+      "format": "pdf",
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.pdf"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.docx",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.docx",
+      "bytes": 32439,
+      "sha256": "d8f8a7c3015bea7f4ec3fd12c8d10246adb01c03986261d2305ac134cc30fd91",
+      "git_blob": "939ab5d64981d253f0ab5a61e7d36137b8cf960c",
+      "language": "tr",
+      "format": "docx",
+      "file": "article/ANADOLU-MILLET-01-TR-v04-r03.docx"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.fulltext.json",
+      "bytes": 51943,
+      "sha256": "203e738a35d37bf2f50f7711da525d0700726a1b92832fac7f94d15dd5ec895b",
+      "git_blob": "f2f214fe787e3f8197e88720c0cf22ecb9e53bf5",
+      "language": "tr",
+      "format": "fulltext.json",
+      "file": "article/ANADOLU-MILLET-01-TR-v04-r03.fulltext.json"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.html",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.html",
+      "bytes": 59470,
+      "sha256": "2c68b3a34035660f61b546b6191e7dd37de05ce9b32816ef853d3e20db63341a",
+      "git_blob": "d3fe4c639dacbcb6fef950954e54155b48d06c22",
+      "language": "tr",
+      "format": "html",
+      "file": "article/ANADOLU-MILLET-01-TR-v04-r03.html"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.md",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.md",
+      "bytes": 49491,
+      "sha256": "7068a0f0b29f66a54129a7b9b765599989edd1ef5055fecf16b6daed2e208e60",
+      "git_blob": "fb69a17860358b92292efbba154ebb60b6a1ed4a",
+      "language": "tr",
+      "format": "md",
+      "file": "article/ANADOLU-MILLET-01-TR-v04-r03.md"
+    },
+    {
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.pdf",
+      "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.pdf",
+      "bytes": 206677,
+      "sha256": "d3fe17c13f8025ba43f488dc6b8c81a1b9c37db6e69f2635a6c276a95685d9cb",
+      "git_blob": "603d9bb881ce447026acb2491b562cadc252885b",
+      "language": "tr",
+      "format": "pdf",
+      "file": "article/ANADOLU-MILLET-01-TR-v04-r03.pdf"
+    }
+  ],
+  "matching_turkish_files_verified": true,
+  "showcase_english_and_kurmanji_files_verified": true,
+  "model_supplements": [],
+  "live_http_byte_verification": {
+    "count": 40,
+    "all_match_publication_commit": true,
+    "files": [
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/CITATION.bib",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/CITATION.bib",
+        "http_status": 200,
+        "bytes": 286,
+        "sha256": "59d5d0f36685a15252298672bd69243c6f9aeb43df179ac5b7f90d61305b4b11",
+        "git_blob": "8bcc61c9163b80eb7d7854991a3295b7bc8d5562",
+        "language": "und",
+        "format": "bib"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/FILE-MANIFEST.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/FILE-MANIFEST.json",
+        "http_status": 200,
+        "bytes": 13134,
+        "sha256": "758171a6bf48bf1fcdd099443592c63ff62977f1f4914d1a03e330a1af349f93",
+        "git_blob": "6321696dd1bcd6a559d9ad4ce4bae4dab069e894",
+        "language": "und",
+        "format": "json"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json",
+        "http_status": 200,
+        "bytes": 13420,
+        "sha256": "73e8fac3a1621a65164612e942fcb156947ded8d293a9eefd36720f29a0486ee",
+        "git_blob": "ab92de05753ab06c6321d9732dad9d942b2a0463",
+        "language": "mul",
+        "format": "json"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/PUBLICATION.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/PUBLICATION.json",
+        "http_status": 200,
+        "bytes": 19487,
+        "sha256": "20a599a8ceb760a2932f4c2b09ac29b1ece0335b5a4f5931f94034c410d12173",
+        "git_blob": "01712f12e9e82abe9b2b5ede25f7fe9d95da1261",
+        "language": "und",
+        "format": "json"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/SHA256SUMS",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/SHA256SUMS",
+        "http_status": 200,
+        "bytes": 2348,
+        "sha256": "554d90a80d98a052beedca0c52b97b4108164c8264908ef52d454d4954186e43",
+        "git_blob": "aba48a7982beecdb9801378cfc5e948669504ecb",
+        "language": "und",
+        "format": ""
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+        "http_status": 200,
+        "bytes": 32188,
+        "sha256": "b628d05c21f3205ba604b298b82de8a511a10ee6dc2da63b3573962b67b07a8c",
+        "git_blob": "c8dc8019846f8c2d167869304d70db168ee0cc1c",
+        "language": "en",
+        "format": "docx"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json",
+        "http_status": 200,
+        "bytes": 48252,
+        "sha256": "45245fb46e7deb1c4c47a17b0b350ac8e7f2ab00a44486c23147d6bfbd5e1390",
+        "git_blob": "c3048782d1421da6400f31a0812c2e8df5fc892d",
+        "language": "en",
+        "format": "fulltext.json"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.html",
+        "http_status": 200,
+        "bytes": 55827,
+        "sha256": "97dbb36df15774c84870b350231632323d9dd3a581c4dfff0f9fde0a8875802b",
+        "git_blob": "1fe85b1acb4827e7db6d73e10d1427ce657f7575",
+        "language": "en",
+        "format": "html"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.md",
+        "http_status": 200,
+        "bytes": 45985,
+        "sha256": "77f72575e6a72c473c752b9bfb3f679ec9a16042afb4ac5d4aca6be9c2f830fd",
+        "git_blob": "02a2bd212b774600384b9d7ae4055d97b6e009f7",
+        "language": "en",
+        "format": "md"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+        "http_status": 200,
+        "bytes": 235937,
+        "sha256": "2cc1e49d419bb79ccc2d9f61fc0b3fc8f9cef5e74081a6825b253a16c6d05adf",
+        "git_blob": "786c4c5effd71689693cf2465409dedb52195dde",
+        "language": "en",
+        "format": "pdf"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.docx",
+        "http_status": 200,
+        "bytes": 32470,
+        "sha256": "1f04ac65e3f074fae89f6eef454384a7a25aa33801380207dc373d256c6f0423",
+        "git_blob": "2a52e6e83337240af9deb42baac91ff4b57d39c0",
+        "language": "kmr",
+        "format": "docx"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json",
+        "http_status": 200,
+        "bytes": 51994,
+        "sha256": "ff01c371d06216e729749c980826c86b21943dd3ace4bf9de68647b9bf4e7db6",
+        "git_blob": "c6363db11549c52d213636b74553ce7e58b52787",
+        "language": "kmr",
+        "format": "fulltext.json"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.html",
+        "http_status": 200,
+        "bytes": 59440,
+        "sha256": "5409295e29d8807d010f94c6fdcb529047eeb6d74bba36954e25e351ab3783e5",
+        "git_blob": "0d444c9e807f498b734d67e33376f9bb61af31d1",
+        "language": "kmr",
+        "format": "html"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.md",
+        "http_status": 200,
+        "bytes": 49571,
+        "sha256": "f08981ba6bf494813085bf2d7f91105f080d7ab268a1ee340318a553df4c4bb8",
+        "git_blob": "01b428a1280051fc9831d3811bdee16172bca3dd",
+        "language": "kmr",
+        "format": "md"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.pdf",
+        "http_status": 200,
+        "bytes": 205272,
+        "sha256": "a8c95df5714c35985860a1954e8ac0d6cc5f39c098db48485b63cc0e4f60f752",
+        "git_blob": "f82248bcf029023776232ad97825d581ccd016de",
+        "language": "kmr",
+        "format": "pdf"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.docx",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.docx",
+        "http_status": 200,
+        "bytes": 32439,
+        "sha256": "d8f8a7c3015bea7f4ec3fd12c8d10246adb01c03986261d2305ac134cc30fd91",
+        "git_blob": "939ab5d64981d253f0ab5a61e7d36137b8cf960c",
+        "language": "tr",
+        "format": "docx"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.fulltext.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.fulltext.json",
+        "http_status": 200,
+        "bytes": 51943,
+        "sha256": "203e738a35d37bf2f50f7711da525d0700726a1b92832fac7f94d15dd5ec895b",
+        "git_blob": "f2f214fe787e3f8197e88720c0cf22ecb9e53bf5",
+        "language": "tr",
+        "format": "fulltext.json"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.html",
+        "http_status": 200,
+        "bytes": 59470,
+        "sha256": "2c68b3a34035660f61b546b6191e7dd37de05ce9b32816ef853d3e20db63341a",
+        "git_blob": "d3fe4c639dacbcb6fef950954e54155b48d06c22",
+        "language": "tr",
+        "format": "html"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.md",
+        "http_status": 200,
+        "bytes": 49491,
+        "sha256": "7068a0f0b29f66a54129a7b9b765599989edd1ef5055fecf16b6daed2e208e60",
+        "git_blob": "fb69a17860358b92292efbba154ebb60b6a1ed4a",
+        "language": "tr",
+        "format": "md"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.pdf",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-TR-v04-r03.pdf",
+        "http_status": 200,
+        "bytes": 206677,
+        "sha256": "d3fe17c13f8025ba43f488dc6b8c81a1b9c37db6e69f2635a6c276a95685d9cb",
+        "git_blob": "603d9bb881ce447026acb2491b562cadc252885b",
+        "language": "tr",
+        "format": "pdf"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/en.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/en.html",
+        "http_status": 200,
+        "bytes": 55815,
+        "sha256": "111167134dc7103386950d85e3f98abb01d3f3c6ad031f553c13d3612fde9c29",
+        "git_blob": "ec4ff18d08a33bc92caff0d2d42d14131dae50e0",
+        "language": "en",
+        "format": "html"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/index.html",
+        "http_status": 200,
+        "bytes": 6705,
+        "sha256": "85b37e46799e6a3f80747d624498a23ec241720ab2946c27f94336bee66c3432",
+        "git_blob": "71cd43aab2439afe373a38b8e2f8784849c8014b",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/ku.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/ku.html",
+        "http_status": 200,
+        "bytes": 59428,
+        "sha256": "2d3d3cf32f2830abd0af1e13735e9dbfd6d9b458535c3677fd1e82157f8ce10b",
+        "git_blob": "ae7cc7482d9b4d003cea7ecc4f87139e5d4f044c",
+        "language": "kmr",
+        "format": "html"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/style.css",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/style.css",
+        "http_status": 200,
+        "bytes": 1146,
+        "sha256": "7a9c52a77a6e583e48653c283abb4f6ee82cf5ff58455bccbefee94355f4dd2a",
+        "git_blob": "ad1f64e399ea0635308deb49075e1d481286c08c",
+        "language": "und",
+        "format": "css"
+      },
+      {
+        "path": "publications/ANADOLU-MILLET-01/v04-r03/tr.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/tr.html",
+        "http_status": 200,
+        "bytes": 59458,
+        "sha256": "ea0dedf0932b68455398555038648d06415dddae748f5e814f0a45ffa92d93d6",
+        "git_blob": "6b3180e6ea91a9ffea95ef04700a9e367a233ea5",
+        "language": "tr",
+        "format": "html"
+      },
+      {
+        "path": "makaleler/ANADOLU-MILLET-01.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANADOLU-MILLET-01.html",
+        "http_status": 200,
+        "bytes": 3850,
+        "sha256": "fef50689660666366a0f6886aa302438c3538267cc1f0c61f91049fbb6c76e22",
+        "git_blob": "cc08cb9053e263190708ef74b56bd8d1b2d01ac7",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "README.md",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/README.md",
+        "http_status": 200,
+        "bytes": 23584,
+        "sha256": "3840be725c6beb17be9d3496f7104a439e1d4bf2cdbb90cd112675971c346515",
+        "git_blob": "ce44b5f86d630b119fc714433e58ec6c5eddba52",
+        "language": "und",
+        "format": "md"
+      },
+      {
+        "path": "ahlak.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ahlak.html",
+        "http_status": 200,
+        "bytes": 10436,
+        "sha256": "3f02ea076603fecd0c0f92475b29a28b3074aba428e6fc4fdfd5192407b14692",
+        "git_blob": "8677b6bb0f0a2108a0e33b9a39c7a2239a55c992",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "index.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/index.html",
+        "http_status": 200,
+        "bytes": 35237,
+        "sha256": "f596f4d3ce11444328c14beccc5d53cdc9207910c893ee0a547c9b6d4e8ec872",
+        "git_blob": "5038a1313ed77f56f868580c456775ac3dad02af",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "konular/aile-toplum.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/aile-toplum.html",
+        "http_status": 200,
+        "bytes": 4967,
+        "sha256": "6e4da2ba1b73df5fe5057e3304def9f86d289a40151ed2066c02fff3a2576b40",
+        "git_blob": "a5b668202cfe9a2c0899e026835d83f0a54c98e5",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "konular/ekoloji.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/ekoloji.html",
+        "http_status": 200,
+        "bytes": 3676,
+        "sha256": "bb2cea5e2ee196942df6308397cae81cda44bc68c5be85d0d240e85cd33c668a",
+        "git_blob": "43a131192864d7cce6367ce0d2e0ddc3db46ed10",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "konular/estetik-sanat.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/estetik-sanat.html",
+        "http_status": 200,
+        "bytes": 4423,
+        "sha256": "68275733a43d7de3f17ae3665e3217bf9b210ba975d9d481ccec2fe511890c24",
+        "git_blob": "8e88e3de4d1ae94e7a26a31b7d77225ef412926f",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "konular/rasterast-toplum.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/rasterast-toplum.html",
+        "http_status": 200,
+        "bytes": 5460,
+        "sha256": "6dca6a8ef0c1155d04a662a46ce01f0e3788961a0739322d2486e17221ab3879",
+        "git_blob": "132707c126070e46feda6f94f444f0ce5d1281b6",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "konular/saglik.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/saglik.html",
+        "http_status": 200,
+        "bytes": 3024,
+        "sha256": "cd8acb3942693c2d4508767c624aaeefbcfee0af963937f13f142e3664373069",
+        "git_blob": "3d721680c92c14849f976a027b5f2be567d6c738",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "konular/uygarlik-tarihi.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/konular/uygarlik-tarihi.html",
+        "http_status": 200,
+        "bytes": 3100,
+        "sha256": "f81d338037a82697e612d14a9627dd1eb8cb6cd738e8c8347e1b43999c5701b0",
+        "git_blob": "5aea5ece2436044469c7ac2a72915912bf94ae39",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "makaleler.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler.html",
+        "http_status": 200,
+        "bytes": 42173,
+        "sha256": "bedd8e90454f1c69462fe15ff917f5deb37ee853b6e0c5f3d1e01a7b4b3e6f22",
+        "git_blob": "ab800a034de59a580b9838ce3b40c4d60c0f66df",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "newroza-kawa.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/newroza-kawa.html",
+        "http_status": 200,
+        "bytes": 23576,
+        "sha256": "ee31eb920f3c50dbc781bd1fb642b9abbc8c033a306c0c719d43bba1142da65c",
+        "git_blob": "9959f65880e153f9935b2dc790f0736334313c7e",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "ontology-rasterast.html",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/ontology-rasterast.html",
+        "http_status": 200,
+        "bytes": 9026,
+        "sha256": "84892fb285f186ee215ed73a1f2f412c5b8fb47931ad5efb32c0c984b0d4f924",
+        "git_blob": "91cd3f718ce7ec53fe6c86f1506b2d1f3612a42b",
+        "language": "und",
+        "format": "html"
+      },
+      {
+        "path": "publication-catalog.json",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publication-catalog.json",
+        "http_status": 200,
+        "bytes": 131536,
+        "sha256": "1fcfbb3dfbe9972fe3f24ee16be8d801aae9492b1bae9593125803ab8bcc8d55",
+        "git_blob": "4a9c51ded8c5e45dce3e30bdc2e66aa848687148",
+        "language": "und",
+        "format": "json"
+      },
+      {
+        "path": "scripts/check-publication-queues.py",
+        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/scripts/check-publication-queues.py",
+        "http_status": 200,
+        "bytes": 5140,
+        "sha256": "73d54299502c8a0a97022c202f6a764d54bde569ca9bb408325431bc71799432",
+        "git_blob": "67c566cf6a7521be0b74623353c591dca3885012",
+        "language": "und",
+        "format": "py"
+      }
+    ]
+  },
+  "separate_translation_doi": null,
+  "file_manifest": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ANADOLU-MILLET-01/v04-r03/FILE-MANIFEST.json"
+}
