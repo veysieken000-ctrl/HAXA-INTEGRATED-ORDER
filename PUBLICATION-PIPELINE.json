@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.publication-pipeline.v1",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-20",
   "timezone": "Europe/Istanbul",
   "stages": [
     "corpus",
@@ -13,12 +13,12 @@
     "geç",
     "sıradaki makaleye geç"
   ],
-  "queue_size": 75,
+  "queue_size": 73,
   "phase_counts": {
     "ZS": 36,
-    "NK": 39
+    "NK": 37
   },
-  "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. Katalog sırası execution_order alanında izlenir. Sabit 1–73. konumlar ve kimlikler korunur. Katalog 44 (NK-RAB-C14) 73., katalog 68 (NK-ART-C15) 74. ve katalog 71 (NK-ECO-C16) 75. sabit konumdadır.",
+  "position_rule": "Aynı makale dört listede aynı sabit queue_position değerini taşır. Katalog sırası execution_order alanında izlenir. Mevcut 1–72 konumu ve kimliği korunur. Katalog 44, NK-RAB-C14, sabit 73. konumu kullanır.",
   "queues": {
     "corpus": {
       "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
