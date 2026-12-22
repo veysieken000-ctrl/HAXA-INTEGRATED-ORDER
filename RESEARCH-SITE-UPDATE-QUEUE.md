@@ -1,6 +1,6 @@
 # .org araştırma sitesi güncelleme listesi · 73 makale
 
-Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **62/73**.
+Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **62/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -136,7 +136,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 68. [ ] **ANADOLU-MILLET-01 — Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet** · v03 · `AWAITING_SHOWCASE_HANDOFF`
 69. [ ] **NK-SOC-C10 — Aile ve Toplumsal Gelişim** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
-71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
+71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Katalog 63 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522001) · `AWAITING_TURKISH_SOURCE_VERIFICATION` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html)
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_SHOWCASE_HANDOFF`
 73. [x] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25455293) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html) · [Yayın](publications/NK-RAB-C14/v01-r02/index.html) · [Yayın alındısı](publications/NK-RAB-C14/v01-r02/SITE-PUBLICATION-RECEIPT.json)
 
