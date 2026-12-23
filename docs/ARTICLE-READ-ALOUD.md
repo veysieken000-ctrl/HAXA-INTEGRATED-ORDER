@@ -8,6 +8,12 @@ dokunmak da okumayı başlatır; okuma sürerken dokunmak duraklatır, yeniden
 dokunmak sürdürür. Kaydırma, metin seçme ve sürükleme okumayı değiştirmez.
 Bağlantılar, menüler ve kontrol alanları kendi işlevlerini sürdürür.
 
+Ekranın ortasındaki pembe oynat simgesi (▶) başlatma veya sürdürme sırasında
+bir saniye görünür, ardından kaybolur. Duraklat simgesi (⏸), okuma duraklatılınca
+veya kayıtlı konumla yeniden açılınca sabit kalır; simgeye dokunmak da okumayı
+sürdürür. Paneldeki tuşların standart medya simgeleri, yerelleştirilmiş adları
+ve klavye erişimi vardır. Ekran simgeleri makale metnine katılmaz ve yazdırılmaz.
+
 Okuma konumu makale, bilimsel sürüm ve dil için ayrı saklanır. Sayfa yeniden
 açıldığında okuma kendiliğinden başlamaz; okuyucunun dokunuşu veya okuma tuşu
 kaydedilmiş yerden devam eder. Durdurma ve sayfadan ayrılma mevcut konumu
@@ -54,5 +60,7 @@ python3 scripts/build-publication-navigation.py --check
 Davranış denetimi `tests/read-aloud.test.cjs` içindedir; Node.js ve `jsdom`
 gerektirir. Testler konuşma motorunu taklit ederek metin seçimini ve okuma
 kontrollerini sınar; cihazın gerçek ses kalitesini ölçmez.
+`tests/read-aloud-overlay.test.cjs` simgelerin sürelerini, kalıcı duraklatma
+durumunu, dokunmayı ve erişilebilir adları ayrıca denetler.
 `tests/kurmanji-engine.test.mjs` yerleşik motorla gerçek Kurmancî metninden ses
 üretimini ve Worker üzerinden ses verisinin aktarılmasını ayrıca denetler.

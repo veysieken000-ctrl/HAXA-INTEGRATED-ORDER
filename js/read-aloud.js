@@ -80,7 +80,7 @@
     audioContext: null, audioSource: null, synth: null, synthPromise: null,
     charOffset: 0, boundaryKnown: false, audioOffset: 0, audioDuration: 0, audioRate: 0.95, audioStartedAt: 0,
     cachedAudio: null, pendingAudio: null, positionVoice: '', hasSaved: false, fingerprint: '', storageKey: '',
-    contentReady: false, timer: null, lastSave: 0, lifecycle: 0 };
+    contentReady: false, timer: null, lastSave: 0, lifecycle: 0, overlay: null, overlayTimer: null };
   const allowedRates = [0.75, 0.95, 1, 1.25, 1.5];
 
   function headingKey(text) {
@@ -189,6 +189,44 @@
       typeof window.Worker === 'function' && typeof window.WebAssembly === 'object';
   }
   function message(text) { if (state.ui) state.ui.status.textContent = text; }
+  function mediaIcon(name) {
+    const paths = {
+      play: 'M8 5v14l11-7z', pause: 'M6 5h4v14H6zM14 5h4v14h-4z',
+      resume: 'M8 5v14l11-7z', stop: 'M6 6h12v12H6z', restart: 'M5 5h2v14H5zM19 5v14L8 12z'
+    };
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false'); svg.setAttribute('class', 'read-aloud-media-icon');
+    const path = document.createElementNS(svg.namespaceURI, 'path'); path.setAttribute('d', paths[name]);
+    svg.appendChild(path); return svg;
+  }
+  function hidePlaybackOverlay() {
+    if (state.overlayTimer !== null) window.clearTimeout(state.overlayTimer);
+    state.overlayTimer = null;
+    if (!state.overlay) return;
+    state.overlay.classList.remove('is-visible'); state.overlay.setAttribute('aria-hidden', 'true');
+    state.overlay.tabIndex = -1; state.overlay.removeAttribute('data-overlay-kind');
+    if (document.activeElement === state.overlay) state.overlay.blur();
+  }
+  function showPlaybackOverlay(kind) {
+    if (!state.overlay) return;
+    if (state.overlayTimer !== null) window.clearTimeout(state.overlayTimer);
+    state.overlayTimer = null;
+    const label = copy[state.language][kind === 'pause' ? 'resume' : 'pause'];
+    state.overlay.replaceChildren(mediaIcon(kind)); state.overlay.setAttribute('aria-label', label);
+    state.overlay.title = label; state.overlay.setAttribute('aria-hidden', 'false'); state.overlay.tabIndex = 0;
+    state.overlay.dataset.overlayKind = kind; state.overlay.disabled = !selectedVoice();
+    state.overlay.classList.add('is-visible');
+    if (kind === 'play') state.overlayTimer = window.setTimeout(function () {
+      state.overlayTimer = null;
+      if (state.overlay.dataset.overlayKind === 'play') hidePlaybackOverlay();
+    }, 1000);
+  }
+  function togglePageReading() {
+    if (state.mode === 'reading' || state.mode === 'loading') pauseReading();
+    else if (state.mode === 'paused' || state.hasSaved) resumeReading();
+    else speakArticle();
+  }
   function updateButtons() {
     if (!state.ui) return;
     const active = state.mode === 'reading' || state.mode === 'loading' || state.mode === 'paused';
@@ -197,6 +235,7 @@
     state.ui.resume.disabled = !selectedVoice() || (state.mode !== 'paused' && !(state.mode === 'idle' && state.hasSaved));
     state.ui.restart.disabled = !selectedVoice();
     state.ui.stop.disabled = !active;
+    if (state.overlay) state.overlay.disabled = !selectedVoice();
     state.ui.panel.setAttribute('data-reading-state', state.mode);
   }
   function refreshVoices() {
@@ -341,7 +380,7 @@
     state.positionVoice = key;
   }
   function readingFailed() {
-    invalidate(); saveBookmark(true); state.mode = 'idle'; message(copy[state.language].failed); updateButtons();
+    invalidate(); saveBookmark(true); state.mode = 'idle'; hidePlaybackOverlay(); message(copy[state.language].failed); updateButtons();
   }
   function activateVoice(voice) {
     if (voice && voice.builtin) {
@@ -415,10 +454,10 @@
     if (state.mode !== 'reading') return;
     const labels = copy[state.language];
     if (state.index >= state.chunks.length) {
-      invalidate(); clearBookmark(); resetPosition(0); state.mode = 'idle'; message(labels.done); updateButtons(); return;
+      invalidate(); clearBookmark(); resetPosition(0); state.mode = 'idle'; hidePlaybackOverlay(); message(labels.done); updateButtons(); return;
     }
     const voice = selectedVoice();
-    if (!voice) { invalidate(); saveBookmark(true); state.mode = 'idle'; message(labels.noVoice); updateButtons(); return; }
+    if (!voice) { invalidate(); saveBookmark(true); state.mode = 'idle'; hidePlaybackOverlay(); message(labels.noVoice); updateButtons(); return; }
     alignVoice(voice); startSaving();
     const token = state.token;
     if (voice.builtin) { speakBuiltin(token); return; }
@@ -444,17 +483,17 @@
   function beginReading() {
     if (!supported() && !builtinSupported()) {
       invalidate(); saveBookmark(true); state.mode = 'idle';
-      message(copy[state.language].unavailable); updateButtons(); return;
+      hidePlaybackOverlay(); message(copy[state.language].unavailable); updateButtons(); return;
     }
     const voice = selectedVoice();
     if (!voice) {
       invalidate(); saveBookmark(true); state.mode = 'idle';
-      message(copy[state.language].noVoice); updateButtons(); return;
+      hidePlaybackOverlay(); message(copy[state.language].noVoice); updateButtons(); return;
     }
     prepareContent();
-    if (!state.chunks.length) { message(copy[state.language].empty); updateButtons(); return; }
+    if (!state.chunks.length) { hidePlaybackOverlay(); message(copy[state.language].empty); updateButtons(); return; }
     invalidate(); state.hasSaved = true; state.mode = 'reading';
-    try { activateVoice(voice); updateButtons(); speakNext(); }
+    try { showPlaybackOverlay('play'); activateVoice(voice); updateButtons(); speakNext(); }
     catch (_) { readingFailed(); }
   }
   function speakArticle() { beginReading(); }
@@ -464,7 +503,7 @@
   function pauseReading() {
     if (state.mode !== 'reading' && state.mode !== 'loading') return;
     const voice = selectedVoice();
-    invalidate(); state.mode = 'paused'; saveBookmark(true);
+    invalidate(); state.mode = 'paused'; saveBookmark(true); showPlaybackOverlay('pause');
     const labels = copy[state.language];
     message(voice && voice.builtin ? labels.pausedAudio : state.boundaryKnown ? labels.pausedWord : labels.paused); updateButtons();
   }
@@ -472,7 +511,9 @@
     if (state.mode === 'paused' || state.mode === 'idle' && state.hasSaved) beginReading();
   }
   function stopReading() {
-    invalidate(); saveBookmark(true); state.mode = 'idle'; message(copy[state.language].stopped); updateButtons();
+    invalidate(); saveBookmark(true); state.mode = 'idle';
+    if (state.hasSaved) showPlaybackOverlay('pause'); else hidePlaybackOverlay();
+    message(copy[state.language].stopped); updateButtons();
   }
   function restartCurrent() {
     const mode = state.mode;
@@ -524,9 +565,7 @@
       if (!target || event.defaultPrevented || event.button !== 0 || event.detail > 1 || event.detail === 0 && !prior || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
           target.closest(interactive) || selection && !selection.isCollapsed || prior && (!prior.valid || prior.startedInteractive || Date.now() - prior.time > 1500) || Date.now() - lastTap < 350) return;
       lastTap = Date.now();
-      if (state.mode === 'reading' || state.mode === 'loading') pauseReading();
-      else if (state.mode === 'paused' || state.hasSaved) resumeReading();
-      else speakArticle();
+      togglePageReading();
     });
   }
   function mount() {
@@ -540,7 +579,10 @@
     const row = document.createElement('div'); row.className = 'read-aloud-buttons';
     const ui = { panel: panel };
     [['play', speakArticle], ['pause', pauseReading], ['resume', resumeReading], ['stop', stopReading], ['restart', restartReading]].forEach(pair => {
-      const button = document.createElement('button'); button.type = 'button'; button.textContent = labels[pair[0]];
+      const button = document.createElement('button'); button.type = 'button';
+      button.setAttribute('aria-label', labels[pair[0]]); button.title = labels[pair[0]];
+      button.appendChild(mediaIcon(pair[0]));
+      const caption = document.createElement('span'); caption.textContent = labels[pair[0]]; button.appendChild(caption);
       button.dataset.action = pair[0] === 'play' ? 'read' : pair[0];
       button.addEventListener('click', function () {
         try {
@@ -580,11 +622,16 @@
       if (titleBlock) titleBlock.insertAdjacentElement('beforebegin', panel);
       else document.body.insertBefore(panel, document.body.firstChild);
     }
+    const overlay = document.createElement('button'); overlay.type = 'button'; overlay.className = 'read-aloud-overlay';
+    overlay.setAttribute('data-read-aloud-skip', ''); overlay.lang = state.language;
+    overlay.setAttribute('aria-hidden', 'true'); overlay.tabIndex = -1;
+    overlay.addEventListener('click', function (event) { event.stopPropagation(); togglePageReading(); });
+    state.overlay = overlay; document.body.appendChild(overlay);
     refreshVoices();
     if (supported()) window.speechSynthesis.addEventListener('voiceschanged', refreshVoices);
     else if (!builtinSupported()) { ui.voice.disabled = true; ui.speed.disabled = true; }
     restoreBookmark();
-    if (state.hasSaved) message(labels.saved);
+    if (state.hasSaved) { message(labels.saved); showPlaybackOverlay('pause'); }
     installPageTap();
     updateButtons();
   }
@@ -602,11 +649,15 @@
   window.addEventListener('pagehide', function () {
     saveBookmark(true);
     stopReading();
+    hidePlaybackOverlay();
     state.lifecycle += 1;
     if (state.synth) state.synth.destroy();
     state.synth = null; state.synthPromise = null; state.pendingAudio = null;
     if (state.audioContext && typeof state.audioContext.close === 'function') state.audioContext.close();
     state.audioContext = null;
+  });
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted && state.hasSaved && (state.mode === 'idle' || state.mode === 'paused')) showPlaybackOverlay('pause');
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount, {once: true});
   else mount();

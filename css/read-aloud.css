@@ -38,6 +38,10 @@
   font: inherit;
 }
 .read-aloud-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
   border-color: #ffd2e8;
   background: #f6a1c9;
   color: #291222;
@@ -69,6 +73,42 @@
 }
 .read-aloud-controls :is(button, select):focus-visible { outline: 3px solid #a8d8ff; outline-offset: 3px; }
 .read-aloud-controls button:focus-visible { outline-color: #ffd4e9; }
+.read-aloud-media-icon { width: 1.2em; height: 1.2em; fill: currentColor; flex: 0 0 auto; }
+.read-aloud-controls button span { min-width: 0; }
+.read-aloud-overlay {
+  position: fixed;
+  z-index: 1000;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(88px, 16vw, 116px);
+  height: clamp(88px, 16vw, 116px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 2px solid #ffa6d2;
+  border-radius: 50%;
+  background: #111820ed;
+  color: #ff85c2;
+  box-shadow: 0 5px 24px #0008;
+  cursor: pointer;
+  touch-action: manipulation;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 180ms ease, visibility 0s linear 180ms;
+}
+.read-aloud-overlay.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 120ms ease, visibility 0s;
+}
+.read-aloud-overlay .read-aloud-media-icon { width: 58%; height: 58%; }
+.read-aloud-overlay:enabled:active { transform: translate(-50%, -50%) scale(.96); }
+.read-aloud-overlay:focus-visible { outline: 3px solid #ffd4e9; outline-offset: 5px; }
+.read-aloud-overlay:disabled { cursor: default; }
 @media (hover: hover) {
   .read-aloud-controls button:enabled:hover { background: #ffc1df; border-color: #ffe2f0; }
   .read-aloud-controls button[data-action="read"]:enabled:hover { background: #ff88c3; }
@@ -78,6 +118,8 @@
 @media (prefers-reduced-motion: reduce) {
   .read-aloud-controls button { transition: none; }
   .read-aloud-controls button:enabled:active { transform: none; }
+  .read-aloud-overlay { transition: none; }
+  .read-aloud-overlay:enabled:active { transform: translate(-50%, -50%); }
 }
 .read-aloud-settings label { display: flex; align-items: center; gap: .4rem; min-width: 0; max-width: 100%; }
 .read-aloud-settings label:first-child { flex: 1 1 17rem; }
@@ -90,4 +132,4 @@
   .read-aloud-settings { align-items: stretch; }
   .read-aloud-settings label { flex-wrap: wrap; }
 }
-@media print { .read-aloud-controls { display: none !important; } }
+@media print { .read-aloud-controls, .read-aloud-overlay { display: none !important; } }
