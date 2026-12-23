@@ -49,10 +49,45 @@ function createPage(markup, voices = [
     Object.defineProperty(window, 'speechSynthesis', {configurable: true, value: speech});
     window.SpeechSynthesisUtterance = function (text) { this.text = text; };
   }
+  const builtin = {syntheses: [], pending: [], sources: [], started: [], buffers: [], resumes: 0, destroys: 0};
+  if (options.builtin) {
+    window.Worker = function () {};
+    window.AudioContext = class {
+      constructor() { this.state = 'suspended'; this.destination = {}; this.sampleRate = 22050; }
+      resume() { this.state = 'running'; builtin.resumes += 1; return Promise.resolve(); }
+      suspend() { this.state = 'suspended'; return Promise.resolve(); }
+      close() { this.state = 'closed'; return Promise.resolve(); }
+      createBuffer(channels, length, sampleRate) {
+        const data = new window.Float32Array(length);
+        const buffer = {length, sampleRate, duration: length / sampleRate, numberOfChannels: channels,
+          getChannelData() { return data; }, copyToChannel(samples) { data.set(samples); }};
+        builtin.buffers.push(buffer);
+        return buffer;
+      }
+      createBufferSource() {
+        const source = {buffer: null, stopped: 0, playbackRate: {value: 1},
+          connect() {}, disconnect() {}, start() { builtin.started.push(source); }, stop() { source.stopped += 1; }};
+        builtin.sources.push(source);
+        return source;
+      }
+    };
+    window.ZanistarastKurmanci = {KurmanjiSynth: class {
+      synthesize(text, rate) {
+        builtin.syntheses.push({text, rate});
+        if (options.failSynth) return Promise.reject(new Error('Test synthesis failure'));
+        const audio = {samples: new window.Float32Array([0.25, -0.5, 0.125, 0]), sampleRate: 22050};
+        if (options.deferSynth) return new Promise((resolve, reject) => builtin.pending.push({resolve: () => resolve(audio), reject}));
+        return Promise.resolve(audio);
+      }
+      destroy() { builtin.destroys += 1; }
+    }};
+  }
   window.eval(moduleText);
   window.document.dispatchEvent(new window.Event('DOMContentLoaded'));
-  return {dom, window, speech, document: window.document};
+  return {dom, window, speech, builtin, document: window.document};
 }
+
+const settle = () => new Promise(resolve => setTimeout(resolve, 0));
 
 const fixture = (lang = 'en', content = '') => `<!doctype html><html lang="${lang}"><head><title>Test article</title><style>.test-hidden{display:none}</style></head><body>
 <nav>NAVIGATION_SENTINEL</nav><p class="publication-meta">PUBLICATION_SENTINEL</p>
@@ -266,7 +301,93 @@ function testUnsupportedBrowser() {
   page.dom.window.close();
 }
 
-function main() {
+async function testBuiltinKurmanji() {
+  const page = createPage(fixture('kmr', `<p>${'Ev mînaka metna zanistî ye. '.repeat(50)}</p>`), [], {unsupported: true, builtin: true});
+  const panel = page.document.querySelector('.read-aloud-controls');
+  const action = name => panel.querySelector(`[data-action="${name}"]`);
+  const voice = panel.querySelector('[data-reader-voice]');
+  check(voice.selectedOptions[0].textContent.includes('Kurmancî'), 'Kurmancî must identify the built-in reader when no device voice is available');
+  check(!action('read').disabled, 'Built-in Kurmancî must work without the browser speech API');
+  check(page.builtin.syntheses.length === 0 && page.builtin.resumes === 0, 'The built-in reader must wait for a user action');
+  action('read').click();
+  check(page.builtin.resumes >= 1, 'The reading gesture must unlock Web Audio before synthesis awaits');
+  await settle();
+  check(page.builtin.started.length === 1, 'Built-in synthesized audio must start playing');
+  check(page.builtin.buffers[0].sampleRate === 22050 && page.builtin.buffers[0].getChannelData(0)[1] === -0.5, 'Synthesized PCM must be copied to the audio buffer correctly');
+  check(page.builtin.syntheses[0].text.length <= 220, 'Built-in speech must retain the bounded article passages');
+  check(page.speech.calls.length === 0, 'Built-in Kurmancî must not silently use a device English or Turkish voice');
+  const first = page.builtin.started[0];
+  first.onended();
+  await settle();
+  check(page.builtin.started.length === 2, 'The next built-in passage must play after the previous audio ends');
+  const pausedAudio = page.builtin.started[1];
+  const pausedEnd = pausedAudio.onended;
+  const pausedText = page.builtin.syntheses[1].text;
+  action('pause').click();
+  check(panel.dataset.readingState === 'paused' && pausedAudio.stopped === 1, 'Pause must stop the current built-in audio and retain its passage');
+  const synthCount = page.builtin.syntheses.length;
+  pausedEnd();
+  await settle();
+  check(page.builtin.syntheses.length === synthCount, 'A canceled audio end event must not queue another passage');
+  action('resume').click();
+  await settle();
+  check(page.builtin.syntheses.at(-1).text === pausedText, 'Continue must synthesize the retained built-in passage');
+  const rate = panel.querySelector('[data-reader-rate]');
+  rate.value = '1.25';
+  rate.dispatchEvent(new page.window.Event('change'));
+  await settle();
+  check(page.builtin.syntheses.at(-1).rate === 1.25, 'A speed change must reach the built-in synthesizer');
+  check(page.builtin.syntheses.at(-1).text === pausedText, 'A speed change must keep the current passage');
+  const stoppedAudio = page.builtin.started.at(-1);
+  const stoppedEnd = stoppedAudio.onended;
+  action('stop').click();
+  const stoppedCount = page.builtin.syntheses.length;
+  stoppedEnd();
+  await settle();
+  check(panel.dataset.readingState === 'idle' && page.builtin.syntheses.length === stoppedCount, 'Stop must ignore stale built-in playback callbacks');
+  page.dom.window.close();
+}
+
+async function testBuiltinLoadingCancellation() {
+  const page = createPage(fixture('kmr'), [], {unsupported: true, builtin: true, deferSynth: true});
+  const panel = page.document.querySelector('.read-aloud-controls');
+  const action = name => panel.querySelector(`[data-action="${name}"]`);
+  action('read').click();
+  await settle();
+  check(panel.dataset.readingState === 'loading' && page.builtin.pending.length === 1, 'Built-in synthesis must expose loading state');
+  check(!action('stop').disabled && !action('pause').disabled, 'Loading synthesis must remain stoppable and pausable');
+  action('stop').click();
+  page.builtin.pending[0].resolve();
+  await settle();
+  check(page.builtin.started.length === 0 && panel.dataset.readingState === 'idle', 'A stopped synthesis must never play after its promise resolves');
+  action('read').click();
+  await settle();
+  action('pause').click();
+  page.builtin.pending[1].resolve();
+  await settle();
+  check(page.builtin.started.length === 0 && panel.dataset.readingState === 'paused', 'Paused synthesis must wait for continue');
+  action('resume').click();
+  await settle();
+  page.builtin.pending[2].resolve();
+  await settle();
+  check(page.builtin.started.length === 1, 'Continue must restart a passage paused during synthesis');
+  page.window.stopReading();
+  page.dom.window.close();
+}
+
+async function testBuiltinFailure() {
+  const page = createPage(fixture('kmr'), [], {unsupported: true, builtin: true, failSynth: true});
+  const panel = page.document.querySelector('.read-aloud-controls');
+  const action = name => panel.querySelector(`[data-action="${name}"]`);
+  action('read').click();
+  await settle();
+  check(panel.dataset.readingState === 'idle' && !action('read').disabled, 'A built-in synthesis failure must recover the start control');
+  check(normal(panel.querySelector('[role="status"]').textContent).length > 20, 'A built-in synthesis failure must show feedback');
+  check(page.builtin.started.length === 0 && page.speech.calls.length === 0, 'A failed built-in reader must not substitute another language');
+  page.dom.window.close();
+}
+
+async function main() {
   testExtraction();
   testSectionNames();
   testChunks();
@@ -274,8 +395,11 @@ function main() {
   testControlsAndMissingVoice();
   testControlTransitions();
   testUnsupportedBrowser();
+  await testBuiltinKurmanji();
+  await testBuiltinLoadingCancellation();
+  await testBuiltinFailure();
   if (!process.argv.includes('--behavior-only')) testCatalog();
   console.log(`PASS: ${checks} read-aloud assertions; simulated speech only.`);
 }
 
-main();
+main().catch(error => { console.error(error); process.exitCode = 1; });

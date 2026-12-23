@@ -35,9 +35,48 @@
   color: #fff;
   font: inherit;
 }
-.read-aloud-controls button { cursor: pointer; }
-.read-aloud-controls button:disabled { opacity: .5; cursor: default; }
+.read-aloud-controls button {
+  border-color: #ffd2e8;
+  background: #f6a1c9;
+  color: #291222;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 3px 0 #8c345f, 0 6px 12px #0005;
+  transition: background-color 120ms ease, border-color 120ms ease,
+    box-shadow 100ms ease, transform 80ms ease;
+  -webkit-tap-highlight-color: #ff69b433;
+}
+.read-aloud-controls button[data-action="read"] {
+  background: #ff69b4;
+  border-color: #ffa6d2;
+}
+.read-aloud-controls button:enabled:active {
+  transform: translateY(2px);
+  background: #ef8cbb;
+  box-shadow: 0 1px 0 #8c345f, 0 2px 5px #0004;
+}
+.read-aloud-controls button[data-action="read"]:enabled:active { background: #ee58a2; }
+.read-aloud-controls button:disabled {
+  border-color: #95627b;
+  background: #75405b;
+  color: #f1d6e3;
+  opacity: .7;
+  cursor: not-allowed;
+  box-shadow: none;
+}
 .read-aloud-controls :is(button, select):focus-visible { outline: 3px solid #a8d8ff; outline-offset: 3px; }
+.read-aloud-controls button:focus-visible { outline-color: #ffd4e9; }
+@media (hover: hover) {
+  .read-aloud-controls button:enabled:hover { background: #ffc1df; border-color: #ffe2f0; }
+  .read-aloud-controls button[data-action="read"]:enabled:hover { background: #ff88c3; }
+  .read-aloud-controls button:enabled:active { background: #ef8cbb; }
+  .read-aloud-controls button[data-action="read"]:enabled:active { background: #ee58a2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .read-aloud-controls button { transition: none; }
+  .read-aloud-controls button:enabled:active { transform: none; }
+}
 .read-aloud-settings label { display: flex; align-items: center; gap: .4rem; min-width: 0; max-width: 100%; }
 .read-aloud-settings label:first-child { flex: 1 1 17rem; }
 .read-aloud-settings label:first-child select { min-width: 0; flex: 1; }

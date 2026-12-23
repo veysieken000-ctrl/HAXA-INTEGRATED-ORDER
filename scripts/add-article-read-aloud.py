@@ -8,14 +8,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ('css/read-aloud.css', 'js/read-aloud.js')
+ASSET_VERSION = '20261223-2'
 
 
 def integrate(path, source):
     prefix = posixpath.relpath('.', posixpath.dirname(path))
     tags = []
     for asset in ASSETS:
-        url = prefix + '/' + asset
-        if re.search(r'(?:href|src)=[\"\x27][^\"\x27]*' + re.escape(asset) + r'(?:\?[^\"\x27]*)?[\"\x27]', source):
+        url = prefix + '/' + asset + '?v=' + ASSET_VERSION
+        pattern = r'((?:href|src)=[\"\x27])[^\"\x27]*' + re.escape(asset) + r'(?:\?[^\"\x27]*)?([\"\x27])'
+        if re.search(pattern, source):
+            source = re.sub(pattern, lambda match: match.group(1) + url + match.group(2), source)
             continue
         if asset.endswith('.css'):
             tags.append(f'<link rel="stylesheet" href="{url}" media="screen">')

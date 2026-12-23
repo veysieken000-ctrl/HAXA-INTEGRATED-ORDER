@@ -1,6 +1,6 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'article-reader-20261223-v1';
+const CACHE_NAME = CACHE_PREFIX + 'article-reader-20261223-v2';
 const CORE_ASSETS = [
   './js/read-aloud.js', './css/read-aloud.css', './css/article-reading.css',
   './makaleler.html', './zanistarast.html', './newroza-kawa.html', './hebun.html', './zanabun.html', './ontology-rasterast.html', './rabun.html', './mabun.html', './zaman.html', './ahlak.html', './publication-catalog.json', './PUBLICATION-NAVIGATION-LOCK.json', './css/publication-catalog.css',
@@ -14,7 +14,8 @@ const CORE_ASSETS = [
   './graph/evrenin-sistemi.svg', './docs/evrenin-sistemi.md',
   './docs/evrenin-sistemi-v04.pdf', './ai-discovery.json', './HEBUN-CONTEXT.json', './docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md'
 ];
-const staticPaths = new Set(CORE_ASSETS.map(path => new URL(path, self.location).pathname));
+const LAZY_READING_ASSETS = ['./js/kurmanji-reader.js', './js/kurmanji-reader-worker.js', './vendor/espeak-ng/espeak-ng.js', './vendor/espeak-ng/espeak-ng.data'];
+const staticPaths = new Set(CORE_ASSETS.concat(LAZY_READING_ASSETS).map(path => new URL(path, self.location).pathname));
 const scopePath = new URL('./', self.location).pathname;
 
 self.addEventListener('install', event => {
