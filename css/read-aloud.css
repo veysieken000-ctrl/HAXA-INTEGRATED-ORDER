@@ -1,0 +1,52 @@
+.read-aloud-controls {
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid #596775;
+  border-radius: .65rem;
+  color: #f4f6f8;
+  background: #151c24;
+  font: 1rem/1.5 system-ui, sans-serif;
+  text-align: start;
+}
+.read-aloud-controls h2 {
+  margin: 0 0 .75rem;
+  color: #f4f6f8;
+  font: 600 1.1rem/1.4 system-ui, sans-serif;
+}
+.read-aloud-buttons,
+.read-aloud-settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  align-items: center;
+  margin: .65rem 0;
+}
+.read-aloud-controls button,
+.read-aloud-controls select {
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .55rem .75rem;
+  border: 1px solid #8798a8;
+  border-radius: .35rem;
+  background: #202d3a;
+  color: #fff;
+  font: inherit;
+}
+.read-aloud-controls button { cursor: pointer; }
+.read-aloud-controls button:disabled { opacity: .5; cursor: default; }
+.read-aloud-controls :is(button, select):focus-visible { outline: 3px solid #a8d8ff; outline-offset: 3px; }
+.read-aloud-settings label { display: flex; align-items: center; gap: .4rem; min-width: 0; max-width: 100%; }
+.read-aloud-settings label:first-child { flex: 1 1 17rem; }
+.read-aloud-settings label:first-child select { min-width: 0; flex: 1; }
+.read-aloud-controls p { margin: .65rem 0 0; color: #d4dce5; font: inherit; }
+.read-aloud-voice-note:empty { display: none; }
+@media (max-width: 480px) {
+  .read-aloud-controls { padding: .8rem; }
+  .read-aloud-buttons button { flex: 1 1 42%; }
+  .read-aloud-settings { align-items: stretch; }
+  .read-aloud-settings label { flex-wrap: wrap; }
+}
+@media print { .read-aloud-controls { display: none !important; } }
