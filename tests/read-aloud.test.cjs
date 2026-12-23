@@ -26,6 +26,7 @@ const administrativeHeadings = new Set([
   'data statement', 'veri beyanı', 'daxuyaniya daneyan'
 ]);
 let checks = 0;
+const openPages = new Set();
 function check(condition, message) { checks += 1; assert.ok(condition, message); }
 
 function createPage(markup, voices = [
@@ -33,8 +34,27 @@ function createPage(markup, voices = [
   {name: 'Türkçe', lang: 'tr-TR', voiceURI: 'test-tr'},
   {name: 'Kurmancî', lang: 'ku-TR', voiceURI: 'test-ku'}
 ], options = {}) {
-  const dom = new JSDOM(markup, {url: 'https://example.test/publications/test/en.html', runScripts: 'outside-only', pretendToBeVisual: true});
+  const dom = new JSDOM(markup, {url: options.url || 'https://example.test/publications/test/en.html', runScripts: 'outside-only', pretendToBeVisual: true});
   const window = dom.window;
+  openPages.add(dom);
+  const close = window.close.bind(window);
+  window.close = () => { openPages.delete(dom); close(); };
+  if (options.version) {
+    const version = window.document.createElement('meta');
+    version.name = 'citation_version'; version.content = options.version;
+    window.document.head.appendChild(version);
+  }
+  if (options.storage) {
+    const storage = options.storage;
+    Object.defineProperty(window, 'localStorage', {configurable: true, value: {
+      get length() { return storage.size; },
+      key(index) { return Array.from(storage.keys())[index] || null; },
+      getItem(key) { return storage.has(String(key)) ? storage.get(String(key)) : null; },
+      setItem(key, value) { storage.set(String(key), String(value)); },
+      removeItem(key) { storage.delete(String(key)); }, clear() { storage.clear(); }
+    }});
+  }
+  if (options.blockedStorage) Object.defineProperty(window, 'localStorage', {configurable: true, get() { throw new Error('Storage blocked'); }});
   const speech = {
     voices, calls: [], current: null, cancels: 0, listeners: [],
     getVoices() { return this.voices; },
@@ -49,11 +69,12 @@ function createPage(markup, voices = [
     Object.defineProperty(window, 'speechSynthesis', {configurable: true, value: speech});
     window.SpeechSynthesisUtterance = function (text) { this.text = text; };
   }
-  const builtin = {syntheses: [], pending: [], sources: [], started: [], buffers: [], resumes: 0, destroys: 0};
+  const builtin = {syntheses: [], pending: [], sources: [], started: [], buffers: [], resumes: 0, destroys: 0, currentTime: 0, contexts: []};
   if (options.builtin) {
     window.Worker = function () {};
     window.AudioContext = class {
-      constructor() { this.state = 'suspended'; this.destination = {}; this.sampleRate = 22050; }
+      constructor() { this.state = 'suspended'; this.destination = {}; this.sampleRate = 22050; builtin.contexts.push(this); }
+      get currentTime() { return builtin.currentTime; }
       resume() { this.state = 'running'; builtin.resumes += 1; return Promise.resolve(); }
       suspend() { this.state = 'suspended'; return Promise.resolve(); }
       close() { this.state = 'closed'; return Promise.resolve(); }
@@ -65,8 +86,8 @@ function createPage(markup, voices = [
         return buffer;
       }
       createBufferSource() {
-        const source = {buffer: null, stopped: 0, playbackRate: {value: 1},
-          connect() {}, disconnect() {}, start() { builtin.started.push(source); }, stop() { source.stopped += 1; }};
+        const source = {buffer: null, stopped: 0, playbackRate: {value: 1}, startArgs: [],
+          connect() {}, disconnect() {}, start(...args) { source.startArgs = args; builtin.started.push(source); }, stop() { source.stopped += 1; }};
         builtin.sources.push(source);
         return source;
       }
@@ -75,7 +96,10 @@ function createPage(markup, voices = [
       synthesize(text, rate) {
         builtin.syntheses.push({text, rate});
         if (options.failSynth) return Promise.reject(new Error('Test synthesis failure'));
-        const audio = {samples: new window.Float32Array([0.25, -0.5, 0.125, 0]), sampleRate: 22050};
+        const length = options.audioLength ? Math.round(options.audioLength * (options.scaleDuration ? 0.95 / rate : 1)) : 4;
+        const samples = new window.Float32Array(length);
+        samples.set([0.25, -0.5, 0.125, 0].slice(0, samples.length));
+        const audio = {samples, sampleRate: 22050};
         if (options.deferSynth) return new Promise((resolve, reject) => builtin.pending.push({resolve: () => resolve(audio), reject}));
         return Promise.resolve(audio);
       }
@@ -88,6 +112,30 @@ function createPage(markup, voices = [
 }
 
 const settle = () => new Promise(resolve => setTimeout(resolve, 0));
+const panelOf = page => page.document.querySelector('.read-aloud-controls');
+const actionOf = (page, name) => panelOf(page).querySelector(`[data-action="${name}"]`);
+const initialFindings = 'Opening findings establish a stable relation between the measured states.';
+const progressFixture = (lang = 'en') => `<!doctype html><html lang="${lang}"><head><title>Progress article</title></head><body><nav><a href="#source">Source</a></nav><main id="full-text"><p id="findings">${initialFindings}</p><p>Another scientific passage retains the context, the assumptions and the limits of these results.</p><p>Final scientific passage concludes the argument.</p></main></body></html>`;
+
+function pointer(page, target, type, x, y) {
+  const event = new page.window.MouseEvent(type, {bubbles: true, cancelable: true, clientX: x, clientY: y, button: 0});
+  Object.defineProperty(event, 'pointerId', {value: 1});
+  Object.defineProperty(event, 'pointerType', {value: 'touch'});
+  target.dispatchEvent(event);
+}
+function tap(page, target, options = {}) {
+  // Distinct taps are separated on the browser clock; no real timer delay is needed.
+  page.tapTime = (page.tapTime || Date.now()) + 500;
+  page.window.Date.now = () => page.tapTime;
+  pointer(page, target, 'pointerdown', 20, 20);
+  if (options.scroll) {
+    Object.defineProperty(page.window, 'scrollY', {configurable: true, value: 100});
+    Object.defineProperty(page.window, 'pageYOffset', {configurable: true, value: 100});
+    page.window.dispatchEvent(new page.window.Event('scroll'));
+  }
+  pointer(page, target, 'pointerup', options.drag ? 80 : 20, 20);
+  target.dispatchEvent(new page.window.MouseEvent('click', {bubbles: true, cancelable: true, button: 0, clientX: options.drag ? 80 : 20, clientY: 20, detail: options.detail || 1}));
+}
 
 const fixture = (lang = 'en', content = '') => `<!doctype html><html lang="${lang}"><head><title>Test article</title><style>.test-hidden{display:none}</style></head><body>
 <nav>NAVIGATION_SENTINEL</nav><p class="publication-meta">PUBLICATION_SENTINEL</p>
@@ -225,9 +273,11 @@ function testSpeech() {
     if (stale.onend) stale.onend({});
     check(page.speech.calls.length === stoppedCount, `${lang}: stopped speech restarted by a stale callback`);
     page.window.speakArticle();
+    const retainedText = page.speech.current.text;
     page.window.pauseReading();
     page.window.resumeReading();
     check(page.speech.calls.length >= stoppedCount + 1, `${lang}: resume lost the reading`);
+    check(page.speech.current.text === retainedText, `${lang}: engines without boundary events must resume the current passage`);
     page.window.stopReading();
     page.dom.window.close();
   }
@@ -360,19 +410,20 @@ async function testBuiltinLoadingCancellation() {
   page.builtin.pending[0].resolve();
   await settle();
   check(page.builtin.started.length === 0 && panel.dataset.readingState === 'idle', 'A stopped synthesis must never play after its promise resolves');
-  action('read').click();
-  await settle();
-  action('pause').click();
-  page.builtin.pending[1].resolve();
-  await settle();
-  check(page.builtin.started.length === 0 && panel.dataset.readingState === 'paused', 'Paused synthesis must wait for continue');
-  action('resume').click();
-  await settle();
-  page.builtin.pending[2].resolve();
-  await settle();
-  check(page.builtin.started.length === 1, 'Continue must restart a passage paused during synthesis');
-  page.window.stopReading();
   page.dom.window.close();
+  const pausedPage = createPage(fixture('kmr'), [], {unsupported: true, builtin: true, deferSynth: true});
+  const pausedPanel = panelOf(pausedPage);
+  actionOf(pausedPage, 'read').click();
+  await settle();
+  actionOf(pausedPage, 'pause').click();
+  pausedPage.builtin.pending[0].resolve();
+  await settle();
+  check(pausedPage.builtin.started.length === 0 && pausedPanel.dataset.readingState === 'paused', 'Paused synthesis must wait for continue');
+  actionOf(pausedPage, 'resume').click();
+  await settle();
+  check(pausedPage.builtin.started.length === 1, 'Continue must start the retained passage paused during synthesis');
+  pausedPage.window.stopReading();
+  pausedPage.dom.window.close();
 }
 
 async function testBuiltinFailure() {
@@ -387,6 +438,217 @@ async function testBuiltinFailure() {
   page.dom.window.close();
 }
 
+function testNativeReadingPosition() {
+  const storage = new Map();
+  const options = {storage, url: 'https://example.test/publications/PROGRESS/v03/en.html', version: 'v03'};
+  const page = createPage(progressFixture(), undefined, options);
+  page.window.speakArticle();
+  const first = page.speech.current;
+  const firstOffset = initialFindings.indexOf('stable');
+  first.onboundary({charIndex: firstOffset, name: 'word'});
+  page.window.pauseReading();
+  check(reader(page.window).getProgress().charOffset === firstOffset, 'Native pause must retain the last word boundary');
+  page.window.resumeReading();
+  check(page.speech.current.text === initialFindings.slice(firstOffset), 'Native continue must start at the retained word');
+  const secondOffset = page.speech.current.text.indexOf('between');
+  page.speech.current.onboundary({charIndex: secondOffset, name: 'word'});
+  page.window.pauseReading();
+  const absoluteOffset = firstOffset + secondOffset;
+  check(reader(page.window).getProgress().charOffset === absoluteOffset, 'A boundary in resumed speech must retain its absolute article position');
+  page.window.resumeReading();
+  page.speech.current.onend({});
+  const savedPassage = page.speech.current.text;
+  const savedOffset = savedPassage.indexOf('context');
+  page.speech.current.onboundary({charIndex: savedOffset, name: 'word'});
+  page.window.pauseReading();
+  check(reader(page.window).getProgress().index === 1, 'A saved reading position must retain its passage index');
+  page.window.stopReading();
+  const storageKey = reader(page.window).getProgress().storageKey;
+  check(storage.has(storageKey), 'Stopping must preserve the reading bookmark');
+  check(!actionOf(page, 'resume').disabled, 'A stopped bookmarked article must offer continue');
+  page.dom.window.close();
+
+  const restored = createPage(progressFixture(), undefined, options);
+  check(restored.speech.calls.length === 0, 'Restoring a bookmark must never autoplay');
+  check(!actionOf(restored, 'resume').disabled, 'A saved reading position must offer continue after reload');
+  actionOf(restored, 'resume').click();
+  check(restored.speech.current.text === savedPassage.slice(savedOffset), 'Reloaded native speech must continue from its saved passage and word');
+  const staleBoundary = restored.speech.current.onboundary;
+  actionOf(restored, 'restart').click();
+  check(restored.speech.current.text === initialFindings, 'Restart must begin with the first article passage');
+  const restartedRecord = storage.has(storageKey) ? JSON.parse(storage.get(storageKey)) : null;
+  check(!restartedRecord || restartedRecord.index === 0 && restartedRecord.charOffset === 0 && restartedRecord.audioOffset === 0, 'Restart must replace the previous saved position with the article beginning');
+  const restartedReload = createPage(progressFixture(), undefined, {...options, storage: new Map(storage)});
+  check(restartedReload.speech.calls.length === 0, 'A restarted bookmark must not autoplay on reload');
+  restartedReload.window.speakArticle();
+  check(restartedReload.speech.current.text === initialFindings, 'Reload after restart must start from the article beginning');
+  restartedReload.dom.window.close();
+  staleBoundary({charIndex: 40, name: 'word'});
+  check(reader(restored.window).getProgress().charOffset === 0, 'A stale native boundary must not overwrite a restarted position');
+  let segments = 0;
+  while (panelOf(restored).dataset.readingState === 'reading' && segments++ < 30) restored.speech.current.onend({});
+  check(segments < 30 && panelOf(restored).dataset.readingState === 'idle', 'The complete article must finish normally');
+  check(!storage.has(storageKey), 'A completed article must clear its bookmark');
+  restored.dom.window.close();
+}
+
+function testBookmarkIsolationAndFailure() {
+  const storage = new Map();
+  const options = {storage, url: 'https://example.test/publications/PROGRESS/v03/en.html', version: 'v03'};
+  const seed = createPage(progressFixture(), undefined, options);
+  seed.window.speakArticle();
+  seed.speech.current.onboundary({charIndex: initialFindings.indexOf('stable'), name: 'word'});
+  seed.window.pauseReading();
+  const key = reader(seed.window).getProgress().storageKey;
+  const record = storage.get(key);
+  check(Boolean(record), 'A progress fixture must produce a saved reading record');
+  seed.dom.window.close();
+  const cases = [
+    {markup: progressFixture(), overrides: {url: 'https://example.test/publications/OTHER/v03/en.html'}},
+    {markup: progressFixture('tr'), overrides: {}},
+    {markup: progressFixture(), overrides: {version: 'v04'}},
+    {markup: progressFixture().replace('Opening findings', 'Changed findings'), overrides: {}}
+  ];
+  for (const entry of cases) {
+    const page = createPage(entry.markup, undefined, {...options, storage: new Map([[key, record]]), ...entry.overrides});
+    const progress = reader(page.window).getProgress();
+    check(progress.index === 0 && progress.charOffset === 0 && progress.audioOffset === 0, 'A bookmark must not cross article, language, version or content boundaries');
+    check(page.speech.calls.length === 0, 'An ignored bookmark must not cause autoplay');
+    page.dom.window.close();
+  }
+  const parsed = JSON.parse(record);
+  for (const corrupt of ['{broken JSON', JSON.stringify({...parsed, fingerprint: 'obsolete content'}), JSON.stringify({...parsed, index: -1}), JSON.stringify({...parsed, charOffset: 1e12})]) {
+    const page = createPage(progressFixture(), undefined, {...options, storage: new Map([[key, corrupt]])});
+    page.window.speakArticle();
+    check(page.speech.current.text === initialFindings, 'Corrupt or stale saved positions must safely start at the beginning');
+    page.dom.window.close();
+  }
+  const blocked = createPage(progressFixture(), undefined, {blockedStorage: true});
+  blocked.window.speakArticle();
+  blocked.speech.current.onboundary({charIndex: initialFindings.indexOf('stable'), name: 'word'});
+  blocked.window.pauseReading();
+  blocked.window.resumeReading();
+  check(blocked.speech.current.text === initialFindings.slice(initialFindings.indexOf('stable')), 'Blocked storage must not break in-memory pause and continue');
+  blocked.dom.window.close();
+}
+
+async function testBuiltinExactReadingPosition() {
+  const storage = new Map();
+  const options = {storage, url: 'https://example.test/publications/PROGRESS/v03/ku.html', version: 'v03', unsupported: true, builtin: true, audioLength: 220500, scaleDuration: true};
+  const page = createPage(progressFixture('kmr'), [], options);
+  page.window.speakArticle();
+  await settle();
+  page.builtin.currentTime = 3.25;
+  page.window.pauseReading();
+  check(Math.abs(reader(page.window).getProgress().audioOffset - 3.25) < 1e-6, 'Built-in pause must record the exact elapsed audio offset');
+  const synthesisCount = page.builtin.syntheses.length;
+  page.window.resumeReading();
+  await settle();
+  check(page.builtin.syntheses.length === synthesisCount, 'Built-in continue must reuse the retained audio buffer');
+  check(Math.abs(page.builtin.started.at(-1).startArgs[1] - 3.25) < 1e-6, 'Built-in continue must start at the exact paused sample time');
+  page.builtin.currentTime = 4.25;
+  page.window.dispatchEvent(new page.window.Event('pagehide'));
+  check(Math.abs(reader(page.window).getProgress().audioOffset - 4.25) < 1e-6, 'Leaving the article must include elapsed audio since the last continue');
+  page.dom.window.close();
+
+  const restored = createPage(progressFixture('kmr'), [], options);
+  check(restored.builtin.started.length === 0 && restored.builtin.syntheses.length === 0, 'A built-in bookmark must restore without synthesis or autoplay');
+  actionOf(restored, 'resume').click();
+  await settle();
+  check(Math.abs(restored.builtin.started.at(-1).startArgs[1] - 4.25) < 1e-6, 'Reloaded built-in audio must start at its saved offset');
+  restored.builtin.currentTime = 1.25;
+  restored.window.pauseReading();
+  const beforeRate = reader(restored.window).getProgress().audioOffset;
+  const rate = panelOf(restored).querySelector('[data-reader-rate]');
+  rate.value = '1.25'; rate.dispatchEvent(new restored.window.Event('change'));
+  restored.window.resumeReading();
+  await settle();
+  const audio = restored.builtin.started.at(-1);
+  check(restored.builtin.syntheses.at(-1).rate === 1.25, 'Restored audio must apply a newly selected speed');
+  check(Math.abs(audio.startArgs[1] / audio.buffer.duration - beforeRate / 10) < 0.002, 'Changing speed must preserve the relative place within the current audio passage');
+  restored.window.stopReading();
+  restored.dom.window.close();
+}
+
+function testScreenTap() {
+  const page = createPage(progressFixture());
+  const target = page.document.querySelector('#findings');
+  check(page.speech.calls.length === 0, 'Article speech must wait for a visitor action');
+  page.window.speakArticle();
+  tap(page, target);
+  check(panelOf(page).dataset.readingState === 'paused', 'Tapping article text must pause active reading');
+  tap(page, target);
+  check(panelOf(page).dataset.readingState === 'reading', 'Tapping article text again must continue paused reading');
+  page.dom.window.close();
+
+  const ignoredCases = ['link', 'button', 'input', 'nav', 'panel', 'selection', 'drag', 'scroll', 'double'];
+  for (const name of ignoredCases) {
+    const current = createPage(progressFixture());
+    const article = current.document.querySelector('#findings');
+    let ignoredTarget = article;
+    if (name === 'link') {
+      const link = current.document.createElement('a'); link.href = '#source';
+      ignoredTarget = current.document.createElement('span'); ignoredTarget.textContent = 'Scientific source';
+      link.appendChild(ignoredTarget); current.document.querySelector('main').appendChild(link);
+    } else if (name === 'button' || name === 'input') {
+      ignoredTarget = current.document.createElement(name);
+      current.document.querySelector('main').appendChild(ignoredTarget);
+    } else if (name === 'nav') ignoredTarget = current.document.querySelector('nav');
+    else if (name === 'panel') ignoredTarget = panelOf(current).querySelector('h2');
+    else if (name === 'selection') {
+      const range = current.document.createRange(); range.selectNodeContents(article);
+      current.window.getSelection().addRange(range);
+    }
+    current.window.speakArticle();
+    tap(current, ignoredTarget, {drag: name === 'drag', scroll: name === 'scroll', detail: name === 'double' ? 2 : 1});
+    check(panelOf(current).dataset.readingState === 'reading', `Screen reading toggle must ignore ${name} interactions`);
+    current.dom.window.close();
+  }
+}
+
+async function testScreenTapWhileLoading() {
+  const page = createPage(progressFixture('kmr'), [], {unsupported: true, builtin: true, deferSynth: true});
+  const target = page.document.querySelector('#findings');
+  page.window.speakArticle();
+  await settle();
+  tap(page, target);
+  check(panelOf(page).dataset.readingState === 'paused', 'Screen tap must pause a loading built-in passage');
+  page.builtin.pending[0].resolve();
+  await settle();
+  check(page.builtin.started.length === 0, 'A screen-paused synthesis must not play when a stale promise resolves');
+  tap(page, target);
+  await settle();
+  check(panelOf(page).dataset.readingState === 'reading' && page.builtin.started.length === 1, 'Screen tap must continue the loading passage after pause');
+  page.window.stopReading();
+  page.dom.window.close();
+}
+
+function testUnavailableVoiceDuringReading() {
+  const storage = new Map();
+  const page = createPage(progressFixture('kmr'), [{name: 'English', lang: 'en-US', voiceURI: 'test-en'}], {storage});
+  const voice = panelOf(page).querySelector('[data-reader-voice]');
+  voice.value = '0'; voice.dispatchEvent(new page.window.Event('change'));
+  page.window.speakArticle();
+  const offset = initialFindings.indexOf('stable');
+  page.speech.current.onboundary({charIndex: offset, name: 'word'});
+  const cancels = page.speech.cancels;
+  const staleEnd = page.speech.current.onend;
+  voice.value = ''; voice.dispatchEvent(new page.window.Event('change'));
+  const progress = reader(page.window).getProgress();
+  check(progress.mode === 'idle' && page.speech.cancels > cancels, 'Selecting an unavailable voice must stop audio and leave a truthful idle state');
+  check(progress.charOffset === offset && storage.has(progress.storageKey), 'An unavailable voice must preserve the current reading bookmark');
+  check(actionOf(page, 'read').disabled && actionOf(page, 'resume').disabled, 'Playback must remain disabled until an available voice is selected');
+  const spoken = page.speech.calls.length;
+  staleEnd({});
+  check(page.speech.calls.length === spoken, 'A stopped voice callback must not resume an unavailable selection');
+  voice.value = '0'; voice.dispatchEvent(new page.window.Event('change'));
+  check(!actionOf(page, 'resume').disabled && page.speech.calls.length === spoken, 'Choosing an available voice must enable continue without autoplay');
+  actionOf(page, 'resume').click();
+  check(page.speech.current.text === initialFindings.slice(offset), 'Continue after restoring a voice must retain the previous word position');
+  page.window.stopReading();
+  page.dom.window.close();
+}
+
 async function main() {
   testExtraction();
   testSectionNames();
@@ -398,8 +660,14 @@ async function main() {
   await testBuiltinKurmanji();
   await testBuiltinLoadingCancellation();
   await testBuiltinFailure();
+  testNativeReadingPosition();
+  testBookmarkIsolationAndFailure();
+  await testBuiltinExactReadingPosition();
+  testScreenTap();
+  await testScreenTapWhileLoading();
+  testUnavailableVoiceDuringReading();
   if (!process.argv.includes('--behavior-only')) testCatalog();
   console.log(`PASS: ${checks} read-aloud assertions; simulated speech only.`);
 }
 
-main().catch(error => { console.error(error); process.exitCode = 1; });
+main().catch(error => { for (const page of openPages) page.window.close(); console.error(error); process.exitCode = 1; });

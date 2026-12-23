@@ -223,8 +223,8 @@
       "language": "en",
       "format": "html",
       "bytes": 71392,
-      "sha256": "1842aa647e3640e55dcf144af58be158e89f5f73756cf604846ea36b06552ad4",
-      "git_blob": "95af5410c8ed60df72d7a177e46f431817b92921"
+      "sha256": "a880b8de67bb3d4e88c2e5b9f7ce39837250876b4fd54fa65d916ae3874d11a3",
+      "git_blob": "f5fcdd6ec4e4334f06a3861f82c014617c42db9f"
     },
     {
       "file": "index.html",
@@ -243,8 +243,8 @@
       "language": "kmr",
       "format": "html",
       "bytes": 69225,
-      "sha256": "a7211dc4a259c6110b9c483868fb0a8c694c105984277dbe4aa66690bb5aba71",
-      "git_blob": "a14a6264e410e33cdf8423ce2e81b68feb0341cf"
+      "sha256": "bb272642d14b5f04ff16575e55671bb4ae0e21e8c9163f52c13df99cead07614",
+      "git_blob": "7dc358066df202b61b72dae15910bef90978d3d8"
     },
     {
       "file": "style.css",
@@ -263,8 +263,8 @@
       "language": "tr",
       "format": "html",
       "bytes": 70952,
-      "sha256": "6536390387bde52f48d9c739b1071086a92c685900e04dad57e4d1ec39272242",
-      "git_blob": "efc5f9a3253307b6e1ef61b28814a08e51476e2e"
+      "sha256": "133dba161b7bf2ba0389d340bfaea95ce26e326c8f9275eb24f07636104f45af",
+      "git_blob": "77f7b242be99ea3716ce69fd9a54a076f64c2acb"
     }
   ]
 }

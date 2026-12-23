@@ -1,6 +1,6 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'article-reader-20261223-v2';
+const CACHE_NAME = CACHE_PREFIX + 'article-reader-20261223-v3';
 const CORE_ASSETS = [
   './js/read-aloud.js', './css/read-aloud.css', './css/article-reading.css',
   './makaleler.html', './zanistarast.html', './newroza-kawa.html', './hebun.html', './zanabun.html', './ontology-rasterast.html', './rabun.html', './mabun.html', './zaman.html', './ahlak.html', './publication-catalog.json', './PUBLICATION-NAVIGATION-LOCK.json', './css/publication-catalog.css',

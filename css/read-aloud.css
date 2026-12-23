@@ -23,6 +23,8 @@
   align-items: center;
   margin: .65rem 0;
 }
+.read-aloud-buttons { align-items: stretch; }
+.read-aloud-buttons button { min-width: 0; }
 .read-aloud-controls button,
 .read-aloud-controls select {
   box-sizing: border-box;
