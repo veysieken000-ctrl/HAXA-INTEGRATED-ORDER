@@ -94,13 +94,18 @@
     "storyboardSample": "PENDING",
     "production": "PENDING",
     "finalMediaReview": "PENDING",
-    "release": "PENDING"
+    "release": "PENDING",
+    "graphicSamplesWritten": "PASS",
+    "graphicSamplesInternalSourceReview": "PASS",
+    "graphicSamplesStaticRenderReview": "PASS",
+    "browserViewportReview": "PENDING",
+    "realReadingTiming": "PENDING"
   },
   "actualMediaOutputs": [],
   "files": [
     {
       "path": "README.md",
-      "sha256": "72d9dadfe24438e7be37270e40325ce4fe1e1f15a0b9c583562b476547bbff6b"
+      "sha256": "ceedf8fcc3bff385b91116ab7f3f65c9e1dfc6cf0afbdc34ff391e33c7bd4e9b"
     },
     {
       "path": "ANLATIM-METNI.md",
@@ -117,6 +122,76 @@
     {
       "path": "IC-DENETIM.md",
       "sha256": "435393a00c83234562808c26b6271993ded060f1c18156d560d09ce095207bef"
+    },
+    {
+      "path": "DEVAM-KAYDI.md",
+      "sha256": "a5e680d78a8e84825cc5cd5cdb19bf1ee434ee934bb78b7c2087ac7896f8f9b7"
+    },
+    {
+      "path": "samples-v01/B02.svg",
+      "sha256": "61870b8087ab84727021f0d389f63e5ae8efcba074b519ef3af2efed78fe42dd"
+    },
+    {
+      "path": "samples-v01/B04.svg",
+      "sha256": "51d9e0b3fa59bc470b7db039239b91da2d35a75775373ea4363904d6696c3cdd"
+    },
+    {
+      "path": "samples-v01/B05.svg",
+      "sha256": "174ec01da8c63e73da20895ac0214fc742da907af6974fdcd9a745a13e94ed32"
+    },
+    {
+      "path": "samples-v01/inceleme.html",
+      "sha256": "2ffe14e4476de92466c0a66a87225fddf92f5c203b7529edf829c4327b7f3dce"
+    },
+    {
+      "path": "samples-v01/build_samples.py",
+      "sha256": "94adac9c89dfd0b7ce5e0f6d090536810d4d934138fbb05f6a4c473d51deb0a1"
+    },
+    {
+      "path": "samples-v01/ORNEK-INCELEME.md",
+      "sha256": "964b05366e7704dd97f626827313afdb06d5f44ff2089d20ab9ec611587923a0"
     }
-  ]
+  ],
+  "previsualState": "GRAPHIC_SAMPLES_DRAFT",
+  "previsualSamples": [
+    {
+      "id": "B02-sample-v01",
+      "scene": "B02",
+      "kind": "concept-card",
+      "file": "samples-v01/B02.svg",
+      "sha256": "61870b8087ab84727021f0d389f63e5ae8efcba074b519ef3af2efed78fe42dd",
+      "state": "DRAFT_FOR_AUTHOR_REVIEW",
+      "internalReview": "samples-v01/ORNEK-INCELEME.md",
+      "sourceVersion": "v15-r01",
+      "sampleVersion": "samples-v01"
+    },
+    {
+      "id": "B04-sample-v01",
+      "scene": "B04",
+      "kind": "diagram",
+      "file": "samples-v01/B04.svg",
+      "sha256": "51d9e0b3fa59bc470b7db039239b91da2d35a75775373ea4363904d6696c3cdd",
+      "state": "DRAFT_FOR_AUTHOR_REVIEW",
+      "internalReview": "samples-v01/ORNEK-INCELEME.md",
+      "sourceVersion": "v15-r01",
+      "sampleVersion": "samples-v01"
+    },
+    {
+      "id": "B05-sample-v01",
+      "scene": "B05",
+      "kind": "comparison-table",
+      "file": "samples-v01/B05.svg",
+      "sha256": "174ec01da8c63e73da20895ac0214fc742da907af6974fdcd9a745a13e94ed32",
+      "state": "DRAFT_FOR_AUTHOR_REVIEW",
+      "internalReview": "samples-v01/ORNEK-INCELEME.md",
+      "sourceVersion": "v15-r01",
+      "sampleVersion": "samples-v01"
+    }
+  ],
+  "previsualPreview": {
+    "file": "samples-v01/inceleme.html",
+    "version": "samples-v01",
+    "sha256": "2ffe14e4476de92466c0a66a87225fddf92f5c203b7529edf829c4327b7f3dce",
+    "browserReview": "PENDING"
+  }
 }

@@ -299,7 +299,10 @@
           "state": "PENDING",
           "sourceVersion": "v15-r01",
           "planRevision": 1,
-          "evidence": []
+          "evidence": [
+            "zanistarast-com/productions/H01/tr-v01/samples-v01/inceleme.html",
+            "zanistarast-com/productions/H01/tr-v01/samples-v01/ORNEK-INCELEME.md"
+          ]
         },
         "production": {
           "state": "PENDING",
@@ -349,6 +352,33 @@
             "release"
           ],
           "note": "İç kaynak/plan incelemesi tamamlandı; taslak yazımı yazar onayı veya bitmiş video sayılmaz."
+        },
+        {
+          "event": "PREVISUAL_GRAPHICS_PREPARED",
+          "date": "2026-12-24",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "sampleVersion": "samples-v01",
+          "artifact": "zanistarast-com/productions/H01/tr-v01/samples-v01/inceleme.html",
+          "review": "zanistarast-com/productions/H01/tr-v01/samples-v01/ORNEK-INCELEME.md",
+          "completedPreparation": [
+            "existingTextInternalRepresentationReview",
+            "B02ConceptCard",
+            "B04DimensionLayerDiagram",
+            "B05AlternativeScenarioTable",
+            "staticSourceAndRenderReview"
+          ],
+          "pending": [
+            "authorTextAndSampleReview",
+            "browserViewportReview",
+            "realReadingTiming",
+            "presenterSceneAndContinuitySample",
+            "soundAndEditSample",
+            "production",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Önceki kaynak, metin ve senaryo korunur. Gerçek sabit grafikler hazırdır; tam kısa örnek paket, ses/video veya yazar onayı değildir. script ve storyboardSample PENDING kalır."
         }
       ],
       "conceptBindings": {
