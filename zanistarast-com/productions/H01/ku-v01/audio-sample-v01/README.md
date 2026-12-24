@@ -16,12 +16,12 @@ Yazar bir kurgu anlatıcı sesinin oluşturulup özel ses çalışma alanına ka
 
 Bir adet tamamen kurgu, yetişkin, ana dili Kurmancî olan anlatıcı sesi özel ses çalışma alanına kaydedildi. Gerçek bir kişinin sesi klonlanmadı; bu anlatımın daha sonra görüntüsü kullanılabilecek özel sunucunun kendi sesi olduğu ileri sürülmez. Özel ses kimliği ve teknik devam dosyaları kamu deposuna eklenmez.
 
-Deneme, temiz ve müziksiz konuşma olarak hazırlanır. Ana ses dili Kurmancîdir. Deneme oynatıcısındaki dil seçimi İngilizce / Kurmancî / Kapalı altyazı seçeneklerini değiştirir; henüz üretilmemiş İngilizce ses seçeneği gösterilmez. Bir ses modeline Kurmancî talimat verilmesi, gerçek çıktıdaki dil ve telaffuz incelemesinin yerine geçmez.
+Deneme, temiz ve müziksiz konuşma olarak hazırlanır. Ana ses dili Kurmancîdir. Deneme oynatıcısındaki dil seçimi İngilizce / Türkçe / Kapalı altyazı seçeneklerini değiştirir; henüz üretilmemiş İngilizce ses seçeneği gösterilmez. Bir ses modeline Kurmancî talimat verilmesi, gerçek çıktıdaki dil ve telaffuz incelemesinin yerine geçmez.
 
 `player-template.html` gerçek medya ve ölçülmüş altyazı aralıklarıyla doldurulacak kaynak şablondur. Dosyadaki yer tutucular teslim edilmiş bir ses veya çalışan son örnek sayılmaz. Gerçek medya, süre ve inceleme durumu ayrı sonuç kaydına bağlanır.
 
 ## Sıradaki inceleme
 
-Gerçek deneme kaydı **84 saniye** olarak üretildi; WAV/MP3 ve ses ile görseli içeren tek dosyalık altyazı oynatıcısı özel teslim paketi olarak kaydedildi. İngilizce ve Kurmancî VTT dosyaları hazırdır. Kesin dosya özetleri `package.json`, gerçekleştirilen kontroller ve dinleme sınırı `QA-REPORT.md` içindedir. Kamu deposu özel medya bağlantısı veya erişim kimliği içermez.
+Gerçek deneme kaydı **84 saniye** olarak üretildi; WAV/MP3 ve ses ile görseli içeren tek dosyalık altyazı oynatıcısı özel teslim paketi olarak kaydedildi. İngilizce ve Türkçe VTT dosyaları hazırdır. Kesin dosya özetleri `package.json`, gerçekleştirilen kontroller ve dinleme sınırı `QA-REPORT.md` içindedir. Kamu deposu özel medya bağlantısı veya erişim kimliği içermez.
 
 Gerçek kayıtta kelimeler, Kurmancî telaffuz, Hebûn adının okunması, konuşma hızı, sessizlikler ve son kelimenin kesilmemesi kontrol edilir. Altyazı gerçek konuşma aralıklarına bağlanır. Çeviri ve telaffuzun son yazar değerlendirmesi ile bütün kısa örnek paketinin kabulü açık kalır. Sesli okuma, özel sunucu fotoğrafları veya video aracı bağlantısı bekletilmeden kendi aşamasında hazırlanır; sunuculu hareketli deneme ayrı iş olarak korunur.

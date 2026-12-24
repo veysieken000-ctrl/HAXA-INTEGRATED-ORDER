@@ -8,7 +8,7 @@
   "primaryLanguage": "kmr",
   "subtitleLanguages": [
     "en",
-    "kmr"
+    "tr"
   ],
   "subtitleDefault": "en",
   "audioLanguagesProduced": [
@@ -48,43 +48,45 @@
     },
     {
       "name": "H01-Hebun-KU-EN-Deneme-v01.html",
-      "sha256": "82b51dffae6f546e5910b1300890a2cab0ab59a7377a6fcdb824cbadb283c1b3",
-      "size": 2494346,
+      "sha256": "d4e29b2200514f67b658954a05554d81e4a139ae3356f3b3c34245bfe2931118",
+      "size": 2494291,
       "storage": "PRIVATE_PRODUCTION_DELIVERY"
     }
   ],
   "files": [
     {
       "path": "README.md",
-      "sha256": "9154d86ea7297481788efa33b8b0b6fedb6455305097bb5e92375393c8cae7ad"
+      "sha256": "ff25f27c7ed58c4d3d7e8508b2d161ceab643a088139209714332bb68cfd2e61"
     },
     {
       "path": "script.json",
-      "sha256": "6aae61a155b833ed8cf7ddce49d8699181a3bfa087bfe1597991407ea61b3dc9"
+      "sha256": "8089e72b7d5b4458c4430c122c49a0cdbaedf2649de14fd79d0c677f975cc29a"
     },
     {
       "path": "captions.json",
-      "sha256": "20e5459d7a350658d020a70d4afceb10be6e7e5b6fc9b52e8fd0c148ebf11463"
+      "sha256": "55300e6e2525449fe20ffa705693ae92972dbe1cfb2e9c16d57c465420a5e614"
     },
     {
       "path": "captions.en.vtt",
       "sha256": "756f950a4b0cfef7be4f01fca190f77217666121f29a4a623621921d4beb7499"
     },
     {
-      "path": "captions.ku.vtt",
-      "sha256": "c93ea322e941934cbe8b9d78756666a862f0687939772d88bb1b2aa6c5de9f71"
-    },
-    {
       "path": "player-template.html",
-      "sha256": "330475287f392870b933ec393efb7157b7fddcda7d76835c41e604f2eea09d10"
+      "sha256": "f3a6a30d82d696ca67317484e65887ca474a10d6622a891a9c87200aa6404085"
     },
     {
       "path": "LANGUAGE-AND-VOICE-DECISION.md",
-      "sha256": "2d5de94a990d64ec8efbf77f92054a2fd69b2159badd71eac907552e9516a426"
+      "sha256": "22086d67777bd48767006fc4f5233fb5f56779256cfa909e77e075acbec58724"
     },
     {
       "path": "QA-REPORT.md",
-      "sha256": "197c4d78c2f35aca8a76405b49fc6ac4e1451f84dea8dd638dc8949a315f8a41"
+      "sha256": "c206d472a84523951f6513aaaa5159f9c184b720d543522f5c675a8a8bd1522b"
+    },
+    {
+      "path": "captions.tr.vtt",
+      "sha256": "3827da02dc9231e73a93baaa96afcec510f26ae21ead53a81fcf415fd4a827c0"
     }
-  ]
+  ],
+  "subtitleRevision": 2,
+  "updatedDate": "2026-12-25"
 }

@@ -53,54 +53,70 @@
     {
       "id": "K01",
       "ku": "Di baxçeyekê de du daran bînin ber çavên xwe. Her du ji heman axê xwarinê digirin û ji heman kanalê av digirin.",
-      "en": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel."
+      "en": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel.",
+      "tr": "Bir bahçede iki ağaç düşünün. Aynı topraktan besleniyor, aynı kanaldan su alıyorlar."
     },
     {
       "id": "K02",
       "ku": "Şaxên wan ber bi hev ve dirêj bûne û bi hev re siyeke berfireh çêdikin.",
-      "en": "Their branches reach towards each other. Together they form a broad shade."
+      "en": "Their branches reach towards each other. Together they form a broad shade.",
+      "tr": "Dalları birbirine uzanmış. Birlikte geniş bir gölge oluşturuyorlar."
     },
     {
       "id": "K03",
       "ku": "Lê her dar xwedî rehên xwe, pêşketina xwe û dîroka xwe ye.",
-      "en": "Yet each tree has its own roots, growth and history."
+      "en": "Yet each tree has its own roots, growth and history.",
+      "tr": "Yine de her birinin kendi kökü, kendi gelişimi ve kendi geçmişi var."
     },
     {
       "id": "K04",
       "ku": "Kesê ku lênêrîna baxçeyê dike jî diguhere. Hîn dibe, bihêz dibe û carinan şiyaneke xwe winda dike.",
-      "en": "The person tending the garden changes too. They learn, grow stronger and sometimes lose an ability."
+      "en": "The person tending the garden changes too. They learn, grow stronger and sometimes lose an ability.",
+      "tr": "Bahçeye bakan insan da değişiyor. Öğreniyor, güçleniyor, bazen bir yetisini kaybediyor."
     },
     {
       "id": "K05",
       "ku": "Soza ku bi salan berê daye, îro jî dikare wek soza wî bimîne. Divê em hem guherînê hem jî vê aîdiyetê bi hev re fêm bikin.",
-      "en": "A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs."
+      "en": "A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs.",
+      "tr": "Yıllar önce verdiği bir söz, bugün de onun verdiği söz olarak kalabiliyor. Hem değişimi hem bu aidiyeti birlikte anlamamız gerekiyor."
     },
     {
       "id": "K06",
       "ku": "Pirsa sereke ya Hebûnê li vir dest pê dike:",
-      "en": "This is where Hebûn's central question begins:"
+      "en": "This is where Hebûn's central question begins:",
+      "tr": "Hebûn'un ana meselesi burada başlıyor:"
     },
     {
       "id": "K07",
       "ku": "Ji heyînên ku bi heman çavkaniya sazker ve girêdayî ne, her yek çawa dibe heyîneke ji xwe re taybet?",
-      "en": "How does each being that depends on the same constitutive source have its own distinct existence?"
+      "en": "How does each being that depends on the same constitutive source have its own distinct existence?",
+      "tr": "Aynı kurucu kaynağa bağlı varlıkların her biri nasıl kendine özgü bir varlık olur?"
     },
     {
       "id": "K08",
       "ku": "Parçe û têkiliyên wê çawa yekparebûnekê pêk tînin? Di nav guherînê de, em çawa lêkolîn dikin ka kîjan heyîn didome?",
-      "en": "How do its parts and relationships form a whole? How do we investigate which being continues through change?"
+      "en": "How do its parts and relationships form a whole? How do we investigate which being continues through change?",
+      "tr": "Parçaları ve ilişkileri nasıl bir bütün oluşturur? Değişim boyunca hangi varlığın devam ettiğini nasıl araştırırız?"
     },
     {
       "id": "K09",
       "ku": "Dema em dinirxînin ku mirovekî çi kiriye û ji çi berpirsiyar e, ev pirs dîsa derdikevin pêşiya me.",
-      "en": "These questions also arise when we assess what a person has done and what they are responsible for."
+      "en": "These questions also arise when we assess what a person has done and what they are responsible for.",
+      "tr": "Bu sorular, bir insanın ne yaptığını ve neden sorumlu olduğunu değerlendirirken de karşımıza çıkar."
     },
     {
       "id": "K10",
       "ku": "Hebûn pêşniyar dike ku em çavkaniya heyînê, tekîtiya bireyî, yekparebûn û berpirsiyariya wî di heman çarçoveyê de bifikirin.",
-      "en": "Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework."
+      "en": "Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework.",
+      "tr": "Hebûn, varlığın kaynağını, bireyin tekilliğini, bütünlüğünü ve sorumluluğunu aynı çerçevede düşünmeyi önerir."
     }
   ],
   "spokenWordCountKu": 176,
-  "subtitleWordCountEn": 156
+  "subtitleWordCountEn": 156,
+  "subtitleOptions": [
+    "en",
+    "tr"
+  ],
+  "subtitleRevision": 2,
+  "subtitleUpdateDate": "2026-12-25"
 }

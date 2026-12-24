@@ -23,7 +23,7 @@ Mevcut işlevsel ve ilişkisel açıklamaların yaptığı ayrımlar korunur. He
 - [samples-v01/ORNEK-INCELEME.md](samples-v01/ORNEK-INCELEME.md): kesin örnek sürümünün iç kaynak ve teknik kontrol bulguları.
 - [AUTHOR-APPROVAL.md](AUTHOR-APPROVAL.md): 24 Aralık 2026 tarihli açık yazar onayı; metin ve üç sabit örneğin kesin dosya özetleri ve deneme aşamasına devam kapsamı.
 - [rehearsal-v01/DENEME-PLANI.md](rehearsal-v01/DENEME-PLANI.md): onaylı metinden aynen alınan 122 sözcüklük okuma kesiti, iki ilişkili sunucu planı ve üretilen boş bahçe mekânı adayı.
-- [Kurmancî sesli okuma denemesi](../ku-v01/audio-sample-v01/README.md): yazarın sonraki dil talimatıyla oluşturulan gerçek 84 saniyelik ses, İngilizce/Kurmancî altyazı taslağı ve özel teslim oynatıcısının kaynak kaydı.
+- [Kurmancî sesli okuma denemesi](../ku-v01/audio-sample-v01/README.md): yazarın sonraki dil talimatıyla oluşturulan gerçek 84 saniyelik ses, İngilizce/Türkçe altyazı taslağı ve özel teslim oynatıcısının kaynak kaydı.
 - `package.json`: dosya özetleri ve aşama durumu.
 
 İlk yapım yaklaşık 14–15 dakikalık bir giriş olarak seçildi. Gerçek ses kaydı ve kurgu süresi henüz yok. Daha sonraki üç derinleşme önerisi bu girişin anlaşılmasının ön koşulu değildir.

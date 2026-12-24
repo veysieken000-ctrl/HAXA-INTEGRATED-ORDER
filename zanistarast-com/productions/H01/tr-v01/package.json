@@ -115,7 +115,7 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "da52c6d380d2859031e04cd2c3a869fac498be9f9af322009a8675dd822a45b7"
+      "sha256": "d4951ef9e820b6d4c54af789048c0dd37d5b864324919fc6cb543e4004a94ebc"
     },
     {
       "path": "ANLATIM-METNI.md",
@@ -291,9 +291,10 @@
     "subtitlesDefault": "en",
     "subtitleOptions": [
       "en",
-      "kmr",
+      "tr",
       "off"
     ],
-    "decision": "../ku-v01/audio-sample-v01/LANGUAGE-AND-VOICE-DECISION.md"
+    "decision": "../ku-v01/audio-sample-v01/LANGUAGE-AND-VOICE-DECISION.md",
+    "updatedDate": "2026-12-25"
   }
 }

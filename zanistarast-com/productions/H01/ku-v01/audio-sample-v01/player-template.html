@@ -66,7 +66,7 @@
             <label for="caption-choice">Altyazı dili</label>
             <select id="caption-choice" aria-describedby="caption-help">
               <option value="en" selected>English</option>
-              <option value="ku">Kurmancî</option>
+              <option value="tr">Türkçe</option>
               <option value="off">Kapalı</option>
             </select>
           </div>
@@ -97,11 +97,11 @@
       </details>
     </div>
   </main>
-  <footer>H01 · ku-v01 / audio-sample-v01 · Kurmancî ses, seçilebilir English / Kurmancî altyazı.</footer>
+  <footer>H01 · ku-v01 / audio-sample-v01 · Kurmancî ses, seçilebilir English / Türkçe altyazı.</footer>
   <!--
     Replace each of the three placeholders once to assemble a delivery copy.
     Audio/poster must be complete data: URIs, never remote URLs.
-    Captions: ordered non-overlapping [{start: seconds, end: seconds, ku: text, en: text}].
+    Captions: ordered non-overlapping [{start: seconds, end: seconds, tr: text, en: text}].
     Timing must be measured from this exact audio take; no timing is inferred here.
     Encode '<' as '\u003c' in the JSON strings before insertion below.
     Keep private voice IDs, signed URLs and personal references outside this template.
@@ -115,8 +115,8 @@
     const captionText = document.getElementById('caption-text');
     const captionLanguage = document.getElementById('caption-language');
     const transcript = document.getElementById('transcript');
-    const labels = {en: 'English', ku: 'Kurmancî'};
-    const languageTags = {en: 'en', ku: 'kmr'};
+    const labels = {en: 'English', tr: 'Türkçe'};
+    const languageTags = {en: 'en', tr: 'tr'};
     let segments = [];
     let textLanguage = 'en';
     let activeSegment = -1;
@@ -156,7 +156,7 @@
         if (!segment || !Number.isFinite(segment.start) || !Number.isFinite(segment.end) ||
             segment.start < 0 || segment.end <= segment.start || segment.start < lastEnd ||
             typeof segment.en !== 'string' || !segment.en.trim() ||
-            typeof segment.ku !== 'string' || !segment.ku.trim()) {
+            typeof segment.tr !== 'string' || !segment.tr.trim()) {
           throw new Error('INVALID_CAPTION_SEGMENT');
         }
         lastEnd = segment.end;

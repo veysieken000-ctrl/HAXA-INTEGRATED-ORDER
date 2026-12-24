@@ -464,6 +464,21 @@
             "release"
           ],
           "note": "Gerçek ses kaydı üretildi. Bu çalışma biçiminde dinleme algısı bulunmadığından telaffuz ve anlamsal senkron kabulü verilmedi; önceki onaylar korundu."
+        },
+        {
+          "event": "SUBTITLE_OPTIONS_CORRECTED",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/audio-sample-v01/package.json",
+          "audioLanguage": "kmr",
+          "subtitleLanguages": [
+            "en",
+            "tr"
+          ],
+          "subtitleDefault": "en",
+          "subtitleRevision": 2,
+          "note": "Yazarın düzeltmesi: Kurmancî altyazı yok; İngilizce/Türkçe/Kapalı seçenekleri. Türkçe onaylı kesitten aynen alınır. Ses, İngilizce ve zamanlar değişmedi."
         }
       ],
       "conceptBindings": {
@@ -544,9 +559,10 @@
           "durationSeconds": 84.0,
           "subtitleLanguages": [
             "en",
-            "kmr"
+            "tr"
           ],
-          "mediaStorage": "PRIVATE_PRODUCTION_DELIVERY"
+          "mediaStorage": "PRIVATE_PRODUCTION_DELIVERY",
+          "subtitleRevision": 2
         }
       ]
     },
