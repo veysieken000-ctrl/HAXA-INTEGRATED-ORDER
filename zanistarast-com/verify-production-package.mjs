@@ -17,7 +17,7 @@ try{
   if(!fs.statSync(resolved).isFile())throw new Error("ARTIFACT_NOT_FILE");
   const bytes=fs.readFileSync(resolved);if(!bytes.length)throw new Error("ARTIFACT_EMPTY");return bytes;
  };
- for(const file of new Set([...(input.productionQuality.evidence??[]).map(e=>e.artifact),...(input.productionQuality.captionTracks??[]).map(t=>t.artifact),...Object.values(input.productionQuality.publicMaterials??{}).map(x=>x?.artifact).filter(Boolean)]))try{readArtifact(file)}catch{artifactErrors.push(`ARTIFACT_UNAVAILABLE:${file}`)}
+ for(const file of new Set([...(input.productionQuality.evidence??[]).map(e=>e.artifact),...(input.productionQuality.captionTracks??[]).map(t=>t.artifact),...Object.values(input.productionQuality.publicMaterials??{}).map(x=>x?.artifact).filter(Boolean),...[input.productionQuality.presentationPlan?.outlineArtifact].filter(Boolean)]))try{readArtifact(file)}catch{artifactErrors.push(`ARTIFACT_UNAVAILABLE:${file}`)}
  for(const item of [...(input.productionQuality.captionTracks??[]),...Object.values(input.productionQuality.publicMaterials??{}).filter(x=>x?.artifact)])try{
   if(createHash("sha256").update(readArtifact(item.artifact)).digest("hex")!==item.sha256)artifactErrors.push(`ARTIFACT_DIGEST_MISMATCH:${item.artifact}`);
  }catch{artifactErrors.push(`ARTIFACT_UNAVAILABLE:${item.artifact}`)}

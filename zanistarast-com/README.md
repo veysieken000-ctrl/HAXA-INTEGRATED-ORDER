@@ -110,3 +110,7 @@ Future intake UX should therefore distinguish **idea/question/observation submis
 ## Rasterast production standard
 
 The additive [2026-12-24 documentary and video production standard](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md) applies Rasterast's five functions across research, scripting, cultural/costume continuity, pre-production samples, image/sound/editing, subtitles, source bands and exact-version final review. It supplements items 16, 29 and 32; it does not approve the existing pilot or replace required evidence and publication decisions.
+
+## Start every .com working session here
+
+Read [AGENTS.md](AGENTS.md), [standard 34](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md) and [decision 35](../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md). Each article needs its own reviewed format/visual plan before production. Contemporary Newroza Kawa design and authorized private presenter references follow those instructions; private portraits and identifying profile details stay outside the public repository.

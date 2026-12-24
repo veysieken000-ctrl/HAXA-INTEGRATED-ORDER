@@ -23,6 +23,7 @@ export function productionFixture(candidateId="p", version="v1") {
       productionQuality.stages[stage].checks[check]={state:"PASS",version,evidence:[id]};
     }
   }
+  productionQuality.presentationPlan={version,source:{kind:"ARTICLE",id:"synthetic-article",version:"article-v1"},primaryFormat:"ANIMATION",supportingFormats:["DIAGRAM"],rationale:"An animation and diagram make the two halves visible for a general audience.",outlineArtifact:"fixtures/brief-formatDecision.md",visualContext:"NEUTRAL_EXPLANATION",visualBrief:"A clear, accurate teaching diagram with ordinary narration.",presenter:{mode:"NONE"},evidence:[...productionQuality.stages.brief.checks.formatDecision.evidence]};
   productionQuality.scenes=[{id:"scene-1",assetId:"asset-1",title:"A whole and two halves",purpose:"Explain the stated relation",summary:"A synthetic teaching example.",start:0,end:10,claimIds:["claim-1"]}];
   productionQuality.sources=[{id:"source-1",title:"Synthetic test source",reference:"fixtures/source-1.md",locator:"section-1"}];
   productionQuality.claims=[{id:"claim-1",sceneId:"scene-1",kind:"FACT",text:"A whole consists of two equal halves.",sourceIds:["source-1"]}];
@@ -46,6 +47,39 @@ const complete=inspect(productionFixture());
 assert.equal(complete.valid,true,"the synthetic complete report is structurally valid");
 assert.equal(complete.readyForGeneration,true);
 assert.equal(complete.readyForPublication,true);
+for(const change of [
+  report=>{report.presentationPlan=null;},
+  report=>{report.presentationPlan.primaryFormat="";},
+  report=>{report.presentationPlan.rationale="";},
+  report=>{report.presentationPlan.source.version="";},
+  report=>{report.presentationPlan.version="v2";},
+  report=>{report.presentationPlan.supportingFormats=["ANIMATION"];},
+  report=>{report.presentationPlan.evidence=[];},
+  report=>{report.presentationPlan.primaryFormat="PRESENTER";},
+  report=>{report.presentationPlan.presenter={mode:"PRIVATE_REFERENCE",role:"SCIENCE_PRESENTER",evidence:[]};},
+  report=>{report.stages.brief.checks.formatDecision.state="PENDING";}
+]) {
+  const fixture=productionFixture();change(fixture.productionQuality);
+  assert.equal(inspect(fixture).readyForGeneration,false,"a real format/source/visual/presenter decision must precede generation");
+  assert.equal(inspect(fixture).readyForPublication,false);
+}
+const privatePresenter=productionFixture();
+privatePresenter.productionQuality.presentationPlan.primaryFormat="PRESENTER";
+privatePresenter.productionQuality.presentationPlan.presenter={mode:"PRIVATE_REFERENCE",role:"SCIENCE_PRESENTER",evidence:[...privatePresenter.productionQuality.stages.brief.checks.formatDecision.evidence]};
+assert.equal(inspect(privatePresenter).readyForGeneration,true,"authorized private presenter review can be linked without putting personal data in the public record");
+const stillGraphic=productionFixture();
+stillGraphic.productionQuality.presentationPlan.primaryFormat="GRAPHIC";
+stillGraphic.mediaManifest.assets[0].kind="image";
+delete stillGraphic.mediaManifest.assets[0].durationSeconds;
+delete stillGraphic.productionQuality.scenes[0].start;
+delete stillGraphic.productionQuality.scenes[0].end;
+stillGraphic.productionQuality.sourceCues[0].placement="FOOTNOTE";
+delete stillGraphic.productionQuality.sourceCues[0].start;
+delete stillGraphic.productionQuality.sourceCues[0].end;
+stillGraphic.productionQuality.captionTracks=[];
+assert.equal(inspect(stillGraphic).readyForPublication,true,"a still graphic uses a source footnote, not fictional video timestamps");
+delete stillGraphic.productionQuality.sourceCues[0].placement;
+assert.equal(inspect(stillGraphic).readyForPublication,false,"a still source needs a recorded visible placement");
 
 for(const state of ["PENDING","FAIL","HOLD"]) {
   const fixture=productionFixture();

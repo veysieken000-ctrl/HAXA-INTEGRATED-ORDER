@@ -34,6 +34,11 @@
           "state": "PENDING",
           "version": "candidate-1",
           "evidence": []
+        },
+        "formatDecision": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
         }
       }
     },
@@ -187,5 +192,6 @@
         }
       }
     }
-  }
+  },
+  "presentationPlan": null
 }

@@ -153,7 +153,7 @@ Bu standardı uygulayan yeni veya revize bir video için:
 
 ## 11. Uygulanabilir paket ve çalıştırma
 
-`zanistarast-com/production-quality.js` bu standardın yapısal denetimini uygular. `production-quality.json` dosyasında dokuz aşama ve bunlara bağlı 25 ayrı kontrol bulunur. Her kontrol kendi sürümünü, kararını ve inceleme kanıtı kimliklerini taşır. Aşama başlığına PASS yazılması, alt kontrolleri kapatmaz. PENDING, HOLD, FAIL ve eksik kanıt hazır olmayı engeller; bunlar bir estetik toplam puanı değildir.
+`zanistarast-com/production-quality.js` bu standardın yapısal denetimini uygular. `production-quality.json` dosyasında dokuz aşamadaki 25 temel kontrole, [35. kararla](35-article-format-and-modern-visual-direction.md) üretim öncesi format seçimi kontrolü eklenmiştir; toplam 26 kontrol bulunur. Her kontrol kendi sürümünü, kararını ve inceleme kanıtı kimliklerini taşır. Aşama başlığına PASS yazılması, alt kontrolleri kapatmaz. PENDING, HOLD, FAIL ve eksik kanıt hazır olmayı engeller; bunlar bir estetik toplam puanı değildir.
 
 | Paket aşaması | İstenen incelemenin kapsamı |
 |---|---|

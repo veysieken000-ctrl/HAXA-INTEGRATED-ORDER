@@ -1,0 +1,31 @@
+# Zanistarast.com — every-session production instructions
+
+Before .com content planning, media generation or production changes, read:
+
+1. `../docs/zanistarast-com/34-rasterast-documentary-production-standard.md`
+2. `../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md`
+3. Relevant locked decisions, especially 13–17, 24, 29 and 32.
+
+## Mandatory sequence
+
+Understand the exact article/source version and public audience. Select the primary format and useful supporting formats, explain why, and record an outline/visual brief before scripting, storyboard, samples and full production. Choose among accurate graphics/diagrams, tables, images, animation, narration, a presenter, short film and documentary. Do not make every article a film, require every format, or treat an attractive diagram as an original scientific result.
+
+Use the presentation plan in `production-quality.json`, including the exact source version, format choice, rationale, outline artifact, visual context and presenter decision. The `brief.formatDecision` review and plan must be complete before generation readiness. A blank or generic template is not a completed plan. Continue through the Rasterast evidence and final-cut gates; plan readiness is not publication permission.
+
+## Visual direction
+
+Present Newroza Kawa as a culturally grounded, contemporary developed society: researched Kurdish clothes and cultural details can coexist with excellent schools, laboratories, libraries, hospitals, clean transport, accessible streets, capable institutions and ordinary modern family life. This is an aspirational civilization setting when used as a vision; do not claim it is documentary footage of an existing society. Avoid universal costume stereotypes and a permanent impoverished/archaic village aesthetic. Source-specific historical and cultural settings retain their provenance.
+
+Preserve Ehad, Öz, Tek and Yek's established meanings. Ehad is not a classification layer. Communicate through clear human language and appropriate visuals rather than making every character recite terminology. Source bands and spoken subtitles have different functions; keep both readable and traceable.
+
+## Authorized private presenter reference
+
+The author has supplied a private family-member likeness reference for suitable narration/presenter/acting work. Use it when the article's chosen format calls for a person. Retrieve the authorized private production profile and source images from the current conversation/project; do not invent a replacement face when they are unavailable. Ask for the reference attachment only when the dependent work needs it.
+
+The private profile controls the person's name, reference date, declared age, appearance and permitted roles. Preserve the declared age and visual identity. A science-presenter or fictional scientist role must not invent real academic credentials or transfer article authorship to the presenter. Author approval and the supplied likeness authorization persist within their scope; do not repeatedly request them.
+
+Keep original portraits, identifying personal details, private Library IDs and access URLs outside this public repository. Production references belong in the authorized private production package. Do not copy the home background, camera watermark or timestamp into the intended finished scene merely because they occur in the references. Respect accurate Kurmancî spelling; a family's proper name must not be silently reinterpreted.
+
+## Persistence and truthful status
+
+These instructions apply when this project is opened in a new working chat. Record new approved decisions here or in linked decision documents so the next worker can discover them. Do not promise that an unrelated chat has automatically read repository files or can access private attachments. Keep DEMO, PENDING, BLOCKED and ADMITTED distinct. Never mark an unproduced pilot or unperformed review as passed.
