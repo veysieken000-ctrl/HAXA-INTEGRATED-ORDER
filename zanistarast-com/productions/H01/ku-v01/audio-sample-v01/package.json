@@ -1,0 +1,90 @@
+{
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "scriptVersion": "ku-v01",
+  "sampleVersion": "audio-sample-v01",
+  "date": "2026-12-24",
+  "state": "AUDIO_SAMPLE_DRAFT_FOR_AUTHOR_REVIEW",
+  "primaryLanguage": "kmr",
+  "subtitleLanguages": [
+    "en",
+    "kmr"
+  ],
+  "subtitleDefault": "en",
+  "audioLanguagesProduced": [
+    "kmr"
+  ],
+  "voiceSaved": true,
+  "voiceReferenceVisibility": "PRIVATE",
+  "audioDurationSeconds": 84.0,
+  "fullNarrativeTimingState": "NOT_MEASURED",
+  "checks": {
+    "voiceCreationAuthorized": "PASS",
+    "fictionalVoiceSaved": "PASS",
+    "audioProduced": "PASS",
+    "sourceTextInternalReview": "PASS",
+    "translationAuthorReview": "PENDING",
+    "decodeAndDuration": "PASS",
+    "captionIntervalsStructural": "PASS",
+    "captionSemanticSync": "PENDING",
+    "audioListening": "UNAVAILABLE_IN_ACTIVE_RUNTIME",
+    "nativePronunciation": "PENDING",
+    "browserPlaybackReview": "PENDING",
+    "sampleAuthorReview": "PENDING",
+    "release": "PENDING"
+  },
+  "deliverables": [
+    {
+      "name": "H01-Hebun-KU-Deneme-v01.wav",
+      "sha256": "c553e9af1fdedaf1e1b4fdef3a68cc2f0b83f903dd06b047116a4f870e814f49",
+      "size": 16128044,
+      "storage": "PRIVATE_PRODUCTION_DELIVERY"
+    },
+    {
+      "name": "H01-Hebun-KU-Deneme-v01.mp3",
+      "sha256": "8b74749d93a08e9bdc10c06ebc6e28557e323229a45bae2e199dfb7abb23e3d7",
+      "size": 1389068,
+      "storage": "PRIVATE_PRODUCTION_DELIVERY"
+    },
+    {
+      "name": "H01-Hebun-KU-EN-Deneme-v01.html",
+      "sha256": "82b51dffae6f546e5910b1300890a2cab0ab59a7377a6fcdb824cbadb283c1b3",
+      "size": 2494346,
+      "storage": "PRIVATE_PRODUCTION_DELIVERY"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9154d86ea7297481788efa33b8b0b6fedb6455305097bb5e92375393c8cae7ad"
+    },
+    {
+      "path": "script.json",
+      "sha256": "6aae61a155b833ed8cf7ddce49d8699181a3bfa087bfe1597991407ea61b3dc9"
+    },
+    {
+      "path": "captions.json",
+      "sha256": "20e5459d7a350658d020a70d4afceb10be6e7e5b6fc9b52e8fd0c148ebf11463"
+    },
+    {
+      "path": "captions.en.vtt",
+      "sha256": "756f950a4b0cfef7be4f01fca190f77217666121f29a4a623621921d4beb7499"
+    },
+    {
+      "path": "captions.ku.vtt",
+      "sha256": "c93ea322e941934cbe8b9d78756666a862f0687939772d88bb1b2aa6c5de9f71"
+    },
+    {
+      "path": "player-template.html",
+      "sha256": "330475287f392870b933ec393efb7157b7fddcda7d76835c41e604f2eea09d10"
+    },
+    {
+      "path": "LANGUAGE-AND-VOICE-DECISION.md",
+      "sha256": "2d5de94a990d64ec8efbf77f92054a2fd69b2159badd71eac907552e9516a426"
+    },
+    {
+      "path": "QA-REPORT.md",
+      "sha256": "197c4d78c2f35aca8a76405b49fc6ac4e1451f84dea8dd638dc8949a315f8a41"
+    }
+  ]
+}

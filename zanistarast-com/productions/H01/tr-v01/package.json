@@ -104,15 +104,18 @@
     "rehearsalAuthorization": "PASS",
     "script": "PASS",
     "presenterReferenceAccess": "PENDING",
-    "readingVoiceSelection": "PENDING",
+    "readingVoiceSelection": "PASS",
     "rehearsalExcerptPrepared": "PASS",
-    "emptySetImageProduced": "PASS"
+    "emptySetImageProduced": "PASS",
+    "kuAudioSampleProduced": "PASS",
+    "kuPronunciationReview": "PENDING",
+    "kuCaptionSyncReview": "PENDING"
   },
   "actualMediaOutputs": [],
   "files": [
     {
       "path": "README.md",
-      "sha256": "0b43f72b36a29ae152ce7873fbaf36c349827358e7a03d5e0725f6f8ae4f19e6"
+      "sha256": "da52c6d380d2859031e04cd2c3a869fac498be9f9af322009a8675dd822a45b7"
     },
     {
       "path": "ANLATIM-METNI.md",
@@ -265,18 +268,32 @@
     ]
   },
   "rehearsal": {
-    "state": "PREPARED_AWAITING_REFERENCES",
+    "state": "KU_AUDIO_SAMPLE_PRODUCED_FOR_REVIEW",
     "authorization": "AUTHOR-APPROVAL.md",
-    "readingVoiceSelection": "PENDING",
+    "readingVoiceSelection": "PASS",
     "presenterReferenceAccess": "PENDING",
-    "actualReadingRecording": "NOT_PRODUCED",
+    "actualReadingRecording": "KU_SAMPLE_PRODUCED",
     "actualPresenterSample": "NOT_PRODUCED",
-    "measuredDurationSeconds": null,
+    "measuredDurationSeconds": 84.0,
     "plan": "rehearsal-v01/DENEME-PLANI.md",
     "manifest": "rehearsal-v01/rehearsal.json",
     "excerpt": "rehearsal-v01/OKUMA-KESITI.txt",
     "excerptWords": 122,
     "background": "rehearsal-v01/bahce-mekan-v01.webp",
-    "videoToolAccess": "PENDING"
+    "videoToolAccess": "PENDING",
+    "activeLanguage": "kmr",
+    "subtitleDefault": "en",
+    "measuredDurationScope": "Short Kurmancî sample only, not full narrative",
+    "currentSample": "../ku-v01/audio-sample-v01/package.json"
+  },
+  "languagePreference": {
+    "narration": "kmr",
+    "subtitlesDefault": "en",
+    "subtitleOptions": [
+      "en",
+      "kmr",
+      "off"
+    ],
+    "decision": "../ku-v01/audio-sample-v01/LANGUAGE-AND-VOICE-DECISION.md"
   }
 }

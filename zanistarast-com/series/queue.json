@@ -437,6 +437,33 @@
             "sampleReview"
           ],
           "note": "Yazarın metin ve üç sabit örnek onayı geçerlidir; gerçek ses ve hareketli sunucu henüz üretilmedi."
+        },
+        {
+          "event": "KURMANCI_AUDIO_SAMPLE_GENERATED",
+          "date": "2026-12-24",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/audio-sample-v01/package.json",
+          "primaryLanguage": "kmr",
+          "durationSeconds": 84.0,
+          "authorAuthorization": "Kurmancî ana dil, İngilizce altyazı; bir kurgu ses oluşturma ve kaydetme; önce sesli okuma denemesi.",
+          "completed": [
+            "fictionalVoiceSaved",
+            "kuSampleAudioProduced",
+            "enKuCaptionDrafts",
+            "selfContainedPrivatePlayerDelivery",
+            "technicalDecodeDurationChecks"
+          ],
+          "pending": [
+            "translationAuthorReview",
+            "nativePronunciation",
+            "semanticCaptionSync",
+            "browserPlaybackReview",
+            "presenterContinuity",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Gerçek ses kaydı üretildi. Bu çalışma biçiminde dinleme algısı bulunmadığından telaffuz ve anlamsal senkron kabulü verilmedi; önceki onaylar korundu."
         }
       ],
       "conceptBindings": {
@@ -506,7 +533,22 @@
         "rehearsalDevelopmentAuthorized": true,
         "finalMediaApproved": false,
         "publicationApproved": false
-      }
+      },
+      "associatedSamples": [
+        {
+          "language": "kmr",
+          "sourceVersion": "v15-r01",
+          "sampleVersion": "audio-sample-v01",
+          "artifact": "zanistarast-com/productions/H01/ku-v01/audio-sample-v01/package.json",
+          "state": "AUDIO_SAMPLE_DRAFT_FOR_AUTHOR_REVIEW",
+          "durationSeconds": 84.0,
+          "subtitleLanguages": [
+            "en",
+            "kmr"
+          ],
+          "mediaStorage": "PRIVATE_PRODUCTION_DELIVERY"
+        }
+      ]
     },
     {
       "key": "[\"H02\",\"tr\"]",

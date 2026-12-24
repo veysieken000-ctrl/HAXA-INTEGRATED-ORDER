@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Hebûn · Kurmancî sesli okuma denemesi</title>
+  <style>
+    :root{color-scheme:light;--paper:#f6f2e9;--card:#fffdf8;--ink:#173b40;--muted:#526a69;--teal:#13696a;--indigo:#394774;--line:#d3dcd5}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    header,main,footer{width:min(100% - 40px,1000px);margin-inline:auto}
+    header{padding:44px 0 24px}
+    .eyebrow{color:var(--teal);font-size:.78rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+    h1{margin:10px 0 5px;font-size:clamp(2.8rem,7vw,4.4rem);letter-spacing:-.045em;line-height:1.08}
+    .subtitle{margin:12px 0;font-size:clamp(1.15rem,3vw,1.45rem)}
+    .byline,.small{color:var(--muted);font-size:.9rem}.byline{margin:0}
+    .reading-card{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--card);box-shadow:0 12px 35px rgb(23 59 64 / .04)}
+    figure{margin:0}.poster-frame{position:relative;display:grid;aspect-ratio:16/9;place-items:center;overflow:hidden;background:#e4e9df}
+    .poster-frame img{width:100%;height:100%;object-fit:cover}.poster-empty{padding:28px;color:var(--muted);text-align:center}
+    .scene-label{position:absolute;top:16px;left:16px;max-width:calc(100% - 32px);padding:6px 11px;border:1px solid rgb(255 255 255 / .5);border-radius:6px;background:rgb(23 59 64 / .92);color:white;font-size:.77rem;line-height:1.45}
+    figcaption{padding:10px 22px;border-bottom:1px solid var(--line);color:var(--muted);font-size:.8rem}
+    .caption-area{display:grid;min-height:130px;align-content:center;gap:8px;padding:22px 30px;background:var(--ink);color:white}
+    .caption-language{margin:0;color:#bddbd5;font-size:.7rem;font-weight:650;letter-spacing:.07em;text-transform:uppercase}
+    .caption-text{margin:0;font-size:clamp(1.08rem,2.8vw,1.45rem);line-height:1.55;overflow-wrap:anywhere}.caption-text.idle{color:#d7e5e1;font-size:1rem}
+    .player-panel{padding:22px 26px 24px}.control-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:16px}
+    .audio-language{font-size:.95rem}.audio-language strong{color:var(--teal)}.language-control{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+    label{font-size:.88rem;font-weight:650}select{min-height:44px;max-width:100%;padding:9px 34px 9px 12px;border:1px solid #92a8a3;border-radius:7px;background:white;color:var(--ink);font:inherit;font-size:.95rem}
+    audio{display:block;width:100%;height:54px}.help{margin:12px 0 0;color:var(--muted);font-size:.86rem}
+    .notice{margin:14px 0 0;padding:10px 13px;border-left:3px solid #a56d20;background:#faf0da;color:#684712;font-size:.88rem}
+    .source-band{padding:14px 26px;border-top:1px solid var(--line);font-size:.9rem}.source-band strong{color:var(--indigo)}
+    a{color:var(--teal);text-underline-offset:.2em}.notes{padding-top:22px}details{border-top:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:650}
+    .transcript-list{margin:16px 0 0;padding:0;list-style:none}.transcript-list li{display:grid;grid-template-columns:78px 1fr;align-items:start;gap:12px;margin:0;padding:13px 0;border-bottom:1px solid var(--line)}
+    .transcript-list p{margin:0;overflow-wrap:anywhere}.transcript-list button{min-height:44px;padding:8px 10px;border:1px solid #aabdb6;border-radius:6px;background:white;color:var(--teal);cursor:pointer;font:inherit;font-size:.85rem;font-variant-numeric:tabular-nums}
+    button:hover{background:#e9f0e9}button:disabled{cursor:default;color:var(--muted)}
+    button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,audio:focus-visible{outline:3px solid #bc7b22;outline-offset:4px}
+    footer{margin-top:12px;padding:20px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}[hidden]{display:none!important}
+    @media(max-width:560px){header,main,footer{width:min(100% - 28px,1000px)}header{padding-top:28px}.scene-label{top:10px;left:10px;font-size:.68rem}figcaption{padding-inline:16px}.caption-area{padding:18px;min-height:150px}.player-panel{padding:18px 16px}.control-row{gap:12px}.source-band{padding:13px 16px}.transcript-list li{grid-template-columns:66px 1fr;gap:10px}.transcript-list button{padding-inline:6px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Zanistarast · H01 v15-r01</div>
+    <h1>Hebûn</h1>
+    <p class="subtitle">Kurmancî sesli okuma denemesi</p>
+    <p class="byline">Kurgu anlatıcı · Kaynak makale yazarı: Veysi Eken</p>
+  </header>
+  <main>
+    <article class="reading-card" aria-label="Kurmancî okuma ve seçilebilir altyazılar">
+      <figure>
+        <div class="poster-frame">
+          <img id="poster" data-poster-uri="__POSTER_DATA_URI__" alt="Boş bir bahçe: Newroza Kawa gelecek tasarımının açıklayıcı canlandırması." hidden>
+          <p id="poster-empty" class="poster-empty">Bahçe görseli bu örneğe eklenecek.</p>
+          <span class="scene-label">Newroza Kawa · Tasarım vizyonu</span>
+        </div>
+        <figcaption>Açıklayıcı canlandırma · Gerçek bir yerin belgesel kaydı değildir.</figcaption>
+      </figure>
+      <div id="caption-area" class="caption-area" role="region" aria-label="Konuşma altyazısı" aria-live="off">
+        <p id="caption-language" class="caption-language">English · Altyazı</p>
+        <p id="caption-text" class="caption-text idle" lang="tr">Oynatma sırasında altyazı burada görünür.</p>
+      </div>
+      <div class="player-panel">
+        <div class="control-row">
+          <span class="audio-language">Ses dili: <strong lang="kmr">Kurmancî</strong></span>
+          <div class="language-control">
+            <label for="caption-choice">Altyazı dili</label>
+            <select id="caption-choice" aria-describedby="caption-help">
+              <option value="en" selected>English</option>
+              <option value="ku">Kurmancî</option>
+              <option value="off">Kapalı</option>
+            </select>
+          </div>
+        </div>
+        <audio id="reading-audio" data-audio-uri="__AUDIO_DATA_URI__" controls preload="metadata" aria-label="Kurmancî sesli okuma denemesi" aria-describedby="caption-help">
+          Tarayıcınız ses oynatımını desteklemiyor.
+        </audio>
+        <p class="help">Deneme taslağı · Telaffuz ve altyazı eşzamanlaması incelemeye açıktır.</p>
+        <p id="caption-help" class="help">Ses Kurmancî’dir. Dil seçimi altyazıyı değiştirir; bu denemede İngilizce ses bulunmaz.</p>
+        <p id="media-notice" class="notice" role="status" hidden></p>
+        <p id="caption-notice" class="notice" role="status" hidden></p>
+      </div>
+      <div class="source-band"><strong>Kaynak</strong> · Veysi Eken · Hebûn Ontolojisi · H01 v15-r01</div>
+    </article>
+    <div class="notes">
+      <details>
+        <summary>Okuma metni · <span id="transcript-language">English</span></summary>
+        <p class="small">Bir zaman düğmesiyle ilgili cümleye gidilebilir. Altyazıyı kapatmak bu metni gizlemez.</p>
+        <ol id="transcript" class="transcript-list" aria-label="Zamanlı okuma metni"></ol>
+        <p id="transcript-empty" class="small">Okuma metni henüz eklenmedi.</p>
+      </details>
+      <details>
+        <summary>Kaynak ve denemenin kapsamı</summary>
+        <p>Bu kısa sesli okuma, H01 v15-r01’in kamusal anlatımından bir kesittir. Kurgu anlatıcı gerçek bir kişinin katılımı veya uzmanlık beyanı olarak sunulmaz.</p>
+        <p>Bahçe görüntüsü Newroza Kawa tasarım vizyonunun açıklayıcı canlandırmasıdır. Görsel, ontolojik açıklamanın deneysel kanıtı değildir.</p>
+        <p><a href="https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/21ac9523c8156a9a9cd56f2b766c54c4eb8b3479/publications/H01/v15-r01/ku.html" target="_blank" rel="noopener">H01 v15-r01 · sabit Kurmancî kaynak metin</a></p>
+        <p class="small">Ses, telaffuz, altyazı ve kurgu değerlendirmesine açık deneme. Bu oynatıcı son medya veya yayın onayı bildirmez.</p>
+      </details>
+    </div>
+  </main>
+  <footer>H01 · ku-v01 / audio-sample-v01 · Kurmancî ses, seçilebilir English / Kurmancî altyazı.</footer>
+  <!--
+    Replace each of the three placeholders once to assemble a delivery copy.
+    Audio/poster must be complete data: URIs, never remote URLs.
+    Captions: ordered non-overlapping [{start: seconds, end: seconds, ku: text, en: text}].
+    Timing must be measured from this exact audio take; no timing is inferred here.
+    Encode '<' as '\u003c' in the JSON strings before insertion below.
+    Keep private voice IDs, signed URLs and personal references outside this template.
+  -->
+  <script id="caption-data" type="application/json">__CAPTION_SEGMENTS_JSON__</script>
+  <script>
+    'use strict';
+    const audio = document.getElementById('reading-audio');
+    const choice = document.getElementById('caption-choice');
+    const captionArea = document.getElementById('caption-area');
+    const captionText = document.getElementById('caption-text');
+    const captionLanguage = document.getElementById('caption-language');
+    const transcript = document.getElementById('transcript');
+    const labels = {en: 'English', ku: 'Kurmancî'};
+    const languageTags = {en: 'en', ku: 'kmr'};
+    let segments = [];
+    let textLanguage = 'en';
+    let activeSegment = -1;
+    let displayLanguage = '';
+
+    function notice(id, text) {
+      const element = document.getElementById(id);
+      element.textContent = text;
+      element.hidden = !text;
+    }
+
+    const audioUri = audio.dataset.audioUri || '';
+    const hasAudio = audioUri.startsWith('data:audio/');
+    if (hasAudio) audio.src = audioUri;
+    else notice('media-notice', 'Ses kaydı bu kopyaya henüz eklenmedi.');
+
+    const poster = document.getElementById('poster');
+    const posterUri = poster.dataset.posterUri || '';
+    if (posterUri.startsWith('data:image/')) {
+      poster.addEventListener('load', () => {
+        poster.hidden = false;
+        document.getElementById('poster-empty').hidden = true;
+      });
+      poster.addEventListener('error', () => {
+        poster.hidden = true;
+        document.getElementById('poster-empty').hidden = false;
+        document.getElementById('poster-empty').textContent = 'Bahçe görseli yüklenemedi.';
+      });
+      poster.src = posterUri;
+    }
+
+    try {
+      const parsed = JSON.parse(document.getElementById('caption-data').textContent);
+      if (!Array.isArray(parsed) || parsed.length === 0) throw new Error('CAPTION_ARRAY_REQUIRED');
+      let lastEnd = 0;
+      for (const segment of parsed) {
+        if (!segment || !Number.isFinite(segment.start) || !Number.isFinite(segment.end) ||
+            segment.start < 0 || segment.end <= segment.start || segment.start < lastEnd ||
+            typeof segment.en !== 'string' || !segment.en.trim() ||
+            typeof segment.ku !== 'string' || !segment.ku.trim()) {
+          throw new Error('INVALID_CAPTION_SEGMENT');
+        }
+        lastEnd = segment.end;
+      }
+      segments = parsed;
+    } catch {
+      notice('caption-notice', 'Zamanlı altyazı verisi bu kopyada henüz hazır değil.');
+    }
+
+    function timeLabel(seconds) {
+      const value = Math.max(0, Math.floor(seconds));
+      return String(Math.floor(value / 60)).padStart(2, '0') + ':' + String(value % 60).padStart(2, '0');
+    }
+
+    function renderTranscript() {
+      document.getElementById('transcript-language').textContent = labels[textLanguage];
+      transcript.lang = languageTags[textLanguage];
+      document.getElementById('transcript-empty').hidden = segments.length > 0;
+      transcript.replaceChildren();
+      for (const segment of segments) {
+        const item = document.createElement('li');
+        const seek = document.createElement('button');
+        const text = document.createElement('p');
+        seek.type = 'button';
+        seek.textContent = timeLabel(segment.start);
+        seek.setAttribute('aria-label', timeLabel(segment.start) + ' konumuna git');
+        seek.disabled = !hasAudio;
+        seek.addEventListener('click', () => {
+          audio.currentTime = segment.start;
+          syncCaption();
+        });
+        text.textContent = segment[textLanguage];
+        item.append(seek, text);
+        transcript.append(item);
+      }
+    }
+
+    function syncCaption() {
+      const language = choice.value;
+      captionArea.hidden = language === 'off';
+      if (language === 'off') return;
+      const time = audio.currentTime;
+      const index = segments.findIndex(segment => time >= segment.start && time < segment.end);
+      if (index === activeSegment && language === displayLanguage) return;
+      activeSegment = index;
+      displayLanguage = language;
+      captionLanguage.textContent = labels[language] + ' · Altyazı';
+      captionText.classList.toggle('idle', index === -1);
+      captionText.lang = index === -1 ? 'tr' : languageTags[language];
+      if (index !== -1) captionText.textContent = segments[index][language];
+      else if (audio.ended) captionText.textContent = 'Okuma tamamlandı.';
+      else if (time === 0 || (segments[0] && time < segments[0].start)) captionText.textContent = 'Oynatma sırasında altyazı burada görünür.';
+      else captionText.textContent = '…';
+    }
+
+    choice.addEventListener('change', () => {
+      if (choice.value !== 'off' && textLanguage !== choice.value) {
+        textLanguage = choice.value;
+        renderTranscript();
+      }
+      displayLanguage = '';
+      syncCaption();
+    });
+    for (const eventName of ['timeupdate', 'seeked', 'loadedmetadata', 'ended']) {
+      audio.addEventListener(eventName, () => {
+        if (eventName === 'ended') activeSegment = -2;
+        syncCaption();
+      });
+    }
+    audio.addEventListener('error', () => {
+      if (hasAudio) notice('media-notice', 'Ses kaydı oynatılamadı. Bu kopyadaki ses dosyasını kontrol edin.');
+    });
+    renderTranscript();
+    syncCaption();
+  </script>
+</body>
+</html>

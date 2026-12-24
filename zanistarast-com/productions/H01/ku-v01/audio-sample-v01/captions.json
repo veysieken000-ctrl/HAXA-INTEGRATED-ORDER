@@ -1,0 +1,79 @@
+{
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "audioDurationSeconds": 84.0,
+  "timingState": "SIGNAL_ALIGNED_DRAFT_PENDING_LINGUISTIC_REVIEW",
+  "timingMethod": "Render transcript windows matched to measured silence pauses in this exact audio; no listening verification available.",
+  "segments": [
+    {
+      "id": "K01",
+      "start": 0.72,
+      "end": 10.448,
+      "ku": "Di baxçeyekê de du daran bînin ber çavên xwe. Her du ji heman axê xwarinê digirin û ji heman kanalê av digirin.",
+      "en": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel."
+    },
+    {
+      "id": "K02",
+      "start": 10.87,
+      "end": 17.249,
+      "ku": "Şaxên wan ber bi hev ve dirêj bûne û bi hev re siyeke berfireh çêdikin.",
+      "en": "Their branches reach towards each other. Together they form a broad shade."
+    },
+    {
+      "id": "K03",
+      "start": 17.675,
+      "end": 23.105,
+      "ku": "Lê her dar xwedî rehên xwe, pêşketina xwe û dîroka xwe ye.",
+      "en": "Yet each tree has its own roots, growth and history."
+    },
+    {
+      "id": "K04",
+      "start": 23.39,
+      "end": 31.048,
+      "ku": "Kesê ku lênêrîna baxçeyê dike jî diguhere. Hîn dibe, bihêz dibe û carinan şiyaneke xwe winda dike.",
+      "en": "The person tending the garden changes too. They learn, grow stronger and sometimes lose an ability."
+    },
+    {
+      "id": "K05",
+      "start": 31.84,
+      "end": 42.834,
+      "ku": "Soza ku bi salan berê daye, îro jî dikare wek soza wî bimîne. Divê em hem guherînê hem jî vê aîdiyetê bi hev re fêm bikin.",
+      "en": "A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs."
+    },
+    {
+      "id": "K06",
+      "start": 43.762,
+      "end": 46.974,
+      "ku": "Pirsa sereke ya Hebûnê li vir dest pê dike:",
+      "en": "This is where Hebûn's central question begins:"
+    },
+    {
+      "id": "K07",
+      "start": 47.496,
+      "end": 55.525,
+      "ku": "Ji heyînên ku bi heman çavkaniya sazker ve girêdayî ne, her yek çawa dibe heyîneke ji xwe re taybet?",
+      "en": "How does each being that depends on the same constitutive source have its own distinct existence?"
+    },
+    {
+      "id": "K08",
+      "start": 56.11,
+      "end": 65.009,
+      "ku": "Parçe û têkiliyên wê çawa yekparebûnekê pêk tînin? Di nav guherînê de, em çawa lêkolîn dikin ka kîjan heyîn didome?",
+      "en": "How do its parts and relationships form a whole? How do we investigate which being continues through change?"
+    },
+    {
+      "id": "K09",
+      "start": 65.341,
+      "end": 72.057,
+      "ku": "Dema em dinirxînin ku mirovekî çi kiriye û ji çi berpirsiyar e, ev pirs dîsa derdikevin pêşiya me.",
+      "en": "These questions also arise when we assess what a person has done and what they are responsible for."
+    },
+    {
+      "id": "K10",
+      "start": 73.08,
+      "end": 81.591,
+      "ku": "Hebûn pêşniyar dike ku em çavkaniya heyînê, tekîtiya bireyî, yekparebûn û berpirsiyariya wî di heman çarçoveyê de bifikirin.",
+      "en": "Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework."
+    }
+  ]
+}

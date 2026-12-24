@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "scriptVersion": "ku-v01",
+  "sampleVersion": "audio-sample-v01",
+  "primaryLanguage": "kmr",
+  "subtitleLanguage": "en",
+  "translationState": "DRAFT_FOR_AUTHOR_REVIEW",
+  "sourceNote": "Translation of the approved Turkish public-narration rehearsal excerpt, not a reading of the academic abstract. The excerpt selects ANLATIM-METNI.md §1, paragraphs 1, 3, 4 and 5; paragraph 2 is omitted only from this short test. No new claim or pronunciation instruction is added. The Kurmancî narration and English subtitles require their own review; approval of the Turkish source does not automatically approve these translations.",
+  "sourceFiles": {
+    "approvedTurkishNarration": "../../tr-v01/ANLATIM-METNI.md",
+    "approvedTurkishExcerpt": "../../tr-v01/rehearsal-v01/OKUMA-KESITI.txt",
+    "scenario": "../../tr-v01/BOLUM-SENARYOSU.md, B01",
+    "kurmanciTerminology": "../../../../../publications/H01/v15-r01/H01-KU-v15-r01.md, §§1–3",
+    "englishTerminology": "../../../../../publications/H01/v15-r01/H01-EN-v15-r01.md, §§1–3",
+    "academicSourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479"
+  },
+  "paragraphMap": [
+    {
+      "sourceParagraph": 1,
+      "segments": [
+        "K01",
+        "K02",
+        "K03"
+      ]
+    },
+    {
+      "sourceParagraph": 3,
+      "segments": [
+        "K04",
+        "K05"
+      ]
+    },
+    {
+      "sourceParagraph": 4,
+      "segments": [
+        "K06",
+        "K07",
+        "K08"
+      ]
+    },
+    {
+      "sourceParagraph": 5,
+      "segments": [
+        "K09",
+        "K10"
+      ]
+    }
+  ],
+  "timingState": "UNTIMED_PENDING_REAL_AUDIO",
+  "segments": [
+    {
+      "id": "K01",
+      "ku": "Di baxçeyekê de du daran bînin ber çavên xwe. Her du ji heman axê xwarinê digirin û ji heman kanalê av digirin.",
+      "en": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel."
+    },
+    {
+      "id": "K02",
+      "ku": "Şaxên wan ber bi hev ve dirêj bûne û bi hev re siyeke berfireh çêdikin.",
+      "en": "Their branches reach towards each other. Together they form a broad shade."
+    },
+    {
+      "id": "K03",
+      "ku": "Lê her dar xwedî rehên xwe, pêşketina xwe û dîroka xwe ye.",
+      "en": "Yet each tree has its own roots, growth and history."
+    },
+    {
+      "id": "K04",
+      "ku": "Kesê ku lênêrîna baxçeyê dike jî diguhere. Hîn dibe, bihêz dibe û carinan şiyaneke xwe winda dike.",
+      "en": "The person tending the garden changes too. They learn, grow stronger and sometimes lose an ability."
+    },
+    {
+      "id": "K05",
+      "ku": "Soza ku bi salan berê daye, îro jî dikare wek soza wî bimîne. Divê em hem guherînê hem jî vê aîdiyetê bi hev re fêm bikin.",
+      "en": "A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs."
+    },
+    {
+      "id": "K06",
+      "ku": "Pirsa sereke ya Hebûnê li vir dest pê dike:",
+      "en": "This is where Hebûn's central question begins:"
+    },
+    {
+      "id": "K07",
+      "ku": "Ji heyînên ku bi heman çavkaniya sazker ve girêdayî ne, her yek çawa dibe heyîneke ji xwe re taybet?",
+      "en": "How does each being that depends on the same constitutive source have its own distinct existence?"
+    },
+    {
+      "id": "K08",
+      "ku": "Parçe û têkiliyên wê çawa yekparebûnekê pêk tînin? Di nav guherînê de, em çawa lêkolîn dikin ka kîjan heyîn didome?",
+      "en": "How do its parts and relationships form a whole? How do we investigate which being continues through change?"
+    },
+    {
+      "id": "K09",
+      "ku": "Dema em dinirxînin ku mirovekî çi kiriye û ji çi berpirsiyar e, ev pirs dîsa derdikevin pêşiya me.",
+      "en": "These questions also arise when we assess what a person has done and what they are responsible for."
+    },
+    {
+      "id": "K10",
+      "ku": "Hebûn pêşniyar dike ku em çavkaniya heyînê, tekîtiya bireyî, yekparebûn û berpirsiyariya wî di heman çarçoveyê de bifikirin.",
+      "en": "Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework."
+    }
+  ],
+  "spokenWordCountKu": 176,
+  "subtitleWordCountEn": 156
+}
