@@ -27,39 +27,26 @@ Kaynakça, yayın menüleri, indirme bağlantıları, kimlik bilgileri ve idari 
 bölümleri okunmaz. Bu bölümler sayfada görünür kalır. Makale ve indirilebilir
 yayın metinleri seslendirme için yeniden yazılmaz.
 
-Sayfanın dili varsayılan ses dilini belirler. Varsayılan, erkek sesidir:
-aynı dilde açıkça erkek olarak adlandırılmış veya Microsoft'un resmî erkek
-ses listesinde tanınan cihaz sesi önceliklidir. Tarayıcı ses API'si cinsiyet
-alanı sunmadığı için adı belirsiz ses erkek diye etiketlenmez; İngilizce,
-Türkçe ve Kurmancî için yerleşik erkek site sesi kullanılır. Kurmancî için
-`kmr` ve `ku` sesleri eşdeğer tanınır. Site sesi, mevcut eSpeak NG motorunun
-gerçek `m3` erkek ses varyantını kullanır; yalnız perdeyi düşürmez.
-İlk okuma sırasında küçük ses paketi indirilir. Yerleşik site sesinin üretimi
+Sayfanın dili varsayılan ses dilini belirler. İngilizce ve Türkçe sesler tarayıcı
+ve işletim sisteminin konuşma hizmetinden gelir. Kurmancî için `kmr` ve `ku`
+sesleri eşdeğer tanınır. Cihazda Kurmancî sesi yoksa yerleşik site sesi seçilir;
+ilk okuma sırasında küçük ses paketi indirilir. Yerleşik Kurmancî sesinin üretimi
 tarayıcıda gerçekleşir; bu motora verilen metin bir sunucuya gönderilmez. Başka dilde bir
 ses ancak okuyucu açıkça seçerse kullanılır. Matematik işaretlerinin telaffuzu
-seçilen sese bağlıdır. Yerleşik ses temel, sentetik bir sestir; doğal
+seçilen sese bağlıdır. Yerleşik ses temel, sentetik bir Kurmancî sestir; doğal
 insan sesi veya kusursuz telaffuz iddiası taşımaz. Okuma otomatik başlamaz.
 
-Site ses motoru ve verileri `vendor/espeak-ng/` içindedir. Lisans ve kaynak
+Kurmancî motoru ve verileri `vendor/espeak-ng/` içindedir. Lisans ve kaynak
 bilgileri aynı dizindedir. `js/kurmanji-reader.js` ve ayrı Worker dosyası kısa
 metin parçalarını sese dönüştürür; ses yüklenirken duraklatma ve durdurma da
 çalışır. Aynı okuma filtresi üç dilde de uygulanır. Pembe tuşlar basılma efekti
 gösterir; destekleyen telefonlarda kısa titreşim verir.
 
-Yerleşik site sesinde duraklatma sırasında mevcut ses parçasının konumu
+Yerleşik Kurmancî sesinde duraklatma sırasında mevcut ses parçasının konumu
 korunur. Cihazın seçilmiş sesi kelime konumunu bildiriyorsa okuma
 bu sınırdan sürer; konum bildirmeyen motorlarda mevcut kısa parçanın başından
 devam edebilir. Hız veya ses değiştirildiğinde önceki sesin çalmayı sürdürmesi
 engellenir.
-
-Ses menüsünden farklı bir cihaz sesi açıkça seçilebilir. Site sesini
-çalıştıramayan eski tarayıcılarda mevcut cihaz sesi kullanılabilir; panel
-bu sesi erkek site sesi olarak göstermez. Erkek varyantına geçiş eski okuma
-yerini korur; önceki sesin farklı ses saatini yeni varyanta taşımaz.
-
-Ses tanıma dayanakları: [Web Speech API ses alanları](https://webaudio.github.io/web-speech-api/#speechsynthesisvoice),
-[Microsoft erkek ses listesi](https://support.microsoft.com/en-gb/accessibility/windows/narrator/appendix-a-supported-languages-and-voices)
-ve [eSpeak erkek varyantları](https://espeak.sourceforge.net/commands.html).
 
 Yeni tam metin sayfasını kataloğa ekledikten sonra:
 
@@ -75,9 +62,5 @@ gerektirir. Testler konuşma motorunu taklit ederek metin seçimini ve okuma
 kontrollerini sınar; cihazın gerçek ses kalitesini ölçmez.
 `tests/read-aloud-overlay.test.cjs` simgelerin sürelerini, kalıcı duraklatma
 durumunu, dokunmayı ve erişilebilir adları ayrıca denetler.
-`tests/read-aloud-male-voice.test.cjs` erkek varsayılanını, üç dildeki site
-sesine geçişi ve açık cihaz sesi seçimini denetler.
-`tests/reading-cache.test.cjs` sürümlü okuyucu ve ses paketinin çevrimdışı
-önbelleğini denetler.
 `tests/kurmanji-engine.test.mjs` yerleşik motorla gerçek Kurmancî metninden ses
 üretimini ve Worker üzerinden ses verisinin aktarılmasını ayrıca denetler.

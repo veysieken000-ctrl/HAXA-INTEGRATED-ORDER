@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ('css/read-aloud.css', 'js/read-aloud.js')
-ASSET_VERSION = '20261224-1'
+ASSET_VERSION = '20261224-2'
 
 
 def integrate(path, source):

@@ -43,7 +43,7 @@ async function main() {
   const seeded = requests;
   offline = true;
   for (const file of ['js/read-aloud.js', 'css/read-aloud.css']) {
-    const url = file + '?v=20261224-1';
+    const url = file + '?v=20261224-2';
     assert.equal(await (await read(url)).text(), 'published:' + scope + url, 'Installing the reader must seed the actual versioned URLs.');
   }
   assert.equal(requests, seeded);
@@ -51,26 +51,26 @@ async function main() {
   const files = ['js/kurmanji-reader.js', 'js/kurmanji-reader-worker.js',
     'vendor/espeak-ng/espeak-ng.js', 'vendor/espeak-ng/espeak-ng.data'];
   for (const file of files) {
-    const url = file + '?v=20261224-1';
+    const url = file + '?v=20261224-2';
     assert.equal(await (await read(url)).text(), 'published:' + scope + url);
   }
   const fetched = requests;
   offline = true;
   for (const file of files) {
-    const url = file + '?v=20261224-1';
-    assert.equal(await (await read(url)).text(), 'published:' + scope + url, 'The entire male voice loader chain must remain cached offline.');
+    const url = file + '?v=20261224-2';
+    assert.equal(await (await read(url)).text(), 'published:' + scope + url, 'The entire speech loader chain must remain cached offline.');
   }
   assert.equal(requests, fetched, 'Previously cached speech must not depend on the network.');
   assert.equal(read('vendor/espeak-ng/espeak-ng.data?v=old'), undefined, 'A different version must not receive the current speech package.');
-  assert.equal(read('vendor/espeak-ng/espeak-ng.data?v=20261224-1&private=value'), undefined);
-  assert.equal(read('unlisted.js?v=20261224-1'), undefined);
-  assert.equal(read('https://other.test/js/read-aloud.js?v=20261224-1'), undefined);
+  assert.equal(read('vendor/espeak-ng/espeak-ng.data?v=20261224-2&private=value'), undefined);
+  assert.equal(read('unlisted.js?v=20261224-2'), undefined);
+  assert.equal(read('https://other.test/js/read-aloud.js?v=20261224-2'), undefined);
   stores.set('zanistarast-ai-native-model-article-reader-20261223-v4', new Map());
   stores.set('unrelated-app', new Map());
   let activated;
   handlers.get('activate')({waitUntil(value) { activated = value; }});
   await activated;
-  assert.ok(stores.has('zanistarast-ai-native-model-article-reader-20261224-v1'));
+  assert.ok(stores.has('zanistarast-ai-native-model-article-reader-20261224-v2'));
   assert.ok(!stores.has('zanistarast-ai-native-model-article-reader-20261223-v4'));
   assert.ok(stores.has('unrelated-app'));
   console.log('PASS: versioned reader precache and speech loader chain survive offline; old and unrelated queries stay isolated.');

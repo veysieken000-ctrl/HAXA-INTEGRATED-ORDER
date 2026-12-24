@@ -1,8 +1,8 @@
 /* Public static files only. HTML and model data prefer the current published version. */
 const CACHE_PREFIX = 'zanistarast-ai-native-model-';
-const CACHE_NAME = CACHE_PREFIX + 'article-reader-20261224-v1';
+const CACHE_NAME = CACHE_PREFIX + 'article-reader-20261224-v2';
 const CORE_ASSETS = [
-  './js/read-aloud.js?v=20261224-1', './css/read-aloud.css?v=20261224-1', './css/article-reading.css',
+  './js/read-aloud.js?v=20261224-2', './css/read-aloud.css?v=20261224-2', './css/article-reading.css',
   './makaleler.html', './zanistarast.html', './newroza-kawa.html', './hebun.html', './zanabun.html', './ontology-rasterast.html', './rabun.html', './mabun.html', './zaman.html', './ahlak.html', './publication-catalog.json', './PUBLICATION-NAVIGATION-LOCK.json', './css/publication-catalog.css',
   './publications/H03/v13-r01/tr.html', './publications/H03/v13-r01/en.html', './publications/H03/v13-r01/ku.html', './ZANABUN-CONTEXT.json', './docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md',
   './publications/ANA-SENTEZ-01/index.html',
@@ -31,7 +31,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
-  const versionedReading = versionedReadingPaths.has(url.pathname) && url.search === '?v=20261224-1';
+  const versionedReading = versionedReadingPaths.has(url.pathname) && url.search === '?v=20261224-2';
   if (request.method !== 'GET' || url.origin !== self.location.origin || !url.pathname.startsWith(scopePath) || url.search && !versionedReading) return;
   const publicNavigation = request.mode === 'navigate' && (url.pathname.endsWith('.html') || url.pathname === scopePath);
   if (!staticPaths.has(url.pathname) && !publicNavigation) return;
