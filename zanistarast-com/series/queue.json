@@ -13,7 +13,8 @@
         "title": "Zanistarast Sentezi",
         "version": "v08-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANA-SENTEZ-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANA-SENTEZ-01.html",
+        "question": "Öz, varlık ile bilme ve sorumlu uygulamayı nasıl bağlar?"
       },
       "sourceId": "ANA-SENTEZ-01",
       "sourceVersion": "v08-r01",
@@ -29,7 +30,33 @@
         "objective": "Öz, varlık ile bilme ve sorumlu uygulamayı nasıl bağlar?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "centralQuestion": "Öz, varlık ile bilme ve sorumlu uygulamayı nasıl bağlar?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v08-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -94,7 +121,8 @@
         "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
         "version": "v15-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H01.html",
+        "question": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?"
       },
       "sourceId": "H01",
       "sourceVersion": "v15-r01",
@@ -110,7 +138,33 @@
         "objective": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "centralQuestion": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v15-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -175,7 +229,8 @@
         "title": "Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi",
         "version": "v13-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H02.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H02.html",
+        "question": "Bilme hangi koşullarda sorumlu kabule dönüşür?"
       },
       "sourceId": "H02",
       "sourceVersion": "v13-r01",
@@ -191,7 +246,33 @@
         "objective": "Bilme hangi koşullarda sorumlu kabule dönüşür?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bilme hangi koşullarda sorumlu kabule dönüşür?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v13-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -256,7 +337,8 @@
         "title": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
         "version": "v14-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H03.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H03.html",
+        "question": "Bilimde doğruluk araştırması ile toplumda gerekçeli uygulama ve düzeltme nasıl birbirini besler?"
       },
       "sourceId": "H03",
       "sourceVersion": "v14-r01",
@@ -272,7 +354,33 @@
         "objective": "Bilimde doğruluk araştırması ile toplumda gerekçeli uygulama ve düzeltme nasıl birbirini besler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bilimde doğruluk araştırması ile toplumda gerekçeli uygulama ve düzeltme nasıl birbirini besler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v14-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -337,7 +445,8 @@
         "title": "Varolmanın Düzeni ve Sistem Haritası",
         "version": "v02-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VAROLMA-DUZEN-SISTEM-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VAROLMA-DUZEN-SISTEM-01.html",
+        "question": "Ortak düzen bireyselliği nasıl korur?"
       },
       "sourceId": "VAROLMA-DUZEN-SISTEM-01",
       "sourceVersion": "v02-r01",
@@ -353,7 +462,33 @@
         "objective": "Ortak düzen bireyselliği nasıl korur?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "centralQuestion": "Ortak düzen bireyselliği nasıl korur?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -418,7 +553,8 @@
         "title": "6+Tek: İmkândan Sorumluluğa",
         "version": "v15-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H04.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H04.html",
+        "question": "İmkân hangi eşiklerde sorumluluğa dönüşür?"
       },
       "sourceId": "H04",
       "sourceVersion": "v15-r01",
@@ -434,7 +570,33 @@
         "objective": "İmkân hangi eşiklerde sorumluluğa dönüşür?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "centralQuestion": "İmkân hangi eşiklerde sorumluluğa dönüşür?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v15-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -499,7 +661,8 @@
         "title": "Merkez–Çevre İlişkileri ve Alanlar Arası Çıkarım",
         "version": "v14-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A03.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A03.html",
+        "question": "Merkez ve çevre arasındaki çıkarım alanlar arasında ne zaman taşınabilir?"
       },
       "sourceId": "A03",
       "sourceVersion": "v14-r01",
@@ -515,7 +678,33 @@
         "objective": "Merkez ve çevre arasındaki çıkarım alanlar arasında ne zaman taşınabilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "centralQuestion": "Merkez ve çevre arasındaki çıkarım alanlar arasında ne zaman taşınabilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v14-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -580,7 +769,8 @@
         "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-GECIS-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-GECIS-01.html",
+        "question": "Boyut değişiminde kimlik nasıl izlenir?"
       },
       "sourceId": "Y03-GECIS-01",
       "sourceVersion": "v03-r01",
@@ -596,7 +786,33 @@
         "objective": "Boyut değişiminde kimlik nasıl izlenir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Boyut değişiminde kimlik nasıl izlenir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -661,7 +877,8 @@
         "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
         "version": "v10-r02",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A15.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A15.html",
+        "question": "Varlık hakkında doğru bilme, yeni insan üretimine ve bu üretimin sorumlu kullanımına hangi gerekçelerle taşınır?"
       },
       "sourceId": "A15",
       "sourceVersion": "v10-r02",
@@ -677,7 +894,33 @@
         "objective": "Varlık hakkında doğru bilme, yeni insan üretimine ve bu üretimin sorumlu kullanımına hangi gerekçelerle taşınır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "centralQuestion": "Varlık hakkında doğru bilme, yeni insan üretimine ve bu üretimin sorumlu kullanımına hangi gerekçelerle taşınır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r02",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -742,7 +985,8 @@
         "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-VARLIK.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-VARLIK.html",
+        "question": "Bir varlığın gelişme imkânı, bu imkânın gerçekleşmesi ve gelişimin bozulması nasıl ayırt edilir?"
       },
       "sourceId": "L2-VARLIK",
       "sourceVersion": "v09-r01",
@@ -758,7 +1002,33 @@
         "objective": "Bir varlığın gelişme imkânı, bu imkânın gerçekleşmesi ve gelişimin bozulması nasıl ayırt edilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bir varlığın gelişme imkânı, bu imkânın gerçekleşmesi ve gelişimin bozulması nasıl ayırt edilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -823,7 +1093,8 @@
         "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
         "version": "v02-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-HEB-C06.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-HEB-C06.html",
+        "question": "Parça değişimi ve bölünmede kimlik ölçütleri çatışır mı?"
       },
       "sourceId": "ZS-HEB-C06",
       "sourceVersion": "v02-r01",
@@ -839,7 +1110,33 @@
         "objective": "Parça değişimi ve bölünmede kimlik ölçütleri çatışır mı?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "centralQuestion": "Parça değişimi ve bölünmede kimlik ölçütleri çatışır mı?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -904,7 +1201,8 @@
         "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
         "version": "v02-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-PHY-C01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-PHY-C01.html",
+        "question": "Bir bütünün kuruluşu, devamlılığı, çözülmesi ve başka kuruluşlara etkisi hangi ilişkilerle açıklanır; bu açıklamanın doğruluk karşılığına hangi izlerden ulaşılır?"
       },
       "sourceId": "ZS-PHY-C01",
       "sourceVersion": "v02-r01",
@@ -920,7 +1218,33 @@
         "objective": "Bir bütünün kuruluşu, devamlılığı, çözülmesi ve başka kuruluşlara etkisi hangi ilişkilerle açıklanır; bu açıklamanın doğruluk karşılığına hangi izlerden ulaşılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bir bütünün kuruluşu, devamlılığı, çözülmesi ve başka kuruluşlara etkisi hangi ilişkilerle açıklanır; bu açıklamanın doğruluk karşılığına hangi izlerden ulaşılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -985,7 +1309,8 @@
         "title": "Cosmology: The Origin and Physical Evolution of the Universe",
         "version": "v02-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-COS-C02.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-COS-C02.html",
+        "question": "How are cosmic constitutive ground, local wholes and shared space–time relations explained, and when can identical expansion admit different accounts of constitution?"
       },
       "sourceId": "ZS-COS-C02",
       "sourceVersion": "v02-r01",
@@ -1001,7 +1326,33 @@
         "objective": "How are cosmic constitutive ground, local wholes and shared space–time relations explained, and when can identical expansion admit different accounts of constitution?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "centralQuestion": "How are cosmic constitutive ground, local wholes and shared space–time relations explained, and when can identical expansion admit different accounts of constitution?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1066,7 +1417,8 @@
         "title": "Chemistry and Molecular Systems of Being",
         "version": "v02-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-CHEM-C03.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-CHEM-C03.html",
+        "question": "Can identical isotope-population curves conceal different scaffold histories, and which preparation identifies the missing kinetic mode?"
       },
       "sourceId": "ZS-CHEM-C03",
       "sourceVersion": "v02-r01",
@@ -1082,7 +1434,33 @@
         "objective": "Can identical isotope-population curves conceal different scaffold histories, and which preparation identifies the missing kinetic mode?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "centralQuestion": "Can identical isotope-population curves conceal different scaffold histories, and which preparation identifies the missing kinetic mode?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1147,7 +1525,8 @@
         "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
         "version": "v02-r02",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-BIO-C04.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-BIO-C04.html",
+        "question": "Canlı bütünün devamı, soyun sürmesi ve çevreye etkisi hangi ölçüt ve gözlemlerle ayrılır?"
       },
       "sourceId": "ZS-BIO-C04",
       "sourceVersion": "v02-r02",
@@ -1163,7 +1542,33 @@
         "objective": "Canlı bütünün devamı, soyun sürmesi ve çevreye etkisi hangi ölçüt ve gözlemlerle ayrılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "centralQuestion": "Canlı bütünün devamı, soyun sürmesi ve çevreye etkisi hangi ölçüt ve gözlemlerle ayrılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r02",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1228,7 +1633,8 @@
         "title": "Evrenin Genişlemesi",
         "version": "v02-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EVREN-GENISLEME-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EVREN-GENISLEME-01.html",
+        "question": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?"
       },
       "sourceId": "EVREN-GENISLEME-01",
       "sourceVersion": "v02-r01",
@@ -1244,7 +1650,33 @@
         "objective": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1309,7 +1741,8 @@
         "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
         "version": "v18-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZAMAN-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZAMAN-01.html",
+        "question": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?"
       },
       "sourceId": "ZAMAN-01",
       "sourceVersion": "v18-r01",
@@ -1325,7 +1758,33 @@
         "objective": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "centralQuestion": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v18-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1390,7 +1849,8 @@
         "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
         "version": "v16-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K04.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K04.html",
+        "question": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?"
       },
       "sourceId": "L2-K04",
       "sourceVersion": "v16-r01",
@@ -1406,7 +1866,33 @@
         "objective": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v16-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1471,7 +1957,8 @@
         "title": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman",
         "version": "v06-r02",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-RUH-ZAMAN-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-RUH-ZAMAN-01.html",
+        "question": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?"
       },
       "sourceId": "L2-RUH-ZAMAN-01",
       "sourceVersion": "v06-r02",
@@ -1487,7 +1974,33 @@
         "objective": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "centralQuestion": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v06-r02",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1552,7 +2065,8 @@
         "title": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EKOSISTEM-TOPARLANMA-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EKOSISTEM-TOPARLANMA-01.html",
+        "question": "Sığ göllerde yavaş toparlanma ile rejim değişimi hangi gözlemlerle ayırt edilebilir?"
       },
       "sourceId": "EKOSISTEM-TOPARLANMA-01",
       "sourceVersion": "v01-r01",
@@ -1568,7 +2082,33 @@
         "objective": "Sığ göllerde yavaş toparlanma ile rejim değişimi hangi gözlemlerle ayırt edilebilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Sığ göllerde yavaş toparlanma ile rejim değişimi hangi gözlemlerle ayırt edilebilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1633,7 +2173,8 @@
         "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
         "version": "v06-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A13.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A13.html",
+        "question": "Öz, duygu ve akıl etik değerlendirmede nasıl birleşir?"
       },
       "sourceId": "A13",
       "sourceVersion": "v06-r01",
@@ -1649,7 +2190,33 @@
         "objective": "Öz, duygu ve akıl etik değerlendirmede nasıl birleşir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "centralQuestion": "Öz, duygu ve akıl etik değerlendirmede nasıl birleşir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v06-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1714,7 +2281,8 @@
         "title": "Duygunun oluşumu ve ölçümü",
         "version": "v06-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A12.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A12.html",
+        "question": "Fıtrî duygusal ve iradî mantıksal yöneliş nasıl birleşir; karar için hangi ek soru yeterlidir?"
       },
       "sourceId": "A12",
       "sourceVersion": "v06-r01",
@@ -1730,7 +2298,33 @@
         "objective": "Fıtrî duygusal ve iradî mantıksal yöneliş nasıl birleşir; karar için hangi ek soru yeterlidir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "centralQuestion": "Fıtrî duygusal ve iradî mantıksal yöneliş nasıl birleşir; karar için hangi ek soru yeterlidir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v06-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1795,7 +2389,8 @@
         "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H05.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H05.html",
+        "question": "Mevcut bilgiden üretim ne zaman yenidir?"
       },
       "sourceId": "H05",
       "sourceVersion": "v09-r01",
@@ -1811,7 +2406,33 @@
         "objective": "Mevcut bilgiden üretim ne zaman yenidir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Mevcut bilgiden üretim ne zaman yenidir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1876,7 +2497,8 @@
         "title": "İyi Nedir, Kötü Nedir?",
         "version": "v05-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A05.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A05.html",
+        "question": "Görev başarısı hangi kapasite çıkarımına izin verir?"
       },
       "sourceId": "A05",
       "sourceVersion": "v05-r01",
@@ -1892,7 +2514,33 @@
         "objective": "Görev başarısı hangi kapasite çıkarımına izin verir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "centralQuestion": "Görev başarısı hangi kapasite çıkarımına izin verir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v05-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -1957,7 +2605,8 @@
         "title": "İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe",
         "version": "v11-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A06.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A06.html",
+        "question": "İkinci bilen hangi özgül hatayı yakalayabilir?"
       },
       "sourceId": "A06",
       "sourceVersion": "v11-r01",
@@ -1973,7 +2622,33 @@
         "objective": "İkinci bilen hangi özgül hatayı yakalayabilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "centralQuestion": "İkinci bilen hangi özgül hatayı yakalayabilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v11-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2038,7 +2713,8 @@
         "title": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-SEVGI-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-SEVGI-01.html",
+        "question": "Sevgi bilme isteğini ve gerekçeyi nasıl etkiler?"
       },
       "sourceId": "Y03-SEVGI-01",
       "sourceVersion": "v03-r01",
@@ -2054,7 +2730,33 @@
         "objective": "Sevgi bilme isteğini ve gerekçeyi nasıl etkiler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Sevgi bilme isteğini ve gerekçeyi nasıl etkiler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2119,7 +2821,8 @@
         "title": "Zihin, Zekâ ve Akıl",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-MIND-C05.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-MIND-C05.html",
+        "question": "Aynı görev başarısı farklı gerekçelendirme yetilerini gizleyebilir mi?"
       },
       "sourceId": "ZS-MIND-C05",
       "sourceVersion": "v01-r01",
@@ -2135,7 +2838,33 @@
         "objective": "Aynı görev başarısı farklı gerekçelendirme yetilerini gizleyebilir mi?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Aynı görev başarısı farklı gerekçelendirme yetilerini gizleyebilir mi?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2200,7 +2929,8 @@
         "title": "Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VARLIK-TARIHI-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VARLIK-TARIHI-01.html",
+        "question": "Bağımlılık sırası kronolojiye nasıl bağlanır?"
       },
       "sourceId": "VARLIK-TARIHI-01",
       "sourceVersion": "v09-r01",
@@ -2216,7 +2946,33 @@
         "objective": "Bağımlılık sırası kronolojiye nasıl bağlanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bağımlılık sırası kronolojiye nasıl bağlanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2281,7 +3037,8 @@
         "title": "Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları",
         "version": "v10-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/JEOLOJI-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/JEOLOJI-01.html",
+        "question": "Jeolojik önkoşullardan biyolojik işlev hakkında ne çıkarılabilir?"
       },
       "sourceId": "JEOLOJI-01",
       "sourceVersion": "v10-r01",
@@ -2297,7 +3054,33 @@
         "objective": "Jeolojik önkoşullardan biyolojik işlev hakkında ne çıkarılabilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "centralQuestion": "Jeolojik önkoşullardan biyolojik işlev hakkında ne çıkarılabilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2362,7 +3145,8 @@
         "title": "İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/INSAN-TARIHI-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/INSAN-TARIHI-01.html",
+        "question": "Tarihsel iz ne ölçüde iradî ve kurumsal sorumluluk gösterir?"
       },
       "sourceId": "INSAN-TARIHI-01",
       "sourceVersion": "v09-r01",
@@ -2378,7 +3162,33 @@
         "objective": "Tarihsel iz ne ölçüde iradî ve kurumsal sorumluluk gösterir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Tarihsel iz ne ölçüde iradî ve kurumsal sorumluluk gösterir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2443,7 +3253,8 @@
         "title": "Jeolojik Devirler ve Gelişimin Yönü",
         "version": "v09-r05",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K02.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K02.html",
+        "question": "Hangi örnekleme rakip jeolojik öngörüleri ayırır?"
       },
       "sourceId": "L2-K02",
       "sourceVersion": "v09-r05",
@@ -2459,7 +3270,33 @@
         "objective": "Hangi örnekleme rakip jeolojik öngörüleri ayırır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "centralQuestion": "Hangi örnekleme rakip jeolojik öngörüleri ayırır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r05",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2524,7 +3361,8 @@
         "title": "Faillik ve Sorumluluk",
         "version": "v10-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K03.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K03.html",
+        "question": "Faillik bir olayda nasıl kurulur ve sorumluluk nasıl bilinir?"
       },
       "sourceId": "L2-K03",
       "sourceVersion": "v10-r01",
@@ -2540,7 +3378,33 @@
         "objective": "Faillik bir olayda nasıl kurulur ve sorumluluk nasıl bilinir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "centralQuestion": "Faillik bir olayda nasıl kurulur ve sorumluluk nasıl bilinir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2605,7 +3469,8 @@
         "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
         "version": "v04-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-FORMAL-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-FORMAL-01.html",
+        "question": "Düzeltilebilir doğrulama hangi koşullarda sonlanır?"
       },
       "sourceId": "Y03-FORMAL-01",
       "sourceVersion": "v04-r01",
@@ -2621,7 +3486,33 @@
         "objective": "Düzeltilebilir doğrulama hangi koşullarda sonlanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "centralQuestion": "Düzeltilebilir doğrulama hangi koşullarda sonlanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v04-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2686,7 +3577,8 @@
         "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-BILIM-DIN-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-BILIM-DIN-01.html",
+        "question": "Bilimsel ve dinî yorumlar hangi koşullarda birbirini sınar?"
       },
       "sourceId": "Y03-BILIM-DIN-01",
       "sourceVersion": "v03-r01",
@@ -2702,7 +3594,33 @@
         "objective": "Bilimsel ve dinî yorumlar hangi koşullarda birbirini sınar?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bilimsel ve dinî yorumlar hangi koşullarda birbirini sınar?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2767,7 +3685,8 @@
         "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
         "version": "v08-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-ENF.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-ENF.html",
+        "question": "Aktarım hatası ile savın yanlışlığı nasıl ayrılır?"
       },
       "sourceId": "L2-ENF",
       "sourceVersion": "v08-r01",
@@ -2783,7 +3702,33 @@
         "objective": "Aktarım hatası ile savın yanlışlığı nasıl ayrılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "centralQuestion": "Aktarım hatası ile savın yanlışlığı nasıl ayrılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v08-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2848,7 +3793,8 @@
         "title": "Bilimsel Kanıttan Sorumlu Kabule",
         "version": "v04-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KANIT-KABUL-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KANIT-KABUL-01.html",
+        "question": "Kanıttan sorumlu kabule hangi gerekçelerle geçilir?"
       },
       "sourceId": "Y03-KANIT-KABUL-01",
       "sourceVersion": "v04-r01",
@@ -2864,7 +3810,33 @@
         "objective": "Kanıttan sorumlu kabule hangi gerekçelerle geçilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kanıttan sorumlu kabule hangi gerekçelerle geçilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v04-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -2929,7 +3901,8 @@
         "title": "Newroza Kawa Uygarlığı",
         "version": "v02-r03",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NEWROZA-KAWA-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NEWROZA-KAWA-01.html",
+        "question": "Tek tek başarılı kurumlar aynı kişinin yaşamında birlikte başarısız olabilir mi?"
       },
       "sourceId": "NEWROZA-KAWA-01",
       "sourceVersion": "v02-r03",
@@ -2945,7 +3918,33 @@
         "objective": "Tek tek başarılı kurumlar aynı kişinin yaşamında birlikte başarısız olabilir mi?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "centralQuestion": "Tek tek başarılı kurumlar aynı kişinin yaşamında birlikte başarısız olabilir mi?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v02-r03",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3010,7 +4009,8 @@
         "title": "Rabûn Yönetim Modeli",
         "version": "v11-r03",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A10.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A10.html",
+        "question": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?"
       },
       "sourceId": "A10",
       "sourceVersion": "v11-r03",
@@ -3026,7 +4026,33 @@
         "objective": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "centralQuestion": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v11-r03",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3091,7 +4117,8 @@
         "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
         "version": "v09-r02",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A11.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A11.html",
+        "question": "Katkı hangi aşamalarda karara etki edebilir?"
       },
       "sourceId": "A11",
       "sourceVersion": "v09-r02",
@@ -3107,7 +4134,33 @@
         "objective": "Katkı hangi aşamalarda karara etki edebilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "centralQuestion": "Katkı hangi aşamalarda karara etki edebilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r02",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3172,7 +4225,8 @@
         "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
         "version": "v10-r02",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A22.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A22.html",
+        "question": "Rol, belirli bir işlemden sorumluluğu ne zaman destekler?"
       },
       "sourceId": "A22",
       "sourceVersion": "v10-r02",
@@ -3188,7 +4242,33 @@
         "objective": "Rol, belirli bir işlemden sorumluluğu ne zaman destekler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "centralQuestion": "Rol, belirli bir işlemden sorumluluğu ne zaman destekler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r02",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3253,7 +4333,8 @@
         "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
         "version": "v08-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A18.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A18.html",
+        "question": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?"
       },
       "sourceId": "A18",
       "sourceVersion": "v08-r01",
@@ -3269,7 +4350,33 @@
         "objective": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "centralQuestion": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v08-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3334,7 +4441,8 @@
         "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
         "version": "v08-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A20.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A20.html",
+        "question": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?"
       },
       "sourceId": "A20",
       "sourceVersion": "v08-r01",
@@ -3350,7 +4458,33 @@
         "objective": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "centralQuestion": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v08-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3415,7 +4549,8 @@
         "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A19.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A19.html",
+        "question": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?"
       },
       "sourceId": "A19",
       "sourceVersion": "v09-r01",
@@ -3431,7 +4566,33 @@
         "objective": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3496,7 +4657,8 @@
         "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
         "version": "v01-r02",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-RAB-C14.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-RAB-C14.html",
+        "question": "Newroza Kawa, komşu toplumlarla su, göç ve ticaret konularında hangi anlaşma ve uyuşmazlık çözümü usullerini benimser?"
       },
       "sourceId": "NK-RAB-C14",
       "sourceVersion": "v01-r02",
@@ -3512,7 +4674,33 @@
         "objective": "Newroza Kawa, komşu toplumlarla su, göç ve ticaret konularında hangi anlaşma ve uyuşmazlık çözümü usullerini benimser?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "centralQuestion": "Newroza Kawa, komşu toplumlarla su, göç ve ticaret konularında hangi anlaşma ve uyuşmazlık çözümü usullerini benimser?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r02",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3577,7 +4765,8 @@
         "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
         "version": "v05-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A25.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A25.html",
+        "question": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?"
       },
       "sourceId": "A25",
       "sourceVersion": "v05-r01",
@@ -3593,7 +4782,33 @@
         "objective": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "centralQuestion": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v05-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3658,7 +4873,8 @@
         "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A21.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A21.html",
+        "question": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?"
       },
       "sourceId": "A21",
       "sourceVersion": "v09-r01",
@@ -3674,7 +4890,33 @@
         "objective": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3739,7 +4981,8 @@
         "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-EMEK-EMANET-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-EMEK-EMANET-01.html",
+        "question": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?"
       },
       "sourceId": "Y03-EMEK-EMANET-01",
       "sourceVersion": "v03-r01",
@@ -3755,7 +4998,33 @@
         "objective": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3820,7 +5089,8 @@
         "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
         "version": "v04-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A27.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A27.html",
+        "question": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?"
       },
       "sourceId": "A27",
       "sourceVersion": "v04-r01",
@@ -3836,7 +5106,33 @@
         "objective": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "centralQuestion": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v04-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3901,7 +5197,8 @@
         "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-OPTIMALLIK-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-OPTIMALLIK-01.html",
+        "question": "Pareto etkinliği adil tercih için ne sağlar?"
       },
       "sourceId": "Y03-OPTIMALLIK-01",
       "sourceVersion": "v03-r01",
@@ -3917,7 +5214,33 @@
         "objective": "Pareto etkinliği adil tercih için ne sağlar?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Pareto etkinliği adil tercih için ne sağlar?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -3982,7 +5305,8 @@
         "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-RABUN-HOLDING-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-RABUN-HOLDING-01.html",
+        "question": "Meclis holdinginde mülkiyet ve gözetim çatışması nasıl saptanır?"
       },
       "sourceId": "Y03-RABUN-HOLDING-01",
       "sourceVersion": "v03-r01",
@@ -3998,7 +5322,33 @@
         "objective": "Meclis holdinginde mülkiyet ve gözetim çatışması nasıl saptanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Meclis holdinginde mülkiyet ve gözetim çatışması nasıl saptanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4063,7 +5413,8 @@
         "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-MABUN-FIN-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-MABUN-FIN-01.html",
+        "question": "Gelir üreten varlıklar uzun vadeli hizmet yükünü ne zaman karşılar?"
       },
       "sourceId": "Y03-MABUN-FIN-01",
       "sourceVersion": "v03-r01",
@@ -4079,7 +5430,33 @@
         "objective": "Gelir üreten varlıklar uzun vadeli hizmet yükünü ne zaman karşılar?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Gelir üreten varlıklar uzun vadeli hizmet yükünü ne zaman karşılar?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4144,7 +5521,8 @@
         "title": "Tahsisattan zamanında kullanılabilir desteğe",
         "version": "v04-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A26.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A26.html",
+        "question": "Tahsis ne zaman zamanında kullanılabilir desteğe dönüşür?"
       },
       "sourceId": "A26",
       "sourceVersion": "v04-r01",
@@ -4160,7 +5538,33 @@
         "objective": "Tahsis ne zaman zamanında kullanılabilir desteğe dönüşür?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "centralQuestion": "Tahsis ne zaman zamanında kullanılabilir desteğe dönüşür?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v04-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4225,7 +5629,8 @@
         "title": "Newroza Kawa Aksiyolojisi",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-AXIO-C08.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-AXIO-C08.html",
+        "question": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?"
       },
       "sourceId": "NK-AXIO-C08",
       "sourceVersion": "v01-r01",
@@ -4241,7 +5646,33 @@
         "objective": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4306,7 +5737,8 @@
         "title": "Fıtrî düzen ve iradî etik",
         "version": "v10-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A07.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A07.html",
+        "question": "Fıtrî düzenden iradî etiğe nasıl geçilir?"
       },
       "sourceId": "A07",
       "sourceVersion": "v10-r01",
@@ -4322,7 +5754,33 @@
         "objective": "Fıtrî düzenden iradî etiğe nasıl geçilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "centralQuestion": "Fıtrî düzenden iradî etiğe nasıl geçilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4387,7 +5845,8 @@
         "title": "Niyet, eylem, sonuç ve sorumluluk",
         "version": "v10-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A08.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A08.html",
+        "question": "Gözlenen sonuçtan niyet ve sorumluluk hakkında ne çıkarılabilir?"
       },
       "sourceId": "A08",
       "sourceVersion": "v10-r01",
@@ -4403,7 +5862,33 @@
         "objective": "Gözlenen sonuçtan niyet ve sorumluluk hakkında ne çıkarılabilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "centralQuestion": "Gözlenen sonuçtan niyet ve sorumluluk hakkında ne çıkarılabilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4468,7 +5953,8 @@
         "title": "Kötülük, faillik ve varlığın daralması",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KOTULUK-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KOTULUK-01.html",
+        "question": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?"
       },
       "sourceId": "Y03-KOTULUK-01",
       "sourceVersion": "v03-r01",
@@ -4484,7 +5970,33 @@
         "objective": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4549,7 +6061,8 @@
         "title": "Ahlaki körlük ve normalleştirme",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-AHLAKI-DIKKAT-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-AHLAKI-DIKKAT-01.html",
+        "question": "Normalleşme ahlaki dikkati nasıl etkiler?"
       },
       "sourceId": "Y03-AHLAKI-DIKKAT-01",
       "sourceVersion": "v03-r01",
@@ -4565,7 +6078,33 @@
         "objective": "Normalleşme ahlaki dikkati nasıl etkiler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Normalleşme ahlaki dikkati nasıl etkiler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4630,7 +6169,8 @@
         "title": "Kültürler arası değer değerlendirmesi",
         "version": "v04-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KULTUR-DEGER-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KULTUR-DEGER-01.html",
+        "question": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?"
       },
       "sourceId": "Y03-KULTUR-DEGER-01",
       "sourceVersion": "v04-r01",
@@ -4646,7 +6186,33 @@
         "objective": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "centralQuestion": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v04-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4711,7 +6277,8 @@
         "title": "Kurucu örneklikten kurumsal ölçütlere",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-ORNEKLIK-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-ORNEKLIK-01.html",
+        "question": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?"
       },
       "sourceId": "Y03-ORNEKLIK-01",
       "sourceVersion": "v03-r01",
@@ -4727,7 +6294,33 @@
         "objective": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4792,7 +6385,8 @@
         "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
         "version": "v10-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A09.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A09.html",
+        "question": "Nihai hesap verme etik hükmü nasıl etkiler?"
       },
       "sourceId": "A09",
       "sourceVersion": "v10-r01",
@@ -4808,7 +6402,33 @@
         "objective": "Nihai hesap verme etik hükmü nasıl etkiler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "centralQuestion": "Nihai hesap verme etik hükmü nasıl etkiler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v10-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4873,7 +6493,8 @@
         "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
         "version": "v08-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A23.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A23.html",
+        "question": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?"
       },
       "sourceId": "A23",
       "sourceVersion": "v08-r01",
@@ -4889,7 +6510,33 @@
         "objective": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "centralQuestion": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v08-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -4954,7 +6601,8 @@
         "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A24.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A24.html",
+        "question": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?"
       },
       "sourceId": "A24",
       "sourceVersion": "v09-r01",
@@ -4970,7 +6618,33 @@
         "objective": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5035,7 +6709,8 @@
         "title": "Sağlık ve İnsan Bütünlüğü",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-HEALTH-C12.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-HEALTH-C12.html",
+        "question": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?"
       },
       "sourceId": "NK-HEALTH-C12",
       "sourceVersion": "v01-r01",
@@ -5051,7 +6726,33 @@
         "objective": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5116,7 +6817,8 @@
         "title": "Aile ve Toplumsal Gelişim",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-SOC-C10.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-SOC-C10.html",
+        "question": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?"
       },
       "sourceId": "NK-SOC-C10",
       "sourceVersion": "v01-r01",
@@ -5132,7 +6834,33 @@
         "objective": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5197,7 +6925,8 @@
         "title": "Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği",
         "version": "v03-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-TASIYICI-OZERKLIK-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-TASIYICI-OZERKLIK-01.html",
+        "question": "Destek düzeni hangi koşullarda özerkliği korur?"
       },
       "sourceId": "Y03-TASIYICI-OZERKLIK-01",
       "sourceVersion": "v03-r01",
@@ -5213,7 +6942,33 @@
         "objective": "Destek düzeni hangi koşullarda özerkliği korur?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "centralQuestion": "Destek düzeni hangi koşullarda özerkliği korur?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v03-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5278,7 +7033,8 @@
         "title": "Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik",
         "version": "v08-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A16.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A16.html",
+        "question": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?"
       },
       "sourceId": "A16",
       "sourceVersion": "v08-r01",
@@ -5294,7 +7050,33 @@
         "objective": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "centralQuestion": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v08-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5359,7 +7141,8 @@
         "title": "İkinci Estetik Değerlendirme Ne Ekler?",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A17.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A17.html",
+        "question": "İkinci değerlendirme estetik yargıya ne ekler?"
       },
       "sourceId": "A17",
       "sourceVersion": "v09-r01",
@@ -5375,7 +7158,33 @@
         "objective": "İkinci değerlendirme estetik yargıya ne ekler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "İkinci değerlendirme estetik yargıya ne ekler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5440,7 +7249,8 @@
         "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ART-C15.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ART-C15.html",
+        "question": "Sanatın özgürce üretilmesini, bağımsız ölçütlerle desteklenmesini ve farklı dillerde kamusal erişimi hangi kurumlar sağlar?"
       },
       "sourceId": "NK-ART-C15",
       "sourceVersion": "v01-r01",
@@ -5456,7 +7266,33 @@
         "objective": "Sanatın özgürce üretilmesini, bağımsız ölçütlerle desteklenmesini ve farklı dillerde kamusal erişimi hangi kurumlar sağlar?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Sanatın özgürce üretilmesini, bağımsız ölçütlerle desteklenmesini ve farklı dillerde kamusal erişimi hangi kurumlar sağlar?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5521,7 +7357,8 @@
         "title": "Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı",
         "version": "v04-r03",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANADOLU-MILLET-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANADOLU-MILLET-01.html",
+        "question": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?"
       },
       "sourceId": "ANADOLU-MILLET-01",
       "sourceVersion": "v04-r03",
@@ -5537,7 +7374,33 @@
         "objective": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "centralQuestion": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v04-r03",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5602,7 +7465,8 @@
         "title": "Ekoloji ve Uygarlık",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ECO-C11.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ECO-C11.html",
+        "question": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?"
       },
       "sourceId": "NK-ECO-C11",
       "sourceVersion": "v01-r01",
@@ -5618,7 +7482,33 @@
         "objective": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5683,7 +7573,8 @@
         "title": "Temel Altyapı ve Afet Dayanıklılığı",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ECO-C16.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ECO-C16.html",
+        "question": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?"
       },
       "sourceId": "NK-ECO-C16",
       "sourceVersion": "v01-r01",
@@ -5699,7 +7590,33 @@
         "objective": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5764,7 +7681,8 @@
         "title": "Rasterast Toplumsal Yaklaşımı",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-RAS-C09.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-RAS-C09.html",
+        "question": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?"
       },
       "sourceId": "NK-RAS-C09",
       "sourceVersion": "v01-r01",
@@ -5780,7 +7698,33 @@
         "objective": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5845,7 +7789,8 @@
         "title": "Kayıtlı Uyarıdan Uygulanmış Düzeltmeye",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K01.html",
+        "question": "Kayıtlı uyarı ne zaman düzeltmeyle sonuçlanır?"
       },
       "sourceId": "L2-K01",
       "sourceVersion": "v09-r01",
@@ -5861,7 +7806,33 @@
         "objective": "Kayıtlı uyarı ne zaman düzeltmeyle sonuçlanır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kayıtlı uyarı ne zaman düzeltmeyle sonuçlanır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -5926,7 +7897,8 @@
         "title": "Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı",
         "version": "v09-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L3-01.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L3-01.html",
+        "question": "Kanıt düzeltmesi ne zaman kurumsal telafi gerektirir?"
       },
       "sourceId": "L3-01",
       "sourceVersion": "v09-r01",
@@ -5942,7 +7914,33 @@
         "objective": "Kanıt düzeltmesi ne zaman kurumsal telafi gerektirir?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kanıt düzeltmesi ne zaman kurumsal telafi gerektirir?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v09-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {
@@ -6007,7 +8005,8 @@
         "title": "Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme",
         "version": "v01-r01",
         "language": "tr",
-        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-HIST-C13.html"
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-HIST-C13.html",
+        "question": "Kurumsal dönüşümle çöküş hangi bağımsız göstergelerde ayrılır?"
       },
       "sourceId": "NK-HIST-C13",
       "sourceVersion": "v01-r01",
@@ -6023,7 +8022,33 @@
         "objective": "Kurumsal dönüşümle çöküş hangi bağımsız göstergelerde ayrılır?",
         "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
         "outputs": [],
-        "conceptUses": []
+        "conceptUses": [],
+        "narrativeBrief": {
+          "state": "DRAFT",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "centralQuestion": "Kurumsal dönüşümle çöküş hangi bağımsız göstergelerde ayrılır?",
+          "whyItMatters": "",
+          "scenarioKind": null,
+          "familiarScenario": "",
+          "currentApproach": {
+            "description": "",
+            "sourceLocator": ""
+          },
+          "proposedRoute": "",
+          "distinctiveContribution": "",
+          "contributionType": null,
+          "routeStatus": null,
+          "practicalUse": "",
+          "conditionsAndLimits": "",
+          "claimEvidence": [],
+          "review": {
+            "state": "PENDING",
+            "sourceVersion": "v01-r01",
+            "planRevision": 1,
+            "evidence": []
+          }
+        }
       },
       "conceptVersions": {},
       "stages": {

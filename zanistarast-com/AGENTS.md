@@ -34,3 +34,7 @@ These instructions apply when this project is opened in a new working chat. Reco
 ## Makale külliyatı, seri ve kavram kullanımı
 
 Her `.com` makale planlama ve revizyon oturumunda [37 — makale külliyatı, medya serileri ve kavramların yeniden kullanımı](../docs/zanistarast-com/37-corpus-media-series-and-concept-reuse.md) kararını da oku. Mevcut 75 ve gelecek makaleleri doğrulanmış kimlik ve kesin kaynak sürümüyle, önce format seçerek planla; 75 kaydın tümü doğrulanmadan eşleşme tamamlandı deme. Gerektiğinde bölümlü seri kur; 12/21 dakika hedefleri dolgu veya zorunlu video kotası değildir. Temel kavramın tam kaynak anlatımını, kısa hatırlatma ve bağlamsal genişletmeden ayır; gerekli öncülü mevcut akışta açıkla. Gerçek yayın hedeflerini ve kaynak/açıklama sürümü bağlarını izle. Aşama işaretini bütün eserin tamamlanmasıyla karıştırma; yalnız somut bitiş kanıtıyla işaretle ve kaynak değişiminde etkilenen incelemeleri yeniden aç.
+
+## Ana meseleye odaklanan metin ve senaryo
+
+Her makale ve gerekli her bölüm için [38 — ana mesele ve genel izleyiciye anlatım](../docs/zanistarast-com/38-main-question-and-public-narrative.md) kararını uygula. Önce insanların neden ilgileneceği soru, mevcut yaklaşım, makalenin önerdiği yol, gerçek fark/katkı ve kullanım/sınırları kaynaklarıyla belirle. Sonra konuya özgü sade anlatım metni ve seçilen formata uygun sahne/görsel planı yaz. Aynı akademik özeti seslendirme; bütün videolara aynı olay örgüsünü kopyalama. `plan.narrativeBrief` incelenmeden plan hazır sayılmaz. Başlık veya katalog sorusundan kanıtlanmış çözüm uydurma.

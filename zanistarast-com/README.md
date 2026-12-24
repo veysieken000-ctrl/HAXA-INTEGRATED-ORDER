@@ -118,3 +118,7 @@ Read [AGENTS.md](AGENTS.md), [standard 34](../docs/zanistarast-com/34-rasterast-
 ## Makale külliyatı ve medya serileri
 
 [37 — Makale külliyatı, medya serileri ve kavramların yeniden kullanımı](../docs/zanistarast-com/37-corpus-media-series-and-concept-reuse.md), mevcut 75 ve gelecekte eklenecek makaleler için kesin kaynak sürümüne bağlı, önce formatı belirleyen planlama düzenidir. Gerekçeli bölümleme, esnek 12/21 dakika hedefleri, temel kavramın kaynak anlatımına bağlı yeniden kullanım ve gerçek yayın bağlantıları bu kararda tanımlanır. Kapsam sayısı doğrulanmış envanter eşleşmesi değildir; plan veya aşama işareti bütün eserin üretildiği, incelendiği veya yayımlandığı anlamına gelmez.
+
+## Public narrative focus
+
+[Decision 38](../docs/zanistarast-com/38-main-question-and-public-narrative.md) requires a source-reviewed audience brief and topic-specific text/scenario for each article or meaningful episode. Start with its main human question and actual contribution; compare existing approaches fairly. The [working template](series/NARRATIVE-BRIEF-TEMPLATE.md) is a checklist, not a finished script.

@@ -19,12 +19,26 @@ const publicUrl=x=>{if(!text(x)||/[\u0000-\u001f\u007f]/u.test(x))return null;tr
 const keyFor=s=>JSON.stringify([s.id??s.code,s.language]);
 const pending=(sourceVersion,planRevision)=>({state:"PENDING",sourceVersion,planRevision,evidence:[]});
 const stages=(sourceVersion,planRevision)=>Object.fromEntries(SERIES_STAGES.map(s=>[s,pending(sourceVersion,planRevision)]));
+export function createNarrativeBrief(sourceVersion,planRevision,question=""){
+ return {state:"DRAFT",sourceVersion,planRevision,centralQuestion:question,whyItMatters:"",scenarioKind:null,familiarScenario:"",currentApproach:{description:"",sourceLocator:""},proposedRoute:"",distinctiveContribution:"",contributionType:null,routeStatus:null,practicalUse:"",conditionsAndLimits:"",claimEvidence:[],review:pending(sourceVersion,planRevision)};
+}
+export function validateNarrativeBrief(entry){
+ const brief=entry?.plan?.narrativeBrief,errors=[];
+ if(!record(brief)||brief.sourceVersion!==entry?.sourceVersion||brief.planRevision!==entry?.planRevision)return {valid:false,errors:["NARRATIVE_BRIEF_BINDING_REQUIRED"]};
+ for(const key of ["centralQuestion","whyItMatters","familiarScenario","proposedRoute","distinctiveContribution","practicalUse","conditionsAndLimits"])if(!text(brief[key]))errors.push(`NARRATIVE_FIELD_REQUIRED:${key}`);
+ if(!["REAL_CASE","FICTION","THOUGHT_EXPERIMENT","DIRECT_EXPLANATION"].includes(brief.scenarioKind))errors.push("NARRATIVE_SCENARIO_KIND_REQUIRED");
+ if(!text(brief.currentApproach?.description)||!text(brief.currentApproach?.sourceLocator))errors.push("CURRENT_APPROACH_SOURCE_REQUIRED");
+ if(!["CONCEPTUAL","METHOD","EMPIRICAL","CONDITIONAL_MODEL","APPLICATION_PROPOSAL","RESEARCH_ROUTE"].includes(brief.contributionType)||!["DEMONSTRATED","CONDITIONAL","PROPOSED","INTERPRETIVE"].includes(brief.routeStatus))errors.push("CONTRIBUTION_SCOPE_REQUIRED");
+ if(!Array.isArray(brief.claimEvidence)||!brief.claimEvidence.length||brief.claimEvidence.some(x=>!text(x?.claim)||!text(x?.sourceLocator)))errors.push("NARRATIVE_CLAIM_EVIDENCE_REQUIRED");
+ if(brief.state!=="REVIEWED"||!passed(brief.review,entry))errors.push("NARRATIVE_REVIEW_REQUIRED");
+ return {valid:errors.length===0,errors};
+}
 
 function sourceRecord(input){
  if(!record(input))return null;
  const id=text(input.id),code=text(input.code);
  if(!id&&!code)return null;
- return {id,code,title:text(input.title)??"",version:version(own(input,"sourceVersion")?input.sourceVersion:input.version),language:text(input.language)?.toLowerCase()??null,publicUrl:publicUrl(input.publicUrl)};
+ return {id,code,title:text(input.title)??"",version:version(own(input,"sourceVersion")?input.sourceVersion:input.version),language:text(input.language)?.toLowerCase()??null,publicUrl:publicUrl(input.publicUrl),...(text(input.question)?{question:text(input.question)}:{})};
 }
 function inventory(catalog){
  const records=Array.isArray(catalog)?catalog:catalog?.sources??catalog?.records;
@@ -41,7 +55,7 @@ function inventory(catalog){
 }
 function freshEntry(source,conflict=false){
  const sourceId=source.id??source.code;
- return {key:keyFor(source),source,sourceId,sourceVersion:source.version,language:source.language,active:true,catalogConflict:conflict,planRevision:1,plan:{state:"DRAFT",sourceVersion:source.version,revision:1,audience:"",objective:"",rationale:"",outputs:[],conceptUses:[]},conceptVersions:{},conceptBindings:{},stages:stages(source.version,1),outputs:[],audit:[]};
+ return {key:keyFor(source),source,sourceId,sourceVersion:source.version,language:source.language,active:true,catalogConflict:conflict,planRevision:1,plan:{state:"DRAFT",sourceVersion:source.version,revision:1,audience:"",objective:source.question??"",rationale:"",narrativeBrief:createNarrativeBrief(source.version,1,source.question??""),outputs:[],conceptUses:[]},conceptVersions:{},conceptBindings:{},stages:stages(source.version,1),outputs:[],audit:[]};
 }
 function queueResult(entries,baselineCount,inv,conceptVersions={}){
  const active=entries.filter(e=>e.active),articleCount=new Set(active.map(e=>e.sourceId)).size;
@@ -75,10 +89,11 @@ export function syncSeriesQueue(queue,catalog){
    const nextRevision=revision(entry.planRevision)?entry.planRevision+1:1;
    entry.audit=[...list(entry.audit),{event:"SOURCE_VERSION_CHANGED",fromVersion:entry.sourceVersion,toVersion:current.version,previous:clone(previous)}];
    entry.sourceVersion=current.version;entry.planRevision=nextRevision;
-   entry.plan={...entry.plan,state:"DRAFT",sourceVersion:current.version,revision:nextRevision};
+   entry.plan={...entry.plan,state:"DRAFT",sourceVersion:current.version,revision:nextRevision,narrativeBrief:createNarrativeBrief(current.version,nextRevision,current.question??"")};
    entry.stages=stages(current.version,nextRevision);entry.outputs=[];
   }
   entry.key=key;entry.source=current;entry.language=current.language;entry.active=true;entry.catalogConflict=inv.conflicts.has(key);
+  if(!record(entry.plan.narrativeBrief))entry.plan.narrativeBrief=createNarrativeBrief(current.version,entry.planRevision,current.question??entry.plan.objective??"");
   entries.push(entry);
  }
  for(const [key,s]of remaining)entries.push(freshEntry(s,inv.conflicts.has(key)));
@@ -112,6 +127,7 @@ export function validateEpisodePlan(entry,conceptCatalog=[]){
  if(!text(entry?.sourceId)||!text(entry?.language)||!version(entry?.sourceVersion))errors.push("SOURCE_IDENTITY_OR_VERSION_REQUIRED");
  if(!revision(entry?.planRevision)||!record(plan)||plan.sourceVersion!==entry?.sourceVersion||plan.revision!==entry?.planRevision)errors.push("PLAN_BINDING_INVALID");
  for(const field of ["audience","objective","rationale"])if(!text(plan?.[field]))errors.push(`PLAN_FIELD_REQUIRED:${field}`);
+ const narrative=validateNarrativeBrief(entry);if(!narrative.valid)errors.push(...narrative.errors);
  if(!Array.isArray(plan?.outputs)||!plan.outputs.length)errors.push("PLANNED_OUTPUTS_REQUIRED");
  const outputs=list(plan?.outputs),ids=outputs.map(o=>o?.id);
  if(!unique(ids)||outputs.some(o=>!record(o)||!text(o.id)))errors.push("PLANNED_OUTPUT_IDS_INVALID");

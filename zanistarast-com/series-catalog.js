@@ -7,7 +7,7 @@ export function projectArticleCatalog(input,{baseUrl="https://veysieken000-ctrl.
  const records=input.articles.map(article=>{
   if(!article||typeof article!=="object"||!value(article.key??article.code))throw new TypeError("REAL_ARTICLE_ID_REQUIRED");
   const path=relative(article.route),readings=(Array.isArray(article.full_text)?article.full_text:[]).filter(x=>value(x?.language)&&relative(x.path)).map(x=>({language:x.language,path:x.path,url:new URL(x.path,base).href}));
-  return {id:value(article.key)??value(article.code),code:value(article.code),title:value(article.title)??value(article.title_en)??"",version:value(article.public_version),language,publicUrl:path?new URL(path,base).href:null,doi:value(article.doi),corpusOrder:Number.isInteger(article.corpus_order)?article.corpus_order:null,availableLanguages:readings.map(x=>x.language),publicReadings:readings};
+  return {id:value(article.key)??value(article.code),code:value(article.code),title:value(article.title)??value(article.title_en)??"",question:value(article.question),version:value(article.public_version),language,publicUrl:path?new URL(path,base).href:null,doi:value(article.doi),corpusOrder:Number.isInteger(article.corpus_order)?article.corpus_order:null,availableLanguages:readings.map(x=>x.language),publicReadings:readings};
  });
  return {schemaVersion:1,baselineCount:75,autoIncludeNew:true,sourceCatalogVersion:value(input.version),sourceCatalogUpdatedOn:value(input.updated_on),note:"Public source inventory only; media production and admission remain separate.",records};
 }

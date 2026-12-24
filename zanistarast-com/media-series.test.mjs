@@ -11,6 +11,7 @@ const stageReceipt=entry=>({state:"PASS",sourceVersion:entry.sourceVersion,planR
 function completedEntry(entry){
  const result=copy(entry);
  result.plan={...result.plan,state:"READY",audience:"A reader without prior specialist knowledge",objective:"Understand the stated comparison",rationale:"A table gives the exact comparison without an unnecessary film.",outputs:[{id:"comparison",kind:"table",required:true,rationale:"Compare the stated conditions."}],conceptUses:[]};
+ result.plan.narrativeBrief={state:"REVIEWED",sourceVersion:result.sourceVersion,planRevision:result.planRevision,centralQuestion:"Which of these stated conditions applies?",whyItMatters:"A person can choose a suitable route in the example.",scenarioKind:"THOUGHT_EXPERIMENT",familiarScenario:"A synthetic choice between two explicitly stated conditions.",currentApproach:{description:"The synthetic baseline groups the two conditions together.",sourceLocator:"fixture source, section 1"},proposedRoute:"Compare the stated conditions separately.",distinctiveContribution:"The example makes the conditional difference visible.",contributionType:"CONDITIONAL_MODEL",routeStatus:"CONDITIONAL",practicalUse:"Clarify the choice within the synthetic example.",conditionsAndLimits:"Only the two stipulated conditions; no empirical superiority claim.",claimEvidence:[{claim:"The two stated conditions differ.",sourceLocator:"fixture source, section 2"}],review:stageReceipt(result)};
  result.stages=Object.fromEntries(SERIES_STAGES.map(s=>[s,stageReceipt(result)]));
  const binding={sourceVersion:result.sourceVersion,planRevision:result.planRevision,outputId:"comparison",outputVersion:"output-v1",mediaVersion:"artifact-v1",evidence:["fixtures/final-output-review.json"]};
  result.outputs=[{id:"comparison",kind:"table",outputVersion:"output-v1",mediaVersion:"artifact-v1",final:true,artifactType:"FINAL_OUTPUT",artifact:"fixtures/comparison-final.csv",production:{...binding,state:"PASS"},review:{...binding,state:"PASS"},release:{...binding,valid:true,admission:"ADMITTED",state:"PUBLISHED",publicUrl:"https://example.org/media/comparison",publishedAt:"2026-12-24T12:00:00.000Z"},liveCheck:{...binding,state:"PASS",publicUrl:"https://example.org/media/comparison",checkedAt:"2026-12-24T12:01:00.000Z"}}];
@@ -48,6 +49,9 @@ assert.throws(()=>createSeriesQueue({notAnInventory:[]}),TypeError);
 
 const ready=completedEntry(queue.entries[0]);
 assert.equal(entryProgress(ready).checked,true);
+for(const change of [e=>{delete e.plan.narrativeBrief;},e=>{e.plan.narrativeBrief.centralQuestion="";},e=>{e.plan.narrativeBrief.distinctiveContribution="";},e=>{e.plan.narrativeBrief.currentApproach.sourceLocator="";},e=>{e.plan.narrativeBrief.claimEvidence=[];},e=>{e.plan.narrativeBrief.review.sourceVersion="old";},e=>{e.plan.narrativeBrief.routeStatus=null;}]){
+ const candidate=copy(ready);change(candidate);assert.equal(validateEpisodePlan(candidate).valid,false,"generic topic headings or unsupported contribution labels are not an audience narrative brief");assert.equal(entryProgress(candidate).checked,false);
+}
 assert.deepEqual([entryProgress(ready).producedOutputs,entryProgress(ready).reviewedOutputs,entryProgress(ready).publishedOutputs,entryProgress(ready).liveOutputs],[1,1,1,1]);
 assert.equal(entryProgress(ready).requiredOutputs,1,"a static article need not have video outputs");
 assert.equal(validateEpisodePlan(ready,[]).scientificValidation,false);
