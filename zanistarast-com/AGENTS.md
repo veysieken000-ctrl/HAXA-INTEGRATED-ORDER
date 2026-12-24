@@ -4,7 +4,8 @@ Before .com content planning, media generation or production changes, read:
 
 1. `../docs/zanistarast-com/34-rasterast-documentary-production-standard.md`
 2. `../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md`
-3. Relevant locked decisions, especially 13–17, 24, 29 and 32.
+3. [Approved Newroza Kawa visual style — decision 36](../docs/zanistarast-com/36-approved-newroza-kawa-visual-style.md).
+4. Relevant locked decisions, especially 13–17, 24, 29 and 32.
 
 ## Mandatory sequence
 

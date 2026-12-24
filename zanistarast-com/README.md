@@ -113,4 +113,4 @@ The additive [2026-12-24 documentary and video production standard](../docs/zani
 
 ## Start every .com working session here
 
-Read [AGENTS.md](AGENTS.md), [standard 34](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md) and [decision 35](../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md). Each article needs its own reviewed format/visual plan before production. Contemporary Newroza Kawa design and authorized private presenter references follow those instructions; private portraits and identifying profile details stay outside the public repository.
+Read [AGENTS.md](AGENTS.md), [standard 34](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md), [decision 35](../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md) and [approved visual style 36](../docs/zanistarast-com/36-approved-newroza-kawa-visual-style.md). Each article needs its own reviewed format/visual plan before production. Contemporary Newroza Kawa design and authorized private presenter references follow those instructions; private portraits and identifying profile details stay outside the public repository.
