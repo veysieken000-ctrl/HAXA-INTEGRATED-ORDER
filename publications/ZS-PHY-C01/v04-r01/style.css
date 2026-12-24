@@ -1,0 +1,9 @@
+html{color:#14283d;background:#f7f9fc}
+body{font:18px/1.65 system-ui,sans-serif;max-width:62rem;margin:2rem auto;padding:0 1.2rem}
+h1,h2{line-height:1.25}a{color:#15548a;text-underline-offset:.18em}
+.publication-nav,.downloads{display:flex;gap:.6rem 1rem;flex-wrap:wrap}
+.publication-nav{border-bottom:1px solid #b7c9d9;padding:.8rem 0}
+.language-card{background:#fff;border:1px solid #b7c9d9;border-radius:.65rem;padding:.8rem 1.2rem;margin:1rem 0}
+.downloads a{display:inline-flex;min-height:44px;align-items:center}
+a:focus-visible{outline:3px solid #26628c;outline-offset:4px}
+@media(max-width:540px){body{margin:1rem auto;padding:0 1rem}}

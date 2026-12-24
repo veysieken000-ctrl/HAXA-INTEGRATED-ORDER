@@ -23,7 +23,7 @@
     ]
   },
   "downstream_queue": null,
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-24",
   "timezone": "Europe/Istanbul",
   "protocol": "PUBLICATION-PIPELINE.json",
   "authoritative_rows": "ordered_items",
@@ -32,15 +32,20 @@
     "scientific_version"
   ],
   "content_scope": "public_publication_metadata",
-  "next_queue_key": null,
-  "next_item": null,
+  "next_queue_key": "ZS-PHY-C01@v04-r01",
+  "next_item": {
+    "queue_position": 12,
+    "article_id": "ZS-PHY-C01",
+    "scientific_version": "v04-r01",
+    "queue_key": "ZS-PHY-C01@v04-r01"
+  },
   "next_ready_queue_key": null,
   "counts": {
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "completed": 73,
-    "unchecked": 0
+    "completed": 72,
+    "unchecked": 1
   },
   "ordered_items": [
     {
@@ -1126,10 +1131,10 @@
       "legacy_number": null,
       "phase": "ZS",
       "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
-      "scientific_version": "v02-r01",
-      "queue_key": "ZS-PHY-C01@v02-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v04-r01",
+      "queue_key": "ZS-PHY-C01@v04-r01",
+      "checked": false,
+      "status": "PENDING_SHOWCASE_AND_LIVE_VERIFICATION",
       "claim": null,
       "article_route": "makaleler/ZS-PHY-C01.html",
       "required_languages": [
@@ -1137,8 +1142,8 @@
         "tr",
         "kmr"
       ],
-      "published_version_doi": "10.5281/zenodo.25286076",
-      "zenodo_record_url": "https://zenodo.org/records/25286076",
+      "published_version_doi": "10.5281/zenodo.25613945",
+      "zenodo_record_url": "https://zenodo.org/records/25613945",
       "current_public_version": "v02-r01",
       "current_reading_route": "publications/ZS-PHY-C01/v02-r01/index.html",
       "history": [
@@ -1156,238 +1161,309 @@
               "checked_at": "2026-12-14T23:18:25.741687+00:00"
             }
           }
+        },
+        {
+          "kind": "PREVIOUS_RESEARCH_SITE_VERSION",
+          "row": {
+            "queue_position": 12,
+            "execution_order": 12,
+            "article_id": "ZS-PHY-C01",
+            "code": "ZS-PHY-C01",
+            "legacy_number": null,
+            "phase": "ZS",
+            "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
+            "scientific_version": "v02-r01",
+            "queue_key": "ZS-PHY-C01@v02-r01",
+            "checked": true,
+            "status": "LIVE_PUBLICATION_VERIFIED",
+            "claim": null,
+            "article_route": "makaleler/ZS-PHY-C01.html",
+            "required_languages": [
+              "en",
+              "tr",
+              "kmr"
+            ],
+            "published_version_doi": "10.5281/zenodo.25286076",
+            "zenodo_record_url": "https://zenodo.org/records/25286076",
+            "current_public_version": "v02-r01",
+            "current_reading_route": "publications/ZS-PHY-C01/v02-r01/index.html",
+            "source_repository": "veysieken000-ctrl/hebun-zanabun",
+            "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+            "source_publication_record": "publications/ZS-PHY-C01/v02-r01/PUBLICATION.json",
+            "target_version": "v02-r01",
+            "target_reading_route": "publications/ZS-PHY-C01/v02-r01/index.html",
+            "showcase_stage_complete": true,
+            "upstream_checked": true,
+            "handoff_state": "TERMINAL_STAGE",
+            "public_files": [
+              {
+                "file": "CITATION.bib",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/CITATION.bib",
+                "bytes": 340,
+                "sha256": "074551c3ee0c4c8714e127bb4832cd4a8d9a2ff7837af2cdd6ae6b95959c7e9a",
+                "format": "BIB",
+                "path": "publications/ZS-PHY-C01/v02-r01/CITATION.bib",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "ba1df80b149496a2a325c5fd0b407f1156843180",
+                "zenodo_url": "https://zenodo.org/records/25286076/files/CITATION.bib?download=1"
+              },
+              {
+                "file": "LICENSE.txt",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/LICENSE.txt",
+                "bytes": 139,
+                "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+                "format": "TXT",
+                "path": "publications/ZS-PHY-C01/v02-r01/LICENSE.txt",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915",
+                "zenodo_url": "https://zenodo.org/records/25286076/files/LICENSE.txt?download=1"
+              },
+              {
+                "file": "ZS-PHY-C01-EN-v02-r01.docx",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.docx",
+                "bytes": 350232,
+                "sha256": "7892561d2d60ea46ee8705db7e89933564d27e44a308a39f1d69d62e54b3df83",
+                "language": "en",
+                "format": "DOCX",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.docx",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "a5e2f2e1526f06da904aca2d181e660658d7a362",
+                "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.docx?download=1"
+              },
+              {
+                "file": "ZS-PHY-C01-EN-v02-r01.fulltext.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.fulltext.json",
+                "bytes": 280338,
+                "sha256": "b093538bb5716505ff1242705ffb48d8b944f562838aa770112e800bec325539",
+                "language": "en",
+                "format": "JSON_FULLTEXT",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.fulltext.json",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "e1cd9929b7a0d3b9ff8ef534c25f3aa97dd49bc5",
+                "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.fulltext.json?download=1"
+              },
+              {
+                "file": "ZS-PHY-C01-EN-v02-r01.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.html",
+                "bytes": 215631,
+                "sha256": "59278dc15b45c5a22af4bc84ed8f894af08c07013f6ae39442ee9d5650951165",
+                "language": "en",
+                "format": "HTML",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.html",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "6298db831c4cbef5eeb3766d5aa232659a1d8606",
+                "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.html?download=1"
+              },
+              {
+                "file": "ZS-PHY-C01-EN-v02-r01.md",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.md",
+                "bytes": 83949,
+                "sha256": "3af1953c79e2072c53fa0879cddbba32da125eae1bf07922276583e8f9b3ebe3",
+                "language": "en",
+                "format": "MD",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.md",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "9ca1e7563671cc0c9a2b8267176e71604811fba9"
+              },
+              {
+                "file": "ZS-PHY-C01-EN-v02-r01.pdf",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.pdf",
+                "bytes": 800929,
+                "sha256": "7096a988e902269a116d0fd5d1765ea0a27ef63dd84a545ac16908075841dd68",
+                "language": "en",
+                "format": "PDF",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.pdf",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "4a693de251d79195d874bbac7496aa12ede1085f",
+                "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.pdf?download=1"
+              },
+              {
+                "file": "ZS-PHY-C01-KU-v02-r01.docx",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.docx",
+                "bytes": 363028,
+                "sha256": "3fdd399369a5683af2ca1c11b8c259159f0254eff6c135b5ca2be0d039c6c820",
+                "language": "kmr",
+                "format": "DOCX",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.docx",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "0cbd15267ba15d10a077947ed816f5d410bb5b00"
+              },
+              {
+                "file": "ZS-PHY-C01-KU-v02-r01.fulltext.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.fulltext.json",
+                "bytes": 296996,
+                "sha256": "21748a342fc66dff3d763be51f1ccda5d251d494dbec2faabd5efc2be6539560",
+                "language": "kmr",
+                "format": "JSON_FULLTEXT",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.fulltext.json",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "074ec64200da8d09adcf81f071409ec577a73c9a"
+              },
+              {
+                "file": "ZS-PHY-C01-KU-v02-r01.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.html",
+                "bytes": 224015,
+                "sha256": "e5162f864a863007cc4e8a0758c02d473025f86458458ae7f14836c2a4a1ccdd",
+                "language": "kmr",
+                "format": "HTML",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.html",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "a9868329f0aeceecad69b2f0a1ecc80965463470"
+              },
+              {
+                "file": "ZS-PHY-C01-KU-v02-r01.md",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.md",
+                "bytes": 92395,
+                "sha256": "416757835eff4c1d3651253103191d7b895dfe080bedaec55e78f06e9a82e0a2",
+                "language": "kmr",
+                "format": "MD",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.md",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "a9eabf92e47d88eb785ce86f8b0a43b3fcbb6a2f"
+              },
+              {
+                "file": "ZS-PHY-C01-KU-v02-r01.pdf",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.pdf",
+                "bytes": 820116,
+                "sha256": "e45737d9ceb5c96cee5374473987d48d13b05a30de00424f409d02c306d88b13",
+                "language": "kmr",
+                "format": "PDF",
+                "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.pdf",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "76527692e361ce3193ef882d155cbc68f090fff3"
+              },
+              {
+                "file": "figures/tidal-en.svg",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/tidal-en.svg",
+                "bytes": 27850,
+                "sha256": "548b2808dc122737edaada7751ea03cca09687f6981fb16d37cda8acde32f8d9",
+                "language": "en",
+                "format": "SVG",
+                "path": "publications/ZS-PHY-C01/v02-r01/figures/tidal-en.svg",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "d0808fd2f0c7f38288adde71b64dcf468416ac34"
+              },
+              {
+                "file": "figures/tidal-ku.svg",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/tidal-ku.svg",
+                "bytes": 27877,
+                "sha256": "a62bc8b67a0d4a93d73ce5fad285d52222949c2e7db2d2bba048892fd7e2b1ab",
+                "language": "kmr",
+                "format": "SVG",
+                "path": "publications/ZS-PHY-C01/v02-r01/figures/tidal-ku.svg",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "a28bc438d794f2029c932e352968fb231a9b3e7a"
+              },
+              {
+                "file": "figures/trace-en.svg",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/trace-en.svg",
+                "bytes": 22689,
+                "sha256": "94b63f06f24c8ed23aaa7aa2b11be6d89b57678f7a7cca57f386a4e584056813",
+                "language": "en",
+                "format": "SVG",
+                "path": "publications/ZS-PHY-C01/v02-r01/figures/trace-en.svg",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "3063d3a155f2100e78daf16bb96bffff8c0d2b6b"
+              },
+              {
+                "file": "figures/trace-ku.svg",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/trace-ku.svg",
+                "bytes": 22741,
+                "sha256": "fb2f1d545995e379783ecf9bb9ca91efe48399f3a2f80c1877444337b2a55eb7",
+                "language": "kmr",
+                "format": "SVG",
+                "path": "publications/ZS-PHY-C01/v02-r01/figures/trace-ku.svg",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "d3be52babf6e084318ea47e74bf7e18ba5039378"
+              },
+              {
+                "file": "figures/transfer-en.svg",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/transfer-en.svg",
+                "bytes": 40143,
+                "sha256": "fb6c593a796c82afe850e1f6dcd0199f87e40a1e3db2871ffb94c0fe571a7df5",
+                "language": "en",
+                "format": "SVG",
+                "path": "publications/ZS-PHY-C01/v02-r01/figures/transfer-en.svg",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "b9b60bbc216f54baba4dabab067b516548214188"
+              },
+              {
+                "file": "figures/transfer-ku.svg",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/transfer-ku.svg",
+                "bytes": 40193,
+                "sha256": "d7732d36b0b1bf3c33a0a4535f2f9e2679d895d5bbec60c4a264f79ef8cb7cbd",
+                "language": "kmr",
+                "format": "SVG",
+                "path": "publications/ZS-PHY-C01/v02-r01/figures/transfer-ku.svg",
+                "repository": "veysieken000-ctrl/hebun-zanabun",
+                "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+                "git_blob": "5b5b07a8cecc280efacd83a6ad3856211eebf66c"
+              }
+            ],
+            "reproducibility_supplements": [
+              {
+                "file": "ZS-PHY-C01-EN-v02-r01-sources.zip",
+                "url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01-sources.zip?download=1",
+                "bytes": 59485,
+                "sha256": "5be01ca7f939b4b91b98da270d5c9e551e1c3ba698126a1f497adb3090d73b0a"
+              }
+            ],
+            "showcase_completion_evidence": {
+              "repository": "veysieken000-ctrl/hebun-zanabun",
+              "commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
+              "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/index.html",
+              "published_version_doi": "10.5281/zenodo.25286076",
+              "remote_readback_exact_files": 29,
+              "live_byte_equal_files": 29
+            },
+            "doi_bearing_publication_language": "en",
+            "matching_turkish_source_verified": true,
+            "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+            "site_publication_commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
+            "completion_evidence": {
+              "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+              "commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
+              "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/index.html",
+              "files": 40,
+              "downloads": 15,
+              "figures": 9,
+              "model_supplements": 1,
+              "published_version_doi": "10.5281/zenodo.25286076",
+              "checked_at": "2026-12-17T15:31:09.895693+00:00",
+              "receipt_path": "publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+              "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
+              "receipt_git_blob": "7a87861aaeafd1c48c5bd44298806870b6e97a7d",
+              "receipt_sha256": "0c138fb2cb67a1f108476ef637e706debc8f9f0331245e9640d25fa16a5b8b5c",
+              "pages_run_id": 50088873562,
+              "pages_conclusion": "success"
+            }
+          }
         }
       ],
       "source_repository": "veysieken000-ctrl/hebun-zanabun",
-      "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-      "source_publication_record": "publications/ZS-PHY-C01/v02-r01/PUBLICATION.json",
-      "target_version": "v02-r01",
-      "target_reading_route": "publications/ZS-PHY-C01/v02-r01/index.html",
-      "showcase_stage_complete": true,
-      "upstream_checked": true,
-      "handoff_state": "TERMINAL_STAGE",
-      "public_files": [
-        {
-          "file": "CITATION.bib",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/CITATION.bib",
-          "bytes": 340,
-          "sha256": "074551c3ee0c4c8714e127bb4832cd4a8d9a2ff7837af2cdd6ae6b95959c7e9a",
-          "format": "BIB",
-          "path": "publications/ZS-PHY-C01/v02-r01/CITATION.bib",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "ba1df80b149496a2a325c5fd0b407f1156843180",
-          "zenodo_url": "https://zenodo.org/records/25286076/files/CITATION.bib?download=1"
-        },
-        {
-          "file": "LICENSE.txt",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/LICENSE.txt",
-          "bytes": 139,
-          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
-          "format": "TXT",
-          "path": "publications/ZS-PHY-C01/v02-r01/LICENSE.txt",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915",
-          "zenodo_url": "https://zenodo.org/records/25286076/files/LICENSE.txt?download=1"
-        },
-        {
-          "file": "ZS-PHY-C01-EN-v02-r01.docx",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.docx",
-          "bytes": 350232,
-          "sha256": "7892561d2d60ea46ee8705db7e89933564d27e44a308a39f1d69d62e54b3df83",
-          "language": "en",
-          "format": "DOCX",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.docx",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "a5e2f2e1526f06da904aca2d181e660658d7a362",
-          "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.docx?download=1"
-        },
-        {
-          "file": "ZS-PHY-C01-EN-v02-r01.fulltext.json",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.fulltext.json",
-          "bytes": 280338,
-          "sha256": "b093538bb5716505ff1242705ffb48d8b944f562838aa770112e800bec325539",
-          "language": "en",
-          "format": "JSON_FULLTEXT",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.fulltext.json",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "e1cd9929b7a0d3b9ff8ef534c25f3aa97dd49bc5",
-          "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.fulltext.json?download=1"
-        },
-        {
-          "file": "ZS-PHY-C01-EN-v02-r01.html",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.html",
-          "bytes": 215631,
-          "sha256": "59278dc15b45c5a22af4bc84ed8f894af08c07013f6ae39442ee9d5650951165",
-          "language": "en",
-          "format": "HTML",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.html",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "6298db831c4cbef5eeb3766d5aa232659a1d8606",
-          "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.html?download=1"
-        },
-        {
-          "file": "ZS-PHY-C01-EN-v02-r01.md",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.md",
-          "bytes": 83949,
-          "sha256": "3af1953c79e2072c53fa0879cddbba32da125eae1bf07922276583e8f9b3ebe3",
-          "language": "en",
-          "format": "MD",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.md",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "9ca1e7563671cc0c9a2b8267176e71604811fba9"
-        },
-        {
-          "file": "ZS-PHY-C01-EN-v02-r01.pdf",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.pdf",
-          "bytes": 800929,
-          "sha256": "7096a988e902269a116d0fd5d1765ea0a27ef63dd84a545ac16908075841dd68",
-          "language": "en",
-          "format": "PDF",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.pdf",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "4a693de251d79195d874bbac7496aa12ede1085f",
-          "zenodo_url": "https://zenodo.org/records/25286076/files/ZS-PHY-C01-EN-v02-r01.pdf?download=1"
-        },
-        {
-          "file": "ZS-PHY-C01-KU-v02-r01.docx",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.docx",
-          "bytes": 363028,
-          "sha256": "3fdd399369a5683af2ca1c11b8c259159f0254eff6c135b5ca2be0d039c6c820",
-          "language": "kmr",
-          "format": "DOCX",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.docx",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "0cbd15267ba15d10a077947ed816f5d410bb5b00"
-        },
-        {
-          "file": "ZS-PHY-C01-KU-v02-r01.fulltext.json",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.fulltext.json",
-          "bytes": 296996,
-          "sha256": "21748a342fc66dff3d763be51f1ccda5d251d494dbec2faabd5efc2be6539560",
-          "language": "kmr",
-          "format": "JSON_FULLTEXT",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.fulltext.json",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "074ec64200da8d09adcf81f071409ec577a73c9a"
-        },
-        {
-          "file": "ZS-PHY-C01-KU-v02-r01.html",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.html",
-          "bytes": 224015,
-          "sha256": "e5162f864a863007cc4e8a0758c02d473025f86458458ae7f14836c2a4a1ccdd",
-          "language": "kmr",
-          "format": "HTML",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.html",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "a9868329f0aeceecad69b2f0a1ecc80965463470"
-        },
-        {
-          "file": "ZS-PHY-C01-KU-v02-r01.md",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.md",
-          "bytes": 92395,
-          "sha256": "416757835eff4c1d3651253103191d7b895dfe080bedaec55e78f06e9a82e0a2",
-          "language": "kmr",
-          "format": "MD",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.md",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "a9eabf92e47d88eb785ce86f8b0a43b3fcbb6a2f"
-        },
-        {
-          "file": "ZS-PHY-C01-KU-v02-r01.pdf",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.pdf",
-          "bytes": 820116,
-          "sha256": "e45737d9ceb5c96cee5374473987d48d13b05a30de00424f409d02c306d88b13",
-          "language": "kmr",
-          "format": "PDF",
-          "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.pdf",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "76527692e361ce3193ef882d155cbc68f090fff3"
-        },
-        {
-          "file": "figures/tidal-en.svg",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/tidal-en.svg",
-          "bytes": 27850,
-          "sha256": "548b2808dc122737edaada7751ea03cca09687f6981fb16d37cda8acde32f8d9",
-          "language": "en",
-          "format": "SVG",
-          "path": "publications/ZS-PHY-C01/v02-r01/figures/tidal-en.svg",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "d0808fd2f0c7f38288adde71b64dcf468416ac34"
-        },
-        {
-          "file": "figures/tidal-ku.svg",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/tidal-ku.svg",
-          "bytes": 27877,
-          "sha256": "a62bc8b67a0d4a93d73ce5fad285d52222949c2e7db2d2bba048892fd7e2b1ab",
-          "language": "kmr",
-          "format": "SVG",
-          "path": "publications/ZS-PHY-C01/v02-r01/figures/tidal-ku.svg",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "a28bc438d794f2029c932e352968fb231a9b3e7a"
-        },
-        {
-          "file": "figures/trace-en.svg",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/trace-en.svg",
-          "bytes": 22689,
-          "sha256": "94b63f06f24c8ed23aaa7aa2b11be6d89b57678f7a7cca57f386a4e584056813",
-          "language": "en",
-          "format": "SVG",
-          "path": "publications/ZS-PHY-C01/v02-r01/figures/trace-en.svg",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "3063d3a155f2100e78daf16bb96bffff8c0d2b6b"
-        },
-        {
-          "file": "figures/trace-ku.svg",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/trace-ku.svg",
-          "bytes": 22741,
-          "sha256": "fb2f1d545995e379783ecf9bb9ca91efe48399f3a2f80c1877444337b2a55eb7",
-          "language": "kmr",
-          "format": "SVG",
-          "path": "publications/ZS-PHY-C01/v02-r01/figures/trace-ku.svg",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "d3be52babf6e084318ea47e74bf7e18ba5039378"
-        },
-        {
-          "file": "figures/transfer-en.svg",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/transfer-en.svg",
-          "bytes": 40143,
-          "sha256": "fb6c593a796c82afe850e1f6dcd0199f87e40a1e3db2871ffb94c0fe571a7df5",
-          "language": "en",
-          "format": "SVG",
-          "path": "publications/ZS-PHY-C01/v02-r01/figures/transfer-en.svg",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "b9b60bbc216f54baba4dabab067b516548214188"
-        },
-        {
-          "file": "figures/transfer-ku.svg",
-          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/figures/transfer-ku.svg",
-          "bytes": 40193,
-          "sha256": "d7732d36b0b1bf3c33a0a4535f2f9e2679d895d5bbec60c4a264f79ef8cb7cbd",
-          "language": "kmr",
-          "format": "SVG",
-          "path": "publications/ZS-PHY-C01/v02-r01/figures/transfer-ku.svg",
-          "repository": "veysieken000-ctrl/hebun-zanabun",
-          "source_commit": "27f245c1381321d63054f44d66e1387f1a535ad0",
-          "git_blob": "5b5b07a8cecc280efacd83a6ad3856211eebf66c"
-        }
-      ],
+      "source_publication_record": "publications/ZS-PHY-C01/v04-r01/PUBLICATION.json",
+      "target_version": "v04-r01",
+      "target_reading_route": "publications/ZS-PHY-C01/v04-r01/index.html",
+      "showcase_stage_complete": false,
+      "upstream_checked": false,
+      "handoff_state": "WAITING_FOR_UPSTREAM_AND_SITE_VERIFICATION",
       "reproducibility_supplements": [
         {
           "file": "ZS-PHY-C01-EN-v02-r01-sources.zip",
@@ -1407,24 +1483,8 @@
       "doi_bearing_publication_language": "en",
       "matching_turkish_source_verified": true,
       "site_publication_receipt": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-      "site_publication_commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
-      "completion_evidence": {
-        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-        "commit": "c687698f3ab38c1d0239d4f6753a06ce6fba1d02",
-        "live_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/index.html",
-        "files": 40,
-        "downloads": 15,
-        "figures": 9,
-        "model_supplements": 1,
-        "published_version_doi": "10.5281/zenodo.25286076",
-        "checked_at": "2026-12-17T15:31:09.895693+00:00",
-        "receipt_path": "publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-        "receipt_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json",
-        "receipt_git_blob": "7a87861aaeafd1c48c5bd44298806870b6e97a7d",
-        "receipt_sha256": "0c138fb2cb67a1f108476ef637e706debc8f9f0331245e9640d25fa16a5b8b5c",
-        "pages_run_id": 50088873562,
-        "pages_conclusion": "success"
-      }
+      "previous_version_doi": "10.5281/zenodo.25286076",
+      "zenodo_stage_complete": true
     },
     {
       "queue_position": 13,
@@ -14708,7 +14768,16 @@
       }
     }
   ],
-  "pending_items": [],
+  "pending_items": [
+    {
+      "queue_position": 12,
+      "article_id": "ZS-PHY-C01",
+      "scientific_version": "v04-r01",
+      "queue_key": "ZS-PHY-C01@v04-r01",
+      "status": "PENDING_SHOWCASE_AND_LIVE_VERIFICATION",
+      "checked": false
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 5,
@@ -16209,7 +16278,7 @@
   ],
   "catalogue_counts": {
     "total": 75,
-    "completed": 75,
-    "unchecked": 0
+    "completed": 74,
+    "unchecked": 1
   }
 }

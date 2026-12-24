@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-13",
+  "kind": "CONDITIONAL_SYMBOLIC_CHECK",
+  "units": "c=1; rho is energy density and p pressure",
+  "fluid_assumptions": [
+    "GR and homogeneous/isotropic FLRW background",
+    "Pressureless nonrelativistic matter and isotropic free massless/ultrarelativistic radiation",
+    "Nonnegative energy densities",
+    "Internal Q transfer, with no additional vacuum component, field stress or modified gravity"
+  ],
+  "mixture_acceleration_bracket": "rho_m + 2*rho_r",
+  "continuity_residual": "0",
+  "conclusion": "These two components alone do not produce accelerated expansion under the stated assumptions.",
+  "canonical_scalar": {
+    "assumptions": "Homogeneous minimally coupled canonical scalar; K>=0, V>=0, K+V>0; K>0 used symbolically and K=0 checked as a limit.",
+    "w": "(K - V)/(K + V)",
+    "w_plus_one_third": "2*(2*K - V)/(3*(K + V))",
+    "component_w_below_minus_one_third": "V>2K",
+    "actual_cosmic_acceleration_requires_total_condition": true,
+    "not_the_Scherrer_k_essence_model": true
+  },
+  "checks": {
+    "dust_w_zero_bracket_rho": true,
+    "radiation_bracket_two_rho": true,
+    "mixture_bracket_rho_m_plus_two_rho_r": true,
+    "mixture_bracket_nonnegative": true,
+    "Q_exchange_conserves_total_energy": true,
+    "canonical_scalar_threshold_identity": true,
+    "canonical_scalar_K_to_zero_limit": true,
+    "canonical_example_V_three_K_gives_w_minus_half": true
+  },
+  "all_checks_passed": true,
+  "new_experiment": false,
+  "data_fit": false,
+  "new_cosmological_model": false,
+  "independent_peer_review": false,
+  "limits": [
+    "No general exclusion of interacting dark sectors.",
+    "Visibility alone does not determine pressure or equation of state.",
+    "The scalar example does not establish a physical identity for ruh, esir or the founder's dark process."
+  ]
+}

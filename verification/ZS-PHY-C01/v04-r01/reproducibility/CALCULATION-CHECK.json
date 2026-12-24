@@ -1,0 +1,164 @@
+{
+  "schema": "zanistarast.conditional-calculation.r03",
+  "as_of": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "version": "v01-r03",
+  "kind": "SYMBOLIC_AND_NUMERICAL_CONDITIONAL_CALCULATIONS",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "quantum_light": "QUANTUM-LIGHT-CHECK.json",
+  "fluid_identities": "DARK-FLUID-CHECK.json",
+  "exchange": {
+    "assumptions": [
+      "GR; spatially flat homogeneous/isotropic FLRW for q from Friedmann",
+      "Pressureless matter; free isotropic relativistic radiation; c=1",
+      "Q=gamma*H*rho_m; gamma>=0; a>=1; chosen dimensionless initial densities",
+      "No negative pressure or modified gravity in no-Lambda calculation"
+    ],
+    "m0": 0.8,
+    "r0": 0.2,
+    "a_range": [
+      1,
+      20
+    ],
+    "points": 241,
+    "runs": [
+      {
+        "gamma": 0.0,
+        "solver_success": true,
+        "max_relative_error": 2.2119702910511468e-10,
+        "minimum_density": 1.25e-06,
+        "q_min": 0.5061728395061729,
+        "q_max": 0.6000000000000001
+      },
+      {
+        "gamma": 0.2,
+        "solver_success": true,
+        "max_relative_error": 2.3313757872167563e-11,
+        "minimum_density": 1.3732006791326465e-05,
+        "q_min": 0.5999999999999999,
+        "q_max": 0.6000000000000001
+      },
+      {
+        "gamma": 1.0,
+        "solver_success": true,
+        "max_relative_error": 1.1982877168787607e-10,
+        "minimum_density": 5e-06,
+        "q_min": 0.6000000000000001,
+        "q_max": 0.8822346846704342
+      },
+      {
+        "gamma": 2.0,
+        "solver_success": true,
+        "max_relative_error": 5.847260381944597e-10,
+        "minimum_density": 2.5e-07,
+        "q_min": 0.6000000000000001,
+        "q_max": 0.9886363636363636
+      }
+    ],
+    "solver": "solve_ivp/DOP853, rtol=1e-11, atol=1e-15",
+    "independent_comparison": "Analytic solution versus numerical integration of differential equations",
+    "illustrative_extra_constant_density": {
+      "density": 0.7,
+      "q_min": -0.9998430781713249,
+      "q_max": -0.05882352941176463
+    },
+    "not_Scherrer_k_essence": true,
+    "data_fit": false
+  },
+  "tidal": {
+    "assumptions": [
+      "Nonspinning Schwarzschild radius",
+      "Solar-like star using IAU nominal conversion values",
+      "Newtonian tidal order-of-magnitude relation; not reliable near event horizon",
+      "No detailed hydrodynamics, orbit distribution, spin or relativistic capture calculation"
+    ],
+    "R_nominal_m": 695700000.0,
+    "GM_nominal_m3_s2": 1.3271244e+20,
+    "c_m_s": 299792458.0,
+    "points": [
+      {
+        "M_over_nominal_solar_mass": 10000.0,
+        "r_t_over_r_s_newtonian": 507.52228061715357,
+        "scope": "ORDER_OF_MAGNITUDE_NEWTONIAN"
+      },
+      {
+        "M_over_nominal_solar_mass": 1000000.0,
+        "r_t_over_r_s_newtonian": 23.557097505222718,
+        "scope": "ORDER_OF_MAGNITUDE_NEWTONIAN"
+      },
+      {
+        "M_over_nominal_solar_mass": 10000000.0,
+        "r_t_over_r_s_newtonian": 5.075222806171536,
+        "scope": "ILLUSTRATIVE_EXTRAPOLATION_NEAR_HORIZON_NOT_RELIABLE_THRESHOLD"
+      },
+      {
+        "M_over_nominal_solar_mass": 100000000.0,
+        "r_t_over_r_s_newtonian": 1.093423607325692,
+        "scope": "ILLUSTRATIVE_EXTRAPOLATION_NEAR_HORIZON_NOT_RELIABLE_THRESHOLD"
+      },
+      {
+        "M_over_nominal_solar_mass": 1000000000.0,
+        "r_t_over_r_s_newtonian": 0.23557097505222713,
+        "scope": "ILLUSTRATIVE_EXTRAPOLATION_NEAR_HORIZON_NOT_RELIABLE_THRESHOLD"
+      }
+    ],
+    "formal_equality_mass_ratio": 114335914.37838985,
+    "formal_equality_is_reliable_Hills_mass": false,
+    "constants_source": "https://arxiv.org/pdf/1605.09788",
+    "approximation_source": "https://arxiv.org/pdf/1109.6329"
+  },
+  "checks": {
+    "quantum_light:states_normalized": true,
+    "quantum_light:states_positive": true,
+    "quantum_light:effects_complete": true,
+    "quantum_light:Z_distributions_equal": true,
+    "quantum_light:X_distributions_differ": true,
+    "quantum_light:Coulomb_ground_state_energy_residual_zero": true,
+    "quantum_light:Coulomb_ground_state_energy_negative": true,
+    "quantum_light:photon_joule_ev_conversion_residual_zero": true,
+    "quantum_light:photon_hnu_equals_hc_over_lambda": true,
+    "quantum_light:photon_energy_positive": true,
+    "dark_fluid:dust_w_zero_bracket_rho": true,
+    "dark_fluid:radiation_bracket_two_rho": true,
+    "dark_fluid:mixture_bracket_rho_m_plus_two_rho_r": true,
+    "dark_fluid:mixture_bracket_nonnegative": true,
+    "dark_fluid:Q_exchange_conserves_total_energy": true,
+    "dark_fluid:canonical_scalar_threshold_identity": true,
+    "dark_fluid:canonical_scalar_K_to_zero_limit": true,
+    "dark_fluid:canonical_example_V_three_K_gives_w_minus_half": true,
+    "exchange_exact_matter_ODE": true,
+    "exchange_exact_radiation_ODE_gamma_not_1": true,
+    "exchange_gamma1_limit": true,
+    "exchange_gamma1_ODE": true,
+    "exchange_initial_conditions": true,
+    "ODE_gamma_0_agrees_with_exact": true,
+    "ODE_gamma_0_positive_and_no_acceleration": true,
+    "ODE_gamma_0.2_agrees_with_exact": true,
+    "ODE_gamma_0.2_positive_and_no_acceleration": true,
+    "extra_Lambda_like_term_can_accelerate_example": true,
+    "ODE_gamma_1_agrees_with_exact": true,
+    "ODE_gamma_1_positive_and_no_acceleration": true,
+    "ODE_gamma_2_agrees_with_exact": true,
+    "ODE_gamma_2_positive_and_no_acceleration": true,
+    "tidal_M_minus_two_thirds_scaling": true,
+    "tidal_nominal_equality_algebra": true,
+    "tidal_1e6_rounding_23_56": true,
+    "tidal_1e8_rounding_1_09": true
+  },
+  "all_checks_passed": true,
+  "check_count": 36,
+  "new_experiment": false,
+  "astronomical_raw_data_reanalysis": false,
+  "ontological_validation_claimed": false,
+  "limits": [
+    "Checks examine stated assumptions and algebra/implementation, not the truth of all physical premises.",
+    "No cow metabolic budget, black-hole interior simulation or cosmological fit was performed.",
+    "The two-component result is not a no-go theorem for all interacting dark-sector models.",
+    "Near-horizon tidal extrapolation is displayed with its limitation, not used as an observed threshold."
+  ]
+}

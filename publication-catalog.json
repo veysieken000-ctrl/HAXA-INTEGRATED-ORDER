@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-20-v3",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-24",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 75,
@@ -783,35 +783,35 @@
       "science_section": 3,
       "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
       "title_en": "Quantum Physics and the Physical Foundations of Being",
-      "question": "Bir bütünün kuruluşu, devamlılığı, çözülmesi ve başka kuruluşlara etkisi hangi ilişkilerle açıklanır; bu açıklamanın doğruluk karşılığına hangi izlerden ulaşılır?",
+      "question": "Kuruluş ve çözülme hangi ilişkilerle açıklanır; kara delikten kuantum alanına geri aktarım, kara madde ve kara enerji için hangi fiziksel kanalları ve koşulları gerektirir?",
       "route": "makaleler/ZS-PHY-C01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02-r01",
+      "public_version": "v04-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZS-PHY-C01/v02-r01/en.html"
+          "path": "publications/ZS-PHY-C01/v04-r01/en.html"
         },
         {
           "language": "tr",
-          "path": "publications/ZS-PHY-C01/v02-r01/tr.html"
+          "path": "publications/ZS-PHY-C01/v04-r01/tr.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZS-PHY-C01/v02-r01/ku.html"
+          "path": "publications/ZS-PHY-C01/v04-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZS-PHY-C01/v02-r01/index.html",
-      "machine_path": "publications/ZS-PHY-C01/v02-r01/MACHINE-READABLE.json",
+      "files_path": "publications/ZS-PHY-C01/v04-r01/index.html",
+      "machine_path": "publications/ZS-PHY-C01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "L2-RUH-ZAMAN-01",
         "L2-K04",
         "VAROLMA-DUZEN-SISTEM-01",
         "EVREN-GENISLEME-01"
       ],
-      "doi": "10.5281/zenodo.25286076",
+      "doi": "10.5281/zenodo.25613945",
       "doi_language": "en",
-      "zenodo_url": "https://zenodo.org/records/25286076",
+      "zenodo_url": "https://zenodo.org/records/25613945",
       "zenodo_status": "published",
       "scientific_status": "research_draft_preprint",
       "scientific_final_author_review_complete": false,
@@ -822,7 +822,7 @@
       "research_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
       "title_ku": "Fîzîka Kuantûmê û Bingehên Fîzîkî yên Hebûnê",
       "publication_status": "AUTHOR_PREPRINT",
-      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-PHY-C01/v02-r01/index.html",
+      "verification_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-PHY-C01/v04-r01/index.html",
       "corpus_order": 12
     },
     {

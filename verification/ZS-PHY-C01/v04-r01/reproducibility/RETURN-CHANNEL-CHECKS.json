@@ -1,0 +1,74 @@
+{
+  "scope": "Conditional identities and illustrative scale substitutions, not a dynamical black-hole solution or empirical validation",
+  "inputs": {
+    "nominal_solar_GM_m3_s2": 1.3271244e+20,
+    "H0_km_s_Mpc": 70,
+    "H0_role": "chosen late-time comparison scale; no parameter estimation",
+    "alpha": 0.1,
+    "spin": 0.9,
+    "azimuthal_integer": 1,
+    "hydrogenic_principal_n": 2,
+    "particle_rest_energy_is_energy_not_a_deduction_from_ontology": true,
+    "temperature_scope": "Schwarzschild a=0 comparison; the superradiance column separately assumes spin=0.9, not the same rotating temperature",
+    "page_lifetime_scope": "Isolated neutral nonrotating hole, essentially photon and graviton emission; not a universal all-species lifetime",
+    "superradiance_scope": "Necessary mode/binding inequalities with leading weak-coupling frequency; no growth-time, saturation, self-interaction or population calculation"
+  },
+  "rows": [
+    {
+      "solar_masses": 10.0,
+      "hawking_temperature_K": 6.170260410964976e-09,
+      "page_photon_graviton_lifetime_years": 1.159e+70,
+      "boson_rest_energy_eV_at_alpha_0p1": 1.3363377660172395e-12,
+      "hbar_H0_eV": 1.4931837747058008e-33,
+      "mass_frequency_over_H0": 8.949586706301679e+20,
+      "omega_mass_per_s": 2030.254467280836,
+      "omega_bound_per_s": 2027.716649196735,
+      "Omega_H_per_s": 6362.705900143995,
+      "mode_satisfies_0_lt_omega_lt_mOmega": true,
+      "bound_omega_below_rest_frequency": true,
+      "chosen_CMB_benchmark_K": 2.725,
+      "colder_than_CMB_benchmark": true,
+      "empty_space_mass_fraction_over_1e10_years_linear": 2.8760425654299682e-61
+    },
+    {
+      "solar_masses": 100000000.0,
+      "hawking_temperature_K": 6.170260410964975e-16,
+      "page_photon_graviton_lifetime_years": 1.159e+91,
+      "boson_rest_energy_eV_at_alpha_0p1": 1.3363377660172396e-19,
+      "hbar_H0_eV": 1.4931837747058008e-33,
+      "mass_frequency_over_H0": 89495867063016.78,
+      "omega_mass_per_s": 0.0002030254467280836,
+      "omega_bound_per_s": 0.0002027716649196735,
+      "Omega_H_per_s": 0.0006362705900143995,
+      "mode_satisfies_0_lt_omega_lt_mOmega": true,
+      "bound_omega_below_rest_frequency": true,
+      "chosen_CMB_benchmark_K": 2.725,
+      "colder_than_CMB_benchmark": true,
+      "empty_space_mass_fraction_over_1e10_years_linear": 2.8760425654299686e-82
+    }
+  ],
+  "algebra": {
+    "rho_plus_3p": "4*K - 2*V + rho_B + rho_b + rho_chi + 2*rho_r",
+    "total_continuity_residual": "0",
+    "scalar_source_residual": "0",
+    "harmonic_average_K_minus_Vquadratic": "0"
+  },
+  "checks": {
+    "acceleration_identity": true,
+    "total_continuity_exchange_cancels": true,
+    "regular_scalar_source_Q_equals_J_dotphi": true,
+    "finite_source_Q_zero_at_rest": true,
+    "zero_V_nonnegative_components_do_not_accelerate": true,
+    "all_example_superradiant_inequalities": true,
+    "harmonic_cycle_kinetic_equals_quadratic_potential": true,
+    "all_example_holes_colder_than_CMB_benchmark": true
+  },
+  "all_checks_passed": true,
+  "unresolved": [
+    "Existence, mass, stability and interactions of candidate dark boson",
+    "Accretion spin-up history and cloud growth/saturation/escape",
+    "Cosmological abundance and structure formation",
+    "A local covariant source generating potential-dominated dark energy from the proposed cycle",
+    "Interior conversion and material return in the stronger founder hypothesis"
+  ]
+}

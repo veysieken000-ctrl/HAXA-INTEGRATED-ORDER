@@ -1,12 +1,12 @@
 # .org araştırma sitesi güncelleme listesi · 75 makale
 
-Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **75/75**.
+Güncelleme: 2026-12-24 · Europe/Istanbul. Tamamlanan: **74/75**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Yok.
+**Sıradaki açık kayıt:** 12 · ZS-PHY-C01 v04-r01; Zenodo yayımlandı, vitrin devri ve gerçek site yayını doğrulanacak.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -18,7 +18,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 
 11. ZS-HEB-C06 v02-r01 [araştırma sitesinde üç dilde yayımlandı](publications/ZS-HEB-C06/v02-r01/index.html). Canlı yayındaki 34 dosyanın doğrulaması [yayın alındısında](publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
 
-12. ZS-PHY-C01 v02-r01 [araştırma sitesinde üç dilde yayımlandı](publications/ZS-PHY-C01/v02-r01/index.html). Canlı yayındaki 40 dosyanın doğrulaması [yayın alındısında](publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
+12. ZS-PHY-C01 v04-r01 için [Zenodo yayını](https://doi.org/10.5281/zenodo.25613945) doğrulandı. Vitrin devri ve üç dilde gerçek site yayını doğrulaması bekleniyor. Önceki v02-r01 yayınının alındısı arşivde korunur.
 
 13. ZS-COS-C02 v02-r01 [araştırma sitesinde üç dilde yayımlandı](publications/ZS-COS-C02/v02-r01/index.html). Canlı yayındaki 37 dosyanın doğrulaması [yayın alındısında](publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json) kayıtlıdır.
 
@@ -77,7 +77,7 @@ JSON listesinin `ordered_items` bölümünde kamuya açık sürüm bilgileri, vi
 9. [x] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/A15/v10-r02/SITE-PUBLICATION-RECEIPT.json)
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/L2-VARLIK/v09-r01/SITE-PUBLICATION-RECEIPT.json)
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-HEB-C06/v02-r01/SITE-PUBLICATION-RECEIPT.json)
-12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-PHY-C01/v02-r01/SITE-PUBLICATION-RECEIPT.json)
+12. [ ] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25613945) · `PENDING_SHOWCASE_AND_LIVE_VERIFICATION`
 13. [x] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-COS-C02/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 14. [x] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-CHEM-C03/v02-r01/SITE-PUBLICATION-RECEIPT.json)
 15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `LIVE_PUBLICATION_VERIFIED` · [Yayın alındısı](publications/ZS-BIO-C04/v02-r02/SITE-PUBLICATION-RECEIPT.json)

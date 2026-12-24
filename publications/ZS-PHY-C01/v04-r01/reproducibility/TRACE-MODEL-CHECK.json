@@ -1,0 +1,51 @@
+{
+  "article_id": "ZS-PHY-C01",
+  "scientific_version": "v02-r01",
+  "scope": "Stipulated two competing constant-rate relaxation channels with calibrated known initial excitation count; detector efficiency may be unknown. No coherent dynamics, real detector data, dark-matter identity or independent external review.",
+  "standard_prior": "So and Dong2002, fluorescence lifetime/yield; Eisaman et al2011, detector efficiency. Exact parameter-family application, not a new fluorescence law.",
+  "observation": "Ideal full detection time/no-detection law, not the truth inferred with certainty from a finite sample.",
+  "symbolic_checks": {
+    "population_ODE": true,
+    "emitted_rate_before_detection": true,
+    "normalization_infinite_record_law": true,
+    "calibration_r_identity": true,
+    "calibration_d_identity": true,
+    "scaled_family_lambda_invariant": true,
+    "scaled_family_b_invariant": true,
+    "grid_inverse_and_interval_constraints": true,
+    "ctmc_agrees_with_click_law": true,
+    "two_models_same_detected_law": true,
+    "two_models_different_emitted_yield": true,
+    "finite_window_zero_click_probability_positive": true,
+    "IID_binned_record_product_checks": true
+  },
+  "grid_models": 1100,
+  "grid_observation_classes": 610,
+  "grid_ambiguous_classes": 345,
+  "CTMC_comparisons": 3300,
+  "CTMC_max_absolute_error": 4.773959005888173e-15,
+  "IID_binned_sequences": 1092,
+  "compatible_family": "0<b<=lambda; Gamma_r in[b,lambda], Gamma_d=lambda-Gamma_r, eta=b/Gamma_r",
+  "two_models": [
+    {
+      "Gamma_r": 0.4,
+      "Gamma_d": 0.6,
+      "eta": 1.0,
+      "lambda": 1.0,
+      "b": 0.4,
+      "true_radiative_yield": 0.4,
+      "detected_yield": 0.4
+    },
+    {
+      "Gamma_r": 0.8,
+      "Gamma_d": 0.2,
+      "eta": 0.5,
+      "lambda": 1.0,
+      "b": 0.4,
+      "true_radiative_yield": 0.8,
+      "detected_yield": 0.4
+    }
+  ],
+  "all_checks_passed": true,
+  "independent_external_verification": false
+}
