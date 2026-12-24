@@ -503,6 +503,31 @@
             "release"
           ],
           "note": "Mevcut ses ve bahçe görseliyle gerçek kurgu örneği üretildi; yeni ses/yüz üretilmedi. Sunuculu deneme ve bütün kısa örnek kapısı PENDING kalır."
+        },
+        {
+          "event": "FICTIONAL_CAST_AND_TWO_PRESENTER_STILLS_PRODUCED",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/presenter-stills-v01/package.json",
+          "registry": "zanistarast-com/cast/characters.json",
+          "completed": [
+            "distinctFictionalFaceReferences",
+            "stableCharacterIds",
+            "onePrimaryRolePerCharacter",
+            "samePresenterTwoStaticShots",
+            "internalStillContinuityReview"
+          ],
+          "pending": [
+            "authorStillReview",
+            "movingPresenterPerformance",
+            "lipsync",
+            "voiceFaceFit",
+            "fullSampleGate",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Yazar özgün kurgu yüzlerini ve tek rol/kimlik sürekliliğini istedi. A yalnız sunucu, B yalnız bakım sorumlusu. Özel aile portresi bu kadro için ön koşul değildir. Önceki metin, grafikler, ses ve animatik korunur; yeni fotoğraflar bitmiş hareketli video veya yayın kabulü değildir."
         }
       ],
       "conceptBindings": {
@@ -601,6 +626,20 @@
           ],
           "subtitleDefault": "en",
           "mediaStorage": "PRIVATE_PRODUCTION_DELIVERY"
+        },
+        {
+          "language": "kmr",
+          "sourceVersion": "v15-r01",
+          "sampleVersion": "presenter-stills-v01",
+          "artifact": "zanistarast-com/productions/H01/ku-v01/presenter-stills-v01/package.json",
+          "state": "PRESENTER_STILLS_DRAFT_FOR_AUTHOR_REVIEW",
+          "mediaStorage": "PUBLIC_REPOSITORY_DRAFT",
+          "characterIds": [
+            "H01-C01",
+            "H01-C02"
+          ],
+          "stillShotCount": 2,
+          "authorReview": "PENDING"
         }
       ]
     },

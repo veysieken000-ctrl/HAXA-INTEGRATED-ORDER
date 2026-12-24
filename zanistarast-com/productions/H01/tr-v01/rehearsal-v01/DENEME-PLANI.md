@@ -2,6 +2,8 @@
 
 **2026-12-24 · H01 v15-r01 · onaylı anlatım tr-v01**
 
+**Güncel yürütme notu — 2026-12-25:** aşağıdaki ilk Türkçe kesit, 64 saniye tahmini ve özel referans koşulu 2026-12-24 planının tarihî kaydıdır. Yürütme için sondaki güncel durum eki geçerlidir: mevcut 84 saniyelik Kurmancî ses/animatik ve üretilmiş özgün kurgu sunucu fotoğraflarından devam edilir. Bu özgün kurgu için özel aile referansı beklenmez.
+
 Yazar metni ve üç sabit görseli onayladı, sesli okuma ve sunuculu denemeye geçilmesini istedi. Bu paket, o onayın ardından hazırlanır. Önceki metin ve görseller yeniden yazılmaz; yeni denemenin kendi değerlendirmesi açık kalır.
 
 ## Okunacak kesit
@@ -43,3 +45,19 @@ Konuşma altyazısı ile `Veysi Eken · H01 v15-r01 · §§1–3.2` kaynak band�
 - Yazarın yeni ses ve sunuculu örneği değerlendirmesi; gerekiyorsa yalnız ilgili kısmın düzeltilmesi.
 
 Bu kanıtlar oluşana kadar tam kısa örnek paketi, son üretim ve yayın aşamaları açık kalır. Yalnız iş planı veya boş mekân görüntüsü bulunması bu aşamaları kapatmaz.
+
+
+## 2026-12-25 eki — üretilmiş kurgu referansları ve sunucu fotoğrafları
+
+Yazarın güncel [39. kararı](../../../../../docs/zanistarast-com/39-fictional-cast-identity-and-role-continuity.md) ile özgün kurgu yüzleri üretildi; özel aile fotoğrafı bu çalışma için artık ön koşul değildir. [Karakter sicili](../../../../cast/characters.json) sabit kimlik ve tek ana rol bağını taşır. [Ana referans fotoğrafında](../../ku-v01/presenter-stills-v01/cast-v01/characters-reference.webp) A solda, B sağdadır.
+
+| Karakter | Sabit kimlik | Değişmeyen tek ana rol | Mevcut çıktı |
+|---|---|---|---|
+| A | H01-C01 | Bilim/felsefe sunucusu | [P01](../../ku-v01/presenter-stills-v01/P01.webp) ve [P02](../../ku-v01/presenter-stills-v01/P02.webp) sabit fotoğrafları |
+| B | H01-C02 | Bahçe bakım sorumlusu | Ana referansın sağındaki farklı yüz; bitki bilgisi bu tek rolün niteliğidir |
+
+Yeni referans ve fotoğraf üretimi tamamlandı: `presenterReferenceAccess` PASS (`FICTIONAL_GENERATED_REFERENCE`), `stillPhotoSampleProduced` PASS. A'nın iki kadrajında yüz, saç, sakal, yaş bağlamı ve kıyafet tutarlı; B'nin yüzü A'dan ayrıdır. İç sabit fotoğraf incelemesinde belirgin bir kimlik engeli görülmedi. Bu kayıt hareketli oyunculuk, ağız-ses eşleşmesi veya kesintisiz mekânsal süreklilik kabulü değildir. Fotoğraflar bağımsız üretilmiştir; küçük mekân ayrıntılarının bire bir geometrik eşleşmesi garanti edilmez ve çekimler optik zoom gibi sunulmaz.
+
+`authorStillReview` PENDING kalır: yeni fotoğrafların yazar tarafından son değerlendirmesi henüz yoktur. Hareketli sunucu/oyunculuk ve dudak eşleme üretilmemiştir. Film aracı bağlantısı PENDING'dir. Tam `storyboardSample`, `production` ve `release` aşamaları açıktır.
+
+Gerçek 84 saniyelik [Kurmancî sesli okuma](../../ku-v01/audio-sample-v01/README.md) ve aynı kayıtla hazırlanmış [iki kadrajlı animatik](../../ku-v01/cut-sample-v01/README.md) korunur. Yeni ses üretilmez. Bu kısa denemenin ölçümü bütün 14–15 dakikalık anlatımın gerçek süresi değildir. Eski 122 sözcüklük Türkçe kesit ve tahminler, onaylı metne bağlı ilk tasarım izi olarak kalır; güncel Kurmancî kaydın gerçek zamanlarını temsil etmez.

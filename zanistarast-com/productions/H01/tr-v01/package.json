@@ -5,7 +5,7 @@
   "language": "tr",
   "draftVersion": "tr-v01",
   "date": "2026-12-24",
-  "state": "REHEARSAL_AUTHORIZED",
+  "state": "PRESENTER_STILLS_DRAFT",
   "publicationState": "PUBLICATION_BLOCKED",
   "source": {
     "author": "Veysi Eken",
@@ -103,7 +103,7 @@
     "authorGraphicSamplesReview": "PASS",
     "rehearsalAuthorization": "PASS",
     "script": "PASS",
-    "presenterReferenceAccess": "PENDING",
+    "presenterReferenceAccess": "PASS",
     "readingVoiceSelection": "PASS",
     "rehearsalExcerptPrepared": "PASS",
     "emptySetImageProduced": "PASS",
@@ -111,13 +111,15 @@
     "kuPronunciationReview": "PENDING",
     "kuCaptionSyncReview": "PENDING",
     "cutSampleVideoProduced": "PASS",
-    "cutSampleAuthorReview": "PENDING"
+    "cutSampleAuthorReview": "PENDING",
+    "stillPhotoSampleProduced": "PASS",
+    "authorStillReview": "PENDING"
   },
   "actualMediaOutputs": [],
   "files": [
     {
       "path": "README.md",
-      "sha256": "7e2f35b8349f7be031c06662b9261e552af57ddd8736b64ee836493a3dd00c89"
+      "sha256": "7c84c579d1d15c5b18060cfbeda9b03ace9f00f862e772991bc11e858db52c1d"
     },
     {
       "path": "ANLATIM-METNI.md",
@@ -173,11 +175,11 @@
     },
     {
       "path": "rehearsal-v01/DENEME-PLANI.md",
-      "sha256": "b58e1ea468b4a42a6d5b2f03a075ec3fc200ce4e0063a1b7be133d34cd11b237"
+      "sha256": "643a7336e8bcb8127469a9ab3a4f1244136482fdcba7e8aa6d4b5ec2c0e2c823"
     },
     {
       "path": "rehearsal-v01/rehearsal.json",
-      "sha256": "aac705f6cb6e50fed6a55ac8ea449c4e7e810229257d50d96e8f6efa200eed58"
+      "sha256": "70143f0e2b69ef952490524e81291aaf287e239d7f6b26d0468dbc7a2c3756bc"
     },
     {
       "path": "rehearsal-v01/bahce-mekan-v01.webp",
@@ -270,12 +272,12 @@
     ]
   },
   "rehearsal": {
-    "state": "KU_CUT_SAMPLE_PRODUCED_FOR_REVIEW",
+    "state": "FICTIONAL_PRESENTER_STILLS_PRODUCED_FOR_REVIEW",
     "authorization": "AUTHOR-APPROVAL.md",
     "readingVoiceSelection": "PASS",
-    "presenterReferenceAccess": "PENDING",
+    "presenterReferenceAccess": "PASS",
     "actualReadingRecording": "KU_SAMPLE_PRODUCED",
-    "actualPresenterSample": "NOT_PRODUCED",
+    "actualPresenterSample": "STATIC_STILLS_PRODUCED_FOR_REVIEW",
     "measuredDurationSeconds": 84.0,
     "plan": "rehearsal-v01/DENEME-PLANI.md",
     "manifest": "rehearsal-v01/rehearsal.json",
@@ -287,7 +289,20 @@
     "subtitleDefault": "en",
     "measuredDurationScope": "Short Kurmancî sample only, not full narrative",
     "currentSample": "../ku-v01/audio-sample-v01/package.json",
-    "currentCut": "../ku-v01/cut-sample-v01/package.json"
+    "currentCut": "../ku-v01/cut-sample-v01/package.json",
+    "presenterReferenceKind": "FICTIONAL_GENERATED_REFERENCE",
+    "actualPresenterMotion": "NOT_PRODUCED",
+    "currentPresenterStills": "../ku-v01/presenter-stills-v01/package.json",
+    "castRegistry": "../../../cast/characters.json",
+    "presenterCharacterId": "H01-C01",
+    "presenterPrimaryRole": "science_philosophy_presenter",
+    "supportingCharacterId": "H01-C02",
+    "supportingPrimaryRole": "garden_caretaker",
+    "staticPhotoReviewScope": "INTERNAL_STATIC_PHOTO_REVIEW_ONLY",
+    "authorStillReview": "PENDING",
+    "updatedDate": "2026-12-25",
+    "presenterRoleLabelTR": "bilim/felsefe sunucusu",
+    "supportingRoleLabelTR": "bahçe bakım sorumlusu"
   },
   "languagePreference": {
     "narration": "kmr",
@@ -299,5 +314,6 @@
     ],
     "decision": "../ku-v01/audio-sample-v01/LANGUAGE-AND-VOICE-DECISION.md",
     "updatedDate": "2026-12-25"
-  }
+  },
+  "updatedDate": "2026-12-25"
 }

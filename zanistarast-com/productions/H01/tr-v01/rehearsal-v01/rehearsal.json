@@ -5,7 +5,7 @@
   "scriptVersion": "tr-v01",
   "scriptSha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1",
   "rehearsalVersion": "rehearsal-v01",
-  "state": "PREPARING_SAMPLE",
+  "state": "FICTIONAL_PRESENTER_STILLS_PRODUCED_FOR_REVIEW",
   "date": "2026-12-24",
   "wordCount": 122,
   "estimatedDurationSeconds": 64,
@@ -45,8 +45,8 @@
       "shot": "P02"
     }
   ],
-  "voiceState": "AWAITING_VOICE_SELECTION",
-  "presenterReferenceState": "AWAITING_AUTHORIZED_PRIVATE_ATTACHMENTS",
+  "voiceState": "EXISTING_KU_AUDIO_SAMPLE_REUSE",
+  "presenterReferenceState": "FICTIONAL_GENERATED_REFERENCE",
   "background": {
     "file": "bahce-mekan-v01.webp",
     "sha256": "5cf25118c61c518c6aea0dbe50c9ae0fa3f56cc0e708e475e202ec0f5b3edd0d",
@@ -56,8 +56,38 @@
     "originalPngSha256": "3850c55626b10ab48aad5757f197f17c6d149fa8b04c073ca64f9a1c9c93301e",
     "export": "WebP quality 90, original dimensions; original generated PNG retained outside repository"
   },
-  "actualAudioOutputs": [],
-  "actualPresenterOutputs": [],
+  "actualAudioOutputs": [
+    {
+      "kind": "reused-ku-audio-sample",
+      "package": "../../ku-v01/audio-sample-v01/package.json",
+      "durationSeconds": 84.0,
+      "durationScope": "Short Kurmancî sample only, not full narrative",
+      "state": "PRODUCED_FOR_REVIEW",
+      "reuseExistingRecording": true
+    }
+  ],
+  "actualPresenterOutputs": [
+    {
+      "id": "H01-P01-still-v01",
+      "kind": "still-photo",
+      "file": "../../ku-v01/presenter-stills-v01/P01.webp",
+      "characterId": "H01-C01",
+      "primaryRole": "science_philosophy_presenter",
+      "state": "DRAFT_PENDING_AUTHOR_REVIEW",
+      "sha256": "796c897aaf9a146d5dc036d2598009296d08b8c127238e6fd107ba029174af10",
+      "roleLabelTR": "bilim/felsefe sunucusu"
+    },
+    {
+      "id": "H01-P02-still-v01",
+      "kind": "still-photo",
+      "file": "../../ku-v01/presenter-stills-v01/P02.webp",
+      "characterId": "H01-C01",
+      "primaryRole": "science_philosophy_presenter",
+      "state": "DRAFT_PENDING_AUTHOR_REVIEW",
+      "sha256": "89df2605d35ec1740bc295ca36ab6c099aabe641833669acdf370aac42c8794d",
+      "roleLabelTR": "bilim/felsefe sunucusu"
+    }
+  ],
   "checks": {
     "authorTextAndThreeGraphicsApproval": "PASS",
     "scriptExcerptIdentity": "PASS",
@@ -68,7 +98,62 @@
     "lipsyncAndPerformance": "PENDING",
     "captionSync": "PENDING",
     "sampleReview": "PENDING",
-    "publication": "PENDING"
+    "publication": "PENDING",
+    "presenterReferenceAccess": "PASS",
+    "stillPhotoSampleProduced": "PASS",
+    "authorStillReview": "PENDING",
+    "storyboardSample": "PENDING",
+    "production": "PENDING",
+    "release": "PENDING"
   },
-  "videoToolState": "AWAITING_CONNECTION"
+  "videoToolState": "AWAITING_CONNECTION",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "event": "ORIGINAL_TR_REHEARSAL_PLAN",
+      "state": "PREPARING_SAMPLE",
+      "language": "tr",
+      "voiceState": "AWAITING_VOICE_SELECTION",
+      "presenterReferenceState": "AWAITING_AUTHORIZED_PRIVATE_ATTACHMENTS",
+      "estimatedDurationSeconds": 64,
+      "timingStatus": "ESTIMATE_NOT_RECORDED",
+      "note": "Original Turkish 122-word/64-second estimate and private-reference dependency are historical; superseded for current execution by the 2026-12-25 fictional-cast direction."
+    }
+  ],
+  "updatedDate": "2026-12-25",
+  "activeNarrationLanguage": "kmr",
+  "currentAudioSample": "../../ku-v01/audio-sample-v01/package.json",
+  "currentCutSample": "../../ku-v01/cut-sample-v01/package.json",
+  "currentPresenterStills": "../../ku-v01/presenter-stills-v01/package.json",
+  "presenterReference": {
+    "kind": "FICTIONAL_GENERATED_REFERENCE",
+    "access": "PASS",
+    "registry": "../../../../cast/characters.json",
+    "masterReference": "../../ku-v01/presenter-stills-v01/cast-v01/characters-reference.webp",
+    "masterLayout": {
+      "left": "H01-C01",
+      "right": "H01-C02"
+    },
+    "characters": [
+      {
+        "characterId": "H01-C01",
+        "primaryRole": "science_philosophy_presenter",
+        "roleLabelTR": "bilim/felsefe sunucusu"
+      },
+      {
+        "characterId": "H01-C02",
+        "primaryRole": "garden_caretaker",
+        "roleNote": "Bitki bilgisi bu tek rolün niteliğidir.",
+        "roleLabelTR": "bahçe bakım sorumlusu"
+      }
+    ]
+  },
+  "staticPhotoReview": {
+    "state": "PASS",
+    "scope": "INTERNAL_STATIC_PHOTO_REVIEW_ONLY",
+    "date": "2026-12-25",
+    "finding": "A yüz/saç/sakal/yaş bağlamı/kıyafet tutarlı; B ayrı yüz. Belirgin statik kimlik engeli görülmedi.",
+    "limitation": "Independent still generations; exact scene geometry, optical zoom, moving performance and lipsync are not established."
+  },
+  "actualPresenterMotion": "NOT_PRODUCED"
 }

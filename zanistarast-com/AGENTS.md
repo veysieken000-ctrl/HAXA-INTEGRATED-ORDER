@@ -5,7 +5,8 @@ Before .com content planning, media generation or production changes, read:
 1. `../docs/zanistarast-com/34-rasterast-documentary-production-standard.md`
 2. `../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md`
 3. [Approved Newroza Kawa visual style — decision 36](../docs/zanistarast-com/36-approved-newroza-kawa-visual-style.md).
-4. Relevant locked decisions, especially 13–17, 24, 29 and 32.
+4. [Fictional cast identity and role continuity — decision 39](../docs/zanistarast-com/39-fictional-cast-identity-and-role-continuity.md).
+5. Relevant locked decisions, especially 13–17, 24, 29 and 32.
 
 ## Mandatory sequence
 
@@ -19,13 +20,13 @@ Present Newroza Kawa as a culturally grounded, contemporary developed society: r
 
 Preserve Ehad, Öz, Tek and Yek's established meanings. Ehad is not a classification layer. Communicate through clear human language and appropriate visuals rather than making every character recite terminology. Source bands and spoken subtitles have different functions; keep both readable and traceable.
 
-## Authorized private presenter reference
+## Fictional cast and optional private presenter reference
 
-The author has supplied a private family-member likeness reference for suitable narration/presenter/acting work. Use it when the article's chosen format calls for a person. Retrieve the authorized private production profile and source images from the current conversation/project; do not invent a replacement face when they are unavailable. Ask for the reference attachment only when the dependent work needs it.
+The author's 2026-12-25 direction authorizes original fictional character reference images for the current H01 work. Follow decision 39: each character has a distinct face, a stable character ID and one immutable primary role. Keep face, hair, declared age, eyes and skin identifiers consistent across angles and scenes. Do not reuse one face for another character or assign one character two different primary roles. Record role-appropriate costume changes and bind each shot to the same character/reference version. Knowledge and virtue belong in the fictional person's conduct and story; appearance is not evidence of a real person's knowledge or virtue. Newly generated references remain draft outputs until reviewed.
 
-The private profile controls the person's name, reference date, declared age, appearance and permitted roles. Preserve the declared age and visual identity. A science-presenter or fictional scientist role must not invent real academic credentials or transfer article authorship to the presenter. Author approval and the supplied likeness authorization persist within their scope; do not repeatedly request them.
+The previously supplied private family-member reference is not a prerequisite for this original fictional cast. Do not request it again as a condition of generating the authorized fictional characters. If the author explicitly selects a real private presenter reference for a work, use only the authorized private profile and images accessible in the current conversation/project. Its identity, declared age, appearance and permitted roles control that use; retrieve a missing attachment only when that selected real-person work depends on it. Existing likeness authorization persists within its scope. A science-presenter or fictional scientist role must not invent real academic credentials or transfer article authorship to the presenter.
 
-Keep original portraits, identifying personal details, private Library IDs and access URLs outside this public repository. Production references belong in the authorized private production package. Do not copy the home background, camera watermark or timestamp into the intended finished scene merely because they occur in the references. Respect accurate Kurmancî spelling; a family's proper name must not be silently reinterpreted.
+For selected real private people, keep original portraits, identifying personal details, private Library IDs and access URLs outside this public repository. Their reference images belong in the authorized private production package. Do not copy the home background, camera watermark or timestamp into the intended finished scene merely because they occur in the references. Respect accurate Kurmancî spelling; a family's proper name must not be silently reinterpreted.
 
 ## Persistence and truthful status
 

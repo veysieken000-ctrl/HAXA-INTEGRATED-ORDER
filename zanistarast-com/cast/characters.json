@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "referenceVersion": "cast-v01",
+  "state": "FICTIONAL_CAST_DRAFT",
+  "decision": "docs/zanistarast-com/39-fictional-cast-identity-and-role-continuity.md",
+  "pathBase": "REPOSITORY_ROOT",
+  "policy": {
+    "distinctFacePerCharacter": true,
+    "immutablePrimaryRole": true,
+    "sameIdentityAcrossShots": true,
+    "reviewEachNewShot": true,
+    "reuseAsAnotherCharacter": false,
+    "knowledgeAndVirtue": "Narrative conduct, not appearance-based evidence"
+  },
+  "characters": [
+    {
+      "referenceVersion": "cast-v01",
+      "fictional": true,
+      "authorReview": "PENDING",
+      "realAcademicCredentialsClaimed": false,
+      "reference": {
+        "path": "zanistarast-com/productions/H01/ku-v01/presenter-stills-v01/cast-v01/characters-reference.webp",
+        "sha256": "f429b2eb10fa0e24df52a5fcde89eb8c9a5898549961c42967243188cf1ebce8",
+        "panel": "left"
+      },
+      "characterId": "H01-C01",
+      "label": "A",
+      "primaryRole": "science_philosophy_presenter",
+      "roleLabelTR": "Bilim ve felsefe sunucusu",
+      "faceReferenceKey": "H01-C01-cast-v01-left",
+      "appearance": {
+        "approximateFictionalAge": 50,
+        "face": "Oval angular; broad forehead; strong slightly curved nose; brown deep-set eyes",
+        "hair": "Short wavy dark hair with silver temples",
+        "beard": "Close salt and pepper; silver chin",
+        "skin": "Olive",
+        "wardrobeVersion": "H01-C01-wardrobe-v01",
+        "wardrobe": "Teal jacket with two buttoned flap pockets; sand beige collared shirt"
+      },
+      "assignedShots": [
+        "H01-P01-still-v01",
+        "H01-P02-still-v01"
+      ],
+      "allowedAction": "Present and explain; no gardener decision reenactment"
+    },
+    {
+      "referenceVersion": "cast-v01",
+      "fictional": true,
+      "authorReview": "PENDING",
+      "realAcademicCredentialsClaimed": false,
+      "reference": {
+        "path": "zanistarast-com/productions/H01/ku-v01/presenter-stills-v01/cast-v01/characters-reference.webp",
+        "sha256": "f429b2eb10fa0e24df52a5fcde89eb8c9a5898549961c42967243188cf1ebce8",
+        "panel": "right"
+      },
+      "characterId": "H01-C02",
+      "label": "B",
+      "primaryRole": "garden_caretaker",
+      "roleLabelTR": "Bahçe bakım sorumlusu",
+      "faceReferenceKey": "H01-C02-cast-v01-right",
+      "appearance": {
+        "approximateFictionalAge": 40,
+        "face": "Distinct rounder heart-shaped face; brown eyes; straight nose; medium-full lips",
+        "hair": "Dark front hair visible beneath sage headscarf",
+        "skin": "Olive",
+        "wardrobeVersion": "H01-C02-wardrobe-v01",
+        "wardrobe": "Sage headscarf and loose sage jacket; cream top"
+      },
+      "assignedShots": [],
+      "plannedChapters": [
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B09"
+      ],
+      "knowledgeContext": "Plant knowledge within the single garden caretaker role",
+      "sceneProduction": "NOT_PRODUCED",
+      "speechGenderAlignmentReview": "PENDING_FOR_B_SCENES"
+    }
+  ]
+}

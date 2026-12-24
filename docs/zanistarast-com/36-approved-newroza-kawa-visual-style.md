@@ -46,3 +46,11 @@ Bu üslup uygun özgün Newroza Kawa sahnelerinin görsel yönüdür. Makalenin 
 Sunucu gerektiğinde yalnız yetkili özel sunucu profiline başvurulur ve izin verilen kimlik ile görünüş korunur. Özel kimlik bilgileri ve başvuru materyalleri kamusal depoya taşınmaz. Bilimsel sunuculuk veya oyunculuk rolü, doğrulanmamış gerçek uzmanlık ve mesleki unvan üretmez.
 
 Üslup onayı; kaynak, haklar, kültürel doğruluk, teknik kalite, erişilebilirlik, Rasterast ve gereken son kararların kesin çıktı üzerinde tamamlandığı anlamına gelmez. Üretim planı bu karara bağlanır; gerçek örnek ve son çıktı ayrıca incelenir. Önemli değişiklikler ilgili sürüm ve incelemeleri yeniden açar.
+
+## 2026-12-25 eki — özgün kurgu kadroda güncel yön
+
+Kullanıcı, mevcut H01 özgün kurgu çalışması için gerekli karakter fotoğraflarının üretilmesini, farklı kişilerin farklı yüzlerle kurulmasını ve aynı kişinin sahneler arasında kimliğini korumasını istedi. Bu ek, §4'teki yalnız özel sunucu profiline başvurma kuralını bu özgün kurgu kapsamında değiştirir: özel aile üyesi referansı artık üretimin ön koşulu değildir. Gerçek özel kişi referansı ancak yazar açıkça o kullanımı seçtiğinde, mevcut yetki ve gizlilik koşulları içinde kullanılır.
+
+[39 — Kurgu kadroda kimlik ve rol sürekliliği](39-fictional-cast-identity-and-role-continuity.md) uygulanır. Her karakter ayrı yüz, sabit kimlik ve değişmeyen tek ana rol taşır. Aynı yüz başka karakter veya ana rol için kullanılamaz; aynı karakter yeni açı ve sahnede yüz, saç, yaş, göz ve ten belirleyicilerini korur. İşe uygun kıyafet değişikliği kaydedilir. Bilgili ve erdemli insan yönü davranış, seçim ve sahne içeriğinde işlenir; yüz görünüşü gerçek erdem veya bilgi kanıtı değildir.
+
+Şehir, malzeme, dönem ve ölçülü kıyafet yönü korunur. Yeni kadro görselleri incelenecek taslaklardır; bu yönlendirme son medya veya yayın kabulü değildir. Bu ek kaydedilirken film üretim aracı bağlantısı **PENDING** kalır; sabit karakter referanslarının hazırlanması hareketli filmin üretildiği anlamına gelmez.
