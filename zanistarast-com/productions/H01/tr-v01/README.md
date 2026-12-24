@@ -24,6 +24,7 @@ Mevcut işlevsel ve ilişkisel açıklamaların yaptığı ayrımlar korunur. He
 - [AUTHOR-APPROVAL.md](AUTHOR-APPROVAL.md): 24 Aralık 2026 tarihli açık yazar onayı; metin ve üç sabit örneğin kesin dosya özetleri ve deneme aşamasına devam kapsamı.
 - [rehearsal-v01/DENEME-PLANI.md](rehearsal-v01/DENEME-PLANI.md): onaylı metinden aynen alınan 122 sözcüklük okuma kesiti, iki ilişkili sunucu planı ve üretilen boş bahçe mekânı adayı.
 - [Kurmancî sesli okuma denemesi](../ku-v01/audio-sample-v01/README.md): yazarın sonraki dil talimatıyla oluşturulan gerçek 84 saniyelik ses, İngilizce/Türkçe altyazı taslağı ve özel teslim oynatıcısının kaynak kaydı.
+- [Ses ve görüntü kurgu denemesi](../ku-v01/cut-sample-v01/README.md): mevcut ses, bahçe görüntüsü ve altyazıyla hazırlanan gerçek 84 saniyelik iki kadrajlı MP4 animatik ve video oynatıcısı.
 - `package.json`: dosya özetleri ve aşama durumu.
 
 İlk yapım yaklaşık 14–15 dakikalık bir giriş olarak seçildi. Gerçek ses kaydı ve kurgu süresi henüz yok. Daha sonraki üç derinleşme önerisi bu girişin anlaşılmasının ön koşulu değildir.
@@ -48,6 +49,6 @@ Kaynak, anlatım, senaryo ve üç sabit örnek korunur. Yazarın sürüme bağl�
 
 ## Sonraki somut adım
 
-Yazarın sonraki talimatıyla ana dil Kurmancî, altyazı İngilizce seçildi ve bir kurgu sesin oluşturulup kaydedilmesi onaylandı. İlk gerçek sesli okuma denemesi 84 saniyelik kayıt ve dil seçenekli altyazı oynatıcısıyla hazırlandı. Şimdi yeni çeviri, telaffuz ve altyazı eşzamanlaması değerlendirilir. Önceki metin ve sabit örnek onayı yeniden istenmez. Özel sunuculu sahne/süreklilik ve hareketli video, tam anlatım kaydı ve son yayın kararları açık kalır.
+Yazarın dil talimatıyla Kurmancî ses ve İngilizce/Türkçe altyazılı ilk 84 saniyelik okuma hazırlandı; ardından mevcut malzemeyle iki kadrajlı gerçek ses–görüntü animatiği üretildi. Şimdi yeni kurgu, çeviri, telaffuz ve altyazı eşzamanlaması somut çıktıda değerlendirilir. Önceki metin ve sabit örnek onayı yeniden istenmez. Özel sunuculu sahne/süreklilik, tam anlatım kaydı ve son yayın kararları açık kalır.
 
 Yeni çalışma sohbetine [START-HERE.md](../../../START-HERE.md) verilir.

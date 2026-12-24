@@ -109,13 +109,15 @@
     "emptySetImageProduced": "PASS",
     "kuAudioSampleProduced": "PASS",
     "kuPronunciationReview": "PENDING",
-    "kuCaptionSyncReview": "PENDING"
+    "kuCaptionSyncReview": "PENDING",
+    "cutSampleVideoProduced": "PASS",
+    "cutSampleAuthorReview": "PENDING"
   },
   "actualMediaOutputs": [],
   "files": [
     {
       "path": "README.md",
-      "sha256": "d4951ef9e820b6d4c54af789048c0dd37d5b864324919fc6cb543e4004a94ebc"
+      "sha256": "7e2f35b8349f7be031c06662b9261e552af57ddd8736b64ee836493a3dd00c89"
     },
     {
       "path": "ANLATIM-METNI.md",
@@ -268,7 +270,7 @@
     ]
   },
   "rehearsal": {
-    "state": "KU_AUDIO_SAMPLE_PRODUCED_FOR_REVIEW",
+    "state": "KU_CUT_SAMPLE_PRODUCED_FOR_REVIEW",
     "authorization": "AUTHOR-APPROVAL.md",
     "readingVoiceSelection": "PASS",
     "presenterReferenceAccess": "PENDING",
@@ -284,7 +286,8 @@
     "activeLanguage": "kmr",
     "subtitleDefault": "en",
     "measuredDurationScope": "Short Kurmancî sample only, not full narrative",
-    "currentSample": "../ku-v01/audio-sample-v01/package.json"
+    "currentSample": "../ku-v01/audio-sample-v01/package.json",
+    "currentCut": "../ku-v01/cut-sample-v01/package.json"
   },
   "languagePreference": {
     "narration": "kmr",

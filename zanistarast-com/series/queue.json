@@ -479,6 +479,30 @@
           "subtitleDefault": "en",
           "subtitleRevision": 2,
           "note": "Yazarın düzeltmesi: Kurmancî altyazı yok; İngilizce/Türkçe/Kapalı seçenekleri. Türkçe onaylı kesitten aynen alınır. Ses, İngilizce ve zamanlar değişmedi."
+        },
+        {
+          "event": "AUDIO_VISUAL_ANIMATIC_ASSEMBLED",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/cut-sample-v01/package.json",
+          "completed": [
+            "twoShot84SecondMp4",
+            "enTrSubtitleTracks",
+            "selfContainedVideoPlayer",
+            "fullDecodeAndSelectedFrameChecks"
+          ],
+          "pending": [
+            "browserDevicePlayback",
+            "nativePronunciation",
+            "captionSemanticSync",
+            "authorCutReview",
+            "authorizedPresenterReference",
+            "presenterPerformance",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Mevcut ses ve bahçe görseliyle gerçek kurgu örneği üretildi; yeni ses/yüz üretilmedi. Sunuculu deneme ve bütün kısa örnek kapısı PENDING kalır."
         }
       ],
       "conceptBindings": {
@@ -563,6 +587,20 @@
           ],
           "mediaStorage": "PRIVATE_PRODUCTION_DELIVERY",
           "subtitleRevision": 2
+        },
+        {
+          "language": "kmr",
+          "sourceVersion": "v15-r01",
+          "sampleVersion": "cut-sample-v01",
+          "artifact": "zanistarast-com/productions/H01/ku-v01/cut-sample-v01/package.json",
+          "state": "CUT_SAMPLE_DRAFT_FOR_AUTHOR_REVIEW",
+          "durationSeconds": 84.0,
+          "subtitleLanguages": [
+            "en",
+            "tr"
+          ],
+          "subtitleDefault": "en",
+          "mediaStorage": "PRIVATE_PRODUCTION_DELIVERY"
         }
       ]
     },

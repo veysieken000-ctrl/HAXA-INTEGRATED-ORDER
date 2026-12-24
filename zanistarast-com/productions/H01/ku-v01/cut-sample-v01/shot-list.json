@@ -1,0 +1,31 @@
+{
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "cutVersion": "cut-sample-v01",
+  "durationSeconds": 84.0,
+  "fps": 25,
+  "frames": 2100,
+  "shots": [
+    {
+      "id": "C01",
+      "start": 0,
+      "end": 43.76,
+      "frames": 1094,
+      "image": "../../tr-v01/rehearsal-v01/bahce-mekan-v01.webp",
+      "view": "wide, slight zoom 1.000–1.025"
+    },
+    {
+      "id": "C02",
+      "start": 43.76,
+      "end": 84,
+      "frames": 1006,
+      "image": "../../tr-v01/rehearsal-v01/bahce-mekan-v01.webp",
+      "view": "same axis, closer zoom 1.120–1.140"
+    }
+  ],
+  "audioSource": "Existing private H01 Kurmancî sample WAV; no new generation",
+  "audioSha256": "c553e9af1fdedaf1e1b4fdef3a68cc2f0b83f903dd06b047116a4f870e814f49",
+  "captionSource": "../audio-sample-v01/captions.json",
+  "subtitleRevision": 2,
+  "captionSemanticSync": "PENDING"
+}

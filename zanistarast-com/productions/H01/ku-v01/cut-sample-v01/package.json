@@ -1,0 +1,99 @@
+{
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "scriptVersion": "ku-v01",
+  "cutVersion": "cut-sample-v01",
+  "date": "2026-12-25",
+  "state": "CUT_SAMPLE_DRAFT_FOR_AUTHOR_REVIEW",
+  "publicationState": "PUBLICATION_BLOCKED",
+  "durationSeconds": 84.0,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 25,
+  "frames": 2100,
+  "audioLanguage": "kmr",
+  "subtitleLanguages": [
+    "en",
+    "tr"
+  ],
+  "subtitleDefault": "en",
+  "subtitleRevision": 2,
+  "sourceScope": "H01 v15-r01 §§1–3.2, public narration B01",
+  "audioSourceSha256": "c553e9af1fdedaf1e1b4fdef3a68cc2f0b83f903dd06b047116a4f870e814f49",
+  "imageSourceSha256": "5cf25118c61c518c6aea0dbe50c9ae0fa3f56cc0e708e475e202ec0f5b3edd0d",
+  "captionSourceSha256": "55300e6e2525449fe20ffa705693ae92972dbe1cfb2e9c16d57c465420a5e614",
+  "checks": {
+    "realVideoProduced": "PASS",
+    "fullDecode": "PASS",
+    "durationFrameRateCodec": "PASS",
+    "embeddedSubtitleRoundtrip": "PASS",
+    "selectedRealFrameReview": "PASS",
+    "htmlStructuralAndSyntax": "PASS",
+    "browserDevicePlayback": "PENDING",
+    "audioListening": "UNAVAILABLE_IN_ACTIVE_RUNTIME",
+    "nativePronunciation": "PENDING",
+    "captionSemanticSync": "PENDING",
+    "authorCutReview": "PENDING",
+    "presenterIdentityAndPerformance": "NOT_PRODUCED",
+    "fullSampleGate": "PENDING",
+    "release": "PENDING"
+  },
+  "frameInspectionSeconds": [
+    5.0,
+    43.4,
+    43.65,
+    43.9,
+    44.15,
+    82.72
+  ],
+  "deliverables": [
+    {
+      "name": "H01-Hebun-Animatik-v01.mp4",
+      "sha256": "5267ee15e109f9d35f2430046c5581904c4b76aeabc8675e788209f424ecd09f",
+      "size": 6524637,
+      "storage": "PRIVATE_PRODUCTION_DELIVERY"
+    },
+    {
+      "name": "H01-Hebun-Animatik-EN-TR-v01.html",
+      "sha256": "7e6fc3152ff244b5e9c09067743c4815c07114f4c16087b16f1a08ae06aafb84",
+      "size": 9343245,
+      "storage": "PRIVATE_PRODUCTION_DELIVERY"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c366614fb86ca14550acd07eac34af0febb7f0f901d89edcbc1fa44bd369251c"
+    },
+    {
+      "path": "QA-REPORT.md",
+      "sha256": "d3f10015e283e967ec17ac72e9d20e1badbb2b400bcebd104a1f03944274ef7c"
+    },
+    {
+      "path": "build_animatic.py",
+      "sha256": "368ebfca82be9521386abbf67703193a726dd934e870ac3cd02618e997e961b5"
+    },
+    {
+      "path": "video-player-template.html",
+      "sha256": "4bf3d73c0ad5f2fd0aaef282f38c655c449fd1b50d29101e5cc4e6c32a4611c4"
+    },
+    {
+      "path": "shot-list.json",
+      "sha256": "672a86ced8a9a69e484cd52129001b9f9c4facf9316d259f8823b15c3fa99088"
+    },
+    {
+      "path": "title.txt",
+      "sha256": "b0761b71b90fec0d84e224a456d6ab37f2cdfdad9de06f85d3db8c7accf26eae"
+    },
+    {
+      "path": "source.txt",
+      "sha256": "861c24e62cc67b132713303dc00f3c46b13d0ae02393baa4ee3bea4a868f1ce2"
+    },
+    {
+      "path": "context.txt",
+      "sha256": "b6df7f03e03c1169198e386ebdaabb838264d146b89393d99dbdc3751c07834b"
+    }
+  ]
+}
