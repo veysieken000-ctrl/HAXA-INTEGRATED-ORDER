@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "pilot-emanet-irade",
+  "version": "candidate-1",
+  "genre": "FICTION",
+  "purpose": "İrade, emanet ve sorumluluğu gündelik insan ilişkileri üzerinden anlatan mevcut özgün kurgu adayının yapım denetimi. Senaryo, kültür araştırması ve örnekler inceleme bekliyor.",
+  "evidence": [],
+  "scenes": [],
+  "claims": [],
+  "sources": [],
+  "sourceCues": [],
+  "captionTracks": [],
+  "reviewedAssets": [],
+  "publicMaterials": {
+    "transcript": "",
+    "bibliography": "",
+    "credits": ""
+  },
+  "stages": {
+    "brief": {
+      "state": "PENDING",
+      "checks": {
+        "audience": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "genreAndScope": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "claimLedger": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "script": {
+      "state": "PENDING",
+      "checks": {
+        "humanStory": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "plainLanguage": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "conceptBoundaries": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "culture": {
+      "state": "PENDING",
+      "checks": {
+        "localResearch": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "dignity": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "continuity": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "previsual": {
+      "state": "PENDING",
+      "checks": {
+        "storyboard": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "sampleReview": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "productionPlan": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "picture": {
+      "state": "PENDING",
+      "checks": {
+        "actualAssetReview": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "continuityAndArtifacts": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "pacing": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "sound": {
+      "state": "PENDING",
+      "checks": {
+        "intelligibility": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "rightsAndLevels": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "captions": {
+      "state": "PENDING",
+      "checks": {
+        "languageReview": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "mobileReadability": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "sourcePlacement": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "audience": {
+      "state": "PENDING",
+      "checks": {
+        "comprehension": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "editorialResponse": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    },
+    "release": {
+      "state": "PENDING",
+      "checks": {
+        "finalPlayback": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "creditsAndRights": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        },
+        "versionSignoff": {
+          "state": "PENDING",
+          "version": "candidate-1",
+          "evidence": []
+        }
+      }
+    }
+  }
+}

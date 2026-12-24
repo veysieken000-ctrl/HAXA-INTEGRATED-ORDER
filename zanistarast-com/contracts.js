@@ -1,3 +1,4 @@
+import{requiresProductionQuality,matchesVerifiedMedia}from"./production-quality.js";
 export const GOVERNANCE=Object.freeze({DEMO:"DEMO",ADMITTED:"ADMITTED",PENDING:"PENDING",BLOCKED:"BLOCKED",WITHDRAWN:"WITHDRAWN"});
 
 export function toWorkSummary(record){
@@ -17,6 +18,8 @@ export function publicGovernance(record){
  if(record?.publicationState!=="PUBLISHED")return GOVERNANCE.PENDING;
  const g=record.governance;
  if(!record.version||record.eligible!==true||g?.rights!==true||g?.rasterast!==true||g?.mudabbirRequired===true&&g?.mudabbirApproved!==true)return GOVERNANCE.BLOCKED;
+ const verification=g?.packageVerification;
+ if(requiresProductionQuality(record)&&!(verification?.valid===true&&verification.admission==="ADMITTED"&&verification.productionReady===true&&verification.candidateId===(record.candidateId??record.workId)&&verification.version===record.version&&matchesVerifiedMedia(record,verification)))return GOVERNANCE.BLOCKED;
  return GOVERNANCE.ADMITTED;
 }
 

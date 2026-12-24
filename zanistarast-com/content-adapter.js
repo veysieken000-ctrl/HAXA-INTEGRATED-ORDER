@@ -11,8 +11,10 @@ export function createContentAdapter(records=works){
 
 export function admitVerifiedCandidate(record,verification){
  if(!record||verification?.valid!==true||verification?.admission!=="ADMITTED")return null;
+ if(verification.candidateId!==(record.candidateId??record.workId)||verification.version!==record.version)return null;
  if(record.demo===true||record.publicationState!=="PUBLISHED"||record.eligible!==true)return null;
- return canRenderPublic(record)?Object.freeze({...record}):null;
+ const admitted={...record,governance:{...record.governance,packageVerification:verification}};
+ return canRenderPublic(admitted)?Object.freeze(admitted):null;
 }
 
 export const contentAdapter=createContentAdapter();

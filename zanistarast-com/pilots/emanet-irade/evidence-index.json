@@ -26,7 +26,8 @@
       "review": "PENDING",
       "blocker": null,
       "requiredEvidence": [
-        "quality-report.md"
+        "quality-report.md",
+        "production-quality.json"
       ]
     },
     {

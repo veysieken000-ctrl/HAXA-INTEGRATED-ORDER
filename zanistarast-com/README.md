@@ -106,3 +106,7 @@ External contribution includes not only media but also human questions, requests
 - The feedback loop is intentionally open to learning: people may reveal needs, questions and possibilities the current system did not anticipate, while the Zanistarast core retains responsibility for how those inputs are processed.
 
 Future intake UX should therefore distinguish **idea/question/observation submissions** from **media/content submissions**. Neither path publishes directly; both enter governed candidate workflows with auditable provenance and decisions.
+
+## Rasterast production standard
+
+The additive [2026-12-24 documentary and video production standard](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md) applies Rasterast's five functions across research, scripting, cultural/costume continuity, pre-production samples, image/sound/editing, subtitles, source bands and exact-version final review. It supplements items 16, 29 and 32; it does not approve the existing pilot or replace required evidence and publication decisions.
