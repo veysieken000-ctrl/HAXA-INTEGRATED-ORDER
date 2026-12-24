@@ -30,3 +30,7 @@ Keep original portraits, identifying personal details, private Library IDs and a
 ## Persistence and truthful status
 
 These instructions apply when this project is opened in a new working chat. Record new approved decisions here or in linked decision documents so the next worker can discover them. Do not promise that an unrelated chat has automatically read repository files or can access private attachments. Keep DEMO, PENDING, BLOCKED and ADMITTED distinct. Never mark an unproduced pilot or unperformed review as passed.
+
+## Makale külliyatı, seri ve kavram kullanımı
+
+Her `.com` makale planlama ve revizyon oturumunda [37 — makale külliyatı, medya serileri ve kavramların yeniden kullanımı](../docs/zanistarast-com/37-corpus-media-series-and-concept-reuse.md) kararını da oku. Mevcut 75 ve gelecek makaleleri doğrulanmış kimlik ve kesin kaynak sürümüyle, önce format seçerek planla; 75 kaydın tümü doğrulanmadan eşleşme tamamlandı deme. Gerektiğinde bölümlü seri kur; 12/21 dakika hedefleri dolgu veya zorunlu video kotası değildir. Temel kavramın tam kaynak anlatımını, kısa hatırlatma ve bağlamsal genişletmeden ayır; gerekli öncülü mevcut akışta açıkla. Gerçek yayın hedeflerini ve kaynak/açıklama sürümü bağlarını izle. Aşama işaretini bütün eserin tamamlanmasıyla karıştırma; yalnız somut bitiş kanıtıyla işaretle ve kaynak değişiminde etkilenen incelemeleri yeniden aç.

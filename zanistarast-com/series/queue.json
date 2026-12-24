@@ -1,0 +1,6094 @@
+{
+  "schemaVersion": 1,
+  "baselineCount": 75,
+  "activeCount": 75,
+  "articleCount": 75,
+  "baselineMet": true,
+  "entries": [
+    {
+      "key": "[\"ANA-SENTEZ-01\",\"tr\"]",
+      "source": {
+        "id": "ANA-SENTEZ-01",
+        "code": "ZS-04",
+        "title": "Zanistarast Sentezi",
+        "version": "v08-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANA-SENTEZ-01.html"
+      },
+      "sourceId": "ANA-SENTEZ-01",
+      "sourceVersion": "v08-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v08-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Öz, varlık ile bilme ve sorumlu uygulamayı nasıl bağlar?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"H01\",\"tr\"]",
+      "source": {
+        "id": "H01",
+        "code": "ZS-HEB-01",
+        "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
+        "version": "v15-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H01.html"
+      },
+      "sourceId": "H01",
+      "sourceVersion": "v15-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v15-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"H02\",\"tr\"]",
+      "source": {
+        "id": "H02",
+        "code": "ZS-ZAN-02",
+        "title": "Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi",
+        "version": "v13-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H02.html"
+      },
+      "sourceId": "H02",
+      "sourceVersion": "v13-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v13-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bilme hangi koşullarda sorumlu kabule dönüşür?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v13-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"H03\",\"tr\"]",
+      "source": {
+        "id": "H03",
+        "code": "ZS-RAS-03",
+        "title": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
+        "version": "v14-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H03.html"
+      },
+      "sourceId": "H03",
+      "sourceVersion": "v14-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v14-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bilimde doğruluk araştırması ile toplumda gerekçeli uygulama ve düzeltme nasıl birbirini besler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"VAROLMA-DUZEN-SISTEM-01\",\"tr\"]",
+      "source": {
+        "id": "VAROLMA-DUZEN-SISTEM-01",
+        "code": "ZS-SYS-22",
+        "title": "Varolmanın Düzeni ve Sistem Haritası",
+        "version": "v02-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VAROLMA-DUZEN-SISTEM-01.html"
+      },
+      "sourceId": "VAROLMA-DUZEN-SISTEM-01",
+      "sourceVersion": "v02-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Ortak düzen bireyselliği nasıl korur?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"H04\",\"tr\"]",
+      "source": {
+        "id": "H04",
+        "code": "ZS-SYS-09",
+        "title": "6+Tek: İmkândan Sorumluluğa",
+        "version": "v15-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H04.html"
+      },
+      "sourceId": "H04",
+      "sourceVersion": "v15-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v15-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "İmkân hangi eşiklerde sorumluluğa dönüşür?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A03\",\"tr\"]",
+      "source": {
+        "id": "A03",
+        "code": "ZS-SYS-20",
+        "title": "Merkez–Çevre İlişkileri ve Alanlar Arası Çıkarım",
+        "version": "v14-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A03.html"
+      },
+      "sourceId": "A03",
+      "sourceVersion": "v14-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v14-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Merkez ve çevre arasındaki çıkarım alanlar arasında ne zaman taşınabilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v14-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-GECIS-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-GECIS-01",
+        "code": "ZS-SYS-12",
+        "title": "Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-GECIS-01.html"
+      },
+      "sourceId": "Y03-GECIS-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Boyut değişiminde kimlik nasıl izlenir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A15\",\"tr\"]",
+      "source": {
+        "id": "A15",
+        "code": "ZS-SYS-34",
+        "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
+        "version": "v10-r02",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A15.html"
+      },
+      "sourceId": "A15",
+      "sourceVersion": "v10-r02",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r02",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Varlık hakkında doğru bilme, yeni insan üretimine ve bu üretimin sorumlu kullanımına hangi gerekçelerle taşınır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-VARLIK\",\"tr\"]",
+      "source": {
+        "id": "L2-VARLIK",
+        "code": "ZS-SYS-13",
+        "title": "Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-VARLIK.html"
+      },
+      "sourceId": "L2-VARLIK",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bir varlığın gelişme imkânı, bu imkânın gerçekleşmesi ve gelişimin bozulması nasıl ayırt edilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZS-HEB-C06\",\"tr\"]",
+      "source": {
+        "id": "ZS-HEB-C06",
+        "code": "ZS-HEB-C06",
+        "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
+        "version": "v02-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-HEB-C06.html"
+      },
+      "sourceId": "ZS-HEB-C06",
+      "sourceVersion": "v02-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Parça değişimi ve bölünmede kimlik ölçütleri çatışır mı?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZS-PHY-C01\",\"tr\"]",
+      "source": {
+        "id": "ZS-PHY-C01",
+        "code": "ZS-PHY-C01",
+        "title": "Kuantum Fiziği ve Varlığın Fiziksel Temelleri",
+        "version": "v02-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-PHY-C01.html"
+      },
+      "sourceId": "ZS-PHY-C01",
+      "sourceVersion": "v02-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bir bütünün kuruluşu, devamlılığı, çözülmesi ve başka kuruluşlara etkisi hangi ilişkilerle açıklanır; bu açıklamanın doğruluk karşılığına hangi izlerden ulaşılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZS-COS-C02\",\"tr\"]",
+      "source": {
+        "id": "ZS-COS-C02",
+        "code": "ZS-COS-C02",
+        "title": "Cosmology: The Origin and Physical Evolution of the Universe",
+        "version": "v02-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-COS-C02.html"
+      },
+      "sourceId": "ZS-COS-C02",
+      "sourceVersion": "v02-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "How are cosmic constitutive ground, local wholes and shared space–time relations explained, and when can identical expansion admit different accounts of constitution?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZS-CHEM-C03\",\"tr\"]",
+      "source": {
+        "id": "ZS-CHEM-C03",
+        "code": "ZS-CHEM-C03",
+        "title": "Chemistry and Molecular Systems of Being",
+        "version": "v02-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-CHEM-C03.html"
+      },
+      "sourceId": "ZS-CHEM-C03",
+      "sourceVersion": "v02-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Can identical isotope-population curves conceal different scaffold histories, and which preparation identifies the missing kinetic mode?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZS-BIO-C04\",\"tr\"]",
+      "source": {
+        "id": "ZS-BIO-C04",
+        "code": "ZS-BIO-C04",
+        "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
+        "version": "v02-r02",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-BIO-C04.html"
+      },
+      "sourceId": "ZS-BIO-C04",
+      "sourceVersion": "v02-r02",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r02",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Canlı bütünün devamı, soyun sürmesi ve çevreye etkisi hangi ölçüt ve gözlemlerle ayrılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r02",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"EVREN-GENISLEME-01\",\"tr\"]",
+      "source": {
+        "id": "EVREN-GENISLEME-01",
+        "code": "EVREN-GENISLEME-01",
+        "title": "Evrenin Genişlemesi",
+        "version": "v02-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EVREN-GENISLEME-01.html"
+      },
+      "sourceId": "EVREN-GENISLEME-01",
+      "sourceVersion": "v02-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZAMAN-01\",\"tr\"]",
+      "source": {
+        "id": "ZAMAN-01",
+        "code": "ZS-TIME-44",
+        "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
+        "version": "v18-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZAMAN-01.html"
+      },
+      "sourceId": "ZAMAN-01",
+      "sourceVersion": "v18-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v18-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "D4’teki kuruluş birliği, entropik çözülme, aynı ruhun devamı ve iki ahlak yakasının D6 hükme varışı nasıl birlikte modellenir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v18-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-K04\",\"tr\"]",
+      "source": {
+        "id": "L2-K04",
+        "code": "ZS-TIME-54",
+        "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
+        "version": "v16-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K04.html"
+      },
+      "sourceId": "L2-K04",
+      "sourceVersion": "v16-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v16-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kuruluşun sürmesi, hedefe varma ve kesintisiz hizmet için kaynak ile süre koşulları nasıl birlikte kurulur?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v16-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-RUH-ZAMAN-01\",\"tr\"]",
+      "source": {
+        "id": "L2-RUH-ZAMAN-01",
+        "code": "ZS-TIME-57",
+        "title": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman",
+        "version": "v06-r02",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-RUH-ZAMAN-01.html"
+      },
+      "sourceId": "L2-RUH-ZAMAN-01",
+      "sourceVersion": "v06-r02",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v06-r02",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r02",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"EKOSISTEM-TOPARLANMA-01\",\"tr\"]",
+      "source": {
+        "id": "EKOSISTEM-TOPARLANMA-01",
+        "code": "ZS-ECO-01",
+        "title": "Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/EKOSISTEM-TOPARLANMA-01.html"
+      },
+      "sourceId": "EKOSISTEM-TOPARLANMA-01",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Sığ göllerde yavaş toparlanma ile rejim değişimi hangi gözlemlerle ayırt edilebilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A13\",\"tr\"]",
+      "source": {
+        "id": "A13",
+        "code": "ZS-MIND-17",
+        "title": "Bütünleşik insanda öz, duygu, akıl ve etik",
+        "version": "v06-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A13.html"
+      },
+      "sourceId": "A13",
+      "sourceVersion": "v06-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v06-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Öz, duygu ve akıl etik değerlendirmede nasıl birleşir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A12\",\"tr\"]",
+      "source": {
+        "id": "A12",
+        "code": "ZS-MIND-24",
+        "title": "Duygunun oluşumu ve ölçümü",
+        "version": "v06-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A12.html"
+      },
+      "sourceId": "A12",
+      "sourceVersion": "v06-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v06-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Fıtrî duygusal ve iradî mantıksal yöneliş nasıl birleşir; karar için hangi ek soru yeterlidir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v06-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"H05\",\"tr\"]",
+      "source": {
+        "id": "H05",
+        "code": "ZS-MIND-16",
+        "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/H05.html"
+      },
+      "sourceId": "H05",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Mevcut bilgiden üretim ne zaman yenidir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A05\",\"tr\"]",
+      "source": {
+        "id": "A05",
+        "code": "ZS-MIND-43",
+        "title": "İyi Nedir, Kötü Nedir?",
+        "version": "v05-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A05.html"
+      },
+      "sourceId": "A05",
+      "sourceVersion": "v05-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v05-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Görev başarısı hangi kapasite çıkarımına izin verir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A06\",\"tr\"]",
+      "source": {
+        "id": "A06",
+        "code": "ZS-MIND-36",
+        "title": "İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe",
+        "version": "v11-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A06.html"
+      },
+      "sourceId": "A06",
+      "sourceVersion": "v11-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v11-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "İkinci bilen hangi özgül hatayı yakalayabilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-SEVGI-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-SEVGI-01",
+        "code": "ZS-MIND-19",
+        "title": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-SEVGI-01.html"
+      },
+      "sourceId": "Y03-SEVGI-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Sevgi bilme isteğini ve gerekçeyi nasıl etkiler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ZS-MIND-C05\",\"tr\"]",
+      "source": {
+        "id": "ZS-MIND-C05",
+        "code": "ZS-MIND-C05",
+        "title": "Zihin, Zekâ ve Akıl",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ZS-MIND-C05.html"
+      },
+      "sourceId": "ZS-MIND-C05",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Aynı görev başarısı farklı gerekçelendirme yetilerini gizleyebilir mi?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"VARLIK-TARIHI-01\",\"tr\"]",
+      "source": {
+        "id": "VARLIK-TARIHI-01",
+        "code": "ZS-HIST-14",
+        "title": "Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/VARLIK-TARIHI-01.html"
+      },
+      "sourceId": "VARLIK-TARIHI-01",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bağımlılık sırası kronolojiye nasıl bağlanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"JEOLOJI-01\",\"tr\"]",
+      "source": {
+        "id": "JEOLOJI-01",
+        "code": "ZS-HIST-30",
+        "title": "Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları",
+        "version": "v10-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/JEOLOJI-01.html"
+      },
+      "sourceId": "JEOLOJI-01",
+      "sourceVersion": "v10-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Jeolojik önkoşullardan biyolojik işlev hakkında ne çıkarılabilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"INSAN-TARIHI-01\",\"tr\"]",
+      "source": {
+        "id": "INSAN-TARIHI-01",
+        "code": "ZS-HIST-29",
+        "title": "İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/INSAN-TARIHI-01.html"
+      },
+      "sourceId": "INSAN-TARIHI-01",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Tarihsel iz ne ölçüde iradî ve kurumsal sorumluluk gösterir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-K02\",\"tr\"]",
+      "source": {
+        "id": "L2-K02",
+        "code": "ZS-HIST-35",
+        "title": "Jeolojik Devirler ve Gelişimin Yönü",
+        "version": "v09-r05",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K02.html"
+      },
+      "sourceId": "L2-K02",
+      "sourceVersion": "v09-r05",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r05",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Hangi örnekleme rakip jeolojik öngörüleri ayırır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r05",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-K03\",\"tr\"]",
+      "source": {
+        "id": "L2-K03",
+        "code": "ZS-HIST-10",
+        "title": "Faillik ve Sorumluluk",
+        "version": "v10-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K03.html"
+      },
+      "sourceId": "L2-K03",
+      "sourceVersion": "v10-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Faillik bir olayda nasıl kurulur ve sorumluluk nasıl bilinir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-FORMAL-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-FORMAL-01",
+        "code": "ZS-METHOD-52",
+        "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
+        "version": "v04-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-FORMAL-01.html"
+      },
+      "sourceId": "Y03-FORMAL-01",
+      "sourceVersion": "v04-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v04-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Düzeltilebilir doğrulama hangi koşullarda sonlanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-BILIM-DIN-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-BILIM-DIN-01",
+        "code": "ZS-METHOD-47",
+        "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-BILIM-DIN-01.html"
+      },
+      "sourceId": "Y03-BILIM-DIN-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bilimsel ve dinî yorumlar hangi koşullarda birbirini sınar?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-ENF\",\"tr\"]",
+      "source": {
+        "id": "L2-ENF",
+        "code": "ZS-METHOD-32",
+        "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
+        "version": "v08-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-ENF.html"
+      },
+      "sourceId": "L2-ENF",
+      "sourceVersion": "v08-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v08-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Aktarım hatası ile savın yanlışlığı nasıl ayrılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-KANIT-KABUL-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-KANIT-KABUL-01",
+        "code": "ZS-METHOD-27",
+        "title": "Bilimsel Kanıttan Sorumlu Kabule",
+        "version": "v04-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KANIT-KABUL-01.html"
+      },
+      "sourceId": "Y03-KANIT-KABUL-01",
+      "sourceVersion": "v04-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v04-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kanıttan sorumlu kabule hangi gerekçelerle geçilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NEWROZA-KAWA-01\",\"tr\"]",
+      "source": {
+        "id": "NEWROZA-KAWA-01",
+        "code": "NK-C07",
+        "title": "Newroza Kawa Uygarlığı",
+        "version": "v02-r03",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NEWROZA-KAWA-01.html"
+      },
+      "sourceId": "NEWROZA-KAWA-01",
+      "sourceVersion": "v02-r03",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v02-r03",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Tek tek başarılı kurumlar aynı kişinin yaşamında birlikte başarısız olabilir mi?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v02-r03",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A10\",\"tr\"]",
+      "source": {
+        "id": "A10",
+        "code": "NK-RAB-49",
+        "title": "Rabûn Yönetim Modeli",
+        "version": "v11-r03",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A10.html"
+      },
+      "sourceId": "A10",
+      "sourceVersion": "v11-r03",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v11-r03",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v11-r03",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A11\",\"tr\"]",
+      "source": {
+        "id": "A11",
+        "code": "NK-RAB-05",
+        "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
+        "version": "v09-r02",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A11.html"
+      },
+      "sourceId": "A11",
+      "sourceVersion": "v09-r02",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r02",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Katkı hangi aşamalarda karara etki edebilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r02",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A22\",\"tr\"]",
+      "source": {
+        "id": "A22",
+        "code": "NK-RAB-15",
+        "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
+        "version": "v10-r02",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A22.html"
+      },
+      "sourceId": "A22",
+      "sourceVersion": "v10-r02",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r02",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Rol, belirli bir işlemden sorumluluğu ne zaman destekler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r02",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A18\",\"tr\"]",
+      "source": {
+        "id": "A18",
+        "code": "NK-LAW-51",
+        "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
+        "version": "v08-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A18.html"
+      },
+      "sourceId": "A18",
+      "sourceVersion": "v08-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v08-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A20\",\"tr\"]",
+      "source": {
+        "id": "A20",
+        "code": "NK-LAW-50",
+        "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
+        "version": "v08-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A20.html"
+      },
+      "sourceId": "A20",
+      "sourceVersion": "v08-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v08-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A19\",\"tr\"]",
+      "source": {
+        "id": "A19",
+        "code": "NK-LAW-56",
+        "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A19.html"
+      },
+      "sourceId": "A19",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-RAB-C14\",\"tr\"]",
+      "source": {
+        "id": "NK-RAB-C14",
+        "code": "NK-RAB-C14",
+        "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+        "version": "v01-r02",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-RAB-C14.html"
+      },
+      "sourceId": "NK-RAB-C14",
+      "sourceVersion": "v01-r02",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r02",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Newroza Kawa, komşu toplumlarla su, göç ve ticaret konularında hangi anlaşma ve uyuşmazlık çözümü usullerini benimser?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r02",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A25\",\"tr\"]",
+      "source": {
+        "id": "A25",
+        "code": "NK-MAB-18",
+        "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
+        "version": "v05-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A25.html"
+      },
+      "sourceId": "A25",
+      "sourceVersion": "v05-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v05-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v05-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A21\",\"tr\"]",
+      "source": {
+        "id": "A21",
+        "code": "NK-MAB-45",
+        "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A21.html"
+      },
+      "sourceId": "A21",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-EMEK-EMANET-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-EMEK-EMANET-01",
+        "code": "NK-MAB-58",
+        "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-EMEK-EMANET-01.html"
+      },
+      "sourceId": "Y03-EMEK-EMANET-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A27\",\"tr\"]",
+      "source": {
+        "id": "A27",
+        "code": "NK-MAB-53",
+        "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
+        "version": "v04-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A27.html"
+      },
+      "sourceId": "A27",
+      "sourceVersion": "v04-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v04-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-OPTIMALLIK-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-OPTIMALLIK-01",
+        "code": "NK-MAB-48",
+        "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-OPTIMALLIK-01.html"
+      },
+      "sourceId": "Y03-OPTIMALLIK-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Pareto etkinliği adil tercih için ne sağlar?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-RABUN-HOLDING-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-RABUN-HOLDING-01",
+        "code": "NK-RAB-42",
+        "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-RABUN-HOLDING-01.html"
+      },
+      "sourceId": "Y03-RABUN-HOLDING-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Meclis holdinginde mülkiyet ve gözetim çatışması nasıl saptanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-MABUN-FIN-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-MABUN-FIN-01",
+        "code": "NK-MAB-08",
+        "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-MABUN-FIN-01.html"
+      },
+      "sourceId": "Y03-MABUN-FIN-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Gelir üreten varlıklar uzun vadeli hizmet yükünü ne zaman karşılar?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A26\",\"tr\"]",
+      "source": {
+        "id": "A26",
+        "code": "NK-MAB-28",
+        "title": "Tahsisattan zamanında kullanılabilir desteğe",
+        "version": "v04-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A26.html"
+      },
+      "sourceId": "A26",
+      "sourceVersion": "v04-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v04-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Tahsis ne zaman zamanında kullanılabilir desteğe dönüşür?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-AXIO-C08\",\"tr\"]",
+      "source": {
+        "id": "NK-AXIO-C08",
+        "code": "NK-AXIO-C08",
+        "title": "Newroza Kawa Aksiyolojisi",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-AXIO-C08.html"
+      },
+      "sourceId": "NK-AXIO-C08",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A07\",\"tr\"]",
+      "source": {
+        "id": "A07",
+        "code": "NK-AXIO-21",
+        "title": "Fıtrî düzen ve iradî etik",
+        "version": "v10-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A07.html"
+      },
+      "sourceId": "A07",
+      "sourceVersion": "v10-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Fıtrî düzenden iradî etiğe nasıl geçilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A08\",\"tr\"]",
+      "source": {
+        "id": "A08",
+        "code": "NK-AXIO-25",
+        "title": "Niyet, eylem, sonuç ve sorumluluk",
+        "version": "v10-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A08.html"
+      },
+      "sourceId": "A08",
+      "sourceVersion": "v10-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Gözlenen sonuçtan niyet ve sorumluluk hakkında ne çıkarılabilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-KOTULUK-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-KOTULUK-01",
+        "code": "NK-AXIO-07",
+        "title": "Kötülük, faillik ve varlığın daralması",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KOTULUK-01.html"
+      },
+      "sourceId": "Y03-KOTULUK-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-AHLAKI-DIKKAT-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-AHLAKI-DIKKAT-01",
+        "code": "NK-AXIO-33",
+        "title": "Ahlaki körlük ve normalleştirme",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-AHLAKI-DIKKAT-01.html"
+      },
+      "sourceId": "Y03-AHLAKI-DIKKAT-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Normalleşme ahlaki dikkati nasıl etkiler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-KULTUR-DEGER-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-KULTUR-DEGER-01",
+        "code": "NK-AXIO-11",
+        "title": "Kültürler arası değer değerlendirmesi",
+        "version": "v04-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-KULTUR-DEGER-01.html"
+      },
+      "sourceId": "Y03-KULTUR-DEGER-01",
+      "sourceVersion": "v04-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v04-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-ORNEKLIK-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-ORNEKLIK-01",
+        "code": "NK-AXIO-46",
+        "title": "Kurucu örneklikten kurumsal ölçütlere",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-ORNEKLIK-01.html"
+      },
+      "sourceId": "Y03-ORNEKLIK-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A09\",\"tr\"]",
+      "source": {
+        "id": "A09",
+        "code": "NK-AXIO-31",
+        "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
+        "version": "v10-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A09.html"
+      },
+      "sourceId": "A09",
+      "sourceVersion": "v10-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v10-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Nihai hesap verme etik hükmü nasıl etkiler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v10-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A23\",\"tr\"]",
+      "source": {
+        "id": "A23",
+        "code": "NK-EDU-55",
+        "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
+        "version": "v08-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A23.html"
+      },
+      "sourceId": "A23",
+      "sourceVersion": "v08-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v08-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A24\",\"tr\"]",
+      "source": {
+        "id": "A24",
+        "code": "NK-EDU-26",
+        "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A24.html"
+      },
+      "sourceId": "A24",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-HEALTH-C12\",\"tr\"]",
+      "source": {
+        "id": "NK-HEALTH-C12",
+        "code": "NK-HEALTH-C12",
+        "title": "Sağlık ve İnsan Bütünlüğü",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-HEALTH-C12.html"
+      },
+      "sourceId": "NK-HEALTH-C12",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-SOC-C10\",\"tr\"]",
+      "source": {
+        "id": "NK-SOC-C10",
+        "code": "NK-SOC-C10",
+        "title": "Aile ve Toplumsal Gelişim",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-SOC-C10.html"
+      },
+      "sourceId": "NK-SOC-C10",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"Y03-TASIYICI-OZERKLIK-01\",\"tr\"]",
+      "source": {
+        "id": "Y03-TASIYICI-OZERKLIK-01",
+        "code": "NK-AXIO-38",
+        "title": "Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği",
+        "version": "v03-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/Y03-TASIYICI-OZERKLIK-01.html"
+      },
+      "sourceId": "Y03-TASIYICI-OZERKLIK-01",
+      "sourceVersion": "v03-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v03-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Destek düzeni hangi koşullarda özerkliği korur?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v03-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A16\",\"tr\"]",
+      "source": {
+        "id": "A16",
+        "code": "NK-ART-41",
+        "title": "Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik",
+        "version": "v08-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A16.html"
+      },
+      "sourceId": "A16",
+      "sourceVersion": "v08-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v08-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Sanatsal üretim ile güzellik yargısı nasıl ilişkilidir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v08-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"A17\",\"tr\"]",
+      "source": {
+        "id": "A17",
+        "code": "NK-ART-37",
+        "title": "İkinci Estetik Değerlendirme Ne Ekler?",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/A17.html"
+      },
+      "sourceId": "A17",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "İkinci değerlendirme estetik yargıya ne ekler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-ART-C15\",\"tr\"]",
+      "source": {
+        "id": "NK-ART-C15",
+        "code": "NK-ART-C15",
+        "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ART-C15.html"
+      },
+      "sourceId": "NK-ART-C15",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Sanatın özgürce üretilmesini, bağımsız ölçütlerle desteklenmesini ve farklı dillerde kamusal erişimi hangi kurumlar sağlar?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"ANADOLU-MILLET-01\",\"tr\"]",
+      "source": {
+        "id": "ANADOLU-MILLET-01",
+        "code": "NK-SOC-39",
+        "title": "Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı",
+        "version": "v04-r03",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/ANADOLU-MILLET-01.html"
+      },
+      "sourceId": "ANADOLU-MILLET-01",
+      "sourceVersion": "v04-r03",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v04-r03",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Çoğulluk ve dil hakları kurumsal meşruiyeti nasıl etkiler?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v04-r03",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-ECO-C11\",\"tr\"]",
+      "source": {
+        "id": "NK-ECO-C11",
+        "code": "NK-ECO-C11",
+        "title": "Ekoloji ve Uygarlık",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ECO-C11.html"
+      },
+      "sourceId": "NK-ECO-C11",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Yerel refahın çevre maliyeti başka yere ve zamana nasıl aktarılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-ECO-C16\",\"tr\"]",
+      "source": {
+        "id": "NK-ECO-C16",
+        "code": "NK-ECO-C16",
+        "title": "Temel Altyapı ve Afet Dayanıklılığı",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-ECO-C16.html"
+      },
+      "sourceId": "NK-ECO-C16",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-RAS-C09\",\"tr\"]",
+      "source": {
+        "id": "NK-RAS-C09",
+        "code": "NK-RAS-C09",
+        "title": "Rasterast Toplumsal Yaklaşımı",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-RAS-C09.html"
+      },
+      "sourceId": "NK-RAS-C09",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Düzeltilen bilgi kimlerin hangi işlemini yeniden açar?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L2-K01\",\"tr\"]",
+      "source": {
+        "id": "L2-K01",
+        "code": "NK-RAS-23",
+        "title": "Kayıtlı Uyarıdan Uygulanmış Düzeltmeye",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L2-K01.html"
+      },
+      "sourceId": "L2-K01",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kayıtlı uyarı ne zaman düzeltmeyle sonuçlanır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"L3-01\",\"tr\"]",
+      "source": {
+        "id": "L3-01",
+        "code": "NK-RAS-40",
+        "title": "Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı",
+        "version": "v09-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/L3-01.html"
+      },
+      "sourceId": "L3-01",
+      "sourceVersion": "v09-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v09-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kanıt düzeltmesi ne zaman kurumsal telafi gerektirir?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v09-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    },
+    {
+      "key": "[\"NK-HIST-C13\",\"tr\"]",
+      "source": {
+        "id": "NK-HIST-C13",
+        "code": "NK-HIST-C13",
+        "title": "Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme",
+        "version": "v01-r01",
+        "language": "tr",
+        "publicUrl": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/makaleler/NK-HIST-C13.html"
+      },
+      "sourceId": "NK-HIST-C13",
+      "sourceVersion": "v01-r01",
+      "language": "tr",
+      "active": true,
+      "catalogConflict": false,
+      "planRevision": 1,
+      "plan": {
+        "state": "DRAFT",
+        "sourceVersion": "v01-r01",
+        "revision": 1,
+        "audience": "Uzman olmayan genel izleyici",
+        "objective": "Kurumsal dönüşümle çöküş hangi bağımsız göstergelerde ayrılır?",
+        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
+        "outputs": [],
+        "conceptUses": []
+      },
+      "conceptVersions": {},
+      "stages": {
+        "sourceReview": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "formatPlan": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "script": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "storyboardSample": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "production": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "rasterast": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "release": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        },
+        "liveCheck": {
+          "state": "PENDING",
+          "sourceVersion": "v01-r01",
+          "planRevision": 1,
+          "evidence": []
+        }
+      },
+      "outputs": [],
+      "audit": [],
+      "conceptBindings": {}
+    }
+  ],
+  "conceptVersions": {
+    "ehad": "explanation-plan-1",
+    "oz": "explanation-plan-1",
+    "tek": "explanation-plan-1",
+    "yek": "explanation-plan-1",
+    "kozmik-boyutlar": "explanation-plan-1",
+    "insan-katmanlari": "explanation-plan-1",
+    "bilme-iliskisi": "explanation-plan-1"
+  },
+  "catalogIssues": []
+}

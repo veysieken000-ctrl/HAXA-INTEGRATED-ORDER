@@ -1,0 +1,756 @@
+# Makale ve medya üretim serisi
+
+Envanter: 75 makale, 75 dil kaydı; başlangıç hedefi: 75; tamamlanan dil kaydı: 0.
+
+Onay kutuları sürüme bağlı kayıtlar ve gerçek çıktı teslimleri üzerinden hesaplanır.
+
+- [ ] **Zanistarast Sentezi** — ANA-SENTEZ-01 · tr · v08-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** — H01 · tr · v15-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** — H02 · tr · v13-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** — H03 · tr · v14-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Varolmanın Düzeni ve Sistem Haritası** — VAROLMA-DUZEN-SISTEM-01 · tr · v02-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **6+Tek: İmkândan Sorumluluğa** — H04 · tr · v15-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Merkez–Çevre İlişkileri ve Alanlar Arası Çıkarım** — A03 · tr · v14-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Boyutlar Arası Geçiş: Kimlik, Taşıyıcı ve Eşik Koşulları** — Y03-GECIS-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Varlık, yeni üretim ve yaratıcı hakkında araştırma** — A15 · tr · v10-r02
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** — L2-VARLIK · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Öz, Tek ve Yek: Kimlik ve Bütünlük** — ZS-HEB-C06 · tr · v02-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Kuantum Fiziği ve Varlığın Fiziksel Temelleri** — ZS-PHY-C01 · tr · v02-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Cosmology: The Origin and Physical Evolution of the Universe** — ZS-COS-C02 · tr · v02-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Chemistry and Molecular Systems of Being** — ZS-CHEM-C03 · tr · v02-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Biyoloji: Canlılığın Kuruluşu ve Gelişimi** — ZS-BIO-C04 · tr · v02-r02
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Evrenin Genişlemesi** — EVREN-GENISLEME-01 · tr · v02-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** — ZAMAN-01 · tr · v18-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** — L2-K04 · tr · v16-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** — L2-RUH-ZAMAN-01 · tr · v06-r02
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Ekolojik Eşikler ve Toparlanma: Sığ Göllerde Gecikme ile Rejim Değişiminin Ayrımı** — EKOSISTEM-TOPARLANMA-01 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Bütünleşik insanda öz, duygu, akıl ve etik** — A13 · tr · v06-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Duygunun oluşumu ve ölçümü** — A12 · tr · v06-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Mevcut bilgiden yeni bilgiye: yenilik ve akıl** — H05 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **İyi Nedir, Kötü Nedir?** — A05 · tr · v05-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe** — A06 · tr · v11-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Sevgi, Bilme Yönelimi ve Epistemik Gerekçe** — Y03-SEVGI-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zihin, Zekâ ve Akıl** — ZS-MIND-C05 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk** — VARLIK-TARIHI-01 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları** — JEOLOJI-01 · tr · v10-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk** — INSAN-TARIHI-01 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Jeolojik Devirler ve Gelişimin Yönü** — L2-K02 · tr · v09-r05
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Faillik ve Sorumluluk** — L2-K03 · tr · v10-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma** — Y03-FORMAL-01 · tr · v04-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama** — Y03-BILIM-DIN-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** — L2-ENF · tr · v08-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Bilimsel Kanıttan Sorumlu Kabule** — Y03-KANIT-KABUL-01 · tr · v04-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Newroza Kawa Uygarlığı** — NEWROZA-KAWA-01 · tr · v02-r03
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Rabûn Yönetim Modeli** — A10 · tr · v11-r03
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Rabûn’da temsil ve itiraza açık karara giden yol** — A11 · tr · v09-r02
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Toplumsal roller ve belirli bir işlem için sorumluluk** — A22 · tr · v10-r02
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet** — A18 · tr · v08-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanistarast’ta ahlaki ve hukuki talepler çatıştığında** — A20 · tr · v08-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanistarast’ta sorumluluk sonrasında orantılılık** — A19 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Barış, Diplomasi ve Ortak Kaynakların Yönetimi** — NK-RAB-C14 · tr · v01-r02
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması** — A25 · tr · v05-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi** — A21 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Mabûn’da emek, emanet ve temel ihtiyaç hakkı** — Y03-EMEK-EMANET-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** — A27 · tr · v04-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** — Y03-OPTIMALLIK-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** — Y03-RABUN-HOLDING-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** — Y03-MABUN-FIN-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Tahsisattan zamanında kullanılabilir desteğe** — A26 · tr · v04-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Newroza Kawa Aksiyolojisi** — NK-AXIO-C08 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Fıtrî düzen ve iradî etik** — A07 · tr · v10-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Niyet, eylem, sonuç ve sorumluluk** — A08 · tr · v10-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Kötülük, faillik ve varlığın daralması** — Y03-KOTULUK-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Ahlaki körlük ve normalleştirme** — Y03-AHLAKI-DIKKAT-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Kültürler arası değer değerlendirmesi** — Y03-KULTUR-DEGER-01 · tr · v04-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Kurucu örneklikten kurumsal ölçütlere** — Y03-ORNEKLIK-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanistarast’ta hüküm, etik ve nihai hesap verme** — A09 · tr · v10-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** — A23 · tr · v08-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** — A24 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Sağlık ve İnsan Bütünlüğü** — NK-HEALTH-C12 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Aile ve Toplumsal Gelişim** — NK-SOC-C10 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği** — Y03-TASIYICI-OZERKLIK-01 · tr · v03-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik** — A16 · tr · v08-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **İkinci Estetik Değerlendirme Ne Ekler?** — A17 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** — NK-ART-C15 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı** — ANADOLU-MILLET-01 · tr · v04-r03
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Ekoloji ve Uygarlık** — NK-ECO-C11 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Temel Altyapı ve Afet Dayanıklılığı** — NK-ECO-C16 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Rasterast Toplumsal Yaklaşımı** — NK-RAS-C09 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Kayıtlı Uyarıdan Uygulanmış Düzeltmeye** — L2-K01 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı** — L3-01 · tr · v09-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+- [ ] **Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme** — NK-HIST-C13 · tr · v01-r01
+  - [ ] Kaynak incelemesi
+  - [ ] Format ve bölüm planı
+  - [ ] Senaryo / içerik taslağı
+  - [ ] Storyboard / örnek
+  - [ ] Üretim
+  - [ ] Rasterast
+  - [ ] Yayın
+  - [ ] Canlı çıktı kontrolü
+  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.

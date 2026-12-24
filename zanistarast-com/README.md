@@ -114,3 +114,7 @@ The additive [2026-12-24 documentary and video production standard](../docs/zani
 ## Start every .com working session here
 
 Read [AGENTS.md](AGENTS.md), [standard 34](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md), [decision 35](../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md) and [approved visual style 36](../docs/zanistarast-com/36-approved-newroza-kawa-visual-style.md). Each article needs its own reviewed format/visual plan before production. Contemporary Newroza Kawa design and authorized private presenter references follow those instructions; private portraits and identifying profile details stay outside the public repository.
+
+## Makale külliyatı ve medya serileri
+
+[37 — Makale külliyatı, medya serileri ve kavramların yeniden kullanımı](../docs/zanistarast-com/37-corpus-media-series-and-concept-reuse.md), mevcut 75 ve gelecekte eklenecek makaleler için kesin kaynak sürümüne bağlı, önce formatı belirleyen planlama düzenidir. Gerekçeli bölümleme, esnek 12/21 dakika hedefleri, temel kavramın kaynak anlatımına bağlı yeniden kullanım ve gerçek yayın bağlantıları bu kararda tanımlanır. Kapsam sayısı doğrulanmış envanter eşleşmesi değildir; plan veya aşama işareti bütün eserin üretildiği, incelendiği veya yayımlandığı anlamına gelmez.
