@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Reproduce the pinned, Kurmanji-only eSpeak NG browser distribution.
+"""Reproduce the pinned English/Turkish/Kurmanji male eSpeak NG distribution.
 
 Check out echogarden-project/espeak-ng-emscripten at SOURCE_COMMIT, then pass
 that directory with --source-dir. No synthesis code or phoneme data changes:
-only unused preload entries and their packed bytes are removed.
+only unused preload entries and their packed bytes are removed. The original
+English, Turkish and Kurdish language data and male3 voice variant are retained.
 """
 
 import argparse
@@ -22,12 +23,17 @@ EXPECTED_INPUT = {
     "package.json": "5b7be7a296ec6722ace433271f38045f26b6086fdf298c21311939ed72ae4b49",
 }
 EXPECTED_OUTPUT = {
-    "espeak-ng.js": "a77fe1608a5ecbd978afb5f63b930bd08aa57f30efc690997ba5960aefca2e23",
-    "espeak-ng.data": "4fce8749e4d78c712fed680c42d20f2b0363dd0ca76c29d8bdabb48990c8352c",
+    "espeak-ng.js": "f70a6c13eb90e52b0b6af1bd523c803ab0f84f5269854952aaba9190b57807ca",
+    "espeak-ng.data": "4ba0831d8a0fc4b3dc0317c228f4204255bdb0f46d439429374e0eb5f7865cd6",
 }
 KEEP = {
     "/usr/share/espeak-ng-data/intonations",
     "/usr/share/espeak-ng-data/ku_dict",
+    "/usr/share/espeak-ng-data/en_dict",
+    "/usr/share/espeak-ng-data/tr_dict",
+    "/usr/share/espeak-ng-data/lang/gmw/en",
+    "/usr/share/espeak-ng-data/lang/trk/tr",
+    "/usr/share/espeak-ng-data/voices/!v/m3",
     "/usr/share/espeak-ng-data/lang/ira/ku",
     "/usr/share/espeak-ng-data/phondata",
     "/usr/share/espeak-ng-data/phonindex",
@@ -90,7 +96,7 @@ def main():
         entries.append({**entry, "start": len(packed), "end": len(packed) + len(piece)})
         packed.extend(piece)
     if {entry["filename"] for entry in entries} != KEEP or len(entries) != len(KEEP):
-        raise ValueError("Required Kurmanji data missing or duplicated")
+        raise ValueError("Required English/Turkish/Kurmanji male voice data missing or duplicated")
     replacement = json.dumps({"files": entries, "remote_package_size": len(packed)}, separators=(",", ":"))
     outputs = {
         "espeak-ng.js": (source[:start] + replacement + source[end:]).encode(),
@@ -105,7 +111,7 @@ def main():
         for name, data in outputs.items():
             if (args.output_dir / name).read_bytes() != data:
                 raise ValueError(f"Output differs: {name}")
-        print("Pinned Kurmanji engine reproduces byte-for-byte.")
+        print("Pinned English/Turkish/Kurmanji male engine reproduces byte-for-byte.")
         return
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for name, data in outputs.items():

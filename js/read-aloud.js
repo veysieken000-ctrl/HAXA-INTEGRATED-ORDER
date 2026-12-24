@@ -3,21 +3,27 @@
   'use strict';
   if (window.ZanistarastReader) return;
   const readerURL = document.currentScript && document.currentScript.src || new URL('../../../js/read-aloud.js', document.baseURI).href;
-  const builtinURL = new URL('kurmanji-reader.js', readerURL).href;
+  const builtinURL = new URL('kurmanji-reader.js?v=20261224-1', readerURL).href;
   const builtinValue = '__kurmanji__';
-  const builtinVoice = { builtin: true, name: 'Kurmancî', lang: 'kmr' };
+  const builtinVoices = {
+    en: { builtin: true, name: 'English male', lang: 'en' },
+    tr: { builtin: true, name: 'Türkçe erkek', lang: 'tr' },
+    kmr: { builtin: true, name: 'Kurmancî nêr', lang: 'kmr' }
+  };
   const copy = {
     en: {
       title: 'Read aloud', play: 'Read full text', pause: 'Pause', resume: 'Continue from last position', stop: 'Stop', restart: 'Restart from beginning',
       storageUnavailable: 'This browser cannot save your position after closing the page. You can continue while this page stays open.',
       saved: 'A reading position is saved. Continue there or restart from the beginning.', tap: 'Tap the page to pause or continue. Your position is saved on this device.',
       pausedWord: 'Paused. Continue resumes at the last reported word.', pausedAudio: 'Paused. Continue resumes at the same audio position.',
-      voice: 'Voice', speed: 'Speed', automatic: 'Automatic (English)', choose: 'Choose a voice',
+      voice: 'Voice', speed: 'Speed', automatic: 'Male (English · device)', device: 'Device voice (English)', choose: 'Choose a voice',
       ready: 'Reads the article text; references, navigation and publication details are skipped.',
       unavailable: 'Read aloud is unavailable in this browser.', empty: 'No readable article text was found.',
       voicesLoading: 'Waiting for the device’s voices.',
-      builtin: 'Kurmancî (site voice)', builtinReady: 'Kurmancî can be read with the site voice. The voice package downloads on first use.',
-      preparing: 'Preparing the Kurmancî voice…',
+      builtin: 'English (male site voice)', builtinReady: 'The male site voice is ready. Its voice package downloads on first use.',
+      maleUnavailable: 'The male site voice is unavailable in this browser. The selected device voice may differ.',
+      voicesChanged: 'Available voices changed. Continue from your saved position.',
+      preparing: 'Preparing the male voice…',
       noVoice: 'No English voice is available. Choose another installed voice; pronunciation may differ.',
       reading: 'Reading', paused: 'Paused. Continue resumes from the current passage.', done: 'Reading complete.',
       stopped: 'Reading stopped.', failed: 'Reading could not continue. Check the selected voice and try again.'
@@ -27,12 +33,14 @@
       storageUnavailable: 'Bu tarayıcı konumu kaydedemiyor; sayfa açıkken kaldığınız yerden devam edebilirsiniz.',
       saved: 'Okuma konumunuz kayıtlı. Kaldığınız yerden devam edebilir veya baştan başlayabilirsiniz.', tap: 'Ekrana dokunarak duraklatın veya devam edin. Konumunuz bu cihazda saklanır.',
       pausedWord: 'Duraklatıldı. Bildirilen son sözcükten devam edebilirsiniz.', pausedAudio: 'Duraklatıldı. Aynı ses konumundan devam edebilirsiniz.',
-      voice: 'Ses', speed: 'Hız', automatic: 'Otomatik (Türkçe)', choose: 'Ses seçin',
+      voice: 'Ses', speed: 'Hız', automatic: 'Erkek (Türkçe · cihaz)', device: 'Cihaz sesi (Türkçe)', choose: 'Ses seçin',
       ready: 'Makale metnini okur; kaynakça, menüler ve yayın bilgileri atlanır.',
       unavailable: 'Bu tarayıcı sesli okumayı desteklemiyor.', empty: 'Okunacak makale metni bulunamadı.',
       voicesLoading: 'Cihazın sesleri bekleniyor.',
-      builtin: 'Kurmancî (site sesi)', builtinReady: 'Kurmancî, site sesiyle okunabilir. Ses paketi ilk kullanımda indirilir.',
-      preparing: 'Kurmancî sesi hazırlanıyor…',
+      builtin: 'Türkçe (erkek site sesi)', builtinReady: 'Erkek site sesi hazır. Ses paketi ilk kullanımda indirilir.',
+      maleUnavailable: 'Bu tarayıcıda erkek site sesi kullanılamıyor. Seçilen cihaz sesi farklı olabilir.',
+      voicesChanged: 'Kullanılabilir sesler değişti. Kaldığınız yerden devam edebilirsiniz.',
+      preparing: 'Erkek sesi hazırlanıyor…',
       noVoice: 'Türkçe ses bulunamadı. Yüklü başka bir ses seçebilirsiniz; telaffuz farklı olabilir.',
       reading: 'Okunuyor', paused: 'Duraklatıldı. Devam ettiğinizde mevcut parça yeniden başlar.', done: 'Okuma tamamlandı.',
       stopped: 'Okuma durduruldu.', failed: 'Okuma sürdürülemedi. Seçilen sesi kontrol edip yeniden deneyin.'
@@ -42,12 +50,14 @@
       storageUnavailable: 'Ev gerok nikare cihê we tomar bike. Dema rûpel vekirî ye hûn dikarin berdewam bikin.',
       saved: 'Cihê xwendina we hatiye tomarkirin. Ji wir berdewam bikin an ji destpêkê bixwînin.', tap: 'Ji bo rawestandin an berdewamkirinê li ekranê bidin. Cihê we li ser vê amûrê tê tomarkirin.',
       pausedWord: 'Rawestiyaye. Ji peyva dawî ya hatî ragihandin berdewam bikin.', pausedAudio: 'Rawestiyaye. Ji heman cihê dengê berdewam bikin.',
-      voice: 'Deng', speed: 'Lez', automatic: 'Bixweber (Kurmancî)', choose: 'Dengekî hilbijêre',
+      voice: 'Deng', speed: 'Lez', automatic: 'Dengê nêr (Kurmancî · amûr)', device: 'Dengê amûrê (Kurmancî)', choose: 'Dengekî hilbijêre',
       ready: 'Metna gotarê dixwîne; çavkanî, menû û agahiyên weşanê derbas dike.',
       unavailable: 'Ev gerok xwendina bi deng piştgirî nake.', empty: 'Metna gotarê ya xwendinê nehat dîtin.',
       voicesLoading: 'Li bendê dengên amûrê ye.',
-      builtin: 'Kurmancî (dengê malperê)', builtinReady: 'Kurmancî bi dengê malperê tê xwendin. Pakêta dengê di bikaranîna yekem de tê daxistin.',
-      preparing: 'Dengê Kurmancî tê amadekirin…',
+      builtin: 'Kurmancî (dengê nêr ê malperê)', builtinReady: 'Dengê nêr ê malperê amade ye. Pakêta dengê di bikaranîna yekem de tê daxistin.',
+      maleUnavailable: 'Dengê nêr ê malperê di vê gerokê de nayê bikaranîn. Dengê amûrê yê hilbijartî dikare cuda be.',
+      voicesChanged: 'Dengên berdest guherîn. Hûn dikarin ji cihê mayî berdewam bikin.',
+      preparing: 'Dengê nêr tê amadekirin…',
       noVoice: 'Dengê Kurmancî nehat dîtin. Hûn dikarin dengekî din ê sazkirî hilbijêrin; bilêvkirin dikare cuda be.',
       reading: 'Tê xwendin', paused: 'Rawestiyaye. Bi berdewamkirinê beşa niha ji nû ve dest pê dike.', done: 'Xwendin temam bû.',
       stopped: 'Xwendin sekinî.', failed: 'Xwendin berdewam nekir. Dengê hilbijartî kontrol bikin û dîsa biceribînin.'
@@ -176,16 +186,33 @@
       return language === 'kmr' ? lang === 'kmr' || lang === 'ku' : lang === language;
     }) || null;
   }
+  function maleNativeVoice(voices, language) {
+    return voices.find(voice => {
+      if (!nativeVoice([voice], language)) return false;
+      const name = voice.name.normalize('NFC').toLowerCase();
+      const words = name.split(/[^\p{L}]+/u);
+      // The Web Speech API has no gender attribute. Only accept explicit male
+      // labels or known male voice names; unclassified voices use the site voice.
+      if (words.some(word => ['female', 'woman', 'kadın', 'kadin'].includes(word))) return false;
+      if (words.some(word => ['male', 'erkek'].includes(word))) return true;
+      const names = {en: 'david|mark|george|james|richard|ravi|sean|guy|ryan|prabhat', tr: 'tolga|ahmet'};
+      return Boolean(names[language] && new RegExp('^microsoft\\s+(?:' + names[language] + ')(?:$|[\\s(_-])', 'u').test(name));
+    }) || null;
+  }
+  function defaultVoice() {
+    return maleNativeVoice(state.voices, state.language) ||
+      (builtinSupported() ? builtinVoices[state.language] : nativeVoice(state.voices, state.language));
+  }
   function selectedVoice() {
-    if (!state.ui) return nativeVoice(state.voices, state.language);
+    if (!state.ui) return defaultVoice();
     const value = state.ui.voice.value;
-    if (value === builtinValue) return builtinSupported() ? builtinVoice : null;
+    if (value === builtinValue) return builtinSupported() ? builtinVoices[state.language] : null;
     if (value !== '') return state.voices[Number(value)] || null;
-    return nativeVoice(state.voices, state.language) || (builtinSupported() ? builtinVoice : null);
+    return defaultVoice();
   }
   function supported() { return 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window; }
   function builtinSupported() {
-    return state.language === 'kmr' && Boolean(window.AudioContext || window.webkitAudioContext) &&
+    return Boolean(builtinVoices[state.language]) && Boolean(window.AudioContext || window.webkitAudioContext) &&
       typeof window.Worker === 'function' && typeof window.WebAssembly === 'object';
   }
   function message(text) { if (state.ui) state.ui.status.textContent = text; }
@@ -244,11 +271,12 @@
     const explicitBuiltin = state.ui.voice.value === builtinValue;
     state.voices = supported() ? window.speechSynthesis.getVoices() : [];
     const native = nativeVoice(state.voices, state.language);
+    const male = maleNativeVoice(state.voices, state.language);
     const labels = copy[state.language];
     state.ui.voice.replaceChildren();
     const automatic = document.createElement('option');
     automatic.value = '';
-    automatic.textContent = native ? labels.automatic : builtinSupported() ? labels.builtin : labels.choose;
+    automatic.textContent = male ? labels.automatic : builtinSupported() ? labels.builtin : native ? labels.device : labels.choose;
     state.ui.voice.appendChild(automatic);
     if (builtinSupported() && native) {
       const option = document.createElement('option');
@@ -266,7 +294,13 @@
       const found = state.voices.findIndex(voice => voice.voiceURI === previous.voiceURI);
       if (found >= 0) state.ui.voice.value = String(found);
     }
-    state.ui.voiceNote.textContent = selectedVoice() && selectedVoice().builtin ? labels.builtinReady : native ? '' : state.voices.length ? labels.noVoice : labels.voicesLoading;
+    state.ui.voiceNote.textContent = selectedVoice() && selectedVoice().builtin ? labels.builtinReady :
+      state.ui.voice.value !== '' || male ? '' : native ? labels.maleUnavailable : state.voices.length ? labels.noVoice : labels.voicesLoading;
+    if ((state.mode === 'reading' || state.mode === 'loading') && voiceKey(previous) !== voiceKey(selectedVoice())) {
+      // A newly chosen engine needs the next user gesture to unlock its audio.
+      // Preserve position instead of switching engines during an active passage.
+      pauseReading(); message(labels.voicesChanged);
+    }
     updateButtons();
   }
   function safeWordOffset(text, requested) {
@@ -276,7 +310,7 @@
     return offset;
   }
   function voiceKey(voice) {
-    return voice && voice.builtin ? 'builtin-ku:espeak-0.4.1-v1' : voice ? 'native:' + (voice.voiceURI || voice.name || voice.lang) : '';
+    return voice && voice.builtin ? 'builtin-' + voice.lang + ':espeak-0.4.1-m3-v2' : voice ? 'native:' + (voice.voiceURI || voice.name || voice.lang) : '';
   }
   function prepareContent() {
     if (state.contentReady) return;
@@ -321,7 +355,7 @@
       state.positionVoice = record.voiceKey; state.hasSaved = true;
       if (state.ui) {
         state.ui.speed.value = String(state.rate);
-        if (record.voiceKey === voiceKey(builtinVoice) && builtinSupported() &&
+        if (record.voiceKey === voiceKey(builtinVoices[state.language]) && builtinSupported() &&
             Array.from(state.ui.voice.options).some(option => option.value === builtinValue)) state.ui.voice.value = builtinValue;
       }
     } catch (_) { clearBookmark(); }
@@ -407,12 +441,12 @@
     return state.synthPromise;
   }
   function builtinBuffer(index, rate) {
-    const key = index + ':' + rate;
+    const key = state.language + ':m3:' + index + ':' + rate;
     if (state.cachedAudio && state.cachedAudio.key === key) return Promise.resolve(state.cachedAudio.buffer);
     if (state.pendingAudio && state.pendingAudio.key === key) return state.pendingAudio.promise;
     const context = state.audioContext;
     const pending = {key};
-    pending.promise = loadBuiltin().then(function (synth) { return synth.synthesize(state.chunks[index], rate); }).then(function (result) {
+    pending.promise = loadBuiltin().then(function (synth) { return synth.synthesize(state.chunks[index], rate, state.language); }).then(function (result) {
       if (!result || !result.samples || !result.samples.length || !Number.isFinite(result.sampleRate) || result.sampleRate < 8000) throw new Error('Empty Kurmancî audio');
       const buffer = context.createBuffer(1, result.samples.length, result.sampleRate);
       buffer.getChannelData(0).set(result.samples);
@@ -637,7 +671,7 @@
   }
   function getProgress() { return {mode: state.mode, index: state.index, charOffset: state.charOffset,
     audioOffset: currentAudioOffset(), hasSaved: state.hasSaved, storageKey: state.storageKey, fingerprint: state.fingerprint}; }
-  window.ZanistarastReader = { extractText: extractText, splitText: splitText, languageOf: languageOf, nativeVoice: nativeVoice, mount: mount, getProgress: getProgress };
+  window.ZanistarastReader = { extractText: extractText, splitText: splitText, languageOf: languageOf, nativeVoice: nativeVoice, maleNativeVoice: maleNativeVoice, mount: mount, getProgress: getProgress };
   window.speakArticle = speakArticle;
   window.restartReading = restartReading;
   window.pauseReading = pauseReading;
