@@ -61,3 +61,9 @@ Yeni referans ve fotoğraf üretimi tamamlandı: `presenterReferenceAccess` PASS
 `authorStillReview` PENDING kalır: yeni fotoğrafların yazar tarafından son değerlendirmesi henüz yoktur. Hareketli sunucu/oyunculuk ve dudak eşleme üretilmemiştir. Film aracı bağlantısı PENDING'dir. Tam `storyboardSample`, `production` ve `release` aşamaları açıktır.
 
 Gerçek 84 saniyelik [Kurmancî sesli okuma](../../ku-v01/audio-sample-v01/README.md) ve aynı kayıtla hazırlanmış [iki kadrajlı animatik](../../ku-v01/cut-sample-v01/README.md) korunur. Yeni ses üretilmez. Bu kısa denemenin ölçümü bütün 14–15 dakikalık anlatımın gerçek süresi değildir. Eski 122 sözcüklük Türkçe kesit ve tahminler, onaylı metne bağlı ilk tasarım izi olarak kalır; güncel Kurmancî kaydın gerçek zamanlarını temsil etmez.
+
+## 2026-12-25 eki — sunuculu video ve özel izleme sayfası
+
+A / H01-C01 sunucusunun P01 ve P02 fotoğrafları mevcut 84 saniyelik Kurmancî kayda eklendi. [Yeni kurgu paketi](../../ku-v01/presenter-cut-v01/README.md) kesin MP4 ve inceleme kaydını taşır. P01 00:00–00:43.76, P02 00:43.76–01:24 aralığındadır; kaynak bandı fotoğrafların dışında kalır. Bu sabit fotoğraf kurgusudur; hareketli oyunculuk veya dudak eşleme değildir.
+
+English / Türkçe / Kapalı seçenekleri korunur; ses Kurmancî kalır. Sahibe özel HTTPS deneme sayfası dağıtım alındısıyla doğrulandı; özel bağlantı ve hesap kimlikleri kamu kaydına konmaz. Hesap girişine yönlendiren sayfada gerçek tarayıcı oynatımı henüz incelenemedi. Önceki Türkçe 64 saniye tahmini tarihî plandır; gerçek 84 saniye yalnız kısa Kurmancî denemeye aittir. Telaffuz, anlamsal altyazı senkronu, yeni kurgunun yazar değerlendirmesi ve son yayın kapıları açık kalır.

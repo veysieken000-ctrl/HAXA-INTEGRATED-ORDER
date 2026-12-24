@@ -307,14 +307,19 @@
           "planRevision": 1,
           "evidence": [
             "zanistarast-com/productions/H01/tr-v01/samples-v01/inceleme.html",
-            "zanistarast-com/productions/H01/tr-v01/samples-v01/ORNEK-INCELEME.md"
+            "zanistarast-com/productions/H01/tr-v01/samples-v01/ORNEK-INCELEME.md",
+            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
+            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md"
           ]
         },
         "production": {
           "state": "PENDING",
           "sourceVersion": "v15-r01",
           "planRevision": 1,
-          "evidence": []
+          "evidence": [
+            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
+            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md"
+          ]
         },
         "rasterast": {
           "state": "PENDING",
@@ -528,6 +533,36 @@
             "release"
           ],
           "note": "Yazar özgün kurgu yüzlerini ve tek rol/kimlik sürekliliğini istedi. A yalnız sunucu, B yalnız bakım sorumlusu. Özel aile portresi bu kadro için ön koşul değildir. Önceki metin, grafikler, ses ve animatik korunur; yeni fotoğraflar bitmiş hareketli video veya yayın kabulü değildir."
+        },
+        {
+          "event": "PRESENTER_STILLS_VIDEO_AND_PRIVATE_PREVIEW_PREPARED",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
+          "review": "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md",
+          "completed": [
+            "samePresenterTwoStillVideo",
+            "unchangedKuAudioReuse",
+            "enTrOffSubtitleOptions",
+            "84SecondMp4",
+            "fullDecodeAndSubtitleRoundtrip",
+            "selectedRealFrameReview",
+            "ownerPrivateHttpsSiteDeployment"
+          ],
+          "pending": [
+            "nativePronunciation",
+            "captionSemanticSync",
+            "authorPresenterCutReview",
+            "browserDevicePlayback",
+            "fullscreenPlaybackReview",
+            "movingPresenterPerformance",
+            "lipsync",
+            "fullSampleGate",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Yazar sunucunun videoya eklenmesini ve siteden izlenecek deneme bağlantısını istedi. Aynı A / H01-C01 fotoğrafları zamanlı kurgulandı; yeni ses veya yüz üretilmedi. Özel deneme sayfasının dağıtımı doğrulandı. Hesap girişi nedeniyle gerçek tarayıcı oynatımı incelenemedi. Bu genel .com yayını veya son medya kabulü değildir; özel erişim kimlikleri kamu kaydında tutulmaz."
         }
       ],
       "conceptBindings": {
@@ -640,6 +675,32 @@
           ],
           "stillShotCount": 2,
           "authorReview": "PENDING"
+        },
+        {
+          "language": "kmr",
+          "sourceVersion": "v15-r01",
+          "sampleVersion": "presenter-cut-v01",
+          "artifact": "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
+          "state": "PRESENTER_CUT_DRAFT_FOR_AUTHOR_REVIEW",
+          "durationSeconds": 84.0,
+          "subtitleLanguages": [
+            "en",
+            "tr"
+          ],
+          "subtitleDefault": "en",
+          "subtitleOptions": [
+            "en",
+            "tr",
+            "off"
+          ],
+          "characterIds": [
+            "H01-C01"
+          ],
+          "mediaStorage": "PRIVATE_SITE_PREVIEW",
+          "deliveryState": "PRIVATE_SITE_PREVIEW_DEPLOYED",
+          "authorReview": "PENDING",
+          "movingPerformance": "NOT_PRODUCED",
+          "lipsync": "NOT_PRODUCED"
         }
       ]
     },
