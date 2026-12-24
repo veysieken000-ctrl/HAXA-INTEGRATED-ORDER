@@ -17,7 +17,7 @@ Onay kutuları sürüme bağlı kayıtlar ve gerçek çıktı teslimleri üzerin
 - [ ] **Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** — H01 · tr · v15-r01
   - [x] Kaynak incelemesi
   - [x] Format ve bölüm planı
-  - [ ] Senaryo / içerik taslağı
+  - [x] Senaryo / içerik taslağı
   - [ ] Storyboard / örnek
   - [ ] Üretim
   - [ ] Rasterast

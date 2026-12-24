@@ -290,10 +290,16 @@
           ]
         },
         "script": {
-          "state": "PENDING",
+          "state": "PASS",
           "sourceVersion": "v15-r01",
           "planRevision": 1,
-          "evidence": []
+          "evidence": [
+            "zanistarast-com/productions/H01/tr-v01/ANLATIM-METNI.md",
+            "zanistarast-com/productions/H01/tr-v01/BOLUM-SENARYOSU.md",
+            "zanistarast-com/productions/H01/tr-v01/IC-DENETIM.md",
+            "zanistarast-com/productions/H01/tr-v01/DEVAM-KAYDI.md",
+            "zanistarast-com/productions/H01/tr-v01/AUTHOR-APPROVAL.md"
+          ]
         },
         "storyboardSample": {
           "state": "PENDING",
@@ -379,6 +385,58 @@
             "release"
           ],
           "note": "Önceki kaynak, metin ve senaryo korunur. Gerçek sabit grafikler hazırdır; tam kısa örnek paket, ses/video veya yazar onayı değildir. script ve storyboardSample PENDING kalır."
+        },
+        {
+          "event": "AUTHOR_TEXT_AND_STATIC_SAMPLES_APPROVED",
+          "date": "2026-12-24",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "approvedCommit": "7c041c1fb88b8ae63e06a37e69b734077ae24357",
+          "draftVersion": "tr-v01",
+          "sampleVersion": "samples-v01",
+          "artifact": "zanistarast-com/productions/H01/tr-v01/AUTHOR-APPROVAL.md",
+          "completed": [
+            "authorTextReview",
+            "authorB02B04B05StaticGraphicReview",
+            "script"
+          ],
+          "authorizedNextStep": "readingAndPresenterRehearsalDevelopment",
+          "pending": [
+            "presenterReferenceAccess",
+            "readingVoiceSelection",
+            "realReadingTiming",
+            "presenterSceneAndContinuitySample",
+            "soundAndEditSample",
+            "storyboardSample",
+            "production",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Yazar mevcut metni ve üç sabit örneği açıkça onayladı; script PASS oldu. Tam kısa örnek paketi ve medya/yayın aşamaları onaylanmış veya üretilmiş sayılmaz."
+        },
+        {
+          "event": "READING_AND_PRESENTER_SAMPLE_PREPARED",
+          "date": "2026-12-24",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "rehearsalVersion": "rehearsal-v01",
+          "artifact": "zanistarast-com/productions/H01/tr-v01/rehearsal-v01/DENEME-PLANI.md",
+          "completedPreparation": [
+            "unchanged122WordExcerpt",
+            "twoRelatedShotBrief",
+            "emptyGardenSceneImage"
+          ],
+          "pending": [
+            "readingVoiceSelection",
+            "authorizedPrivatePresenterReferenceAccess",
+            "videoToolAccess",
+            "actualAudio",
+            "actualPresenterSample",
+            "actualTiming",
+            "captionSync",
+            "sampleReview"
+          ],
+          "note": "Yazarın metin ve üç sabit örnek onayı geçerlidir; gerçek ses ve hareketli sunucu henüz üretilmedi."
         }
       ],
       "conceptBindings": {
@@ -436,6 +494,18 @@
           "classificationLayerAllowed": true,
           "forbiddenRoles": []
         }
+      },
+      "authorApproval": {
+        "date": "2026-12-24",
+        "sourceVersion": "v15-r01",
+        "planRevision": 1,
+        "approvedCommit": "7c041c1fb88b8ae63e06a37e69b734077ae24357",
+        "artifact": "zanistarast-com/productions/H01/tr-v01/AUTHOR-APPROVAL.md",
+        "textReview": "PASS",
+        "staticGraphicSamplesReview": "PASS",
+        "rehearsalDevelopmentAuthorized": true,
+        "finalMediaApproved": false,
+        "publicationApproved": false
       }
     },
     {

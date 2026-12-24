@@ -1,0 +1,74 @@
+{
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "language": "tr",
+  "scriptVersion": "tr-v01",
+  "scriptSha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1",
+  "rehearsalVersion": "rehearsal-v01",
+  "state": "PREPARING_SAMPLE",
+  "date": "2026-12-24",
+  "wordCount": 122,
+  "estimatedDurationSeconds": 64,
+  "timingStatus": "ESTIMATE_NOT_RECORDED",
+  "selection": "§1 paragraphs 1, 3, 4 and 5; verbatim excerpt; paragraph 2 omitted only from this test",
+  "segments": [
+    {
+      "id": "R01",
+      "sourceLocator": "ANLATIM-METNI.md §1, paragraf 1",
+      "text": "Bir bahçede iki ağaç düşünün. Aynı topraktan besleniyor, aynı kanaldan su alıyorlar. Dalları birbirine uzanmış. Birlikte geniş bir gölge oluşturuyorlar. Yine de her birinin kendi kökü, kendi gelişimi ve kendi geçmişi var.",
+      "estimatedStartSeconds": 0,
+      "estimatedEndSeconds": 16,
+      "shot": "P01"
+    },
+    {
+      "id": "R02",
+      "sourceLocator": "ANLATIM-METNI.md §1, paragraf 3",
+      "text": "Bahçeye bakan insan da değişiyor. Öğreniyor, güçleniyor, bazen bir yetisini kaybediyor. Yıllar önce verdiği bir söz, bugün de onun verdiği söz olarak kalabiliyor. Hem değişimi hem bu aidiyeti birlikte anlamamız gerekiyor.",
+      "estimatedStartSeconds": 16,
+      "estimatedEndSeconds": 32,
+      "shot": "P01"
+    },
+    {
+      "id": "R03",
+      "sourceLocator": "ANLATIM-METNI.md §1, paragraf 4",
+      "text": "Hebûn'un ana meselesi burada başlıyor: Aynı kurucu kaynağa bağlı varlıkların her biri nasıl kendine özgü bir varlık olur? Parçaları ve ilişkileri nasıl bir bütün oluşturur? Değişim boyunca hangi varlığın devam ettiğini nasıl araştırırız?",
+      "estimatedStartSeconds": 32,
+      "estimatedEndSeconds": 49,
+      "shot": "P02"
+    },
+    {
+      "id": "R04",
+      "sourceLocator": "ANLATIM-METNI.md §1, paragraf 5",
+      "text": "Bu sorular, bir insanın ne yaptığını ve neden sorumlu olduğunu değerlendirirken de karşımıza çıkar. Hebûn, varlığın kaynağını, bireyin tekilliğini, bütünlüğünü ve sorumluluğunu aynı çerçevede düşünmeyi önerir.",
+      "estimatedStartSeconds": 49,
+      "estimatedEndSeconds": 64,
+      "shot": "P02"
+    }
+  ],
+  "voiceState": "AWAITING_VOICE_SELECTION",
+  "presenterReferenceState": "AWAITING_AUTHORIZED_PRIVATE_ATTACHMENTS",
+  "background": {
+    "file": "bahce-mekan-v01.webp",
+    "sha256": "5cf25118c61c518c6aea0dbe50c9ae0fa3f56cc0e708e475e202ec0f5b3edd0d",
+    "method": "image_gen",
+    "state": "UNAPPROVED_SCENE_SAMPLE",
+    "disclosure": "Newroza Kawa tasarım vizyonu; açıklayıcı canlandırma; gerçek yer veya saha kaydı değildir.",
+    "originalPngSha256": "3850c55626b10ab48aad5757f197f17c6d149fa8b04c073ca64f9a1c9c93301e",
+    "export": "WebP quality 90, original dimensions; original generated PNG retained outside repository"
+  },
+  "actualAudioOutputs": [],
+  "actualPresenterOutputs": [],
+  "checks": {
+    "authorTextAndThreeGraphicsApproval": "PASS",
+    "scriptExcerptIdentity": "PASS",
+    "dryReading": "PENDING",
+    "pronunciation": "PENDING",
+    "actualTiming": "PENDING",
+    "presenterIdentityAndContinuity": "PENDING",
+    "lipsyncAndPerformance": "PENDING",
+    "captionSync": "PENDING",
+    "sampleReview": "PENDING",
+    "publication": "PENDING"
+  },
+  "videoToolState": "AWAITING_CONNECTION"
+}

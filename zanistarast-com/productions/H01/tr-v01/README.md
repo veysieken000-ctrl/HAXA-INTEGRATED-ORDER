@@ -1,6 +1,6 @@
 # H01 — Hebûn kamusal anlatım paketi
 
-**2026-12-24 · Türkçe taslak v01 · durum: SCRIPT_DRAFT / PUBLICATION_BLOCKED**
+**2026-12-24 · Türkçe anlatım tr-v01 · durum: REHEARSAL_AUTHORIZED / PUBLICATION_BLOCKED**
 
 Kaynak makale: Veysi Eken, H01 v15-r01. Bu paket makaleyi değiştirmeden genel izleyiciye yönelik anlatım ve senaryo hazırlar.
 
@@ -21,6 +21,8 @@ Mevcut işlevsel ve ilişkisel açıklamaların yaptığı ayrımlar korunur. He
 - [DEVAM-KAYDI.md](DEVAM-KAYDI.md): mevcut metni koruyan devam incelemesi ve örneklerin temsil koşulları.
 - [samples-v01/inceleme.html](samples-v01/inceleme.html): B02 kavram kartı, B04 D/H şeması ve B05 dört durum için açılabilir sabit örnekler; mobil metin karşılıklarıyla.
 - [samples-v01/ORNEK-INCELEME.md](samples-v01/ORNEK-INCELEME.md): kesin örnek sürümünün iç kaynak ve teknik kontrol bulguları.
+- [AUTHOR-APPROVAL.md](AUTHOR-APPROVAL.md): 24 Aralık 2026 tarihli açık yazar onayı; metin ve üç sabit örneğin kesin dosya özetleri ve deneme aşamasına devam kapsamı.
+- [rehearsal-v01/DENEME-PLANI.md](rehearsal-v01/DENEME-PLANI.md): onaylı metinden aynen alınan 122 sözcüklük okuma kesiti, iki ilişkili sunucu planı ve üretilen boş bahçe mekânı adayı.
 - `package.json`: dosya özetleri ve aşama durumu.
 
 İlk yapım yaklaşık 14–15 dakikalık bir giriş olarak seçildi. Gerçek ses kaydı ve kurgu süresi henüz yok. Daha sonraki üç derinleşme önerisi bu girişin anlaşılmasının ön koşulu değildir.
@@ -33,16 +35,18 @@ Mevcut işlevsel ve ilişkisel açıklamaların yaptığı ayrımlar korunur. He
 - [x] Dokuz bölümün sahne/görsel senaryosu yazıldı.
 - [x] Kaynak/sahne izi ve temsil sınırları yazıldı.
 - [x] Mevcut metin, B02/B04/B05'in temsil koşulları için yeniden yazım gerektiren sorun bulunmadan incelendi; sabit grafik örnekleri hazırlandı.
-- [ ] Yazarın metin değerlendirmesi ve gerekiyorsa dil revizyonu tamamlandı.
+- [x] Yazar mevcut metni ve B02/B04/B05 üç sabit örneğini onayladı; kesin sürüm AUTHOR-APPROVAL.md kaydına bağlandı.
+- [x] Sesli okuma ve sunuculu deneme aşamasına geçiş yazar tarafından yetkilendirildi.
+- [x] Onaylı metinden kısa okuma kesiti ve iki planın süreklilik tasarımı hazırlandı; boş mekân görüntüsü üretildi.
 - [ ] Gerçek okuma süresi ve storyboard/örnek incelendi.
 - [ ] Ses, görsel ve final kurgu üretildi.
 - [ ] Kesin kurguya bağlı altyazı, transkript ve kaynaklar doğrulandı.
 - [ ] Son karar, yayın ve canlı erişim kontrolü tamamlandı.
 
-İlk altı iş hazırlık çıktılarıdır. Sabit örnekler bütün kısa örnek paketin kabulü değildir. Üretim kuyruğunun `script` aşamasının ve bütün eserin tamamlandı sayılması için gereken sonraki metin incelemesi/teslim kanıtları henüz yoktur.
+Kaynak, anlatım, senaryo ve üç sabit örnek korunur. Yazarın sürüme bağlı metin onayı ve önceki iç incelemelerle kuyruktaki `script` aşaması PASS oldu. Üç sabit örneğin onayı tam kısa örnek paketinin kabulü değildir; `storyboardSample` ve sonraki üretim/yayın aşamaları açık kalır.
 
 ## Sonraki somut adım
 
-Hazırlanmış metin ile B02/B04/B05 sabit örneklerinin yazar tarafından birlikte değerlendirilmesi; ardından gerçek sesli okuma, süre ölçümü ve sunuculu sahne/süreklilik ile ses-kurgu örneği. Grafikler konuşmanın zamanlamasını veya oyunculuğu sınamaz. Özel sunucu referansı ilgili üretim aşamasında bu ortama açılmalıdır; yazarın mevcut görsel üslup ve sunucu yetkilendirmesi yeniden baştan istenmez. Yeni örnekler geçmiş onayla onaylanmış sayılmaz.
+Yazarın açık talimatıyla gerçek sesli okuma, süre ölçümü ve sunuculu sahne/süreklilik ile ses-kurgu denemesine geçilir. Özel sunucu fotoğrafı/profili bu sohbette erişilebilir olmadığından ilgili referans beklenir; Türkçe deneme sesi seçimi de beklemededir. Önceki metin ve sabit örnek onayı yeniden istenmez. Grafikler konuşma zamanlamasını veya oyunculuğu sınamadığından yeni denemeler kendi gerçek çıktılarıyla incelenir; son medya ve yayın kararı açık kalır.
 
 Yeni çalışma sohbetine [START-HERE.md](../../../START-HERE.md) verilir.

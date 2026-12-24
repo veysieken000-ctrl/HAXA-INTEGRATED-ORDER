@@ -17,9 +17,11 @@ Aktif üretim klasörü: [`productions/H01/tr-v01/`](productions/H01/tr-v01/READ
 2. [Dokuz bölümlük senaryoyu](productions/H01/tr-v01/BOLUM-SENARYOSU.md) oku.
 3. [Kaynak ve kapsam izini](productions/H01/tr-v01/KAYNAK-IZI.md) ve [iş durumunu](productions/H01/tr-v01/README.md) kontrol et.
 4. Üretim aşamalarını [75+ makale kuyruğundan](series/queue.json) ve [çeltik listesinden](series/PRODUCTION-CHECKLIST.md) izle.
-5. Devam oturumundaki [metin ve temsil incelemesini](productions/H01/tr-v01/DEVAM-KAYDI.md) ve B02/B04/B05 için hazırlanan [sabit görsel örnekleri](productions/H01/tr-v01/samples-v01/inceleme.html) aç. Bu örnekleri yeniden hazırlamadan mevcut sürüm üzerinde değerlendir.
+5. Devam oturumundaki [metin ve temsil incelemesini](productions/H01/tr-v01/DEVAM-KAYDI.md) ve B02/B04/B05 için hazırlanan [sabit görsel örnekleri](productions/H01/tr-v01/samples-v01/inceleme.html) aç. Bu örnekleri yeniden hazırlamadan mevcut sürümden devam et.
+6. [Yazarın metin ve üç sabit örnek onayını](productions/H01/tr-v01/AUTHOR-APPROVAL.md) oku. 24 Aralık 2026 tarihinde bu sürümler onaylandı ve sesli okuma/sunuculu deneme aşamasına geçiş yetkilendirildi; aynı onayı yeniden isteme.
+7. [Sesli okuma ve iki plan sunucu denemesi hazırlığını](productions/H01/tr-v01/rehearsal-v01/DENEME-PLANI.md) sürdür. 122 sözcüklük kesit ve boş bahçe mekânı hazırdır; ses seçimi, yetkili özel sunucu referansları ve hareketli sunucu için video aracı erişimi bekler. Bunlar tamamlandığında mevcut hazırlıktan üretime geç.
 
-**Tamamlanan hazırlık:** kaynak metnin tam okunması, kamu sürümünün eşlenmesi, ilk sade anlatım ve bölüm senaryosunun yazılması, kaynak/sahne bağlarının hazırlanması; ardından mevcut metnin iç temsil kontrolü ve B02/B04/B05 sabit grafik örnekleri. **Bekleyen:** yazarın metin ve örnek değerlendirmesi, gerçek sesli okuma/süre ölçümü, sunucu/sahne/süreklilik ve ses-kurgu örnekleri, tam ses/görüntü, son kurgu, altyazı, son karar ve yayın. Sabit grafik örnekleri bütün kısa örnek paket veya tamamlanmış video değildir.
+**Tamamlanan hazırlık:** kaynak metnin tam okunması, kamu sürümünün eşlenmesi, sade anlatım ve dokuz bölümlük senaryo, kaynak/sahne bağları, iç temsil kontrolü ve B02/B04/B05 sabit grafik örnekleri. **Yazar kararı:** mevcut metin ve üç sabit örnek açıkça onaylandı; `script` PASS, sesli okuma/sunuculu denemeye geçiş yetkili. **Bekleyen:** bu sohbette yetkili özel sunucu referansının erişimi ve Türkçe deneme sesi seçimi; gerçek okuma/süre ölçümü, sunucu/sahne/süreklilik ve ses-kurgu örnekleri, tam ses/görüntü, son kurgu, altyazı, son karar ve yayın. `storyboardSample` PENDING kalır; sabit örnek onayı bütün kısa örnek paket veya tamamlanmış video değildir.
 
 ## Devam ederken korunacak kararlar
 

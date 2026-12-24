@@ -5,7 +5,7 @@
   "language": "tr",
   "draftVersion": "tr-v01",
   "date": "2026-12-24",
-  "state": "SCRIPT_DRAFT",
+  "state": "REHEARSAL_AUTHORIZED",
   "publicationState": "PUBLICATION_BLOCKED",
   "source": {
     "author": "Veysi Eken",
@@ -90,7 +90,7 @@
     "narrativeDraftWritten": "PASS",
     "chapterScenarioDraftWritten": "PASS",
     "internalSourceAndPlanReview": "PASS",
-    "authorTextReview": "PENDING",
+    "authorTextReview": "PASS",
     "storyboardSample": "PENDING",
     "production": "PENDING",
     "finalMediaReview": "PENDING",
@@ -99,13 +99,20 @@
     "graphicSamplesInternalSourceReview": "PASS",
     "graphicSamplesStaticRenderReview": "PASS",
     "browserViewportReview": "PENDING",
-    "realReadingTiming": "PENDING"
+    "realReadingTiming": "PENDING",
+    "authorGraphicSamplesReview": "PASS",
+    "rehearsalAuthorization": "PASS",
+    "script": "PASS",
+    "presenterReferenceAccess": "PENDING",
+    "readingVoiceSelection": "PENDING",
+    "rehearsalExcerptPrepared": "PASS",
+    "emptySetImageProduced": "PASS"
   },
   "actualMediaOutputs": [],
   "files": [
     {
       "path": "README.md",
-      "sha256": "ceedf8fcc3bff385b91116ab7f3f65c9e1dfc6cf0afbdc34ff391e33c7bd4e9b"
+      "sha256": "0b43f72b36a29ae152ce7873fbaf36c349827358e7a03d5e0725f6f8ae4f19e6"
     },
     {
       "path": "ANLATIM-METNI.md",
@@ -150,9 +157,29 @@
     {
       "path": "samples-v01/ORNEK-INCELEME.md",
       "sha256": "964b05366e7704dd97f626827313afdb06d5f44ff2089d20ab9ec611587923a0"
+    },
+    {
+      "path": "AUTHOR-APPROVAL.md",
+      "sha256": "525716ec6d0c4f807b9e0ae458ec7751e7de56734d01f62bee9ea7c10f42e985"
+    },
+    {
+      "path": "rehearsal-v01/OKUMA-KESITI.txt",
+      "sha256": "31391227cf0964996c47dc497089f9e15f6322c0f9e1d0422be3f0638cf0168a"
+    },
+    {
+      "path": "rehearsal-v01/DENEME-PLANI.md",
+      "sha256": "b58e1ea468b4a42a6d5b2f03a075ec3fc200ce4e0063a1b7be133d34cd11b237"
+    },
+    {
+      "path": "rehearsal-v01/rehearsal.json",
+      "sha256": "aac705f6cb6e50fed6a55ac8ea449c4e7e810229257d50d96e8f6efa200eed58"
+    },
+    {
+      "path": "rehearsal-v01/bahce-mekan-v01.webp",
+      "sha256": "5cf25118c61c518c6aea0dbe50c9ae0fa3f56cc0e708e475e202ec0f5b3edd0d"
     }
   ],
-  "previsualState": "GRAPHIC_SAMPLES_DRAFT",
+  "previsualState": "GRAPHIC_SAMPLES_AUTHOR_APPROVED",
   "previsualSamples": [
     {
       "id": "B02-sample-v01",
@@ -160,10 +187,11 @@
       "kind": "concept-card",
       "file": "samples-v01/B02.svg",
       "sha256": "61870b8087ab84727021f0d389f63e5ae8efcba074b519ef3af2efed78fe42dd",
-      "state": "DRAFT_FOR_AUTHOR_REVIEW",
+      "state": "AUTHOR_APPROVED_STATIC_SAMPLE",
       "internalReview": "samples-v01/ORNEK-INCELEME.md",
       "sourceVersion": "v15-r01",
-      "sampleVersion": "samples-v01"
+      "sampleVersion": "samples-v01",
+      "authorReview": "AUTHOR-APPROVAL.md"
     },
     {
       "id": "B04-sample-v01",
@@ -171,10 +199,11 @@
       "kind": "diagram",
       "file": "samples-v01/B04.svg",
       "sha256": "51d9e0b3fa59bc470b7db039239b91da2d35a75775373ea4363904d6696c3cdd",
-      "state": "DRAFT_FOR_AUTHOR_REVIEW",
+      "state": "AUTHOR_APPROVED_STATIC_SAMPLE",
       "internalReview": "samples-v01/ORNEK-INCELEME.md",
       "sourceVersion": "v15-r01",
-      "sampleVersion": "samples-v01"
+      "sampleVersion": "samples-v01",
+      "authorReview": "AUTHOR-APPROVAL.md"
     },
     {
       "id": "B05-sample-v01",
@@ -182,10 +211,11 @@
       "kind": "comparison-table",
       "file": "samples-v01/B05.svg",
       "sha256": "174ec01da8c63e73da20895ac0214fc742da907af6974fdcd9a745a13e94ed32",
-      "state": "DRAFT_FOR_AUTHOR_REVIEW",
+      "state": "AUTHOR_APPROVED_STATIC_SAMPLE",
       "internalReview": "samples-v01/ORNEK-INCELEME.md",
       "sourceVersion": "v15-r01",
-      "sampleVersion": "samples-v01"
+      "sampleVersion": "samples-v01",
+      "authorReview": "AUTHOR-APPROVAL.md"
     }
   ],
   "previsualPreview": {
@@ -193,5 +223,60 @@
     "version": "samples-v01",
     "sha256": "2ffe14e4476de92466c0a66a87225fddf92f5c203b7529edf829c4327b7f3dce",
     "browserReview": "PENDING"
+  },
+  "authorApproval": {
+    "date": "2026-12-24",
+    "file": "AUTHOR-APPROVAL.md",
+    "approvedCommit": "7c041c1fb88b8ae63e06a37e69b734077ae24357",
+    "sourceVersion": "v15-r01",
+    "draftVersion": "tr-v01",
+    "sampleVersion": "samples-v01",
+    "approvedFiles": [
+      {
+        "path": "ANLATIM-METNI.md",
+        "sha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1"
+      },
+      {
+        "path": "samples-v01/B02.svg",
+        "sha256": "61870b8087ab84727021f0d389f63e5ae8efcba074b519ef3af2efed78fe42dd"
+      },
+      {
+        "path": "samples-v01/B04.svg",
+        "sha256": "51d9e0b3fa59bc470b7db039239b91da2d35a75775373ea4363904d6696c3cdd"
+      },
+      {
+        "path": "samples-v01/B05.svg",
+        "sha256": "174ec01da8c63e73da20895ac0214fc742da907af6974fdcd9a745a13e94ed32"
+      }
+    ],
+    "scope": [
+      "existingText",
+      "B02StaticGraphic",
+      "B04StaticGraphic",
+      "B05StaticGraphic",
+      "readingAndPresenterRehearsalDevelopment"
+    ],
+    "publicationApproved": false,
+    "supportingFiles": [
+      {
+        "path": "BOLUM-SENARYOSU.md",
+        "sha256": "7b9688291a2da5290626304ed6dc25320e29aefd7778bd9505ed64913193b6eb"
+      }
+    ]
+  },
+  "rehearsal": {
+    "state": "PREPARED_AWAITING_REFERENCES",
+    "authorization": "AUTHOR-APPROVAL.md",
+    "readingVoiceSelection": "PENDING",
+    "presenterReferenceAccess": "PENDING",
+    "actualReadingRecording": "NOT_PRODUCED",
+    "actualPresenterSample": "NOT_PRODUCED",
+    "measuredDurationSeconds": null,
+    "plan": "rehearsal-v01/DENEME-PLANI.md",
+    "manifest": "rehearsal-v01/rehearsal.json",
+    "excerpt": "rehearsal-v01/OKUMA-KESITI.txt",
+    "excerptWords": 122,
+    "background": "rehearsal-v01/bahce-mekan-v01.webp",
+    "videoToolAccess": "PENDING"
   }
 }
