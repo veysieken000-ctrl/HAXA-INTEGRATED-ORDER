@@ -1,0 +1,37 @@
+# Yeni sohbet burada başlasın
+
+## Doğru çalışma yeri
+
+- **Depo:** `veysieken000-ctrl/zanistarast-ai-native-model`
+- **Dal:** `feat/zanistarast-com`
+- **Giriş:** bu dosya, ardından kökteki [AGENTS.md](../AGENTS.md) ve [.com yönergeleri](AGENTS.md).
+- Bu iş `.com` kamusal anlatım ve medya üretimidir. Corpus makaleleri, Zenodo kayıtları veya dergi başvuruları bu kapsamda değiştirilmez.
+
+## Şu anki iş: Hebûn
+
+**H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük.** Kaynak sürümü **v15-r01**; kaynak kataloğu `main` dalının `21ac9523c8156a9a9cd56f2b766c54c4eb8b3479` kaydıyla kontrol edildi.
+
+Aktif üretim klasörü: [`productions/H01/tr-v01/`](productions/H01/tr-v01/README.md).
+
+1. [Sade anlatım metnini](productions/H01/tr-v01/ANLATIM-METNI.md) oku.
+2. [Dokuz bölümlük senaryoyu](productions/H01/tr-v01/BOLUM-SENARYOSU.md) oku.
+3. [Kaynak ve kapsam izini](productions/H01/tr-v01/KAYNAK-IZI.md) ve [iş durumunu](productions/H01/tr-v01/README.md) kontrol et.
+4. Üretim aşamalarını [75+ makale kuyruğundan](series/queue.json) ve [çeltik listesinden](series/PRODUCTION-CHECKLIST.md) izle.
+
+**Tamamlanan hazırlık:** kaynak metnin tam okunması, kamu sürümünün eşlenmesi, ilk sade anlatım ve bölüm senaryosunun yazılması, kaynak/sahne bağlarının hazırlanması. **Bekleyen:** yazarın metin değerlendirmesi, gerçek storyboard/örnek, ses/görüntü, son kurgu, altyazı, son karar ve yayın. Hazırlanmış senaryo tamamlanmış video değildir.
+
+## Devam ederken korunacak kararlar
+
+- Normal izleyici için önce ana mesele, ne işe yaradığı, önerilen yol ve gerçek katkı; konuya özgü metin ve senaryo. [Karar 38](../docs/zanistarast-com/38-main-question-and-public-narrative.md).
+- Ehad, Öz, Tek, Yek ve katmanlar ana kaynaklarında açıklanır; diğer yapımlarda kısa ve ilgili hatırlatma. Gerekli öncül mevcut anlatımda kalır. [Karar 37](../docs/zanistarast-com/37-corpus-media-series-and-concept-reuse.md).
+- Newroza Kawa: yaklaşık 50 yıl sonrası, temiz şehir, tarihî Kürt taş dokusu ile modern mimari ve malzeme; mesleğe göre çağdaş Kürt/İslami ölçülülük taşıyan kıyafet. [Karar 36](../docs/zanistarast-com/36-approved-newroza-kawa-visual-style.md).
+- Sunucu görünümü yalnız yetkili özel referansla kullanılır. Özel kişinin adı, yaşı, portreleri veya özel kayıt kimlikleri bu kamu dosyasına eklenmez. Özel referans gerçek erişime açık değilse, resimle üretim gerektiği aşamada ilgili ek istenir.
+- Her makaleye aynı süre veya görüntü zorlanmaz. Bu ilk giriş yaklaşık 14–15 dakika olarak planlandı; gerçek okumayla güncellenir. Önceki üç ayrı derinleşme önerisi zorunlu yayın ön koşulu değildir.
+- Rasterast kaynak, kapsam, itiraz, değerlendirme ve düzeltme denetimi bütün aşamalarda sürer. [Karar 34](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md), [karar 35](../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md).
+- Bitmiş aşama ancak gerçek çıktısı ve sürüme bağlı kaydıyla çeltiklenir. Eksik video veya bağlantı varmış gibi gösterilmez.
+
+## Yeni sohbete verilebilecek talimat
+
+> `veysieken000-ctrl/zanistarast-ai-native-model` deposunda `feat/zanistarast-com` dalına bak. Önce `zanistarast-com/START-HERE.md` ve yönlendirdiği AGENTS dosyalarını oku. Aktif iş H01 Hebûn, `zanistarast-com/productions/H01/tr-v01/` klasöründe. Anlatım metni, bölüm senaryosu, kaynak izi ve iş durumunu inceleyerek kaldığımız aşamadan devam et; mevcut kararları ve biten işleri yeniden başlatma.
+
+Bu dosyanın bulunması, başka bir sohbetin depoya veya özel görsel referanslara otomatik eriştiği anlamına gelmez. Doğru depo/dal ve gerektiğinde özel ekler o sohbete açılmalıdır.

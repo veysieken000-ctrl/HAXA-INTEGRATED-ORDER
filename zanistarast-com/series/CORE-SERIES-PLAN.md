@@ -1,10 +1,10 @@
 # Temel anlatımlar ve tekrar kullanımı — üretim öncesi taslak
 
-Durum: Kaynak bölümleri belirlenmiş ilk seri taslağı; senaryo, gerçek görüntü/ses, inceleme veya yayın tamamlanmış değildir.
+Durum: Temel seri planı. H01'in ilk Türkçe anlatım ve bölüm senaryosu yazıldı; yazarın metin değerlendirmesi, gerçek görüntü/ses ve yayın bekliyor. Güncel çalışma girişi [START-HERE.md](../START-HERE.md).
 
 | Çalışma | Taslak bölümleme | Ana katkı ve tekrar sınırı |
 |---|---|---|
-| Hebûn — H01 | 1. Ehad ve Öz; 2. Tek ve Yek; 3. Kozmik boyut ile insan katmanı | Temel ontolojik ayrımların kapsamlı kaynak anlatımı burada kurulur. Her bölüm için yaklaşık 12 dakika başlangıç seçeneğidir; gerçek taslak daha kısa/uzun veya farklı bir bölünme gerektirebilir. |
+| Hebûn — H01 | İlk yapım: yaklaşık 14–15 dakikalık, dokuz bölümlü tek giriş. [Metin ve senaryo paketi](../productions/H01/tr-v01/README.md). | Temel soru, Ehad/Öz/Tek/Yek ve katmanlar, bahçe üzerinden kullanım ve mevcut açıklamalara katkı birlikte anlatılır. Önceki üç ayrı 12 dakika önerisi zorunlu değildir. Kaynak/bireyleşme, değişim/bütünlük ve irade/gelişim derinleşmeleri daha sonra gerekçeli seçilebilir; ilk giriş bunlara bağımlı değildir. |
 | Zanabûn — H02 | Yaklaşık 21 dakikalık tek yapım veya gerekçeli bölümler | Asıl konu bilen, bilinen, gerekçe ve doğruluk karşılığıdır. Hebûn ontolojisi yeniden uzun anlatılmaz; gerekli kısa bağlam verilip ilgili ana açıklama önerilir. H02'deki “Öz” başlıklı özet alanı, ontolojik Öz bölümü sanılmaz. |
 | Rasterast — H03 | Kaynak, iz sürme, itiraz, değerlendirme ve düzeltme akışı | Asıl konu denetimin hangi gerekçeyi nasıl sınadığıdır. Önceki ontoloji ve epistemoloji gerekli olduğu kadar hatırlatılır. |
 | Zanistarast — ANA-SENTEZ-01 | Yaklaşık 21 dakikalık bütünleyici anlatım veya anlamlı bölümler | Hebûn, Zanabûn ve Rasterast'ın birlikte gördüğü iş açıklanır; üç ana yapımın uzun tanımları kopyalanmaz. Yeni sentez ilişkisi ve uygulama öne çıkar. |

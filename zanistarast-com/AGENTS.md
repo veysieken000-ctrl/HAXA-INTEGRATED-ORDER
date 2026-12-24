@@ -38,3 +38,7 @@ Her `.com` makale planlama ve revizyon oturumunda [37 — makale külliyatı, me
 ## Ana meseleye odaklanan metin ve senaryo
 
 Her makale ve gerekli her bölüm için [38 — ana mesele ve genel izleyiciye anlatım](../docs/zanistarast-com/38-main-question-and-public-narrative.md) kararını uygula. Önce insanların neden ilgileneceği soru, mevcut yaklaşım, makalenin önerdiği yol, gerçek fark/katkı ve kullanım/sınırları kaynaklarıyla belirle. Sonra konuya özgü sade anlatım metni ve seçilen formata uygun sahne/görsel planı yaz. Aynı akademik özeti seslendirme; bütün videolara aynı olay örgüsünü kopyalama. `plan.narrativeBrief` incelenmeden plan hazır sayılmaz. Başlık veya katalog sorusundan kanıtlanmış çözüm uydurma.
+
+## Aktif iş ve yeni sohbet devri
+
+Her oturumda [START-HERE.md](START-HERE.md) içindeki güncel işe bak. Aktif H01 Hebûn anlatımı `productions/H01/tr-v01/` klasöründe; metin, bölüm senaryosu, kaynak izi ve durum kaydını okuyarak devam et. Bitmiş hazırlığı yeniden başlatma; taslağı nihai video veya yazar onayı sayma.

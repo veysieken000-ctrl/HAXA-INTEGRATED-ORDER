@@ -15,15 +15,15 @@ Onay kutuları sürüme bağlı kayıtlar ve gerçek çıktı teslimleri üzerin
   - [ ] Canlı çıktı kontrolü
   - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
 - [ ] **Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** — H01 · tr · v15-r01
-  - [ ] Kaynak incelemesi
-  - [ ] Format ve bölüm planı
+  - [x] Kaynak incelemesi
+  - [x] Format ve bölüm planı
   - [ ] Senaryo / içerik taslağı
   - [ ] Storyboard / örnek
   - [ ] Üretim
   - [ ] Rasterast
   - [ ] Yayın
   - [ ] Canlı çıktı kontrolü
-  - Zorunlu çıktılar 0: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
+  - Zorunlu çıktılar 1: üretildi 0, incelendi 0, yayımlandı 0, canlı kontrol 0.
 - [ ] **Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** — H02 · tr · v13-r01
   - [ ] Kaynak incelemesi
   - [ ] Format ve bölüm planı

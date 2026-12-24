@@ -131,54 +131,163 @@
       "catalogConflict": false,
       "planRevision": 1,
       "plan": {
-        "state": "DRAFT",
+        "state": "READY",
         "sourceVersion": "v15-r01",
         "revision": 1,
         "audience": "Uzman olmayan genel izleyici",
-        "objective": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
-        "rationale": "Kaynak ve hedef soru incelendikten sonra en uygun ana ve destek formatları seçilecek; süre doldurulmayacak.",
-        "outputs": [],
-        "conceptUses": [],
+        "objective": "Aynı kaynağa bağlı ayrı hayatları, değişen bütünlüğü ve insanın sorumluluğunu gündelik dilde anlamak.",
+        "rationale": "Tek 14–15 dakikalık giriş, bahçe düşünce örneği ve dokuz bölümle ana soru ve kullanım yolunu birlikte taşır. Kişi anlatımı, kısa canlandırma, kavram kartları ve D/H ayrımı içeren şema seçilir; her makaleye aynı biçim veya süre zorlanmaz.",
+        "outputs": [
+          {
+            "id": "h01-intro-tr-v01",
+            "kind": "video",
+            "required": true,
+            "rationale": "Kavramların görevlerini, değişimi ve aynı sonucu veren farklı tercihleri sahnelerle ayırt edebilmek; kaynak bantları ve konuşma altyazısıyla desteklemek.",
+            "targetDurationMinutes": 15
+          }
+        ],
+        "conceptUses": [
+          {
+            "conceptId": "ehad",
+            "mode": "FULL",
+            "explanationVersion": "explanation-plan-1",
+            "scope": "Hebûn ontolojisindeki kurucu kaynak",
+            "context": "B02 / anlatım §2",
+            "sourceLocator": "H01 v15-r01 §2",
+            "explanation": "Ehad, yaratılmamış, bilen ve irade sahibi ilahî kurucu kaynaktır. Bu kaynak ilişkisi Hebûn’un ontolojik/teolojik başlangıç kabulüdür.",
+            "necessaryInline": true,
+            "inlinePremise": "Ehad, yaratılmamış, bilen ve irade sahibi ilahî kurucu kaynaktır. Bu kaynak ilişkisi Hebûn’un ontolojik/teolojik başlangıç kabulüdür."
+          },
+          {
+            "conceptId": "oz",
+            "mode": "FULL",
+            "explanationVersion": "explanation-plan-1",
+            "scope": "Belirli varlığın ontolojik temeli",
+            "context": "B02 / anlatım §2",
+            "sourceLocator": "H01 v15-r01 §3.7",
+            "explanation": "Öz, belirli yaratılmışın kendine özgü ontolojik temelidir; tekrarlanamaz, zamansız ve değişmez olarak ele alınır. Gözlenebilir kimlik kaydının yerine geçmez.",
+            "necessaryInline": true,
+            "inlinePremise": "Öz, belirli yaratılmışın kendine özgü ontolojik temelidir; tekrarlanamaz, zamansız ve değişmez olarak ele alınır. Gözlenebilir kimlik kaydının yerine geçmez."
+          },
+          {
+            "conceptId": "tek",
+            "mode": "FULL",
+            "explanationVersion": "explanation-plan-1",
+            "scope": "Bireysel tekillik",
+            "context": "B03 / anlatım §3",
+            "sourceLocator": "H01 v15-r01 §3",
+            "explanation": "Tek bireysel tekilliktir; her Tek otomatik Yek sayılmaz.",
+            "necessaryInline": true,
+            "inlinePremise": "Tek bireysel tekilliktir; her Tek otomatik Yek sayılmaz."
+          },
+          {
+            "conceptId": "yek",
+            "mode": "FULL",
+            "explanationVersion": "explanation-plan-1",
+            "scope": "Katman ve ilişkileriyle gerçekleşmiş bütünlük",
+            "context": "B03 / anlatım §3",
+            "sourceLocator": "H01 v15-r01 §3 ve §3.8",
+            "explanation": "Yek, gerekçelendirilmiş ölçekte katman ve ilişkileriyle gerçekleşen bütünlüktür. Tarihsel devamlılık için ilgili iz araştırılır.",
+            "necessaryInline": true,
+            "inlinePremise": "Yek, gerekçelendirilmiş ölçekte katman ve ilişkileriyle gerçekleşen bütünlüktür. Tarihsel devamlılık için ilgili iz araştırılır."
+          },
+          {
+            "conceptId": "kozmik-boyutlar",
+            "mode": "FULL",
+            "explanationVersion": "explanation-plan-1",
+            "scope": "D ile belirtilen kozmik boyut; insan katmanıyla bire bir eşlenmez",
+            "context": "B04 / anlatım §4",
+            "sourceLocator": "H01 v15-r01 §4.3",
+            "explanation": "D kozmik kapsamı anlatır. İnsan katmanıyla bire bir eşlenmez; H5/H6 ahlakıyla D5 ilişkilidir, D6 nihai ilahî hükmün boyutudur. Ehad boyut veya katman değildir.",
+            "necessaryInline": true,
+            "inlinePremise": "D kozmik kapsamı anlatır. İnsan katmanıyla bire bir eşlenmez; H5/H6 ahlakıyla D5 ilişkilidir, D6 nihai ilahî hükmün boyutudur. Ehad boyut veya katman değildir."
+          },
+          {
+            "conceptId": "insan-katmanlari",
+            "mode": "FULL",
+            "explanationVersion": "explanation-plan-1",
+            "scope": "H ile belirtilen insan katmanı; kozmik boyutla ayrımı",
+            "context": "B04 / anlatım §4",
+            "sourceLocator": "H01 v15-r01 §4.3",
+            "explanation": "H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak ve H6 iradî ahlaktır. Bunlar aynı insanın katmanlarıdır; Tek yedinci katman değildir.",
+            "necessaryInline": true,
+            "inlinePremise": "H1 fizik, H2 biyoloji, H3 zihin, H4 ruh, H5 fıtrî ahlak ve H6 iradî ahlaktır. Bunlar aynı insanın katmanlarıdır; Tek yedinci katman değildir."
+          }
+        ],
         "narrativeBrief": {
-          "state": "DRAFT",
+          "state": "REVIEWED",
           "sourceVersion": "v15-r01",
           "planRevision": 1,
-          "centralQuestion": "Aynı kurucu kaynağa dayanan varlıklarda tekillik, katmanlı bütünlük ve süreklilik nasıl temellendirilir?",
-          "whyItMatters": "",
-          "scenarioKind": null,
-          "familiarScenario": "",
+          "centralQuestion": "Aynı kurucu kaynağa bağlı varlıkların her biri nasıl ayrı bir hayat ve bütünlük taşır; değişim ve insanın sorumluluğu nasıl araştırılır?",
+          "whyItMatters": "Bir olayın sonucunu, o olayı yaşayan bireyi, onu sürdüren ilişkileri ve kişinin tercihini ayrı dayanaklarla değerlendirmeye yardım eder.",
+          "scenarioKind": "THOUGHT_EXPERIMENT",
+          "familiarScenario": "Aynı bahçedeki iki ağaç, köklenen dal ve komşular arasında paylaşılan su; koşulları açık dört tercih/sonuç varyantı ve kıtlık örnekleri.",
           "currentApproach": {
-            "description": "",
-            "sourceLocator": ""
+            "description": "Aristoteles yeti ve canlı işleyişini; ilişkisel yaklaşımlar ilişki ve tarih üzerinden bireyleşmeyi açıklar. Spinoza sonlu şeylerin tek tözle bağını kipler üzerinden kurar. Tek bir mevcut yaklaşım varsayılmaz; her karşılaştırmanın kapsamı korunur.",
+            "sourceLocator": "H01 v15-r01 §§7.1–7.5; KAYNAK-IZI.md karşılaştırma denetimi"
           },
-          "proposedRoute": "",
-          "distinctiveContribution": "",
-          "contributionType": null,
-          "routeStatus": null,
-          "practicalUse": "",
-          "conditionsAndLimits": "",
-          "claimEvidence": [],
+          "proposedRoute": "Kurucu kaynak ve bireysel aidiyet kabulünü; tekillik, katmanlı bütünlük, tarihsel iz ve insan eyleminde bilgi/imkân/tercih/yükümlülük incelemesiyle birlikte ele almak.",
+          "distinctiveContribution": "Ehad ile her yaratılmışın kendine özgü Öz bağını, gerçekleşen bütünlüğü ve iradî muhataplığı aynı ontolojik çerçevede temellendirme önerisi.",
+          "contributionType": "CONCEPTUAL",
+          "routeStatus": "INTERPRETIVE",
+          "practicalUse": "Hangi varlıktan, hangi bütünden, hangi izden ve hangi sorumluluktan söz ettiğini açık sorularla belirlemek; değişen dayanakla ilgili değerlendirmeyi yeniden incelemek.",
+          "conditionsAndLimits": "Ontolojik/teolojik başlangıç kabulleri ile koşullu bahçe örnekleri açıkça ayrılır. Ampirik veri veya koşulsuz uygulama üstünlüğü iddiası yoktur. Gerçek sulama, kimlik veya kusur kararı ayrı kayıt gerektirir.",
+          "claimEvidence": [
+            {
+              "claim": "Kurucu kaynak ve bireysel Öz ilişkisi makalenin başlangıç çerçevesidir.",
+              "sourceLocator": "H01 §§2–2.1, 3.7, 7.5"
+            },
+            {
+              "claim": "Tekillik, bütünlük ve tarihsel iz farklı sorulardır.",
+              "sourceLocator": "H01 §3, §§3.5, 3.8"
+            },
+            {
+              "claim": "Aynı teslim sonucu farklı tercihlerle bağdaşır; geçerli hak ilişkisi ayrıca araştırılır.",
+              "sourceLocator": "H01 §6 A–D, §§6.1, 6.7–6.8"
+            },
+            {
+              "claim": "Kıtlık seçimi belirtilen ihtiyaç ve alternatif koşullarına bağlıdır.",
+              "sourceLocator": "H01 §§6.4–6.5"
+            }
+          ],
           "review": {
-            "state": "PENDING",
+            "state": "PASS",
             "sourceVersion": "v15-r01",
             "planRevision": 1,
-            "evidence": []
+            "evidence": [
+              "zanistarast-com/productions/H01/tr-v01/IC-DENETIM.md",
+              "zanistarast-com/productions/H01/tr-v01/KAYNAK-IZI.md"
+            ]
           }
-        }
+        },
+        "outlineArtifact": "zanistarast-com/productions/H01/tr-v01/BOLUM-SENARYOSU.md"
       },
-      "conceptVersions": {},
+      "conceptVersions": {
+        "ehad": "explanation-plan-1",
+        "oz": "explanation-plan-1",
+        "tek": "explanation-plan-1",
+        "yek": "explanation-plan-1",
+        "kozmik-boyutlar": "explanation-plan-1",
+        "insan-katmanlari": "explanation-plan-1"
+      },
       "stages": {
         "sourceReview": {
-          "state": "PENDING",
+          "state": "PASS",
           "sourceVersion": "v15-r01",
           "planRevision": 1,
-          "evidence": []
+          "evidence": [
+            "zanistarast-com/productions/H01/tr-v01/KAYNAK-IZI.md",
+            "zanistarast-com/productions/H01/tr-v01/IC-DENETIM.md"
+          ]
         },
         "formatPlan": {
-          "state": "PENDING",
+          "state": "PASS",
           "sourceVersion": "v15-r01",
           "planRevision": 1,
-          "evidence": []
+          "evidence": [
+            "zanistarast-com/productions/H01/tr-v01/BOLUM-SENARYOSU.md",
+            "zanistarast-com/productions/H01/tr-v01/IC-DENETIM.md"
+          ]
         },
         "script": {
           "state": "PENDING",
@@ -218,8 +327,86 @@
         }
       },
       "outputs": [],
-      "audit": [],
-      "conceptBindings": {}
+      "audit": [
+        {
+          "event": "SCRIPT_DRAFT_PREPARED",
+          "date": "2026-12-24",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/tr-v01/README.md",
+          "completedPreparation": [
+            "fullSourceReading",
+            "publicVersionMatch",
+            "publicNarrativeDraft",
+            "chapterScenarioDraft",
+            "sourceMapping"
+          ],
+          "pending": [
+            "authorTextReview",
+            "storyboardSample",
+            "production",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "İç kaynak/plan incelemesi tamamlandı; taslak yazımı yazar onayı veya bitmiş video sayılmaz."
+        }
+      ],
+      "conceptBindings": {
+        "ehad": {
+          "id": "ehad",
+          "version": "explanation-plan-1",
+          "homeSourceId": "H01",
+          "homeLanguage": "tr",
+          "requiresInlinePremise": false,
+          "classificationLayerAllowed": false,
+          "forbiddenRoles": []
+        },
+        "oz": {
+          "id": "oz",
+          "version": "explanation-plan-1",
+          "homeSourceId": "H01",
+          "homeLanguage": "tr",
+          "requiresInlinePremise": false,
+          "classificationLayerAllowed": true,
+          "forbiddenRoles": []
+        },
+        "tek": {
+          "id": "tek",
+          "version": "explanation-plan-1",
+          "homeSourceId": "H01",
+          "homeLanguage": "tr",
+          "requiresInlinePremise": false,
+          "classificationLayerAllowed": true,
+          "forbiddenRoles": []
+        },
+        "yek": {
+          "id": "yek",
+          "version": "explanation-plan-1",
+          "homeSourceId": "H01",
+          "homeLanguage": "tr",
+          "requiresInlinePremise": false,
+          "classificationLayerAllowed": true,
+          "forbiddenRoles": []
+        },
+        "kozmik-boyutlar": {
+          "id": "kozmik-boyutlar",
+          "version": "explanation-plan-1",
+          "homeSourceId": "H01",
+          "homeLanguage": "tr",
+          "requiresInlinePremise": false,
+          "classificationLayerAllowed": true,
+          "forbiddenRoles": []
+        },
+        "insan-katmanlari": {
+          "id": "insan-katmanlari",
+          "version": "explanation-plan-1",
+          "homeSourceId": "H01",
+          "homeLanguage": "tr",
+          "requiresInlinePremise": false,
+          "classificationLayerAllowed": true,
+          "forbiddenRoles": []
+        }
+      }
     },
     {
       "key": "[\"H02\",\"tr\"]",

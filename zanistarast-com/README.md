@@ -122,3 +122,7 @@ Read [AGENTS.md](AGENTS.md), [standard 34](../docs/zanistarast-com/34-rasterast-
 ## Public narrative focus
 
 [Decision 38](../docs/zanistarast-com/38-main-question-and-public-narrative.md) requires a source-reviewed audience brief and topic-specific text/scenario for each article or meaningful episode. Start with its main human question and actual contribution; compare existing approaches fairly. The [working template](series/NARRATIVE-BRIEF-TEMPLATE.md) is a checklist, not a finished script.
+
+## Current production handoff
+
+Start with [START-HERE.md](START-HERE.md). The active H01 public-language text and chapter-by-chapter scenario are in [productions/H01/tr-v01/](productions/H01/tr-v01/README.md); this is a source-bound script draft, not produced media.

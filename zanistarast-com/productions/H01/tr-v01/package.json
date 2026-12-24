@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "language": "tr",
+  "draftVersion": "tr-v01",
+  "date": "2026-12-24",
+  "state": "SCRIPT_DRAFT",
+  "publicationState": "PUBLICATION_BLOCKED",
+  "source": {
+    "author": "Veysi Eken",
+    "doi": "10.5281/zenodo.25207847",
+    "gitCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+    "path": "publications/H01/v15-r01/tr.html",
+    "blobSha": "77d556b9a59e79c2931aa6c59722f944c2cc82c3"
+  },
+  "planRevision": 1,
+  "format": "presenter-led conceptual introduction with explanatory reenactment and exact diagrams",
+  "estimatedDurationSeconds": 880,
+  "timingStatus": "ESTIMATE_NOT_RECORDED",
+  "spokenWordsWhitespaceCount": 1696,
+  "chapters": [
+    {
+      "id": "B01",
+      "title": "Aynı bahçede ayrı hayatlar",
+      "spokenWordsWhitespaceCount": 165,
+      "estimatedStartSeconds": 0,
+      "estimatedEndSeconds": 80
+    },
+    {
+      "id": "B02",
+      "title": "Kurucu kaynak ve bu belirli varlık",
+      "spokenWordsWhitespaceCount": 193,
+      "estimatedStartSeconds": 80,
+      "estimatedEndSeconds": 185
+    },
+    {
+      "id": "B03",
+      "title": "Tek olmak, bütün olmak, devam etmek",
+      "spokenWordsWhitespaceCount": 225,
+      "estimatedStartSeconds": 185,
+      "estimatedEndSeconds": 305
+    },
+    {
+      "id": "B04",
+      "title": "Gelişen insan ve verilen imkânlar",
+      "spokenWordsWhitespaceCount": 228,
+      "estimatedStartSeconds": 305,
+      "estimatedEndSeconds": 430
+    },
+    {
+      "id": "B05",
+      "title": "Su ulaştı: neyi öğrenmiş olduk?",
+      "spokenWordsWhitespaceCount": 246,
+      "estimatedStartSeconds": 430,
+      "estimatedEndSeconds": 555
+    },
+    {
+      "id": "B06",
+      "title": "Kaynak azaldığında neyi koruyoruz?",
+      "spokenWordsWhitespaceCount": 218,
+      "estimatedStartSeconds": 555,
+      "estimatedEndSeconds": 655
+    },
+    {
+      "id": "B07",
+      "title": "Hebûn'un önerdiği araştırma yolu",
+      "spokenWordsWhitespaceCount": 149,
+      "estimatedStartSeconds": 655,
+      "estimatedEndSeconds": 735
+    },
+    {
+      "id": "B08",
+      "title": "Mevcut açıklamalara ne ekliyor?",
+      "spokenWordsWhitespaceCount": 155,
+      "estimatedStartSeconds": 735,
+      "estimatedEndSeconds": 820
+    },
+    {
+      "id": "B09",
+      "title": "Bahçeye dönerken",
+      "spokenWordsWhitespaceCount": 117,
+      "estimatedStartSeconds": 820,
+      "estimatedEndSeconds": 880
+    }
+  ],
+  "checks": {
+    "publicSourceMatched": "PASS",
+    "fullSourceRead": "PASS",
+    "narrativeDraftWritten": "PASS",
+    "chapterScenarioDraftWritten": "PASS",
+    "internalSourceAndPlanReview": "PASS",
+    "authorTextReview": "PENDING",
+    "storyboardSample": "PENDING",
+    "production": "PENDING",
+    "finalMediaReview": "PENDING",
+    "release": "PENDING"
+  },
+  "actualMediaOutputs": [],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "72d9dadfe24438e7be37270e40325ce4fe1e1f15a0b9c583562b476547bbff6b"
+    },
+    {
+      "path": "ANLATIM-METNI.md",
+      "sha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1"
+    },
+    {
+      "path": "BOLUM-SENARYOSU.md",
+      "sha256": "7b9688291a2da5290626304ed6dc25320e29aefd7778bd9505ed64913193b6eb"
+    },
+    {
+      "path": "KAYNAK-IZI.md",
+      "sha256": "93a4d61ad911069c40acc4c9c200711b92c44175eb1a86c9ec7c0f47c5f1d21f"
+    },
+    {
+      "path": "IC-DENETIM.md",
+      "sha256": "435393a00c83234562808c26b6271993ded060f1c18156d560d09ce095207bef"
+    }
+  ]
+}
