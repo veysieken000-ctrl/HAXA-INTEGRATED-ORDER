@@ -1,5 +1,7 @@
 # 44 — Hebûn Ontolojisi: yapım adı, yazar ve üretim başlangıcı
 
+**Tarihî kapsam kaydı.** Güncel baştan sona yapım [45 — tam Hebûn Ontolojisi anlatımı](45-full-hebun-ontology-narrative.md) ve [longform-v01 üretim durumu](../../zanistarast-com/productions/H01/longform-v01/production-state.json) ile izlenir. Aşağıdaki süre, kısa örnek ve bekleyen bölüm ifadeleri bu kararın verildiği andaki durumu korur; güncel uzun yapımın eksikliği veya yeniden ses üretme talimatı değildir. Geçerli varsayılan hız 1,25×; son üçlü film yayını bu kayıtta ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY durumundadır.
+
 **2026-12-25 · H01 v15-r01 · Tam yapımın B01 üretim kurgusu**
 
 Kullanıcının güncel talimatıyla resmî yapım adı **Hebûn Ontolojisi**, görünen yazar adı tam olarak **Veysi yê MALA SAF** ve varsayılan oynatma hızı **1,25×** olarak belirlenir. English ve Kurmancî sürümlerde içerik diliyle uyumlu başlıklar “Hebûn Ontology” ve “Ontolojiya Hebûnê”dir. Yazar adı bütün sürümlerde aynıdır. Bu karar, önceki hız denemesinin yerine geçer; bilimsel makalenin kesin kaynak kimliği ve sürümü değiştirilmez.

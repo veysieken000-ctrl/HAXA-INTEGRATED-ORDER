@@ -4,3 +4,5 @@
 @media(max-width:680px){.h01-review-card{grid-template-columns:1fr;gap:0}.h01-review-card>div{padding:.8rem 1rem 1.2rem}.h01-review-toolbar{gap:.5rem;flex-wrap:wrap;padding:.55rem .65rem}.h01-review-toolbar label{gap:.4rem;font-size:.9rem}.h01-review-toolbar select{font-size:1rem}.h01-review-toolbar select{max-width:120px}}
 
 .h01-review-heading .h01-review-meta{display:flex;flex-wrap:wrap;gap:.35rem .8rem}.h01-review-toolbar select{min-width:7rem}.h01-review-toolbar label{max-width:100%}
+
+.h01-review-chapters{margin:1rem 0}.h01-review-chapters label{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}.h01-review-chapters select{font:inherit;max-width:100%;padding:.7rem;border:1px solid currentColor;border-radius:.5rem;background:var(--paper,#fff);color:inherit}

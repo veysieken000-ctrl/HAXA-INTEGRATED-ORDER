@@ -33,37 +33,61 @@
     "fullApplicationSourceVerified": true,
     "importClosureVerified": true,
     "runtimeFileCount": 48,
-    "h01AssetFileCount": 9,
+    "h01AssetFileCount": 18,
     "userSelectedCurrentWorkingAddress": true,
-    "usageDecision": "USE_PLATFORM_ADDRESS_BEFORE_LATER_CUSTOM_DOMAIN_PURCHASE"
+    "usageDecision": "USE_PLATFORM_ADDRESS_BEFORE_LATER_CUSTOM_DOMAIN_PURCHASE",
+    "verificationScope": "Same archive-backed saved native version 7 published successfully with all three longform films and the preserved short alternate; owner-only access unchanged. Native publication does not verify browser/device playback or final author acceptance.",
+    "archiveFileCount": 67
   },
   "reviewRoute": {
     "path": "#/review/H01-motion-visual-v01",
     "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01",
-    "state": "AVAILABLE_IN_OWNER_PRIVATE_PREVIEW",
-    "catalogAdmission": false,
-    "content": "Hebûn Ontolojisi / H01 v15-r01 / B01 full first production cut v04; matched tr/en/ku graphics, narration and transcript",
+    "state": "PUBLISHED_OWNER_ONLY_LONGFORM_REVIEW",
+    "sitePublished": true,
+    "content": "Hebûn Ontolojisi / H01 v15-r01 / three complete 12-chapter films; matched tr/en/ku; published in the existing owner-private Site",
+    "productionTitle": "Hebûn Ontolojisi",
+    "authorDisplayName": "Veysi yê MALA SAF",
     "videoLocales": [
       "tr",
       "en",
       "ku"
     ],
     "defaultVideoLocale": "tr",
+    "primaryCut": "full",
+    "primaryCutState": "PUBLISHED_OWNER_ONLY",
+    "alternateCut": "short",
+    "alternateDurationSeconds": 114,
+    "sourcePackage": "zanistarast-com/productions/H01/longform-v01",
+    "mediaVersion": "full-v01",
+    "audioDurationSeconds": {
+      "tr": 1243.2,
+      "en": 1556.8,
+      "ku": 1554.4
+    },
+    "defaultWatchClockAt125x": {
+      "tr": "16:35",
+      "en": "20:45",
+      "ku": "20:44"
+    },
     "transcriptFollows": "SELECTED_VIDEO_LOCALE",
-    "sourcePackage": "zanistarast-com/productions/H01/full-production-v01",
-    "semanticAndPronunciationReview": "PENDING",
     "subtitlesEnabled": false,
     "customFullscreenButton": false,
     "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
     "defaultPlaybackRate": 1.25,
     "preservePitch": true,
-    "productionTitle": "Hebûn Ontolojisi",
-    "authorDisplayName": "Veysi yê MALA SAF",
-    "durationSeconds": 114,
-    "currentChapter": "B01",
-    "contentProductionState": "IN_PRODUCTION",
+    "chapterCount": 12,
+    "contentProductionState": "ALL_MEDIA_COMPLETE",
     "fullWorkComplete": false,
-    "mediaVersion": "v04"
+    "catalogAdmission": false,
+    "semanticAndPronunciationReview": "PENDING",
+    "nativeNewLongformDeploymentVerification": "SUCCEEDED",
+    "lastPublishedScope": "Version 7: full-v01 three-language longform as primary; v04 / 114-second B01 preserved as cut=short alternate",
+    "fullWorkMediaComplete": true,
+    "mediaDigests": {
+      "tr": "7e62f2a238b1caf6a3790cf1e2fa8d737364b8227cb19726bf8ef19342fdd2eb",
+      "en": "96dd171845c8e02992d06eaefdaa13fb895c9867c30cc14c1232159210c44603",
+      "ku": "0d131b3e362b02cc227cb1a348eaecbce7556f17b23e61606b986a2faf473180"
+    }
   },
   "plannedCustomDomain": {
     "url": "https://zanistarast.com",
@@ -152,7 +176,56 @@
     "h01ThreeLanguageControllerAndPackagingTests": "PASS",
     "h01MatchedLanguageArtifacts": "TECHNICAL_PASS_AUDITORY_REVIEW_PENDING",
     "h01NativeControlsAndPlaybackRateTests": "PASS",
-    "h01ProductionTitleAuthorAndB01Controller": "PASS"
+    "h01ProductionTitleAuthorAndB01Controller": "PASS",
+    "h01LongformControllerAndPackagingTests": "PASS_SOURCE_SCOPE_ONLY"
+  },
+  "historicalB01ReviewAtLongformStart": {
+    "path": "#/review/H01-motion-visual-v01",
+    "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01",
+    "state": "AVAILABLE_IN_OWNER_PRIVATE_PREVIEW",
+    "catalogAdmission": false,
+    "content": "Hebûn Ontolojisi / H01 v15-r01 / B01 full first production cut v04; matched tr/en/ku graphics, narration and transcript",
+    "videoLocales": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "defaultVideoLocale": "tr",
+    "transcriptFollows": "SELECTED_VIDEO_LOCALE",
+    "sourcePackage": "zanistarast-com/productions/H01/full-production-v01",
+    "semanticAndPronunciationReview": "PENDING",
+    "subtitlesEnabled": false,
+    "customFullscreenButton": false,
+    "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
+    "defaultPlaybackRate": 1.25,
+    "preservePitch": true,
+    "productionTitle": "Hebûn Ontolojisi",
+    "authorDisplayName": "Veysi yê MALA SAF",
+    "durationSeconds": 114,
+    "currentChapter": "B01",
+    "contentProductionState": "IN_PRODUCTION",
+    "fullWorkComplete": false,
+    "mediaVersion": "v04"
+  },
+  "longformDeployment": {
+    "state": "ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY",
+    "sitePublished": true,
+    "nativeDeploymentVerification": "SUCCEEDED",
+    "audience": "OWNER_ONLY",
+    "productionActivated": false,
+    "reviewAssetFileCount": 18,
+    "nativePublishReceipt": {
+      "status": "succeeded",
+      "versionNumber": 7,
+      "publishedAt": "2026-12-25T11:41:04.974577+00:00",
+      "publishedAtTurkey": "2026-12-25T14:41:04.974577+03:00",
+      "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
+      "audience": "OWNER_ONLY",
+      "sourceCommit": "ed585f6f4f6e2805df9d1d5784a56ffa313af1fa",
+      "matchingArchiveSha256": "efb277e5058d281cc629552aa1bdc1053b5bb968be07d774ba81af30881831b5",
+      "archiveFileCount": 67,
+      "archiveBytes": 89917440,
+      "verificationScope": "Native succeeded result with production URL verifies publication of the same archive-backed saved version 7. It does not verify listening, pronunciation, native-language acceptance, semantic synchronization, author acceptance, or browser/device playback."
+    }
   }
 }
-

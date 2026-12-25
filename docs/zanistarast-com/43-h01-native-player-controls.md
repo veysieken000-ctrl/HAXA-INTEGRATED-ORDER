@@ -1,5 +1,7 @@
 # 43 — H01: sade oynatıcı ve 1,50× hız
 
+**Tarihî kapsam kaydı.** Güncel baştan sona yapım [45 — tam Hebûn Ontolojisi anlatımı](45-full-hebun-ontology-narrative.md) ve [longform-v01 üretim durumu](../../zanistarast-com/productions/H01/longform-v01/production-state.json) ile izlenir. Aşağıdaki süre, kısa örnek ve bekleyen bölüm ifadeleri bu kararın verildiği andaki durumu korur; güncel uzun yapımın eksikliği veya yeniden ses üretme talimatı değildir. Geçerli varsayılan hız 1,25×; son üçlü film yayını bu kayıtta ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY durumundadır.
+
 Güncel yapım adı, yazar adı, 1,25× hız ve tam B01 üretimi [karar 44](44-hebun-ontology-production-start.md) ile güncellenmiştir. Aşağıdaki önceki deneme ayarları tarihî kayıttır.
 
 **2026-12-25 · Kullanıcının güncel oynatıcı talimatı**

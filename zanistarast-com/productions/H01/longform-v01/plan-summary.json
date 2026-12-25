@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "id": "H01-longform-v01",
+  "productionTitle": "Hebûn Ontolojisi",
+  "authorDisplayName": "Veysi yê MALA SAF",
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "sourcePath": "publications/H01/v15-r01/H01-TR-v15-r01.md",
+  "sourceTrBlobSha": "051b9c1a7518a16e4801f7ba4132f74e12615f97",
+  "sourceMainSectionCount": 8,
+  "sourceMappedHeadingCount": 39,
+  "narrativeChapterCount": 12,
+  "newSemanticBlockCount": 35,
+  "preservedApprovedTrCoreWords": 1696,
+  "narrationWords": {
+    "tr": 2734,
+    "en": 3816,
+    "ku": 3884
+  },
+  "contentAcrossLanguages": "SOURCE_BOUND_EQUIVALENT_SCOPE_WITH_NATIVE_LANGUAGE_AND_AUDIO_REVIEW_PENDING",
+  "defaultPlaybackRate": 1.25,
+  "audioDurationSeconds": {
+    "tr": 1243.2,
+    "en": 1556.8,
+    "ku": 1554.4
+  },
+  "watchDurationAtDefaultSpeed": {
+    "tr": "16:35",
+    "en": "20:45",
+    "ku": "20:44"
+  },
+  "primaryCut": "full",
+  "alternateShortCut": {
+    "query": "cut=short",
+    "chapter": "B01",
+    "durationSeconds": 114,
+    "reuseExisting": true
+  },
+  "chapters": [
+    {
+      "id": "L01",
+      "titles": {
+        "tr": "Aynı bahçede ayrı hayatlar",
+        "en": "Separate lives in the same garden",
+        "ku": "Jiyanên cuda di heman baxçeyê de"
+      },
+      "sourceLocators": [
+        "§1",
+        "§3.1",
+        "§3.2",
+        "§8"
+      ],
+      "trWords": 165,
+      "semanticBlocks": 0,
+      "existingB01Reuse": true
+    },
+    {
+      "id": "L02",
+      "titles": {
+        "tr": "Kurucu kaynak ve bu belirli varlık",
+        "en": "The constitutive source and this particular being",
+        "ku": "Çavkaniya sazker û ev heyîna diyarkirî"
+      },
+      "sourceLocators": [
+        "§2",
+        "§2.1",
+        "§3.7",
+        "§7.5"
+      ],
+      "trWords": 283,
+      "semanticBlocks": 4,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L03",
+      "titles": {
+        "tr": "Tek, Yek ve ölçek",
+        "en": "Tek, Yek and scale",
+        "ku": "Tek, Yek û pîvan"
+      },
+      "sourceLocators": [
+        "§3",
+        "§3.1",
+        "§3.2",
+        "§3.5",
+        "§3.8"
+      ],
+      "trWords": 225,
+      "semanticBlocks": 3,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L04",
+      "titles": {
+        "tr": "Hücre, taş ve değişimin izi",
+        "en": "Cells, stones and the trace of change",
+        "ku": "Şane, kevir û şopa guherînê"
+      },
+      "sourceLocators": [
+        "§3.3",
+        "§3.4",
+        "§3.5",
+        "§3.6",
+        "§3.7",
+        "§3.8",
+        "§3.9"
+      ],
+      "trWords": 256,
+      "semanticBlocks": 3,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L05",
+      "titles": {
+        "tr": "Fıtrat, katmanlar ve gelişim",
+        "en": "Given constitution, layers and development",
+        "ku": "Fitrat, qat û pêşketin"
+      },
+      "sourceLocators": [
+        "§3.3",
+        "§4",
+        "§4.1",
+        "§4.2",
+        "§4.3",
+        "§4.4"
+      ],
+      "trWords": 375,
+      "semanticBlocks": 5,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L06",
+      "titles": {
+        "tr": "Topluluk, duygu ve olgunluk",
+        "en": "Community, feeling and maturity",
+        "ku": "Civak, hest û gihîştin"
+      },
+      "sourceLocators": [
+        "§3",
+        "§5",
+        "§6.2",
+        "§6.3"
+      ],
+      "trWords": 131,
+      "semanticBlocks": 2,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L07",
+      "titles": {
+        "tr": "Sonuç, tercih ve geçerli hak",
+        "en": "Outcome, choice and current entitlement",
+        "ku": "Encam, hilbijartin û mafê niha yê derbasdar"
+      },
+      "sourceLocators": [
+        "§6 A–D",
+        "§6.1",
+        "§6.7",
+        "§6.8"
+      ],
+      "trWords": 294,
+      "semanticBlocks": 4,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L08",
+      "titles": {
+        "tr": "Kıtlıkta hangi ilişkileri koruyoruz?",
+        "en": "Which relations do we protect under scarcity?",
+        "ku": "Di kêmbûnê de em kîjan têkiliyan diparêzin?"
+      },
+      "sourceLocators": [
+        "§4.2",
+        "§6.4",
+        "§6.5"
+      ],
+      "trWords": 218,
+      "semanticBlocks": 3,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L09",
+      "titles": {
+        "tr": "Eşitlik ve giderilemeyen belirsizlik",
+        "en": "Equality and unresolved uncertainty",
+        "ku": "Wekhevî û nediyariya ku nayê rakirin"
+      },
+      "sourceLocators": [
+        "§6.6",
+        "§6.7"
+      ],
+      "trWords": 124,
+      "semanticBlocks": 2,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L10",
+      "titles": {
+        "tr": "İki yönlü araştırma ve düzeltme",
+        "en": "Two directions of inquiry and correction",
+        "ku": "Lêkolîna dualî û sererastkirin"
+      },
+      "sourceLocators": [
+        "§6",
+        "§6.7",
+        "§6.9"
+      ],
+      "trWords": 238,
+      "semanticBlocks": 3,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L11",
+      "titles": {
+        "tr": "Rakip açıklamalar ve asıl fark",
+        "en": "Alternative explanations and the central difference",
+        "ku": "Ravekirinên alternatîf û cudahiya bingehîn"
+      },
+      "sourceLocators": [
+        "§3.7",
+        "§7.1",
+        "§7.2",
+        "§7.3",
+        "§7.4",
+        "§7.5",
+        "Katkı ve veri açıklaması"
+      ],
+      "trWords": 270,
+      "semanticBlocks": 4,
+      "existingB01Reuse": false
+    },
+    {
+      "id": "L12",
+      "titles": {
+        "tr": "Bahçeye dönerken",
+        "en": "Returning to the garden",
+        "ku": "Dema em vedigerin baxçeyê"
+      },
+      "sourceLocators": [
+        "§8",
+        "Katkı ve veri açıklaması"
+      ],
+      "trWords": 155,
+      "semanticBlocks": 2,
+      "existingB01Reuse": false
+    }
+  ],
+  "coverage": [
+    "Ehad, Öz, Tek, Yek and Komel definitions and explanatory roles",
+    "Scale, individual identity, wholeness and historical traces",
+    "Human cell/bacterium/HeLa exceptions, stones and conditional chemistry/biology models",
+    "Fıtrat, Zelal–Delal, human layers and cosmic dimensions with distinct metaphysical scope",
+    "Xunzi, social organization, emotion and individual moral development",
+    "Four water/choice variants, prior instructions and changes to current rights",
+    "Scarcity, wider/smaller wholes, equal reasons, unresolved uncertainty and negligence",
+    "Two directions of inquiry, same-object scope, truth counterpart and correction",
+    "Aristotle, Spinoza, Fine, relational approaches, strongest objection and ontological contribution"
+  ],
+  "currentState": "ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY",
+  "sitePublished": true,
+  "privateSourceReuse": {
+    "relativeProjectPath": "production/H01/longform-v01",
+    "completedNarrationJobs": 52,
+    "regenerateCompletedJobs": false,
+    "instruction": "Use frozen existing source and private archive receipts; absence from the public repository is not grounds for resynthesis."
+  }
+}

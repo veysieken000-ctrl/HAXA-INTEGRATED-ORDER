@@ -1,10 +1,22 @@
-Güncel üretim [karar 44](../docs/zanistarast-com/44-hebun-ontology-production-start.md) ile yürür: **Hebûn Ontolojisi**, yazar **Veysi yê MALA SAF**, varsayılan **1,25×**. Grafik/ses/transkript dili eşleşen B01 tam bölüm kurgusu v04/114 saniyedir; dokuz bölümlük tam eser veya nihai kabul değildir. Konuşma altyazısı ve özel tam ekran düğmesi eklenmez; konu açıklaması yazıları ve yerel kontroller korunur. Önceki 84 saniye yeniden seslendirilmez, yalnız eksik paragraf eklenir. Yeni tam bölüm alındıları `productions/H01/full-production-v01/production-state.json` kaydındadır.
-
 # Zanistarast.com — every-session production instructions
 
-H01 B01'in güncel dil yönü [karar 42](../docs/zanistarast-com/42-h01-language-matched-versions.md): video içindeki grafik, anlatım ve transkript seçilen dilde eşleşir (TR/TR, EN/EN, KU/KU). Mevcut KU kayıt korunur; kullanıcının yeni talimatıyla oluşturulan TR/EN okumaları ayrı sürümlerdir. Türkçe varsayılan açılır. Önceki [karar 43](../docs/zanistarast-com/43-h01-native-player-controls.md) ile konuşma altyazısı kaldırılmıştır; konuyu açıklayan grafik yazıları korunur. Ayrı tam ekran metin düğmesi bulunmaz; yerel video büyütme/geri dönüş kontrolleri kullanılır. Varsayılan hız, güncel karar 44 uyarınca 1,25× olur. Ana hazırlıklar yeniden başlatılmaz.
+Güncel H01 kapsamı [45 — tam Hebûn Ontolojisi anlatımı](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md) ve [longform-v01 durum kaydı](productions/H01/longform-v01/production-state.json) ile izlenir. 12 bölüm; TR 2.734, EN 3.816, KU 3.884 sözcük; 35 yeni semantik blok ve değiştirilmeden kullanılan 114 saniyelik B01 vardır. Üç tam film tamamlanmış ve dondurulmuştur. Mevcut Site'nin kayıtlı 7. sürümü 25 Aralık 2026 saat 14:41 Türkiye'de native `succeeded` alındısıyla sahibe özel yayımlandı: **ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY**; `sitePublished=true`. Kesin dosya özetleri üretim kaydında, sürüm ve runtime commit alındısı [45. karardadır](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md). Dinleme, telaffuz, yerel dil, konuşma–grafik eşzamanı ve yazar kabulü PENDING; gerçek tarayıcı/cihaz kabulü UNVERIFIED_ENVIRONMENT kalır. Varsayılan ana sürüm tam anlatım, `cut=short` ayrı kısa örnektir. Grafik, ses ve açılabilir metin seçilen dilde eşleşir. Konuşma altyazısı ve özel tam ekran düğmesi yoktur; yerel video kontrolleri ve 1,25× hız korunur.
 
-Güncel H01 B01 örneği sunucusuz hareketli grafik/pano/canlandırmadır; portre, avatar ve dudak eşleme bağlantısı bu denemenin ön koşulu değildir: [karar 40](../docs/zanistarast-com/40-h01-presenter-free-motion-trial.md).
+Özel kaynak proje yolu `production/H01/longform-v01` içindeki 52 tamamlanmış ses işini tekrar üretme. Kamu deposunda ham ses veya özel iş kimliği bulunmaması eksiklik kanıtı değildir. Mevcut özel arşiv alındılarını ve donmuş metinleri kullan; yalnız somut hatanın etkilediği parçayı incele. Genel yayın/katalog/API/PWA kapıları ve 75 kayıtlık kuyruk değişmez.
+
+## Tarihî kısa deneme yönü
+
+Aşağıdaki B01/42/43/44 kararları kendi eski kapsamlarının kayıtlarıdır. Güncel uzun yapım için eksik bölüm veya yeniden sentez talimatı sayılmaz.
+
+**Önceki karar 44 kapsamı:** Önceki üretim [karar 44](../docs/zanistarast-com/44-hebun-ontology-production-start.md) ile yürür: **Hebûn Ontolojisi**, yazar **Veysi yê MALA SAF**, varsayılan **1,25×**. Grafik/ses/transkript dili eşleşen B01 tam bölüm kurgusu v04/114 saniyedir; dokuz bölümlük tam eser veya nihai kabul değildir. Konuşma altyazısı ve özel tam ekran düğmesi eklenmez; konu açıklaması yazıları ve yerel kontroller korunur. Önceki 84 saniye yeniden seslendirilmez, yalnız eksik paragraf eklenir. Yeni tam bölüm alındıları `productions/H01/full-production-v01/production-state.json` kaydındadır.
+
+
+
+Önceki H01 B01'in dil yönü [karar 42](../docs/zanistarast-com/42-h01-language-matched-versions.md): video içindeki grafik, anlatım ve transkript seçilen dilde eşleşir (TR/TR, EN/EN, KU/KU). Mevcut KU kayıt korunur; kullanıcının yeni talimatıyla oluşturulan TR/EN okumaları ayrı sürümlerdir. Türkçe varsayılan açılır. Önceki [karar 43](../docs/zanistarast-com/43-h01-native-player-controls.md) ile konuşma altyazısı kaldırılmıştır; konuyu açıklayan grafik yazıları korunur. Ayrı tam ekran metin düğmesi bulunmaz; yerel video büyütme/geri dönüş kontrolleri kullanılır. O eski kısa denemenin hızı karar 44 ile 1,25× olmuştu; güncel uzun yapımda da karar 45 uyarınca 1,25× korunur. Ana hazırlıklar yeniden başlatılmaz.
+
+Önceki H01 B01 örneği sunucusuz hareketli grafik/pano/canlandırmadır; portre, avatar ve dudak eşleme bağlantısı bu denemenin ön koşulu değildir: [karar 40](../docs/zanistarast-com/40-h01-presenter-free-motion-trial.md).
+
+## Her oturumdaki genel üretim kuralları
 
 Before .com content planning, media generation or production changes, read:
 
@@ -48,5 +60,5 @@ Her makale ve gerekli her bölüm için [38 — ana mesele ve genel izleyiciye a
 
 ## Aktif iş ve yeni sohbet devri
 
-Her oturumda [START-HERE.md](START-HERE.md) içindeki güncel işe bak. Aktif H01 Hebûn anlatımı `productions/H01/tr-v01/` klasöründe; metin, bölüm senaryosu, kaynak izi ve durum kaydını okuyarak devam et. Bitmiş hazırlığı yeniden başlatma; taslağı nihai video veya yazar onayı sayma.
+Her oturumda [START-HERE.md](START-HERE.md) içindeki güncel işe bak. Aktif H01 Hebûn Ontolojisi uzun yapımı `productions/H01/longform-v01/` klasöründen ve `production-state.json` kaydından izlenir; üç tam film sahibe özel Site'de yayımlanmıştır. `productions/H01/tr-v01/`, onaylı çekirdek metin ve önceki bölüm senaryosunun tarihî hazırlık kaynağıdır. Mevcut metin, ses, görsel veya videoyu yeniden üretme; yayın başarısını bekleyen insan ve cihaz incelemelerinin kabulü sayma.
 
