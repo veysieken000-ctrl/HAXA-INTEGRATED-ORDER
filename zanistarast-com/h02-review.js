@@ -1,3 +1,4 @@
+import {renderReviewPlaybackControls,bindReviewPlaybackControls} from "./review-playback.js?v=20261225-player-v1";
 import {renderMedia,safeMediaUrl} from "./media.js";
 import {ENV} from "./runtime-config.js";
 
@@ -144,6 +145,7 @@ export function renderH02Review(config,{locale="ku",videoLocale=h02VideoLocaleFr
  return `<section class="page h02-review" data-h02-review data-review-state="AUTHOR_REVIEW" data-review-id="${H02_REVIEW_METADATA.id}" data-review-version="${contract.representation.version}" data-video-locale="${contract.mediaLocale}" data-cut="${contract.cut}">
  <header class="h02-review-heading"><p class="h02-review-badge">${esc(tx.review)}</p><h1 data-h02-title>${esc(contract.representation.title)}</h1><p>${esc(contract.cut==="short"?tx.shortLabel:tx.subtitle)}</p><p class="h02-review-meta"><span data-h02-duration hidden></span><span data-h02-voice>${esc(tx.voicePrefix)} ${esc(name)}</span></p></header>
  <section class="h02-review-player" data-h02-player aria-label="${esc(contract.representation.title)}"><div class="h02-review-frame">${player}</div>
+ ${renderReviewPlaybackControls({locale})}
  <div class="h02-review-toolbar"><label>${esc(tx.videoLanguage)} <select data-h02-video-language aria-label="${esc(tx.videoLanguage)}">${H02_VIDEO_LOCALES.map(language=>`<option value="${language}"${language===contract.mediaLocale?" selected":""}>${videoLabels[language]}</option>`).join("")}</select></label></div>
  <p class="h02-review-error" data-h02-error role="status" hidden></p></section>
  <div class="h02-review-chapters"${contract.cut==="short"?" hidden":""}><label>${esc(tx.chapters)} <select data-h02-chapter aria-label="${esc(tx.chapters)}" disabled></select></label></div>
@@ -166,10 +168,8 @@ export function bindH02Review(root,{config,locale="ku",videoLocale,fetcher=globa
  const disposers=[];let data=null,requestAbort=null,generation=0,disposed=false,pendingSeek=null;
  const listen=(target,event,fn)=>{if(!target?.addEventListener)return;target.addEventListener(event,fn);disposers.push(()=>target.removeEventListener(event,fn));};
  const current=token=>!disposed&&token===generation;
- function playbackDefaults(){
-  try{video.defaultPlaybackRate=H02_DEFAULT_PLAYBACK_RATE;video.playbackRate=H02_DEFAULT_PLAYBACK_RATE}catch{}
-  for(const key of ["preservesPitch","webkitPreservesPitch","mozPreservesPitch"]){try{if(key in video)video[key]=true}catch{}}
- }
+ const playback=bindReviewPlaybackControls(host,video,{locale});
+ function playbackDefaults(){playback.reset()}
  function transcriptView(){
   if(disposed)return;
   transcriptLanguage.textContent=videoLabels[contract.mediaLocale];transcript.lang=contract.representation.language;transcript.setAttribute("data-video-locale",contract.mediaLocale);
@@ -212,8 +212,8 @@ export function bindH02Review(root,{config,locale="ku",videoLocale,fetcher=globa
  listen(select,"change",()=>switchVideo(select.value));
  listen(chapters,"change",()=>seekChapter(chapters.value));
  listen(video,"timeupdate",()=>{const entry=data?.chapters?.find(x=>video.currentTime>=x.start&&video.currentTime<x.end);if(chapters&&entry)chapters.value=entry.id});
- listen(video,"loadedmetadata",()=>{playbackDefaults();if(pendingSeek!==null){try{video.currentTime=pendingSeek;pendingSeek=null}catch{}};if(duration&&Number.isFinite(video.duration)&&video.duration>0){const speed=String(H02_DEFAULT_PLAYBACK_RATE).replace(".",locale==="en"?".":",");duration.textContent=clock(video.duration)+" · "+speed+"×: "+clock(video.duration/H02_DEFAULT_PLAYBACK_RATE);duration.hidden=false}});
+ listen(video,"loadedmetadata",()=>{if(pendingSeek!==null){try{video.currentTime=pendingSeek;pendingSeek=null}catch{}};if(duration&&Number.isFinite(video.duration)&&video.duration>0){const speed=String(H02_DEFAULT_PLAYBACK_RATE).replace(".",locale==="en"?".":",");duration.textContent=clock(video.duration)+" · "+speed+"×: "+clock(video.duration/H02_DEFAULT_PLAYBACK_RATE);duration.hidden=false}});
  listen(video,"error",()=>{error.textContent=tx.videoError;error.hidden=false});listen(video,"loadeddata",()=>{error.hidden=true});
  switchVideo(contract.mediaLocale,{initial:true});
- return()=>{if(disposed)return;disposed=true;requestAbort?.abort();for(const dispose of disposers.splice(0))dispose();try{video.pause()}catch{}video.removeAttribute("src");for(const source of video.querySelectorAll("source"))source.removeAttribute("src");try{video.load()}catch{}};
+ return()=>{if(disposed)return;disposed=true;playback.dispose();requestAbort?.abort();for(const dispose of disposers.splice(0))dispose();try{video.pause()}catch{}video.removeAttribute("src");for(const source of video.querySelectorAll("source"))source.removeAttribute("src");try{video.load()}catch{}};
 }

@@ -1,3 +1,5 @@
+Güncel oynatıcı kararı: [47 — hız ve sürükleme](../docs/zanistarast-com/47-review-playback-speed-and-seek.md). H01 ve H02 her yeni açılış/dil değişiminde **1,25×** başlar. Hız menüsüyle elle seçim serbesttir; sürüklenebilir zaman çubuğu herhangi bir saniyeye ileri/geri gider. Sabit 5/15 dakika düğmeleri yoktur. 43. kaydın tarihî 1,50× varsayılanı geçersizdir. Mevcut 27 medya varlığı korunmuş; bu güncelleme aynı OWNER_ONLY Site'de 25 Aralık 2026, Türkiye 17:32:57 native başarı alındısıyla yayımlanmıştır. Gerçek tarayıcı/cihaz kabulü UNVERIFIED_ENVIRONMENT kalır.
+
 # Yeni sohbet burada başlasın
 
 ## Aktif çalışma: Zanabûn Epistemolojisi — H02
@@ -82,3 +84,4 @@ Bu dosyanın bulunması, başka bir sohbetin depoya veya özel görsel referansl
 
 
 Native yayın alındısı: `succeeded` · 25.12.2026 16:16:42 Türkiye · runtime commit `b31912897e34b8f8c2413b599e3cbd0ccd4a0261` · 78 dosyalı arşiv SHA-256 `b630e943da32f3d0150c9eb0224aa92542148abf5998e3b804fcf14a6d1f65aa`. Aynı sahibe özel site ve 1,25× varsayılan hız korunur.
+

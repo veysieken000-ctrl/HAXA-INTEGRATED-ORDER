@@ -1,3 +1,4 @@
+import "./review-playback.test.mjs";
 import "./h01-review.test.mjs";
 import "./h02-review.test.mjs";
 import "./add-h02-review-assets.test.mjs";
@@ -437,3 +438,4 @@ assert.ok(feedbackModule.includes('DETAIL:2000,QUEUE:200'));
 assert.ok(feedbackModule.includes('reason:"DUPLICATE_FEEDBACK"'));
 assert.ok(feedbackModule.includes('detail:clean(detail,LIMIT.DETAIL)||null'));
 console.log("zanistarast-com smoke: OK");
+

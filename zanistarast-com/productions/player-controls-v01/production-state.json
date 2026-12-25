@@ -1,0 +1,48 @@
+{
+  "id": "review-player-controls-v01",
+  "date": "2026-12-25",
+  "state": "PUBLISHED_OWNER_ONLY",
+  "sitePublished": true,
+  "defaultPlaybackRate": 1.25,
+  "manualRateSelection": true,
+  "rateOptions": [
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5,
+    1.75,
+    2
+  ],
+  "resetToDefaultOnNewSource": true,
+  "arbitrarySeekByDragging": true,
+  "fixedMinuteButtons": false,
+  "nativeVideoControls": true,
+  "customFullscreenButton": false,
+  "spokenSubtitles": false,
+  "preservesPitch": true,
+  "volumeChanged": false,
+  "mediaRegenerated": false,
+  "sourceArticlesChanged": false,
+  "queue75Changed": false,
+  "existingReviewAssets": 27,
+  "existingAssetsByteIdentity": "PASS_ALL_27_UNCHANGED",
+  "controllerTests": "PASS_SOURCE_AND_INTEGRATION_SCOPE",
+  "browserDevicePlayback": "UNVERIFIED_ENVIRONMENT",
+  "humanAudioReviews": "PENDING",
+  "nativePublishReceipt": {
+    "status": "succeeded",
+    "publishedAt": "2026-12-25T14:32:57.525186+00:00",
+    "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
+    "audience": "OWNER_ONLY",
+    "runtimeSourceCommit": "6cf6d2e365d2774cd1d022c8733c2f426494c548",
+    "archiveBytes": 145753835,
+    "archiveSha256": "fb20ed70c3a2554424d94d2d5e85da11af5f7be0da2730a7b9e119a44718c77f",
+    "archiveFileCount": 80,
+    "privateSourcesExcluded": true,
+    "nativeSucceededWithUrl": true,
+    "verificationScope": "Native owner-private publication and source/controller tests passed. All 27 media assets are byte-identical; actual browser/device playback and human audio reviews are unverified or pending."
+  },
+  "generalCatalogApiPwaActivated": false
+}
+

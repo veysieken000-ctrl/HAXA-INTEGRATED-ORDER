@@ -32,24 +32,25 @@
     "browserRuntimeVerification": "UNVERIFIED_ENVIRONMENT",
     "fullApplicationSourceVerified": true,
     "importClosureVerified": true,
-    "runtimeFileCount": 50,
+    "runtimeFileCount": 52,
     "h01AssetFileCount": 18,
     "userSelectedCurrentWorkingAddress": true,
     "usageDecision": "USE_PLATFORM_ADDRESS_BEFORE_LATER_CUSTOM_DOMAIN_PURCHASE",
-    "verificationScope": "Latest native owner-private publication contains all three H02 longform films and unchanged H01 full/short assets; human and browser reviews remain pending.",
-    "archiveFileCount": 78,
+    "verificationScope": "H01/H02 player controls updated: default1.25x, optional speed selection, arbitrary timeline dragging. All27 media assets unchanged; browser and human reviews remain pending.",
+    "archiveFileCount": 80,
     "h02AssetFileCount": 9,
     "latestOwnerPrivatePublishReceipt": {
       "status": "succeeded",
-      "publishedAt": "2026-12-25T13:16:42.355333+00:00",
+      "publishedAt": "2026-12-25T14:32:57.525186+00:00",
       "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
       "audience": "OWNER_ONLY",
-      "runtimeSourceCommit": "b31912897e34b8f8c2413b599e3cbd0ccd4a0261",
-      "archiveSha256": "b630e943da32f3d0150c9eb0224aa92542148abf5998e3b804fcf14a6d1f65aa",
-      "archiveBytes": 145746319,
-      "archiveFileCount": 78,
+      "runtimeSourceCommit": "6cf6d2e365d2774cd1d022c8733c2f426494c548",
+      "archiveBytes": 145753835,
+      "archiveSha256": "fb20ed70c3a2554424d94d2d5e85da11af5f7be0da2730a7b9e119a44718c77f",
+      "archiveFileCount": 80,
+      "privateSourcesExcluded": true,
       "nativeSucceededWithUrl": true,
-      "verificationScope": "Native publication receipt verifies the saved archive-backed owner-private deployment. Listening, pronunciation, native-language acceptance, complete semantic synchronization, author acceptance and browser/device playback remain pending."
+      "verificationScope": "Native owner-private publication and source/controller tests passed. All 27 media assets are byte-identical; actual browser/device playback and human audio reviews are unverified or pending."
     }
   },
   "reviewRoute": {
@@ -193,7 +194,8 @@
     "h01NativeControlsAndPlaybackRateTests": "PASS",
     "h01ProductionTitleAuthorAndB01Controller": "PASS",
     "h01LongformControllerAndPackagingTests": "PASS_SOURCE_SCOPE_ONLY",
-    "h02ControllerAndAssetPackagingTests": "PASS_SOURCE_AND_PACKAGE_SCOPE_ONLY"
+    "h02ControllerAndAssetPackagingTests": "PASS_SOURCE_AND_PACKAGE_SCOPE_ONLY",
+    "reviewPlaybackSpeedAndSeekTests": "PASS_SOURCE_AND_INTEGRATION_SCOPE_ONLY"
   },
   "historicalB01ReviewAtLongformStart": {
     "path": "#/review/H01-motion-visual-v01",
@@ -340,5 +342,27 @@
       "publicationStatus": "SUCCEEDED_OWNER_ONLY"
     },
     "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H02-motion-visual-v01?lang=tr"
+  },
+  "playerControlsDeployment": {
+    "state": "PUBLISHED_OWNER_ONLY",
+    "defaultPlaybackRate": 1.25,
+    "manualSpeedSelector": true,
+    "arbitrarySeekSlider": true,
+    "fixedMinuteButtons": false,
+    "mediaAssetsUnchanged": 27,
+    "receipt": {
+      "status": "succeeded",
+      "publishedAt": "2026-12-25T14:32:57.525186+00:00",
+      "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
+      "audience": "OWNER_ONLY",
+      "runtimeSourceCommit": "6cf6d2e365d2774cd1d022c8733c2f426494c548",
+      "archiveBytes": 145753835,
+      "archiveSha256": "fb20ed70c3a2554424d94d2d5e85da11af5f7be0da2730a7b9e119a44718c77f",
+      "archiveFileCount": 80,
+      "privateSourcesExcluded": true,
+      "nativeSucceededWithUrl": true,
+      "verificationScope": "Native owner-private publication and source/controller tests passed. All 27 media assets are byte-identical; actual browser/device playback and human audio reviews are unverified or pending."
+    }
   }
 }
+
