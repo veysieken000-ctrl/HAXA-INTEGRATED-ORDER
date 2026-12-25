@@ -33,7 +33,9 @@
     "fullApplicationSourceVerified": true,
     "importClosureVerified": true,
     "runtimeFileCount": 48,
-    "h01AssetFileCount": 5
+    "h01AssetFileCount": 5,
+    "userSelectedCurrentWorkingAddress": true,
+    "usageDecision": "USE_PLATFORM_ADDRESS_BEFORE_LATER_CUSTOM_DOMAIN_PURCHASE"
   },
   "reviewRoute": {
     "path": "#/review/H01-motion-visual-v01",
@@ -44,13 +46,11 @@
   },
   "plannedCustomDomain": {
     "url": "https://zanistarast.com",
-    "status": "ADDED_DNS_PENDING_NOT_ACTIVE",
+    "status": "DEFERRED_NOT_PURCHASED",
     "ownershipAndExternalDns": "NOT_VERIFIED",
-    "customDomainsOnThisDeployment": [
-      "zanistarast.com"
-    ],
-    "providerStatus": "pending",
-    "sslStatus": "pending_validation",
+    "customDomainsOnThisDeployment": [],
+    "providerStatus": null,
+    "sslStatus": null,
     "domainAttachmentAuthorized": true,
     "domainPurchaseInitiated": false,
     "registrationLookup": {
@@ -62,8 +62,15 @@
       "registrar": "UNKNOWN",
       "scope": "Public lookups found no registration/delegation record; availability and ownership are not confirmed."
     },
-    "nextStep": "Confirm prior domain purchase and registrar, or arrange separately authorized registration; then configure issued DNS records and verify TLS.",
-    "activeCustomDomainPlaybackVerified": false
+    "nextStep": "Continue editing and reviewing H01 at the current platform address. Revisit custom-domain setup only after a later domain purchase and new instruction.",
+    "activeCustomDomainPlaybackVerified": false,
+    "domainAttachmentDeferred": true,
+    "pendingAssociationRemoved": true,
+    "ownerConfirmation": {
+      "date": "2026-12-25",
+      "purchased": false,
+      "purchaseDeferred": true
+    }
   },
   "researchSourceSite": {
     "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/",
