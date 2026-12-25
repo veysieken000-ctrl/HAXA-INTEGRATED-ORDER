@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "auditedApplicationHead": "7ce5e6d983461068041fcaa893aafd4c95d3eeab",
+  "branch": "feat/zanistarast-com",
+  "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+  "recursiveTreeTruncated": false,
+  "sourceLanguageFiles": [
+    {
+      "language": "tr",
+      "path": "publications/H01/v15-r01/H01-TR-v15-r01.md",
+      "commit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+      "blobSha": "051b9c1a7518a16e4801f7ba4132f74e12615f97",
+      "readFor": "Exact source terminology; §§1, 2–2.1, 3, 3.1–3.2, 3.7, 7.5; not used as replacement public narration."
+    },
+    {
+      "language": "en",
+      "path": "publications/H01/v15-r01/H01-EN-v15-r01.md",
+      "commit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+      "blobSha": "cc95e88b8362b282087c1a1d4be3961536b2d19a",
+      "readFor": "Exact source terminology; §§1, 2–2.1, 3, 3.1–3.2, 3.7, 7.5; not used as replacement public narration."
+    },
+    {
+      "language": "ku",
+      "path": "publications/H01/v15-r01/H01-KU-v15-r01.md",
+      "commit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+      "blobSha": "37656a2bcf50b68bcdda8e6a77df8db2d41e7c8c",
+      "readFor": "Exact source terminology; §§1, 2–2.1, 3, 3.1–3.2, 3.7, 7.5; not used as replacement public narration."
+    }
+  ],
+  "sourceCreditFact": "All three pinned Markdown source files already display the author line Veysi yê MALA SAF. The application presentation credit follows the current explicit instruction; historical records and scientific files were not rewritten.",
+  "auditedPaths": [
+    {
+      "path": "AGENTS.md",
+      "gitBlobSha": "825f1a417d0fb325df9e3069ed2944556f8bd164"
+    },
+    {
+      "path": "docs/zanistarast-com/34-rasterast-documentary-production-standard.md",
+      "gitBlobSha": "60eb89026c950215624a6e961af1f7dce58290c0"
+    },
+    {
+      "path": "docs/zanistarast-com/35-article-format-and-modern-visual-direction.md",
+      "gitBlobSha": "0f2b036197c507fa152596a24c5deed76eaa1435"
+    },
+    {
+      "path": "docs/zanistarast-com/36-approved-newroza-kawa-visual-style.md",
+      "gitBlobSha": "50cf703f72f179d252309d2d129e27e60d3937c8"
+    },
+    {
+      "path": "docs/zanistarast-com/37-corpus-media-series-and-concept-reuse.md",
+      "gitBlobSha": "93ba94a65c3817f9c12a991930c668f787faf5df"
+    },
+    {
+      "path": "docs/zanistarast-com/38-main-question-and-public-narrative.md",
+      "gitBlobSha": "45c2a36fd63e0ba813e2d3f41159858c5c746399"
+    },
+    {
+      "path": "docs/zanistarast-com/39-fictional-cast-identity-and-role-continuity.md",
+      "gitBlobSha": "2c0e07ad5629ecaf04c98edb120f7a4b6c07afd3"
+    },
+    {
+      "path": "docs/zanistarast-com/40-h01-presenter-free-motion-trial.md",
+      "gitBlobSha": "d500eeab7611490038d93bb247ecfdcc1531d41f"
+    },
+    {
+      "path": "docs/zanistarast-com/41-full-application-preview-deployment.md",
+      "gitBlobSha": "3ed0ddbe68b571835637a2505844724a533dc0b1"
+    },
+    {
+      "path": "docs/zanistarast-com/42-h01-language-matched-versions.md",
+      "gitBlobSha": "cd91a15687c19a5c1fc1bb854bcd7f69f01f927b"
+    },
+    {
+      "path": "docs/zanistarast-com/43-h01-native-player-controls.md",
+      "gitBlobSha": "fec1046bd9cc062806700f98b6ab70f31c34f23a"
+    },
+    {
+      "path": "zanistarast-com/AGENTS.md",
+      "gitBlobSha": "e8ec5a94808cdc4652ca0be257077916d7c5184e"
+    },
+    {
+      "path": "zanistarast-com/START-HERE.md",
+      "gitBlobSha": "ea82b6ed9504b929c8eed05cfe7b3787a99541c0"
+    },
+    {
+      "path": "zanistarast-com/productions/H01/tr-v01/ANLATIM-METNI.md",
+      "gitBlobSha": "1bfef6c92dc1b5c3d3eb1ee7580d247fd4a0144b"
+    },
+    {
+      "path": "zanistarast-com/productions/H01/tr-v01/AUTHOR-APPROVAL.md",
+      "gitBlobSha": "7b769f67088d9daa2af645d745fb709c6138b129"
+    },
+    {
+      "path": "zanistarast-com/productions/H01/tr-v01/BOLUM-SENARYOSU.md",
+      "gitBlobSha": "de1967666dcc0c9b71665e3c14a19c69503fce6a"
+    },
+    {
+      "path": "zanistarast-com/productions/H01/tr-v01/KAYNAK-IZI.md",
+      "gitBlobSha": "2aa17181b3f87911ee3386c86c63e47f3443b9ec"
+    },
+    {
+      "path": "zanistarast-com/series/queue.json",
+      "gitBlobSha": "9557b5e0eb90b35c0a66c1b0fd80799848dd5de2"
+    }
+  ],
+  "fullPublicNarrativeTranslations": {
+    "en": "NOT_FOUND_IN_COMPLETE_AUDITED_PRODUCTION_TREE",
+    "ku": "NOT_FOUND_IN_COMPLETE_AUDITED_PRODUCTION_TREE",
+    "academicTranslations": "PRESENT_SEPARATE_SOURCE_LAYER",
+    "existingAdaptations": "Only the B01 84-second excerpt is localized in language-matched-v01/texts.json and the ku audio sample."
+  },
+  "instructionPrecedence": "Current explicit request restores 1.25× and sets productionTitle Hebûn Ontolojisi and authorDisplayName Veysi yê MALA SAF; historical remote decision 43 at the audited head still records 1.50×.",
+  "notPerformed": [
+    "Audio generation",
+    "Audio listening or pronunciation acceptance",
+    "Video generation",
+    "Full production completion or final publication approval",
+    "Scientific source or queue mutation",
+    "Real-life identity inference"
+  ]
+}

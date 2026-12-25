@@ -1,6 +1,8 @@
+Güncel üretim [karar 44](../docs/zanistarast-com/44-hebun-ontology-production-start.md) ile yürür: **Hebûn Ontolojisi**, yazar **Veysi yê MALA SAF**, varsayılan **1,25×**. Grafik/ses/transkript dili eşleşen B01 tam bölüm kurgusu v04/114 saniyedir; dokuz bölümlük tam eser veya nihai kabul değildir. Konuşma altyazısı ve özel tam ekran düğmesi eklenmez; konu açıklaması yazıları ve yerel kontroller korunur. Önceki 84 saniye yeniden seslendirilmez, yalnız eksik paragraf eklenir. Yeni tam bölüm alındıları `productions/H01/full-production-v01/production-state.json` kaydındadır.
+
 # Zanistarast.com — every-session production instructions
 
-H01 B01'in güncel dil yönü [karar 42](../docs/zanistarast-com/42-h01-language-matched-versions.md): video içindeki grafik, anlatım ve transkript seçilen dilde eşleşir (TR/TR, EN/EN, KU/KU). Mevcut KU kayıt korunur; kullanıcının yeni talimatıyla oluşturulan TR/EN okumaları ayrı sürümlerdir. Türkçe varsayılan açılır. Güncel [karar 43](../docs/zanistarast-com/43-h01-native-player-controls.md) ile konuşma altyazısı kaldırılmıştır; konuyu açıklayan grafik yazıları korunur. Ayrı tam ekran metin düğmesi bulunmaz; yerel video büyütme/geri dönüş kontrolleri ve varsayılan 1,50× hız kullanılır. Ana hazırlıklar yeniden başlatılmaz.
+H01 B01'in güncel dil yönü [karar 42](../docs/zanistarast-com/42-h01-language-matched-versions.md): video içindeki grafik, anlatım ve transkript seçilen dilde eşleşir (TR/TR, EN/EN, KU/KU). Mevcut KU kayıt korunur; kullanıcının yeni talimatıyla oluşturulan TR/EN okumaları ayrı sürümlerdir. Türkçe varsayılan açılır. Önceki [karar 43](../docs/zanistarast-com/43-h01-native-player-controls.md) ile konuşma altyazısı kaldırılmıştır; konuyu açıklayan grafik yazıları korunur. Ayrı tam ekran metin düğmesi bulunmaz; yerel video büyütme/geri dönüş kontrolleri kullanılır. Varsayılan hız, güncel karar 44 uyarınca 1,25× olur. Ana hazırlıklar yeniden başlatılmaz.
 
 Güncel H01 B01 örneği sunucusuz hareketli grafik/pano/canlandırmadır; portre, avatar ve dudak eşleme bağlantısı bu denemenin ön koşulu değildir: [karar 40](../docs/zanistarast-com/40-h01-presenter-free-motion-trial.md).
 
@@ -47,3 +49,4 @@ Her makale ve gerekli her bölüm için [38 — ana mesele ve genel izleyiciye a
 ## Aktif iş ve yeni sohbet devri
 
 Her oturumda [START-HERE.md](START-HERE.md) içindeki güncel işe bak. Aktif H01 Hebûn anlatımı `productions/H01/tr-v01/` klasöründe; metin, bölüm senaryosu, kaynak izi ve durum kaydını okuyarak devam et. Bitmiş hazırlığı yeniden başlatma; taslağı nihai video veya yazar onayı sayma.
+

@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "productionTitle": "Hebûn Ontolojisi",
+  "authorDisplayName": "Veysi yê MALA SAF",
+  "representationVersion": "b01-complete-v04",
+  "state": "B01_PRODUCTION_CANDIDATE_READY_FOR_REVIEW",
+  "productionStarted": true,
+  "productionStartBasis": "Current explicit instruction and actual three-language B01 media outputs; not a full-work completion or release receipt.",
+  "defaultPlaybackRate": 1.25,
+  "playbackRateEncodedInMedia": false,
+  "preservesPitchAtPlayback": true,
+  "fullNineSectionH01Completed": false,
+  "completedCandidateScope": {
+    "chapter": "B01",
+    "approvedTrParagraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "approvedTrWordCount": 165,
+    "trTranscriptExactApprovedNarrative": true,
+    "locales": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "durationSeconds": 114,
+    "fps": 25,
+    "frames": 2850,
+    "newP02Seconds": 30,
+    "insertAtSourceSeconds": 23.24,
+    "previous84SecondSpeechRegenerated": false
+  },
+  "b01": {
+    "tr": {
+      "state": "B01_PRODUCED_CANDIDATE",
+      "representationVersion": "tr-v04",
+      "localizedTitle": "Hebûn Ontolojisi",
+      "displayAuthor": "Veysi yê MALA SAF",
+      "videoFile": "tr/H01-Hebun-tr-v04.mp4",
+      "sha256": "e129678348d0542d3138851ebcbe529ee28a9247017eeff1d886e982a6275311",
+      "bytes": 7332444,
+      "durationSeconds": 114,
+      "frames": 2850,
+      "fps": 25,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "subtitleTracks": 0,
+      "transcriptCues": 12,
+      "technicalQA": "PASS_RECORDED_AND_FILE_DIGESTS_REVERIFIED",
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "encodedBodyMotionSignal": "PASS",
+      "minimumFittedFontSize": 24,
+      "narrationAndSceneSemanticReview": "PENDING",
+      "translationReview": "PENDING",
+      "authorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+    },
+    "en": {
+      "state": "B01_PRODUCED_CANDIDATE",
+      "representationVersion": "en-v04",
+      "localizedTitle": "Hebûn Ontology",
+      "displayAuthor": "Veysi yê MALA SAF",
+      "videoFile": "en/H01-Hebun-en-v04.mp4",
+      "sha256": "4f4d0646c095333eaabd83c4b9fd4b52fa8786c377ae8ca5c6796a9ea5bd62cb",
+      "bytes": 7712001,
+      "durationSeconds": 114,
+      "frames": 2850,
+      "fps": 25,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "subtitleTracks": 0,
+      "transcriptCues": 12,
+      "technicalQA": "PASS_RECORDED_AND_FILE_DIGESTS_REVERIFIED",
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "encodedBodyMotionSignal": "PASS",
+      "minimumFittedFontSize": 24,
+      "narrationAndSceneSemanticReview": "PENDING",
+      "translationReview": "PENDING",
+      "authorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+    },
+    "ku": {
+      "state": "B01_PRODUCED_CANDIDATE",
+      "representationVersion": "ku-v04",
+      "localizedTitle": "Ontolojiya Hebûnê",
+      "displayAuthor": "Veysi yê MALA SAF",
+      "videoFile": "ku/H01-Hebun-ku-v04.mp4",
+      "sha256": "452b250389dfade9b1a1e9ce97fd76947a1394ddc3548fea82e9b65ec4836964",
+      "bytes": 7615561,
+      "durationSeconds": 114,
+      "frames": 2850,
+      "fps": 25,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "subtitleTracks": 0,
+      "transcriptCues": 12,
+      "technicalQA": "PASS_RECORDED_AND_FILE_DIGESTS_REVERIFIED",
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "encodedBodyMotionSignal": "PASS",
+      "minimumFittedFontSize": 24,
+      "narrationAndSceneSemanticReview": "PENDING",
+      "translationReview": "PENDING",
+      "authorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+    }
+  },
+  "audioAssembly": {
+    "tr": {
+      "state": "TECHNICAL_AUDIO_ASSEMBLY_COMPLETE",
+      "durationSeconds": 114,
+      "sourcePrefixPcmIdentical": true,
+      "sourceSuffixPcmIdentical": true,
+      "oldSpeechRegenerated": false,
+      "gapNarrationAdded": true,
+      "aacSha256": "cefa6029fa85ca4913bec67361c64078c5c377e778358b709fee45334ac09a29",
+      "fullDecode": "PASS",
+      "quietDecoderPaddingFramesRemoved": 0,
+      "listeningPerformed": false
+    },
+    "en": {
+      "state": "TECHNICAL_AUDIO_ASSEMBLY_COMPLETE",
+      "durationSeconds": 114,
+      "sourcePrefixPcmIdentical": true,
+      "sourceSuffixPcmIdentical": true,
+      "oldSpeechRegenerated": false,
+      "gapNarrationAdded": true,
+      "aacSha256": "19155642c869b3cde928db1c103a4a17573f91f74849d19862326bbc35815e49",
+      "fullDecode": "PASS",
+      "quietDecoderPaddingFramesRemoved": 0,
+      "listeningPerformed": false
+    },
+    "ku": {
+      "state": "TECHNICAL_AUDIO_ASSEMBLY_COMPLETE",
+      "durationSeconds": 114,
+      "sourcePrefixPcmIdentical": true,
+      "sourceSuffixPcmIdentical": true,
+      "oldSpeechRegenerated": false,
+      "gapNarrationAdded": true,
+      "aacSha256": "c8a4d7d904bb75e55e625bb7768e20111af4d38b6df75aef9374f2f58eba4d5f",
+      "fullDecode": "PASS",
+      "quietDecoderPaddingFramesRemoved": 512,
+      "listeningPerformed": false
+    }
+  },
+  "technicalQA": {
+    "state": "PASS_TECHNICAL_SCOPE",
+    "manifest": "technical-manifest.json",
+    "manifestSha256": "7705d14c20778ad8b1db0462e725072d3106784437e07f4d851a59c413b8c350",
+    "allNineDeliveryAssetDigestsAndSizesVerified": true,
+    "trFullB01Exact165WordsVerified": true,
+    "scope": "Recorded decode, streams, duration, frame count, faststart, source PCM/assembled AAC relations, visible titles/credit, layout and encoded-motion checks; not speech or native-language acceptance.",
+    "controllerSourceTests": "PASS_REPORTED_FOCUSED_TEST_NO_BROWSER_ACCEPTANCE",
+    "privateBuildIntegrity": "PASS_REPORTED_NINE_MEDIA_DIGESTS_AND_44_JS_IMPORT_CLOSURE"
+  },
+  "presentation": {
+    "presenter": false,
+    "faces": false,
+    "newMusic": false,
+    "spokenSubtitleUI": false,
+    "htmlTextTracks": false,
+    "embeddedSubtitleTracks": 0,
+    "vttFiles": 0,
+    "customFullscreenButton": false,
+    "nativeVideoControls": true,
+    "explanatoryGraphicTextPreserved": true
+  },
+  "reviews": {
+    "listening": "PENDING",
+    "listeningPerformed": false,
+    "pronunciation": "PENDING",
+    "generatedSpeechContent": "PENDING_AUDIO_INPUT_UNAVAILABLE",
+    "nativeLanguageTranslationReview": "PENDING",
+    "semanticNarrationGraphicSync": "PENDING",
+    "newOutputAuthorAcceptance": "PENDING",
+    "browserDevicePlayback": "UNVERIFIED_ENVIRONMENT",
+    "finalRasterastMediaReview": "PENDING",
+    "sparseFrameVisualReview": {
+      "state": "PASS_LIMITED_FRAME_SCOPE",
+      "evidence": "Root inspected actual encoded v04 frames with VideoTool.",
+      "observed": "TR/EN/KU opening frames show matching localized titles and exact display author; the TR 40-second frame shows the separating branch, retained A/B trees and graphic labels.",
+      "limits": "Sparse visual frames only; not continuous semantic review, audio listening or real Chrome/device acceptance."
+    }
+  },
+  "nextChapter": "B02",
+  "remainingChapterCount": 8,
+  "remainingChapters": [
+    {
+      "id": "B02",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "SOURCE_BOUND_DRAFT",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B03",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B04",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B05",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B06",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B07",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B08",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    },
+    {
+      "id": "B09",
+      "trText": "AUTHOR_APPROVED",
+      "enKuText": "NOT_PREPARED",
+      "audioProduction": "PENDING",
+      "motionRendering": "PENDING",
+      "finalCut": "PENDING"
+    }
+  ],
+  "fullWorkGates": {
+    "productionComplete": false,
+    "contentCatalogAdmission": false,
+    "releaseApproved": false,
+    "liveCheckPassed": false,
+    "productionApiActivated": false,
+    "productionPwaActivated": false
+  },
+  "accessScope": "OWNER_ONLY_REVIEW_PRESERVED_EXTERNAL_HOSTING_MANAGED_SEPARATELY",
+  "historicalRecords": "inventory.json, source-audit.json, SOURCE-AUDIT.md and source scripts preserve preparation-time statements. Read this file and technical-manifest.json for actual current output state. Scientific sources, the 75-entry queue and old approval records are unchanged.",
+  "caveat": "Full B01 refers to narration/script coverage in a produced candidate. Translation, pronunciation, semantic sync, exact-output author acceptance and actual browser/device verification remain open. The eight later chapters are not completed."
+}

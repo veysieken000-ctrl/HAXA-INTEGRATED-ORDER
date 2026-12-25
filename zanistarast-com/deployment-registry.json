@@ -42,7 +42,7 @@
     "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01",
     "state": "AVAILABLE_IN_OWNER_PRIVATE_PREVIEW",
     "catalogAdmission": false,
-    "content": "H01 v15-r01 / subtitle-free-v02; matched tr/en/ku graphics, narration and transcript; native controls and default 1.50x playback",
+    "content": "Hebûn Ontolojisi / H01 v15-r01 / B01 full first production cut v04; matched tr/en/ku graphics, narration and transcript",
     "videoLocales": [
       "tr",
       "en",
@@ -50,13 +50,20 @@
     ],
     "defaultVideoLocale": "tr",
     "transcriptFollows": "SELECTED_VIDEO_LOCALE",
-    "sourcePackage": "zanistarast-com/productions/H01/native-controls-v02",
+    "sourcePackage": "zanistarast-com/productions/H01/full-production-v01",
     "semanticAndPronunciationReview": "PENDING",
     "subtitlesEnabled": false,
     "customFullscreenButton": false,
     "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
-    "defaultPlaybackRate": 1.5,
-    "preservePitch": true
+    "defaultPlaybackRate": 1.25,
+    "preservePitch": true,
+    "productionTitle": "Hebûn Ontolojisi",
+    "authorDisplayName": "Veysi yê MALA SAF",
+    "durationSeconds": 114,
+    "currentChapter": "B01",
+    "contentProductionState": "IN_PRODUCTION",
+    "fullWorkComplete": false,
+    "mediaVersion": "v04"
   },
   "plannedCustomDomain": {
     "url": "https://zanistarast.com",
@@ -144,6 +151,8 @@
     "evidenceScope": "Existing source tests plus staging review integration and packaged source; native owner-only deployment succeeded. No production activation.",
     "h01ThreeLanguageControllerAndPackagingTests": "PASS",
     "h01MatchedLanguageArtifacts": "TECHNICAL_PASS_AUDITORY_REVIEW_PENDING",
-    "h01NativeControlsAndPlaybackRateTests": "PASS"
+    "h01NativeControlsAndPlaybackRateTests": "PASS",
+    "h01ProductionTitleAuthorAndB01Controller": "PASS"
   }
 }
+

@@ -1,5 +1,7 @@
 # 43 — H01: sade oynatıcı ve 1,50× hız
 
+Güncel yapım adı, yazar adı, 1,25× hız ve tam B01 üretimi [karar 44](44-hebun-ontology-production-start.md) ile güncellenmiştir. Aşağıdaki önceki deneme ayarları tarihî kayıttır.
+
 **2026-12-25 · Kullanıcının güncel oynatıcı talimatı**
 
 Kullanıcı üç ayrı dil sürümü bulunduğu için konuşmayı satır satır gösteren altyazının kaldırılmasını istedi. Ardından, konuyu açıklamak için kısa yazıların hareketli görsellerde kullanılabileceğini açıkça belirtti. Bu iki görev ayrıdır: **konuşma altyazısı yok; konuya ait kavramlar, açıklama yazıları ve hareketli bilgi panoları korunur.** Grafiklerin kendi yerel dildeki metinleri silinmez.
@@ -19,3 +21,4 @@ Kaynak dosyanın süresi 84 saniyedir; 1,50× hızda izleme yaklaşık 56 saniye
 Bu karar [42 — aynı dilde üç sürüm](42-h01-language-matched-versions.md) kararının altyazı/özel tam ekran ayarlarını günceller; makale, metin, ses veya grafiklerin içeriğini değiştirmez. [Altyazısız türev paketi](../../zanistarast-com/productions/H01/native-controls-v02/README.md) montaj kodunu ve kesin teknik manifesti taşır. Varsayılan hız, perde koruma, kaynak değişimi, transkript, yerel kontroller ve eski istek temizliği kaynak testleriyle sınanır.
 
 Tam kod çözme, 84 saniye/2100 kare, yalnız iki AV akışı, sıralı video/ses paket eşliği ve hızlı başlangıç denetlenir. Bu değişiklik telaffuz/anlamsal senkron, yeni çıktı için yazarın nihai kabulü veya gerçek Chrome/cihaz incelemesini tamamlamış sayılmaz. Sahibe özel önizleme ve genel yayın/katalog kapıları korunur; alan adı alımı ertelenmiştir.
+

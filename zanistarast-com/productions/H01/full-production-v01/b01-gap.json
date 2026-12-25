@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "H01-B01-P02-gap-v01",
+  "productionTitle": "Hebûn Ontolojisi",
+  "authorDisplayName": "Veysi yê MALA SAF",
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "approvedScript": "zanistarast-com/productions/H01/tr-v01/ANLATIM-METNI.md",
+  "approvedScriptSha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1",
+  "approvedScriptLocator": "§1, paragraph 2; B01-P02",
+  "articleLocators": [
+    "§1",
+    "§3.2"
+  ],
+  "scope": "Only the omitted second paragraph of B01; preserve the existing 122-word, 84-second excerpt and its audio.",
+  "sourceAttributionNote": "The pinned v15-r01 TR/EN/KU Markdown source files already display the author line Veysi yê MALA SAF. This is a source transcription fact; no real-life identity mapping or scientific-file amendment is made.",
+  "durationSeconds": 30.0,
+  "timingState": "PLANNED_TTS_TARGET_NOT_MEASURED",
+  "insertion": {
+    "originalMediaTimeSeconds": 23.24,
+    "afterOriginalCue": "K03",
+    "originalCueEndSeconds": 23.105,
+    "timingState": "ROOT_SELECTED_EDIT_POINT_PENDING_AUDIO_AND_FINAL_CUT_REVIEW",
+    "targetFullB01DurationSeconds": 114.0,
+    "targetIsNotAnActualRenderReceipt": true
+  },
+  "locales": {
+    "tr": {
+      "language": "tr",
+      "textState": "AUTHOR_APPROVED_EXACT_EXTRACT",
+      "text": "Ağaçlardan biri yeni yapraklar çıkarıyor. Eski yapraklarını kaybetmiş olması, onun yerine başka bir ağacın geldiği anlamına gelmiyor. Ötekinin bir dalını kesip toprağa dikiyoruz. Dal zamanla kökleniyor. İlk ağaç da yaşamaya devam ediyor. Başlangıçta bir parçayı izlerken, şimdi ayrı bir canlı bütünün gelişimini araştırıyoruz.",
+      "narration": [
+        {
+          "id": "B01-P02-A",
+          "start": 0.2,
+          "end": 12.0,
+          "text": "Ağaçlardan biri yeni yapraklar çıkarıyor. Eski yapraklarını kaybetmiş olması, onun yerine başka bir ağacın geldiği anlamına gelmiyor."
+        },
+        {
+          "id": "B01-P02-B",
+          "start": 12.7,
+          "end": 29.5,
+          "text": "Ötekinin bir dalını kesip toprağa dikiyoruz. Dal zamanla kökleniyor. İlk ağaç da yaşamaya devam ediyor. Başlangıçta bir parçayı izlerken, şimdi ayrı bir canlı bütünün gelişimini araştırıyoruz."
+        }
+      ],
+      "wordCountWhitespace": 43,
+      "visuals": {
+        "Yapraklar değişir, ağaç sürer": "Yapraklar değişir, ağaç sürer",
+        "Eski yapraklar dökülür, yeni yapraklar çıkar.": "Eski yapraklar dökülür, yeni yapraklar çıkar.",
+        "Aynı ağaç": "Aynı ağaç",
+        "Kesilen dal köklenir": "Kesilen dal köklenir",
+        "Dal ayrılır; ana ağaç yaşamayı sürdürür.": "Dal ayrılır; ana ağaç yaşamayı sürdürür.",
+        "Ana ağaç": "Ana ağaç",
+        "Ayrılan dal": "Ayrılan dal",
+        "Köklenen fidan": "Köklenen fidan",
+        "Köklenme ve gelişim izi izlenir.": "Köklenme ve gelişim izi izlenir."
+      }
+    },
+    "en": {
+      "language": "en",
+      "textState": "SOURCE_BOUND_DRAFT_TRANSLATION_FOR_REVIEW",
+      "text": "One tree grows new leaves. Losing its old leaves does not mean another tree has replaced it. We cut a branch from the other tree and plant it in the soil. It takes root over time. The first tree also lives on. We began by following a part; now we investigate the development of a separate living whole.",
+      "narration": [
+        {
+          "id": "B01-P02-A",
+          "start": 0.2,
+          "end": 12.0,
+          "text": "One tree grows new leaves. Losing its old leaves does not mean another tree has replaced it."
+        },
+        {
+          "id": "B01-P02-B",
+          "start": 12.7,
+          "end": 29.5,
+          "text": "We cut a branch from the other tree and plant it in the soil. It takes root over time. The first tree also lives on. We began by following a part; now we investigate the development of a separate living whole."
+        }
+      ],
+      "wordCountWhitespace": 58,
+      "visuals": {
+        "Yapraklar değişir, ağaç sürer": "Leaves change; the tree lives on",
+        "Eski yapraklar dökülür, yeni yapraklar çıkar.": "Old leaves fall; new leaves grow.",
+        "Aynı ağaç": "Same tree",
+        "Kesilen dal köklenir": "The cut branch takes root",
+        "Dal ayrılır; ana ağaç yaşamayı sürdürür.": "The branch separates; the parent tree lives on.",
+        "Ana ağaç": "Parent tree",
+        "Ayrılan dal": "Separated branch",
+        "Köklenen fidan": "Rooting sapling",
+        "Köklenme ve gelişim izi izlenir.": "Trace rooting and development."
+      }
+    },
+    "ku": {
+      "language": "kmr",
+      "textState": "SOURCE_BOUND_DRAFT_TRANSLATION_FOR_REVIEW",
+      "text": "Yek ji daran pelên nû derdixe. Wendabûna pelên wê yên kevn nayê wê wateyê ku dareke din cihê wê girtiye. Em şaxekê ji dara din dibirin û di axê de diçînin. Şax bi demê re reh digire. Dara yekem jî jiyana xwe didomîne. Di destpêkê de em parçeyek dişopandin; niha em pêşketina yekparebûneke zindî ya cuda lêkolîn dikin.",
+      "narration": [
+        {
+          "id": "B01-P02-A",
+          "start": 0.2,
+          "end": 12.0,
+          "text": "Yek ji daran pelên nû derdixe. Wendabûna pelên wê yên kevn nayê wê wateyê ku dareke din cihê wê girtiye."
+        },
+        {
+          "id": "B01-P02-B",
+          "start": 12.7,
+          "end": 29.5,
+          "text": "Em şaxekê ji dara din dibirin û di axê de diçînin. Şax bi demê re reh digire. Dara yekem jî jiyana xwe didomîne. Di destpêkê de em parçeyek dişopandin; niha em pêşketina yekparebûneke zindî ya cuda lêkolîn dikin."
+        }
+      ],
+      "wordCountWhitespace": 58,
+      "visuals": {
+        "Yapraklar değişir, ağaç sürer": "Pel diguherin, dar didome",
+        "Eski yapraklar dökülür, yeni yapraklar çıkar.": "Pelên kevn diweşin, pelên nû derdikevin.",
+        "Aynı ağaç": "Heman dar",
+        "Kesilen dal köklenir": "Şaxa birrî reh digire",
+        "Dal ayrılır; ana ağaç yaşamayı sürdürür.": "Şax tê veqetandin; dara resen jiyana xwe didomîne.",
+        "Ana ağaç": "Dara resen",
+        "Ayrılan dal": "Şaxa veqetiyayî",
+        "Köklenen fidan": "Şitla ku reh digire",
+        "Köklenme ve gelişim izi izlenir.": "Şopa rehgirtin û pêşketinê tê şopandin."
+      }
+    }
+  },
+  "claimConstraints": [
+    "Renewing or losing leaves does not by itself replace the tree.",
+    "Follow the branch through planting, roots and growth; cutting alone is not sufficient for a new living whole.",
+    "Do not draw the observed rooting date as the creation time of Öz.",
+    "No new narrator identity, face, music or scientific result is introduced."
+  ],
+  "review": {
+    "translationAcceptance": "PENDING",
+    "pronunciation": "PENDING",
+    "generatedSpeechContent": "NOT_LISTENED_NOT_YET_PRODUCED_IN_THIS_PACKAGE",
+    "semanticVisualSync": "PENDING",
+    "productionComplete": false,
+    "releaseApproved": false
+  },
+  "visualScope": {
+    "state": "DRAFT_SOURCE_BOUND_ILLUSTRATION",
+    "sourceLocators": [
+      "§1",
+      "§3.2"
+    ],
+    "note": "The sequence depicts the particular planted branch in this thought example, not a general claim that cutting alone guarantees rooting. Keep both existing trees alive; show separate rooting and new growth after separation. Parent-tree continuity is explicit in source §3.2. Do not label any observed date as creation of Öz.",
+    "speakingAndGraphicTextAreSeparate": true
+  }
+}

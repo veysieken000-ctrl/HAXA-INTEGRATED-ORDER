@@ -1,5 +1,7 @@
 # 42 — H01: görsel içerik ve anlatım dilini eşleştirme
 
+Güncel yapım adı, yazar adı, 1,25× hız ve tam B01 üretimi [karar 44](44-hebun-ontology-production-start.md) ile güncellenmiştir. Aşağıdaki önceki deneme ayarları tarihî kayıttır.
+
 **2026-12-25 · H01 v15-r01 / B01 · Üç dilli, sunucusuz kısa deneme**
 
 Kullanıcı, Türkçe grafiklerle Kurmancî sesin birlikte açıldığı denemeyi düzelterek üç ayrı sürüm istedi: **Türkçe içerik + Türkçe anlatım, English content + English narration, Kurmancî naverok + Kurmancî vegotin**. Bu karar yalnız altyazı dilini değiştirmekle karşılanmaz; seçilen videonun grafik yazıları ve ses kaydı birlikte değişir.
@@ -31,3 +33,4 @@ Kaynaklar ve tekrarlanabilir üretim kodu [language-matched-v01](../../zanistara
 Teknik sonuçlar, dosya boyutları ve SHA-256 değerleri paketteki manifestte tutulur. Tam kod çözme, hızlı MP4 başlangıcı, yerelleştirilmiş görünür metin denetimi, nesne hareketleri ve EN/TR altyazı dosyalarının eşliği gerçek çıktılar üzerinde denetlenir. Kurmancî sesin özgün AAC paketleri korunur. Teknik kontrol, konuşmanın kelime kelime dinlenmesi veya çevirinin son kabulü anlamına gelmez.
 
 Bu oturumda ses dinleme girdisi kullanılamadı. Telaffuz, gerçek konuşma–grafik–altyazı anlamsal eşzamanı ve yeni üçlü denemenin yazar kabulü **PENDING** kalır. Gerçek Chrome/cihaz oynatımı **UNVERIFIED_ENVIRONMENT** olarak izlenir. Özel inceleme sürümü genel `.com` production/API/PWA veya eser kabul kapılarını açmaz.
+

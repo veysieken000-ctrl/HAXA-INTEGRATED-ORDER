@@ -1,0 +1,23 @@
+{
+  "sourceVersion": "native-controls-v02",
+  "files": [
+    {
+      "locale": "tr",
+      "file": "inputs/H01-Hebun-tr-v02.mp4",
+      "sha256": "f96ed758114eb5ce745b40caf97ac746f22543e684d1832bf51600fbed322d0b",
+      "bytes": 4946634
+    },
+    {
+      "locale": "en",
+      "file": "inputs/H01-Hebun-en-v02.mp4",
+      "sha256": "e7da24ba753cad7aa3593e8003af0b5fe083eab5bcbefd618da650f1e4f48a75",
+      "bytes": 5289214
+    },
+    {
+      "locale": "ku",
+      "file": "inputs/H01-Hebun-ku-v02.mp4",
+      "sha256": "e5aa689c7e93ff8cfb7bc1c253ba40389e96d11b413bd03a3d1a89f90d07149a",
+      "bytes": 4772118
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "representationVersion": "b01-complete-v04",
+  "officialTitle": "Hebûn Ontolojisi",
+  "displayAuthor": "Veysi yê MALA SAF",
+  "state": "OWNER_REVIEW_CANDIDATES",
+  "scope": "First narration section B01 completed by inserting its exact omitted paragraph P02; other H01 sections remain in production.",
+  "sourceParts": [
+    "Original approved B01 paragraphs 1,3,4,5 reused",
+    "Approved B01 paragraph 2 added in its own matched-language graphic and speech insert"
+  ],
+  "durationSeconds": 114,
+  "fps": 25,
+  "frames": 2850,
+  "edit": {
+    "insertAtSeconds": 23.24,
+    "newInsertSeconds": 30,
+    "sourcePrefixFrames": 581,
+    "insertFrames": 750,
+    "sourceSuffixFrames": 1519,
+    "newInsertFadeOutSeconds": 0.32
+  },
+  "subtitles": {
+    "ui": false,
+    "inline": false,
+    "embeddedTracks": 0,
+    "vttFiles": 0,
+    "legacyTranscriptDataFilename": "captions.json"
+  },
+  "defaultPlaybackRateEncoded": false,
+  "requestedPlayerPlaybackRate": 1.25,
+  "presenter": false,
+  "faces": false,
+  "photos": false,
+  "newMusic": false,
+  "oldNarrationRegenerated": false,
+  "locales": {
+    "tr": {
+      "sourceId": "H01",
+      "sourceVersion": "v15-r01",
+      "representationVersion": "b01-complete-v04",
+      "scope": "Complete B01 narration including the recovered P02, not complete nine-chapter H01 production.",
+      "officialTitle": "Hebûn Ontolojisi",
+      "localizedTitle": "Hebûn Ontolojisi",
+      "displayAuthor": "Veysi yê MALA SAF",
+      "locale": "tr",
+      "file": "H01-Hebun-tr-v04.mp4",
+      "sha256": "e129678348d0542d3138851ebcbe529ee28a9247017eeff1d886e982a6275311",
+      "bytes": 7332444,
+      "durationSeconds": 114,
+      "frames": 2850,
+      "fps": "25/1",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "audioLanguage": "tur",
+      "subtitleTracks": 0,
+      "dataTracks": 0,
+      "audioSource": "b01-full.m4a",
+      "audioSourceSha256": "cefa6029fa85ca4913bec67361c64078c5c377e778358b709fee45334ac09a29",
+      "audioPacketsPreservedFromAssembledB01": true,
+      "retitledVideoPacketsPreservedInMux": true,
+      "oldNarrationRegenerated": false,
+      "newP02NarrationAdded": true,
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "defaultPlaybackRateEncoded": false,
+      "narrationAndSceneSemanticReview": "PENDING",
+      "authorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT",
+      "files": [
+        {
+          "path": "tr/H01-Hebun-tr-v04.mp4",
+          "bytes": 7332444,
+          "sha256": "e129678348d0542d3138851ebcbe529ee28a9247017eeff1d886e982a6275311"
+        },
+        {
+          "path": "tr/poster.webp",
+          "bytes": 37230,
+          "sha256": "ebc1e28bd2db30ea4d5bffa0f5f175fc2aaf8d0da411856ab2b6684ff29ee5b6"
+        },
+        {
+          "path": "tr/captions.json",
+          "bytes": 6087,
+          "sha256": "2b48cb97d207118415035d5f6f334a8d98833ad5a230ea93c972759fdb7e463b"
+        }
+      ],
+      "video": {
+        "path": "tr/H01-Hebun-tr-v04.mp4",
+        "bytes": 7332444,
+        "sha256": "e129678348d0542d3138851ebcbe529ee28a9247017eeff1d886e982a6275311"
+      },
+      "visibleStrings": 55,
+      "oldVisibleCreditAbsent": true,
+      "minimumFittedFontSize": 24,
+      "encodedBodyMotionSignal": "PASS",
+      "transcriptCueCount": 12
+    },
+    "en": {
+      "sourceId": "H01",
+      "sourceVersion": "v15-r01",
+      "representationVersion": "b01-complete-v04",
+      "scope": "Complete B01 narration including the recovered P02, not complete nine-chapter H01 production.",
+      "officialTitle": "Hebûn Ontolojisi",
+      "localizedTitle": "Hebûn Ontology",
+      "displayAuthor": "Veysi yê MALA SAF",
+      "locale": "en",
+      "file": "H01-Hebun-en-v04.mp4",
+      "sha256": "4f4d0646c095333eaabd83c4b9fd4b52fa8786c377ae8ca5c6796a9ea5bd62cb",
+      "bytes": 7712001,
+      "durationSeconds": 114,
+      "frames": 2850,
+      "fps": "25/1",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "audioLanguage": "eng",
+      "subtitleTracks": 0,
+      "dataTracks": 0,
+      "audioSource": "b01-full.m4a",
+      "audioSourceSha256": "19155642c869b3cde928db1c103a4a17573f91f74849d19862326bbc35815e49",
+      "audioPacketsPreservedFromAssembledB01": true,
+      "retitledVideoPacketsPreservedInMux": true,
+      "oldNarrationRegenerated": false,
+      "newP02NarrationAdded": true,
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "defaultPlaybackRateEncoded": false,
+      "narrationAndSceneSemanticReview": "PENDING",
+      "authorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT",
+      "files": [
+        {
+          "path": "en/H01-Hebun-en-v04.mp4",
+          "bytes": 7712001,
+          "sha256": "4f4d0646c095333eaabd83c4b9fd4b52fa8786c377ae8ca5c6796a9ea5bd62cb"
+        },
+        {
+          "path": "en/poster.webp",
+          "bytes": 38880,
+          "sha256": "05a830bfb7e1873ee722e5be3168c2ca36c4b51cc0ee73e4bc0d0f549d9e5416"
+        },
+        {
+          "path": "en/captions.json",
+          "bytes": 6085,
+          "sha256": "06d6b51d9039e99a6b1d65975ed00b007c48d0ef212c34223b9bb0b497dffe49"
+        }
+      ],
+      "video": {
+        "path": "en/H01-Hebun-en-v04.mp4",
+        "bytes": 7712001,
+        "sha256": "4f4d0646c095333eaabd83c4b9fd4b52fa8786c377ae8ca5c6796a9ea5bd62cb"
+      },
+      "visibleStrings": 55,
+      "oldVisibleCreditAbsent": true,
+      "minimumFittedFontSize": 24,
+      "encodedBodyMotionSignal": "PASS",
+      "transcriptCueCount": 12
+    },
+    "ku": {
+      "sourceId": "H01",
+      "sourceVersion": "v15-r01",
+      "representationVersion": "b01-complete-v04",
+      "scope": "Complete B01 narration including the recovered P02, not complete nine-chapter H01 production.",
+      "officialTitle": "Hebûn Ontolojisi",
+      "localizedTitle": "Ontolojiya Hebûnê",
+      "displayAuthor": "Veysi yê MALA SAF",
+      "locale": "ku",
+      "file": "H01-Hebun-ku-v04.mp4",
+      "sha256": "452b250389dfade9b1a1e9ce97fd76947a1394ddc3548fea82e9b65ec4836964",
+      "bytes": 7615561,
+      "durationSeconds": 114,
+      "frames": 2850,
+      "fps": "25/1",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "audioLanguage": "kur",
+      "subtitleTracks": 0,
+      "dataTracks": 0,
+      "audioSource": "b01-full.m4a",
+      "audioSourceSha256": "c8a4d7d904bb75e55e625bb7768e20111af4d38b6df75aef9374f2f58eba4d5f",
+      "audioPacketsPreservedFromAssembledB01": true,
+      "retitledVideoPacketsPreservedInMux": true,
+      "oldNarrationRegenerated": false,
+      "newP02NarrationAdded": true,
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "defaultPlaybackRateEncoded": false,
+      "narrationAndSceneSemanticReview": "PENDING",
+      "authorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT",
+      "files": [
+        {
+          "path": "ku/H01-Hebun-ku-v04.mp4",
+          "bytes": 7615561,
+          "sha256": "452b250389dfade9b1a1e9ce97fd76947a1394ddc3548fea82e9b65ec4836964"
+        },
+        {
+          "path": "ku/poster.webp",
+          "bytes": 37912,
+          "sha256": "7417f1188a08c112466318bea299ea13106fc1ddd1c7546b4d66dca5b71a3779"
+        },
+        {
+          "path": "ku/captions.json",
+          "bytes": 6089,
+          "sha256": "6b949b6ef43dc1f3d16491b243338b552feebbd18ed17e3a1e23dd78785c21af"
+        }
+      ],
+      "video": {
+        "path": "ku/H01-Hebun-ku-v04.mp4",
+        "bytes": 7615561,
+        "sha256": "452b250389dfade9b1a1e9ce97fd76947a1394ddc3548fea82e9b65ec4836964"
+      },
+      "visibleStrings": 55,
+      "oldVisibleCreditAbsent": true,
+      "minimumFittedFontSize": 24,
+      "encodedBodyMotionSignal": "PASS",
+      "transcriptCueCount": 12
+    }
+  },
+  "fullNineSectionH01Completed": false,
+  "contentCatalogAdmission": false,
+  "reviewLimits": [
+    "Technical decode/stream/packet/text/layout and motion checks do not establish pronunciation or semantic synchronization.",
+    "Native-language review, new-output author acceptance and real-browser verification remain pending."
+  ]
+}

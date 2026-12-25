@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "auditedApplicationHead": "7ce5e6d983461068041fcaa893aafd4c95d3eeab",
+  "productionTitle": "Hebûn Ontolojisi",
+  "authorDisplayName": "Veysi yê MALA SAF",
+  "defaultPlaybackRate": 1.25,
+  "id": "H01-full-claim-locators-v01",
+  "chapterClaims": [
+    {
+      "id": "B01",
+      "narrativeLocator": "ANLATIM-METNI.md §1",
+      "articleLocators": [
+        "§1",
+        "§3.1",
+        "§3.2",
+        "§8"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "Shared soil/water is local support; separate identities, effects and histories need separate grounds. The 84-second excerpt omits P02.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B02",
+      "narrativeLocator": "ANLATIM-METNI.md §2",
+      "articleLocators": [
+        "§2",
+        "§2.1",
+        "§3.7",
+        "§7.5"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "Ehad is the ontological/theological constitutive premise, not an observed physical object or layer. Öz is not a measured quantity or a substitute for identification records.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B03",
+      "narrativeLocator": "ANLATIM-METNI.md §3",
+      "articleLocators": [
+        "§3",
+        "§3.1",
+        "§3.2",
+        "§3.5",
+        "§3.8"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "Tek is singularity and Yek is realised wholeness at a justified scale. Not every Tek is Yek. A shared shadow does not establish continuity of its carriers; cutting alone does not establish a new living whole.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B04",
+      "narrativeLocator": "ANLATIM-METNI.md §4",
+      "articleLocators": [
+        "§4",
+        "§4.1",
+        "§4.2",
+        "§4.3",
+        "§4.4"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "D/H scopes differ: H5 and H6 relate to D5; D6 is not H6; D4 constitution is not only H4. Öz is not depleted by lost capacities; Tek is not a seventh layer. Metaphysical and theological claims remain identified.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B05",
+      "narrativeLocator": "ANLATIM-METNI.md §5",
+      "articleLocators": [
+        "§6 A–D",
+        "§6.1",
+        "§6.7",
+        "§6.8"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "A–D are alternative fictional cases with stipulated choices; do not infer intention from water or facial appearance. B/D mechanisms are independent of prior instructions too. The valid-right comparison depends on the stated valid schedule; current changes require separate inquiry.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B06",
+      "narrativeLocator": "ANLATIM-METNI.md §6",
+      "articleLocators": [
+        "§4.2",
+        "§6.4",
+        "§6.5"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "Retain every stated scarcity, survival, alternative, livelihood and dependency condition. Do not give actual irrigation quantities or a universal tree-selection rule.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B07",
+      "narrativeLocator": "ANLATIM-METNI.md §7",
+      "articleLocators": [
+        "§6",
+        "§6.7",
+        "§6.9"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "The two inquiry directions are conceptual, not energy flows or a physical creation timeline. New evidence reopens the dependent evaluation only.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B08",
+      "narrativeLocator": "ANLATIM-METNI.md §8",
+      "articleLocators": [
+        "§7.1",
+        "§7.2",
+        "§7.3",
+        "§7.4",
+        "§7.5"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "Represent Aristotle, Spinoza and relational explanations within H01’s comparison scope; acknowledge their explanatory power. No empirical proof, defeated rival or scientific collapse claim.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    },
+    {
+      "id": "B09",
+      "narrativeLocator": "ANLATIM-METNI.md §9",
+      "articleLocators": [
+        "§8"
+      ],
+      "claimKind": "CONCEPTUAL_ONTOLOGICAL_ADAPTATION",
+      "scopeConstraint": "A conceptual synthesis and better research questions; no guarantee that every case has a ready answer.",
+      "timingState": "UNRECORDED_NOT_A_FINAL_CUT_LOCATOR"
+    }
+  ],
+  "firstOpenSegment": {
+    "id": "B01-P02",
+    "narrativeLocator": "§1 paragraph 2",
+    "articleLocators": [
+      "§1",
+      "§3.2"
+    ],
+    "claimKind": "ILLUSTRATIVE_THOUGHT_EXAMPLE",
+    "constraints": [
+      "Renewing or losing leaves does not by itself replace the tree.",
+      "Follow the branch through planting, roots and growth; cutting alone is not sufficient for a new living whole.",
+      "Do not draw the observed rooting date as the creation time of Öz.",
+      "No new narrator identity, face, music or scientific result is introduced."
+    ],
+    "sourceSections": {
+      "tr": "Bir daldan iki ağaca",
+      "en": "From one branch to two trees",
+      "ku": "Ji şaxekê ber bi du daran ve"
+    }
+  },
+  "b02ParagraphClaims": [
+    {
+      "id": "B02-P01",
+      "articleLocators": [
+        "§2"
+      ],
+      "claim": "Ehad is the constitutive, knowing and willing divine source in Hebûn’s premise; not a garden experiment.",
+      "scope": "APPROVED_NARRATIVE_PARAPHRASE_NOT_DIRECT_QUOTATION"
+    },
+    {
+      "id": "B02-P02",
+      "articleLocators": [
+        "§2",
+        "§3"
+      ],
+      "claim": "Each created being has its own unrepeatable, timeless and unchanging Öz.",
+      "scope": "APPROVED_NARRATIVE_PARAPHRASE_NOT_DIRECT_QUOTATION"
+    },
+    {
+      "id": "B02-P03",
+      "articleLocators": [
+        "§2"
+      ],
+      "claim": "Separate learning/promise histories and personal responsibility do not transfer through resemblance.",
+      "scope": "APPROVED_NARRATIVE_PARAPHRASE_NOT_DIRECT_QUOTATION"
+    },
+    {
+      "id": "B02-P04",
+      "articleLocators": [
+        "§2",
+        "§2.1",
+        "§7.5"
+      ],
+      "claim": "Öz is ontological grounding, not a measured quantity or a missing identification record.",
+      "scope": "APPROVED_NARRATIVE_PARAPHRASE_NOT_DIRECT_QUOTATION"
+    },
+    {
+      "id": "B02-P05",
+      "articleLocators": [
+        "§3.1"
+      ],
+      "claim": "The shared water is local support; the constitutive-source question has a separate explanatory role.",
+      "scope": "APPROVED_NARRATIVE_PARAPHRASE_NOT_DIRECT_QUOTATION"
+    }
+  ],
+  "finalCutTimecodes": null
+}

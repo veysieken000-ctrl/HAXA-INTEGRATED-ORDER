@@ -13,14 +13,14 @@ if(fs.existsSync(output)&&fs.readdirSync(output).length)throw new Error('The out
 const digest=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 const locales=['tr','en','ku'],verified=[];
 for(const locale of locales){
- const directory=path.join(assets,locale),movie=`H01-Hebun-${locale}-v02.mp4`;
+ const directory=path.join(assets,locale),movie=`H01-Hebun-${locale}-v04.mp4`;
  const files=[movie,'poster.webp','captions.json'];
  for(const file of files){const source=path.join(directory,file);if(!fs.existsSync(source)||!fs.statSync(source).isFile())throw new Error(`Missing H01 ${locale} asset: ${file}`);}
  const cues=JSON.parse(fs.readFileSync(path.join(directory,'captions.json'),'utf8'));
  const declared=cues.mediaLocale??cues.narrationLanguage,normalized=declared==='kmr'||declared==='kur'?'ku':declared;
  if(normalized!==locale)throw new Error('H01 caption/media locale mismatch: '+locale);
  let end=0;
- if(!Array.isArray(cues.segments)||cues.segments.length!==10)throw new Error('Expected ten H01 caption segments: '+locale);
+ if(!Array.isArray(cues.segments)||cues.segments.length===0)throw new Error('Expected nonempty H01 transcript segments: '+locale);
  for(const cue of cues.segments){if(!Number.isFinite(cue.start)||!Number.isFinite(cue.end)||cue.start<end||cue.end<=cue.start||typeof cue[locale]!=='string'||!cue[locale].trim())throw new Error('Invalid H01 caption timing/text: '+locale);end=cue.end;}
  const duration=cues.audioDurationSeconds??cues.durationSeconds;
  if(!Number.isFinite(duration)||duration<=0||end>duration+.05)throw new Error('Invalid H01 declared duration: '+locale);
@@ -32,4 +32,4 @@ const runtime=fs.readdirSync(root).filter(name=>name==='index.html'||name.endsWi
 for(const name of runtime)fs.copyFileSync(path.join(root,name),path.join(output,name));
 fs.appendFileSync(path.join(output,'deployment-config.js'),'\n// Enabled only for the verified owner-only application preview.\nglobalThis.ZANISTARAST_ENABLE_H01_REVIEW=true;\n');
 for(const entry of verified){const target=path.join(output,'review-assets','H01',entry.locale);fs.mkdirSync(target,{recursive:true});for(const name of entry.files)fs.copyFileSync(path.join(assets,entry.locale,name),path.join(target,name));}
-console.log(JSON.stringify({runtimeFiles:runtime.length,reviewAssets:verified.reduce((n,x)=>n+x.files.length,0),videoDefault:'tr',captionsEnabled:false,nativeControlsOnly:true,defaultPlaybackRate:1.5,ownerPrivateReview:true,productionActivated:false,mediaByLocale:verified.map(({locale,movieSha256,transcriptSha256,durationSeconds})=>({locale,movieSha256,transcriptSha256,durationSeconds}))}));
+console.log(JSON.stringify({runtimeFiles:runtime.length,reviewAssets:verified.reduce((n,x)=>n+x.files.length,0),videoDefault:'tr',captionsEnabled:false,nativeControlsOnly:true,defaultPlaybackRate:1.25,ownerPrivateReview:true,productionActivated:false,mediaByLocale:verified.map(({locale,movieSha256,transcriptSha256,durationSeconds})=>({locale,movieSha256,transcriptSha256,durationSeconds}))}));

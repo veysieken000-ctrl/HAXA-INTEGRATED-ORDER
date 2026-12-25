@@ -1,0 +1,42 @@
+{
+  "id": "H01-B02-language-drafts-v01",
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "translationState": "SOURCE_BOUND_DRAFT_FOR_AUTHOR_AND_NATIVE_LANGUAGE_REVIEW",
+  "translationBasis": "Translate the already approved five-paragraph Turkish public narrative, using the source article only for terminology and scope. These are not full academic-article readings.",
+  "articleLocators": ["§2", "§2.1", "§3", "§3.1", "§3.7", "§7.5"],
+  "timingState": "UNRECORDED_DO_NOT_REUSE_B01_CUE_TIMES",
+  "locales": {
+    "en": {
+      "language": "en",
+      "title": "The constitutive source and this particular being",
+      "paragraphs": [
+        {"id": "B02-P01", "text": "Hebûn calls the constitutive source of being Ehad. In this approach, Ehad is the uncreated divine source, with knowledge and will. The possibility and constitution of beings depend on Ehad's constitutive judgment. This is Hebûn's ontological and theological starting premise; it is not presented as an experimental result established by an observation in the garden."},
+        {"id": "B02-P02", "text": "Within this premise, every created being has its own Öz. Öz is the foundation of this particular being. The article describes it as unrepeatable, timeless and unchanging. The experiences of two very similar beings also belong separately to each of them."},
+        {"id": "B02-P03", "text": "Imagine two people making the same promise. Responsibility for one person's promise does not pass to the other simply because they resemble each other. They may learn the same thing; one person's learning does not mean the other has also learned it. Hebûn grounds this belonging to a particular person in that person's unique Öz and constitution dependent on Ehad."},
+        {"id": "B02-P04", "text": "Öz is not used here as a measured quantity. To recognise someone, we still look at their history, relationships and reliable traces. Speaking of their Öz does not supply an identity record that we do not possess. The concept's role is to explain why this life and this experience belong to this particular being."},
+        {"id": "B02-P05", "text": "The two trees' use of the same water shows a local support relation. Ehad concerns the question of the constitutive source of being. The water example lets us consider how sharing a common support does not erase the particularity of distinct beings."}
+      ]
+    },
+    "ku": {
+      "language": "kmr",
+      "title": "Çavkaniya sazker û ev heyîna diyarkirî",
+      "paragraphs": [
+        {"id": "B02-P01", "text": "Hebûn çavkaniya sazker a heyînê bi navê Ehad digire dest. Di vê nêrînê de, Ehad çavkaniya Îlahî ya neafirandî, zaner û xwedî îrade ye. Derfet û sazbûna heyînan bi hukmê wî yê sazker ve girêdayî ne. Ev pêşferza destpêkê ya ontolojîk û teolojîk a Hebûnê ye; wek encameke ceribandinî ya ku bi çavdêriyekê di baxçeyê de hatiye sazkirin nayê pêşkêşkirin."},
+        {"id": "B02-P02", "text": "Di nav vê pêşferzê de, her heyîna afirandî xwedî Özê xwe yê taybet e. Öz bingeha vê heyîna diyarkirî ye. Makale wê wek nedubarebûyî, bêdem û neguher rave dike. Ezmûnên du heyînên ku pir dişibin hev jî, cuda cuda aîdê wan heyînan in."},
+        {"id": "B02-P03", "text": "Du kesên ku heman sozê didin bigirin ber çavan. Berpirsiyariya soza yekî, tenê ji ber ku ew dişibin hev, derbasî yê din nabe. Ew dikarin heman tiştî hîn bibin; hînbûna yekî nayê wê wateyê ku yê din jî hîn bûye. Hebûn vê aîdiyeta kesane di Özê wî yê taybet û sazbûna wî ya bi Ehad ve girêdayî de bingeh dide."},
+        {"id": "B02-P04", "text": "Öz li vir wek mezinahiyeke pîvandî nayê bikaranîn. Ji bo naskirina kesekî, em dîsa li dîrok, têkilî û şopên wî yên pêbawer dinêrin. Behsa Özê wî, tomareke nasnameyê ya ku di destê me de tune ye, nade me. Karê vê têgînê ew e ku rave bike çima ev jiyan û ev ezmûn aîdê vê heyîna diyarkirî ne."},
+        {"id": "B02-P05", "text": "Bikaranîna heman avê ji aliyê du darên baxçeyê ve têkiliyeke piştgiriya herêmî nîşan dide. Ehad bi pirsa çavkaniya sazker a heyînê ve têkildar e. Bi mînaka avê em dikarin bifikirin ku parvekirina piştgiriyeke hevpar taybetbûna heyînên cuda ji holê ranake."}
+      ]
+    }
+  },
+  "review": {
+    "authorTranslationApproval": "PENDING",
+    "nativeLanguageReview": "PENDING",
+    "pronunciation": "PENDING",
+    "audioProduced": false,
+    "visualProduced": false,
+    "sourceMeaningCheck": "INTERNAL_TEXT_SCOPE_ONLY"
+  }
+}

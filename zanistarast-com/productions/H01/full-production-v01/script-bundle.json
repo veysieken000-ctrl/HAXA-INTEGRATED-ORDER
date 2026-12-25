@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "auditedApplicationHead": "7ce5e6d983461068041fcaa893aafd4c95d3eeab",
+  "productionTitle": "Hebûn Ontolojisi",
+  "authorDisplayName": "Veysi yê MALA SAF",
+  "defaultPlaybackRate": 1.25,
+  "id": "H01-full-script-bundle-v01",
+  "state": "APPROVED_TR_EXTRACTION_AND_PARTIAL_TRANSLATION_DRAFTS",
+  "approvedNarrativeSha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1",
+  "parentPlanRevision": 1,
+  "chapters": [
+    {
+      "id": "B01",
+      "title": "Aynı bahçede ayrı hayatlar",
+      "sourceLocator": "ANLATIM-METNI.md §1",
+      "articleLocators": [
+        "§1",
+        "§3.1",
+        "§3.2",
+        "§8"
+      ],
+      "plannedStartSeconds": 0,
+      "plannedEndSeconds": 80,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "Shared soil/water is local support; separate identities, effects and histories need separate grounds. The 84-second excerpt omits P02.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Bir bahçede iki ağaç düşünün. Aynı topraktan besleniyor, aynı kanaldan su alıyorlar. Dalları birbirine uzanmış. Birlikte geniş bir gölge oluşturuyorlar. Yine de her birinin kendi kökü, kendi gelişimi ve kendi geçmişi var.\n\nAğaçlardan biri yeni yapraklar çıkarıyor. Eski yapraklarını kaybetmiş olması, onun yerine başka bir ağacın geldiği anlamına gelmiyor. Ötekinin bir dalını kesip toprağa dikiyoruz. Dal zamanla kökleniyor. İlk ağaç da yaşamaya devam ediyor. Başlangıçta bir parçayı izlerken, şimdi ayrı bir canlı bütünün gelişimini araştırıyoruz.\n\nBahçeye bakan insan da değişiyor. Öğreniyor, güçleniyor, bazen bir yetisini kaybediyor. Yıllar önce verdiği bir söz, bugün de onun verdiği söz olarak kalabiliyor. Hem değişimi hem bu aidiyeti birlikte anlamamız gerekiyor.\n\nHebûn'un ana meselesi burada başlıyor: Aynı kurucu kaynağa bağlı varlıkların her biri nasıl kendine özgü bir varlık olur? Parçaları ve ilişkileri nasıl bir bütün oluşturur? Değişim boyunca hangi varlığın devam ettiğini nasıl araştırırız?\n\nBu sorular, bir insanın ne yaptığını ve neden sorumlu olduğunu değerlendirirken de karşımıza çıkar. Hebûn, varlığın kaynağını, bireyin tekilliğini, bütünlüğünü ve sorumluluğunu aynı çerçevede düşünmeyi önerir.",
+          "wordCountWhitespace": 165,
+          "paragraphs": [
+            {
+              "id": "B01-P01",
+              "text": "Bir bahçede iki ağaç düşünün. Aynı topraktan besleniyor, aynı kanaldan su alıyorlar. Dalları birbirine uzanmış. Birlikte geniş bir gölge oluşturuyorlar. Yine de her birinin kendi kökü, kendi gelişimi ve kendi geçmişi var."
+            },
+            {
+              "id": "B01-P02",
+              "text": "Ağaçlardan biri yeni yapraklar çıkarıyor. Eski yapraklarını kaybetmiş olması, onun yerine başka bir ağacın geldiği anlamına gelmiyor. Ötekinin bir dalını kesip toprağa dikiyoruz. Dal zamanla kökleniyor. İlk ağaç da yaşamaya devam ediyor. Başlangıçta bir parçayı izlerken, şimdi ayrı bir canlı bütünün gelişimini araştırıyoruz."
+            },
+            {
+              "id": "B01-P03",
+              "text": "Bahçeye bakan insan da değişiyor. Öğreniyor, güçleniyor, bazen bir yetisini kaybediyor. Yıllar önce verdiği bir söz, bugün de onun verdiği söz olarak kalabiliyor. Hem değişimi hem bu aidiyeti birlikte anlamamız gerekiyor."
+            },
+            {
+              "id": "B01-P04",
+              "text": "Hebûn'un ana meselesi burada başlıyor: Aynı kurucu kaynağa bağlı varlıkların her biri nasıl kendine özgü bir varlık olur? Parçaları ve ilişkileri nasıl bir bütün oluşturur? Değişim boyunca hangi varlığın devam ettiğini nasıl araştırırız?"
+            },
+            {
+              "id": "B01-P05",
+              "text": "Bu sorular, bir insanın ne yaptığını ve neden sorumlu olduğunu değerlendirirken de karşımıza çıkar. Hebûn, varlığın kaynağını, bireyin tekilliğini, bütünlüğünü ve sorumluluğunu aynı çerçevede düşünmeyi önerir."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "EXISTING_EXCERPT_PLUS_GAP_DRAFT_FULL_CHAPTER_TEXT",
+          "text": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel. Their branches reach towards each other. Together they form a broad shade. Yet each tree has its own roots, growth and history.\n\nOne tree grows new leaves. Losing its old leaves does not mean another tree has replaced it. We cut a branch from the other tree and plant it in the soil. It takes root over time. The first tree also lives on. We began by following a part; now we investigate the development of a separate living whole.\n\nThe person tending the garden changes too. They learn, grow stronger and sometimes lose an ability. A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs.\n\nThis is where Hebûn's central question begins: How does each being that depends on the same constitutive source have its own distinct existence? How do its parts and relationships form a whole? How do we investigate which being continues through change?\n\nThese questions also arise when we assess what a person has done and what they are responsible for. Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework.",
+          "wordCountWhitespace": 214,
+          "paragraphs": [
+            {
+              "id": "B01-P01",
+              "text": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel. Their branches reach towards each other. Together they form a broad shade. Yet each tree has its own roots, growth and history.",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            },
+            {
+              "id": "B01-P02",
+              "text": "One tree grows new leaves. Losing its old leaves does not mean another tree has replaced it. We cut a branch from the other tree and plant it in the soil. It takes root over time. The first tree also lives on. We began by following a part; now we investigate the development of a separate living whole.",
+              "state": "SOURCE_BOUND_DRAFT_TRANSLATION_FOR_REVIEW"
+            },
+            {
+              "id": "B01-P03",
+              "text": "The person tending the garden changes too. They learn, grow stronger and sometimes lose an ability. A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs.",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            },
+            {
+              "id": "B01-P04",
+              "text": "This is where Hebûn's central question begins: How does each being that depends on the same constitutive source have its own distinct existence? How do its parts and relationships form a whole? How do we investigate which being continues through change?",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            },
+            {
+              "id": "B01-P05",
+              "text": "These questions also arise when we assess what a person has done and what they are responsible for. Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework.",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            }
+          ],
+          "reuseExisting84SecondAudio": true,
+          "newRecordingScope": "B01-P02 only",
+          "translationReview": "PENDING"
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "EXISTING_EXCERPT_PLUS_GAP_DRAFT_FULL_CHAPTER_TEXT",
+          "text": "Di baxçeyekê de du daran bînin ber çavên xwe. Her du ji heman axê xwarinê digirin û ji heman kanalê av digirin. Şaxên wan ber bi hev ve dirêj bûne û bi hev re siyeke berfireh çêdikin. Lê her dar xwedî rehên xwe, pêşketina xwe û dîroka xwe ye.\n\nYek ji daran pelên nû derdixe. Wendabûna pelên wê yên kevn nayê wê wateyê ku dareke din cihê wê girtiye. Em şaxekê ji dara din dibirin û di axê de diçînin. Şax bi demê re reh digire. Dara yekem jî jiyana xwe didomîne. Di destpêkê de em parçeyek dişopandin; niha em pêşketina yekparebûneke zindî ya cuda lêkolîn dikin.\n\nKesê ku lênêrîna baxçeyê dike jî diguhere. Hîn dibe, bihêz dibe û carinan şiyaneke xwe winda dike. Soza ku bi salan berê daye, îro jî dikare wek soza wî bimîne. Divê em hem guherînê hem jî vê aîdiyetê bi hev re fêm bikin.\n\nPirsa sereke ya Hebûnê li vir dest pê dike: Ji heyînên ku bi heman çavkaniya sazker ve girêdayî ne, her yek çawa dibe heyîneke ji xwe re taybet? Parçe û têkiliyên wê çawa yekparebûnekê pêk tînin? Di nav guherînê de, em çawa lêkolîn dikin ka kîjan heyîn didome?\n\nDema em dinirxînin ku mirovekî çi kiriye û ji çi berpirsiyar e, ev pirs dîsa derdikevin pêşiya me. Hebûn pêşniyar dike ku em çavkaniya heyînê, tekîtiya bireyî, yekparebûn û berpirsiyariya wî di heman çarçoveyê de bifikirin.",
+          "wordCountWhitespace": 234,
+          "paragraphs": [
+            {
+              "id": "B01-P01",
+              "text": "Di baxçeyekê de du daran bînin ber çavên xwe. Her du ji heman axê xwarinê digirin û ji heman kanalê av digirin. Şaxên wan ber bi hev ve dirêj bûne û bi hev re siyeke berfireh çêdikin. Lê her dar xwedî rehên xwe, pêşketina xwe û dîroka xwe ye.",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            },
+            {
+              "id": "B01-P02",
+              "text": "Yek ji daran pelên nû derdixe. Wendabûna pelên wê yên kevn nayê wê wateyê ku dareke din cihê wê girtiye. Em şaxekê ji dara din dibirin û di axê de diçînin. Şax bi demê re reh digire. Dara yekem jî jiyana xwe didomîne. Di destpêkê de em parçeyek dişopandin; niha em pêşketina yekparebûneke zindî ya cuda lêkolîn dikin.",
+              "state": "SOURCE_BOUND_DRAFT_TRANSLATION_FOR_REVIEW"
+            },
+            {
+              "id": "B01-P03",
+              "text": "Kesê ku lênêrîna baxçeyê dike jî diguhere. Hîn dibe, bihêz dibe û carinan şiyaneke xwe winda dike. Soza ku bi salan berê daye, îro jî dikare wek soza wî bimîne. Divê em hem guherînê hem jî vê aîdiyetê bi hev re fêm bikin.",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            },
+            {
+              "id": "B01-P04",
+              "text": "Pirsa sereke ya Hebûnê li vir dest pê dike: Ji heyînên ku bi heman çavkaniya sazker ve girêdayî ne, her yek çawa dibe heyîneke ji xwe re taybet? Parçe û têkiliyên wê çawa yekparebûnekê pêk tînin? Di nav guherînê de, em çawa lêkolîn dikin ka kîjan heyîn didome?",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            },
+            {
+              "id": "B01-P05",
+              "text": "Dema em dinirxînin ku mirovekî çi kiriye û ji çi berpirsiyar e, ev pirs dîsa derdikevin pêşiya me. Hebûn pêşniyar dike ku em çavkaniya heyînê, tekîtiya bireyî, yekparebûn û berpirsiyariya wî di heman çarçoveyê de bifikirin.",
+              "state": "EXISTING_EXCERPT_TEXT_REUSED_UNCHANGED"
+            }
+          ],
+          "reuseExisting84SecondAudio": true,
+          "newRecordingScope": "B01-P02 only",
+          "translationReview": "PENDING"
+        }
+      }
+    },
+    {
+      "id": "B02",
+      "title": "Kurucu kaynak ve bu belirli varlık",
+      "sourceLocator": "ANLATIM-METNI.md §2",
+      "articleLocators": [
+        "§2",
+        "§2.1",
+        "§3.7",
+        "§7.5"
+      ],
+      "plannedStartSeconds": 80,
+      "plannedEndSeconds": 185,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "Ehad is the ontological/theological constitutive premise, not an observed physical object or layer. Öz is not a measured quantity or a substitute for identification records.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Hebûn, varlığın kurucu kaynağını Ehad adıyla ele alır. Ehad, bu yaklaşımda yaratılmamış, bilen ve irade sahibi ilahî kaynaktır. Varlıkların imkânı ve kuruluşu onun kurucu hükmüne bağlanır. Bu, Hebûn'un ontolojik ve teolojik başlangıç kabulüdür; bahçedeki bir gözlemle kurulmuş deneysel sonuç olarak sunulmaz.\n\nBu kabul içinde her yaratılmış varlığın kendine özgü bir Öz'ü vardır. Öz, bu belirli varlığın temelidir. Makale onu tekrarlanamaz, zamansız ve değişmez olarak açıklar. Birbirine çok benzeyen iki varlığın yaşantıları da ayrı ayrı o varlıklara aittir.\n\nİki insanın aynı sözü verdiğini düşünelim. Birinin sözüne ilişkin sorumluluk, yalnız birbirlerine benzedikleri için ötekine geçmez. Aynı bilgiyi öğrenebilirler; birinin öğrenmesi, diğerinin de öğrenmiş olması demek değildir. Hebûn bu kişiye ait oluşu, onun kendine özgü Öz'ünde ve Ehad'a bağlı kuruluşunda temellendirir.\n\nÖz burada ölçülen bir büyüklük olarak kullanılmaz. Bir kişiyi tanımak için yine geçmişine, ilişkilerine ve güvenilir izlere bakarız. Onun Öz'ünden söz etmek, elimizde bulunmayan bir kimlik kaydını sağlamaz. Kavramın görevi, bu hayatın ve bu yaşantının neden bu belirli varlığa ait olduğunu açıklamaktır.\n\nBahçedeki iki ağacın aynı suyu kullanması yerel bir destek ilişkisini gösterir. Ehad ise varlığın kurucu kaynağı sorusuna aittir. Su örneği üzerinden, ortak bir dayanağı paylaşmanın ayrı varlıkların kendilerine özgü oluşunu ortadan kaldırmadığını düşünebiliriz.",
+          "wordCountWhitespace": 193,
+          "paragraphs": [
+            {
+              "id": "B02-P01",
+              "text": "Hebûn, varlığın kurucu kaynağını Ehad adıyla ele alır. Ehad, bu yaklaşımda yaratılmamış, bilen ve irade sahibi ilahî kaynaktır. Varlıkların imkânı ve kuruluşu onun kurucu hükmüne bağlanır. Bu, Hebûn'un ontolojik ve teolojik başlangıç kabulüdür; bahçedeki bir gözlemle kurulmuş deneysel sonuç olarak sunulmaz."
+            },
+            {
+              "id": "B02-P02",
+              "text": "Bu kabul içinde her yaratılmış varlığın kendine özgü bir Öz'ü vardır. Öz, bu belirli varlığın temelidir. Makale onu tekrarlanamaz, zamansız ve değişmez olarak açıklar. Birbirine çok benzeyen iki varlığın yaşantıları da ayrı ayrı o varlıklara aittir."
+            },
+            {
+              "id": "B02-P03",
+              "text": "İki insanın aynı sözü verdiğini düşünelim. Birinin sözüne ilişkin sorumluluk, yalnız birbirlerine benzedikleri için ötekine geçmez. Aynı bilgiyi öğrenebilirler; birinin öğrenmesi, diğerinin de öğrenmiş olması demek değildir. Hebûn bu kişiye ait oluşu, onun kendine özgü Öz'ünde ve Ehad'a bağlı kuruluşunda temellendirir."
+            },
+            {
+              "id": "B02-P04",
+              "text": "Öz burada ölçülen bir büyüklük olarak kullanılmaz. Bir kişiyi tanımak için yine geçmişine, ilişkilerine ve güvenilir izlere bakarız. Onun Öz'ünden söz etmek, elimizde bulunmayan bir kimlik kaydını sağlamaz. Kavramın görevi, bu hayatın ve bu yaşantının neden bu belirli varlığa ait olduğunu açıklamaktır."
+            },
+            {
+              "id": "B02-P05",
+              "text": "Bahçedeki iki ağacın aynı suyu kullanması yerel bir destek ilişkisini gösterir. Ehad ise varlığın kurucu kaynağı sorusuna aittir. Su örneği üzerinden, ortak bir dayanağı paylaşmanın ayrı varlıkların kendilerine özgü oluşunu ortadan kaldırmadığını düşünebiliriz."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "SOURCE_BOUND_DRAFT_TRANSLATION_FOR_REVIEW",
+          "title": "The constitutive source and this particular being",
+          "text": "Hebûn calls the constitutive source of being Ehad. In this approach, Ehad is the uncreated divine source, with knowledge and will. The possibility and constitution of beings depend on Ehad's constitutive judgment. This is Hebûn's ontological and theological starting premise; it is not presented as an experimental result established by an observation in the garden.\n\nWithin this premise, every created being has its own Öz. Öz is the foundation of this particular being. The article describes it as unrepeatable, timeless and unchanging. The experiences of two very similar beings also belong separately to each of them.\n\nImagine two people making the same promise. Responsibility for one person's promise does not pass to the other simply because they resemble each other. They may learn the same thing; one person's learning does not mean the other has also learned it. Hebûn grounds this belonging to a particular person in that person's unique Öz and constitution dependent on Ehad.\n\nÖz is not used here as a measured quantity. To recognise someone, we still look at their history, relationships and reliable traces. Speaking of their Öz does not supply an identity record that we do not possess. The concept's role is to explain why this life and this experience belong to this particular being.\n\nThe two trees' use of the same water shows a local support relation. Ehad concerns the question of the constitutive source of being. The water example lets us consider how sharing a common support does not erase the particularity of distinct beings.",
+          "wordCountWhitespace": 252,
+          "paragraphs": [
+            {
+              "id": "B02-P01",
+              "text": "Hebûn calls the constitutive source of being Ehad. In this approach, Ehad is the uncreated divine source, with knowledge and will. The possibility and constitution of beings depend on Ehad's constitutive judgment. This is Hebûn's ontological and theological starting premise; it is not presented as an experimental result established by an observation in the garden."
+            },
+            {
+              "id": "B02-P02",
+              "text": "Within this premise, every created being has its own Öz. Öz is the foundation of this particular being. The article describes it as unrepeatable, timeless and unchanging. The experiences of two very similar beings also belong separately to each of them."
+            },
+            {
+              "id": "B02-P03",
+              "text": "Imagine two people making the same promise. Responsibility for one person's promise does not pass to the other simply because they resemble each other. They may learn the same thing; one person's learning does not mean the other has also learned it. Hebûn grounds this belonging to a particular person in that person's unique Öz and constitution dependent on Ehad."
+            },
+            {
+              "id": "B02-P04",
+              "text": "Öz is not used here as a measured quantity. To recognise someone, we still look at their history, relationships and reliable traces. Speaking of their Öz does not supply an identity record that we do not possess. The concept's role is to explain why this life and this experience belong to this particular being."
+            },
+            {
+              "id": "B02-P05",
+              "text": "The two trees' use of the same water shows a local support relation. Ehad concerns the question of the constitutive source of being. The water example lets us consider how sharing a common support does not erase the particularity of distinct beings."
+            }
+          ]
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "SOURCE_BOUND_DRAFT_TRANSLATION_FOR_REVIEW",
+          "title": "Çavkaniya sazker û ev heyîna diyarkirî",
+          "text": "Hebûn çavkaniya sazker a heyînê bi navê Ehad digire dest. Di vê nêrînê de, Ehad çavkaniya Îlahî ya neafirandî, zaner û xwedî îrade ye. Derfet û sazbûna heyînan bi hukmê wî yê sazker ve girêdayî ne. Ev pêşferza destpêkê ya ontolojîk û teolojîk a Hebûnê ye; wek encameke ceribandinî ya ku bi çavdêriyekê di baxçeyê de hatiye sazkirin nayê pêşkêşkirin.\n\nDi nav vê pêşferzê de, her heyîna afirandî xwedî Özê xwe yê taybet e. Öz bingeha vê heyîna diyarkirî ye. Makale wê wek nedubarebûyî, bêdem û neguher rave dike. Ezmûnên du heyînên ku pir dişibin hev jî, cuda cuda aîdê wan heyînan in.\n\nDu kesên ku heman sozê didin bigirin ber çavan. Berpirsiyariya soza yekî, tenê ji ber ku ew dişibin hev, derbasî yê din nabe. Ew dikarin heman tiştî hîn bibin; hînbûna yekî nayê wê wateyê ku yê din jî hîn bûye. Hebûn vê aîdiyeta kesane di Özê wî yê taybet û sazbûna wî ya bi Ehad ve girêdayî de bingeh dide.\n\nÖz li vir wek mezinahiyeke pîvandî nayê bikaranîn. Ji bo naskirina kesekî, em dîsa li dîrok, têkilî û şopên wî yên pêbawer dinêrin. Behsa Özê wî, tomareke nasnameyê ya ku di destê me de tune ye, nade me. Karê vê têgînê ew e ku rave bike çima ev jiyan û ev ezmûn aîdê vê heyîna diyarkirî ne.\n\nBikaranîna heman avê ji aliyê du darên baxçeyê ve têkiliyeke piştgiriya herêmî nîşan dide. Ehad bi pirsa çavkaniya sazker a heyînê ve têkildar e. Bi mînaka avê em dikarin bifikirin ku parvekirina piştgiriyeke hevpar taybetbûna heyînên cuda ji holê ranake.",
+          "wordCountWhitespace": 260,
+          "paragraphs": [
+            {
+              "id": "B02-P01",
+              "text": "Hebûn çavkaniya sazker a heyînê bi navê Ehad digire dest. Di vê nêrînê de, Ehad çavkaniya Îlahî ya neafirandî, zaner û xwedî îrade ye. Derfet û sazbûna heyînan bi hukmê wî yê sazker ve girêdayî ne. Ev pêşferza destpêkê ya ontolojîk û teolojîk a Hebûnê ye; wek encameke ceribandinî ya ku bi çavdêriyekê di baxçeyê de hatiye sazkirin nayê pêşkêşkirin."
+            },
+            {
+              "id": "B02-P02",
+              "text": "Di nav vê pêşferzê de, her heyîna afirandî xwedî Özê xwe yê taybet e. Öz bingeha vê heyîna diyarkirî ye. Makale wê wek nedubarebûyî, bêdem û neguher rave dike. Ezmûnên du heyînên ku pir dişibin hev jî, cuda cuda aîdê wan heyînan in."
+            },
+            {
+              "id": "B02-P03",
+              "text": "Du kesên ku heman sozê didin bigirin ber çavan. Berpirsiyariya soza yekî, tenê ji ber ku ew dişibin hev, derbasî yê din nabe. Ew dikarin heman tiştî hîn bibin; hînbûna yekî nayê wê wateyê ku yê din jî hîn bûye. Hebûn vê aîdiyeta kesane di Özê wî yê taybet û sazbûna wî ya bi Ehad ve girêdayî de bingeh dide."
+            },
+            {
+              "id": "B02-P04",
+              "text": "Öz li vir wek mezinahiyeke pîvandî nayê bikaranîn. Ji bo naskirina kesekî, em dîsa li dîrok, têkilî û şopên wî yên pêbawer dinêrin. Behsa Özê wî, tomareke nasnameyê ya ku di destê me de tune ye, nade me. Karê vê têgînê ew e ku rave bike çima ev jiyan û ev ezmûn aîdê vê heyîna diyarkirî ne."
+            },
+            {
+              "id": "B02-P05",
+              "text": "Bikaranîna heman avê ji aliyê du darên baxçeyê ve têkiliyeke piştgiriya herêmî nîşan dide. Ehad bi pirsa çavkaniya sazker a heyînê ve têkildar e. Bi mînaka avê em dikarin bifikirin ku parvekirina piştgiriyeke hevpar taybetbûna heyînên cuda ji holê ranake."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "B03",
+      "title": "Tek olmak, bütün olmak, devam etmek",
+      "sourceLocator": "ANLATIM-METNI.md §3",
+      "articleLocators": [
+        "§3",
+        "§3.1",
+        "§3.2",
+        "§3.5",
+        "§3.8"
+      ],
+      "plannedStartSeconds": 185,
+      "plannedEndSeconds": 305,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "Tek is singularity and Yek is realised wholeness at a justified scale. Not every Tek is Yek. A shared shadow does not establish continuity of its carriers; cutting alone does not establish a new living whole.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Hebûn, bir varlığın tekilliğine Tek, katmanları ve ilişkileriyle gerçekleşen bütünlüğüne Yek der. Bu kelimeler bize iki ayrı inceleme görevi verir: Hangi bireyden söz ettiğimizi belirlemek ve onu bir bütün olarak ayakta tutan kuruluşu araştırmak.\n\nHer Tek otomatik olarak Yek sayılmaz; bütünlük, gerekçelendirilmiş bir ölçek ve ölçütle araştırılır.\n\nAğacın kökü, gövdesi ve yaprakları birlikte yaşamına katılır. Aynı ağacı bahçeye sağladığı gölgeyle de inceleyebiliriz. Böylece kendi bütünlüğü olan bir varlık, daha geniş bir düzenin parçası olabilir. Hangi bütünden söz ettiğimiz, sorumuza ve seçtiğimiz ölçüte bağlıdır.\n\nBir daldan yeni ağaç gelişmesi de bu nedenle yalnız kesilme anına bakılarak açıklanmaz. Kesilip kuruyan bir dal da ağaçtan ayrılmıştır. Ayrı bir canlı bütünün gelişimini anlamak için köklenmeyi, yeni büyümeyi ve bu ilişkilerin nasıl sürdüğünü izleriz. Makale, bu gözlem tarihini Öz'ün yaratıldığı an olarak adlandırmaz.\n\nBirlikte oluşan etkiyi de onu taşıyan varlıklardan ayırırız. İki ağacın gölgesi tek parça görünebilir. Ağaçlardan birinin yerine bir örtü koyup aynı gölgeyi koruyabilsek, gölgenin sürmesi aynı ağaçların sürdüğünü göstermeye yetmez. Etkiyi ve o etkiye katılanları ayrı izleriz.\n\nZaman içindeki devamlılıkta da iz önemlidir. İki ağacın önceki ve sonraki fotoğraflarını gördüğümüzde görüntüler aynı olabilir. Arada yer değiştirip değiştirmediklerini bilmek için ek kayıt gerekebilir. Hebûn bu noktada, gördüğümüz düzenle o düzenin tarihini birlikte araştırmayı ister.\n\nİnsanlar arasındaki ortaklık da ayrı kişileri tek kişiye dönüştürmez. Ailede her insanın kendi hayatı vardır. Birlikte kurdukları ilişki bütününü makale Komel kavramıyla ele alır.",
+          "wordCountWhitespace": 225,
+          "paragraphs": [
+            {
+              "id": "B03-P01",
+              "text": "Hebûn, bir varlığın tekilliğine Tek, katmanları ve ilişkileriyle gerçekleşen bütünlüğüne Yek der. Bu kelimeler bize iki ayrı inceleme görevi verir: Hangi bireyden söz ettiğimizi belirlemek ve onu bir bütün olarak ayakta tutan kuruluşu araştırmak."
+            },
+            {
+              "id": "B03-P02",
+              "text": "Her Tek otomatik olarak Yek sayılmaz; bütünlük, gerekçelendirilmiş bir ölçek ve ölçütle araştırılır."
+            },
+            {
+              "id": "B03-P03",
+              "text": "Ağacın kökü, gövdesi ve yaprakları birlikte yaşamına katılır. Aynı ağacı bahçeye sağladığı gölgeyle de inceleyebiliriz. Böylece kendi bütünlüğü olan bir varlık, daha geniş bir düzenin parçası olabilir. Hangi bütünden söz ettiğimiz, sorumuza ve seçtiğimiz ölçüte bağlıdır."
+            },
+            {
+              "id": "B03-P04",
+              "text": "Bir daldan yeni ağaç gelişmesi de bu nedenle yalnız kesilme anına bakılarak açıklanmaz. Kesilip kuruyan bir dal da ağaçtan ayrılmıştır. Ayrı bir canlı bütünün gelişimini anlamak için köklenmeyi, yeni büyümeyi ve bu ilişkilerin nasıl sürdüğünü izleriz. Makale, bu gözlem tarihini Öz'ün yaratıldığı an olarak adlandırmaz."
+            },
+            {
+              "id": "B03-P05",
+              "text": "Birlikte oluşan etkiyi de onu taşıyan varlıklardan ayırırız. İki ağacın gölgesi tek parça görünebilir. Ağaçlardan birinin yerine bir örtü koyup aynı gölgeyi koruyabilsek, gölgenin sürmesi aynı ağaçların sürdüğünü göstermeye yetmez. Etkiyi ve o etkiye katılanları ayrı izleriz."
+            },
+            {
+              "id": "B03-P06",
+              "text": "Zaman içindeki devamlılıkta da iz önemlidir. İki ağacın önceki ve sonraki fotoğraflarını gördüğümüzde görüntüler aynı olabilir. Arada yer değiştirip değiştirmediklerini bilmek için ek kayıt gerekebilir. Hebûn bu noktada, gördüğümüz düzenle o düzenin tarihini birlikte araştırmayı ister."
+            },
+            {
+              "id": "B03-P07",
+              "text": "İnsanlar arasındaki ortaklık da ayrı kişileri tek kişiye dönüştürmez. Ailede her insanın kendi hayatı vardır. Birlikte kurdukları ilişki bütününü makale Komel kavramıyla ele alır."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    },
+    {
+      "id": "B04",
+      "title": "Gelişen insan ve verilen imkânlar",
+      "sourceLocator": "ANLATIM-METNI.md §4",
+      "articleLocators": [
+        "§4",
+        "§4.1",
+        "§4.2",
+        "§4.3",
+        "§4.4"
+      ],
+      "plannedStartSeconds": 305,
+      "plannedEndSeconds": 430,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "D/H scopes differ: H5 and H6 relate to D5; D6 is not H6; D4 constitution is not only H4. Öz is not depleted by lost capacities; Tek is not a seventh layer. Metaphysical and theological claims remain identified.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Bu bakışın insan bakımından önemli bir sonucu var. Bir insan eskiden yapabildiği bir işi artık yapamıyorsa, yaşadığı kaybı kendi koşullarıyla araştırırız. O yetinin azalmasından kişinin Öz'ünün eksildiği sonucuna geçmeyiz. Öğrenme ve gelişmede de değişen, aynı kişinin katmanlarıyla varlık gösterme biçimidir.\n\nHebûn fıtrat derken varlığa verilmiş kuruluşu, kabiliyetleri, sınırları ve ilişkisel imkânları birlikte düşünür. İnsan için fizik, biyoloji, zihin, ruh, fıtrî ahlak ve iradî ahlak olmak üzere altı katman ayırır. Öz, bu katmanların birliğinin merkezinde ele alınır; Tek de aynı bireyin tekilliğini anlatır.\n\nBedensel işleyiş, öğrenme ve karar aynı hayatın içindedir. Bununla birlikte, bir imkâna sahip olmak ile onu hangi yönde kullanmayı seçmek ayrı sorulardır. Bahçıvan suyun yolunu daha iyi öğrenebilir. Bu bilgisini komşusunun payını korumak için nasıl kullandığı ayrıca değerlendirilir.\n\nMakaledeki kozmik boyutlar, insanın katmanlarından farklı bir kapsamı anlatır. Örneğin insanın fıtrî ve iradî ahlakı, kozmik ahlak alanıyla ilişkilendirilir; nihai ilahî hüküm ise kişinin tercihinin değerlendirmeye konu olmasıyla ilgilidir. İki dizide de altı öğe bulunması, görevlerini bire bir aynı yapmaz.\n\nRuh, melekler, Berzah ve nihai hüküm bu ontolojinin metafizik ve teolojik açıklamasında yer alır. Bu açıklamanın dayanakları o kapsam içinde ele alınır. İzlediğimiz bahçede ise ağacın büyümesini, insanın bilgisini, elindeki imkânı ve tercihini kendi ilişkileriyle araştırırız.\n\nMakalenin Zelal'den Delal'e yöneliş dediği gelişim de var olan imkânların olgunlaşmasıyla ilgilidir. Bir gelişme imkânı bulunması, her koşulda gerçekleşeceğini garanti etmez. Gelişimin önündeki engelleri ve insanın bu imkânları nasıl kullandığını incelemek gerekir.",
+          "wordCountWhitespace": 228,
+          "paragraphs": [
+            {
+              "id": "B04-P01",
+              "text": "Bu bakışın insan bakımından önemli bir sonucu var. Bir insan eskiden yapabildiği bir işi artık yapamıyorsa, yaşadığı kaybı kendi koşullarıyla araştırırız. O yetinin azalmasından kişinin Öz'ünün eksildiği sonucuna geçmeyiz. Öğrenme ve gelişmede de değişen, aynı kişinin katmanlarıyla varlık gösterme biçimidir."
+            },
+            {
+              "id": "B04-P02",
+              "text": "Hebûn fıtrat derken varlığa verilmiş kuruluşu, kabiliyetleri, sınırları ve ilişkisel imkânları birlikte düşünür. İnsan için fizik, biyoloji, zihin, ruh, fıtrî ahlak ve iradî ahlak olmak üzere altı katman ayırır. Öz, bu katmanların birliğinin merkezinde ele alınır; Tek de aynı bireyin tekilliğini anlatır."
+            },
+            {
+              "id": "B04-P03",
+              "text": "Bedensel işleyiş, öğrenme ve karar aynı hayatın içindedir. Bununla birlikte, bir imkâna sahip olmak ile onu hangi yönde kullanmayı seçmek ayrı sorulardır. Bahçıvan suyun yolunu daha iyi öğrenebilir. Bu bilgisini komşusunun payını korumak için nasıl kullandığı ayrıca değerlendirilir."
+            },
+            {
+              "id": "B04-P04",
+              "text": "Makaledeki kozmik boyutlar, insanın katmanlarından farklı bir kapsamı anlatır. Örneğin insanın fıtrî ve iradî ahlakı, kozmik ahlak alanıyla ilişkilendirilir; nihai ilahî hüküm ise kişinin tercihinin değerlendirmeye konu olmasıyla ilgilidir. İki dizide de altı öğe bulunması, görevlerini bire bir aynı yapmaz."
+            },
+            {
+              "id": "B04-P05",
+              "text": "Ruh, melekler, Berzah ve nihai hüküm bu ontolojinin metafizik ve teolojik açıklamasında yer alır. Bu açıklamanın dayanakları o kapsam içinde ele alınır. İzlediğimiz bahçede ise ağacın büyümesini, insanın bilgisini, elindeki imkânı ve tercihini kendi ilişkileriyle araştırırız."
+            },
+            {
+              "id": "B04-P06",
+              "text": "Makalenin Zelal'den Delal'e yöneliş dediği gelişim de var olan imkânların olgunlaşmasıyla ilgilidir. Bir gelişme imkânı bulunması, her koşulda gerçekleşeceğini garanti etmez. Gelişimin önündeki engelleri ve insanın bu imkânları nasıl kullandığını incelemek gerekir."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    },
+    {
+      "id": "B05",
+      "title": "Su ulaştı: neyi öğrenmiş olduk?",
+      "sourceLocator": "ANLATIM-METNI.md §5",
+      "articleLocators": [
+        "§6 A–D",
+        "§6.1",
+        "§6.7",
+        "§6.8"
+      ],
+      "plannedStartSeconds": 430,
+      "plannedEndSeconds": 555,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "A–D are alternative fictional cases with stipulated choices; do not infer intention from water or facial appearance. B/D mechanisms are independent of prior instructions too. The valid-right comparison depends on the stated valid schedule; current changes require separate inquiry.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Şimdi bahçede iki ailenin geçerli bir su paylaşım sırası olduğunu düşünelim. Aynı olayın dört kurgu durumuna bakalım. Burada kişilerin tercihlerini hikâyenin koşulları olarak biliyoruz.\n\nİlk durumda bahçıvan sırayı biliyor, komşusunun payını gözetmeyi seçiyor ve kanalı açıyor. Su zamanında ulaşıyor. Hem tercih hem girişim hem teslim gerçekleşmiş oluyor.\n\nİkinci durumda bahçıvan sırayı henüz bilmiyor. Kendisinden bağımsız çalışan bir düzenek suyu zamanında ulaştırıyor. Teslim gerçekleşmiş olsa da bu kayıttan o anda bilinçli bir paylaşım tercihi yaptığını çıkaramayız.\n\nBu kurguda düzeneğin onun önceki talimatına da dayanmadığını varsayıyoruz. Gerçek olayda sistemi daha önce kendisi kurmuşsa, o önceki karar da incelemeye girer.\n\nÜçüncü durumda bahçıvan ilk örnekteki gibi davranıyor. Fakat ilerideki bir tıkanma suyun komşuya ulaşmasını engelliyor. Tercihi ve girişimi araştırırken bu engeli de hesaba katarız.\n\nDördüncü durumda kişi komşusunun payını tutmayı seçiyor. Buna rağmen bağımsız düzenek suyu ulaştırıyor. Böylece aynı iyi görünen sonuç, birbirinden farklı tercihlerle birlikte ortaya çıkabiliyor.\n\nBu karşılaştırmanın yararı açık: Sonucu, kişinin yaptığı işi ve tercihini birbirinin yerine koymadan inceleyebiliriz. Gerçek bir olayda tercihi öğrenmek için ayrıca gerekçe gerekir. Yalnız akan suyu görmek, hikâyede bize verilen bütün bilgileri sağlamaz.\n\nBir ayrıntı daha ekleyelim. Hak sahibi aile sabah sırasını kendi isteğiyle akşama taşımış olsun. Bahçıvan bu değişikliği öğrenmeden eski sıraya göre suyu gönderiyor. İyi niyetini ve suyun miktarını bilsek bile güncel anlaşmayı bilmeden hakkın karşılandığına karar veremeyiz.\n\nBilgi edinme sorumluluğu da kişinin görevi ve imkânıyla birlikte araştırılır. Yeni devraldığı bahçede henüz öğrenemediği bir durumla karşılaşan kişiyle, zamanında araştırma görevini üstlenip bunu yapabilecek durumdayken erteleyen kişiyi aynı gerekçeyle değerlendiremeyiz.",
+          "wordCountWhitespace": 246,
+          "paragraphs": [
+            {
+              "id": "B05-P01",
+              "text": "Şimdi bahçede iki ailenin geçerli bir su paylaşım sırası olduğunu düşünelim. Aynı olayın dört kurgu durumuna bakalım. Burada kişilerin tercihlerini hikâyenin koşulları olarak biliyoruz."
+            },
+            {
+              "id": "B05-P02",
+              "text": "İlk durumda bahçıvan sırayı biliyor, komşusunun payını gözetmeyi seçiyor ve kanalı açıyor. Su zamanında ulaşıyor. Hem tercih hem girişim hem teslim gerçekleşmiş oluyor."
+            },
+            {
+              "id": "B05-P03",
+              "text": "İkinci durumda bahçıvan sırayı henüz bilmiyor. Kendisinden bağımsız çalışan bir düzenek suyu zamanında ulaştırıyor. Teslim gerçekleşmiş olsa da bu kayıttan o anda bilinçli bir paylaşım tercihi yaptığını çıkaramayız."
+            },
+            {
+              "id": "B05-P04",
+              "text": "Bu kurguda düzeneğin onun önceki talimatına da dayanmadığını varsayıyoruz. Gerçek olayda sistemi daha önce kendisi kurmuşsa, o önceki karar da incelemeye girer."
+            },
+            {
+              "id": "B05-P05",
+              "text": "Üçüncü durumda bahçıvan ilk örnekteki gibi davranıyor. Fakat ilerideki bir tıkanma suyun komşuya ulaşmasını engelliyor. Tercihi ve girişimi araştırırken bu engeli de hesaba katarız."
+            },
+            {
+              "id": "B05-P06",
+              "text": "Dördüncü durumda kişi komşusunun payını tutmayı seçiyor. Buna rağmen bağımsız düzenek suyu ulaştırıyor. Böylece aynı iyi görünen sonuç, birbirinden farklı tercihlerle birlikte ortaya çıkabiliyor."
+            },
+            {
+              "id": "B05-P07",
+              "text": "Bu karşılaştırmanın yararı açık: Sonucu, kişinin yaptığı işi ve tercihini birbirinin yerine koymadan inceleyebiliriz. Gerçek bir olayda tercihi öğrenmek için ayrıca gerekçe gerekir. Yalnız akan suyu görmek, hikâyede bize verilen bütün bilgileri sağlamaz."
+            },
+            {
+              "id": "B05-P08",
+              "text": "Bir ayrıntı daha ekleyelim. Hak sahibi aile sabah sırasını kendi isteğiyle akşama taşımış olsun. Bahçıvan bu değişikliği öğrenmeden eski sıraya göre suyu gönderiyor. İyi niyetini ve suyun miktarını bilsek bile güncel anlaşmayı bilmeden hakkın karşılandığına karar veremeyiz."
+            },
+            {
+              "id": "B05-P09",
+              "text": "Bilgi edinme sorumluluğu da kişinin görevi ve imkânıyla birlikte araştırılır. Yeni devraldığı bahçede henüz öğrenemediği bir durumla karşılaşan kişiyle, zamanında araştırma görevini üstlenip bunu yapabilecek durumdayken erteleyen kişiyi aynı gerekçeyle değerlendiremeyiz."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    },
+    {
+      "id": "B06",
+      "title": "Kaynak azaldığında neyi koruyoruz?",
+      "sourceLocator": "ANLATIM-METNI.md §6",
+      "articleLocators": [
+        "§4.2",
+        "§6.4",
+        "§6.5"
+      ],
+      "plannedStartSeconds": 555,
+      "plannedEndSeconds": 655,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "Retain every stated scarcity, survival, alternative, livelihood and dependency condition. Do not give actual irrigation quantities or a universal tree-selection rule.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Bu çerçeve yalnız olaydan sonra hüküm vermeye yönelik değildir. Bir kararın hangi varlıkları ve ilişkileri etkileyeceğini önceden düşünmeye de yardım eder.\n\nMakaledeki koşullu bir örnekte, eldeki su genç fidanın kurumasını önlemeye yetiyor. Suyu bölüştürmek fidanı kurtarmaya yetmeyecek. Yetişkin ağaç aynı süreyi ek su almadan geçirebiliyor; sulanırsa daha çok meyve verecek. Başka kaynak bulunmadığını ve kimsenin geçiminin bu ek ürüne bağlı olmadığını da kabul ediyoruz.\n\nBu koşullarda suyu fidana vermek iki ağacın da yaşamını koruyor; vazgeçilen şey yetişkin ağacın ek ürünü. Hebûn burada varlığın devamlılığını, zorunlu olmayan üretim artışından önce gözetir.\n\nŞimdi koşulları değiştirelim: İki ağaç da sulanmazsa kuruyacak, su yalnız birini yaşatabilecek olsun. Yetişkin ağacın gölgesi başka bitkilerin yaşaması için gerekli, zamanında başka koruma sağlanamıyor ve fidan benzer bir işlev taşımıyorsa, diğer koşullar eşitken yetişkin ağacı sulamak daha fazla yaşam ilişkisini korur. Gölgeyi başka yoldan sağlayabiliyorsak bu gerekçe yeniden değerlendirilir. Seçimin dayanağını araştırırız; her olay için aynı ağacı seçen bir kural kullanmayız.\n\nBakışımız bahçenin dışına da uzanabilir. Bahçeye verilen su aşağıdaki sulak alanı etkiliyorsa, daha geniş su sistemini incelememiz gerekir. Akışı korurken bahçeyi de yaşatabilen bir yol varsa, küçük bütünü mümkün olduğunca koruma yükümlülüğü o yolun seçiminde önem kazanır.\n\nGerçek bir uygulamada bu koşullar araştırılmalıdır: Hangi canlı neye ihtiyaç duyuyor, hangi alternatif zamanında kullanılabilir, etki nereye kadar uzanıyor? Düşünce örneğinin yaptığı iş, bu soruları açıkça sormamıza yardım etmektir.",
+          "wordCountWhitespace": 218,
+          "paragraphs": [
+            {
+              "id": "B06-P01",
+              "text": "Bu çerçeve yalnız olaydan sonra hüküm vermeye yönelik değildir. Bir kararın hangi varlıkları ve ilişkileri etkileyeceğini önceden düşünmeye de yardım eder."
+            },
+            {
+              "id": "B06-P02",
+              "text": "Makaledeki koşullu bir örnekte, eldeki su genç fidanın kurumasını önlemeye yetiyor. Suyu bölüştürmek fidanı kurtarmaya yetmeyecek. Yetişkin ağaç aynı süreyi ek su almadan geçirebiliyor; sulanırsa daha çok meyve verecek. Başka kaynak bulunmadığını ve kimsenin geçiminin bu ek ürüne bağlı olmadığını da kabul ediyoruz."
+            },
+            {
+              "id": "B06-P03",
+              "text": "Bu koşullarda suyu fidana vermek iki ağacın da yaşamını koruyor; vazgeçilen şey yetişkin ağacın ek ürünü. Hebûn burada varlığın devamlılığını, zorunlu olmayan üretim artışından önce gözetir."
+            },
+            {
+              "id": "B06-P04",
+              "text": "Şimdi koşulları değiştirelim: İki ağaç da sulanmazsa kuruyacak, su yalnız birini yaşatabilecek olsun. Yetişkin ağacın gölgesi başka bitkilerin yaşaması için gerekli, zamanında başka koruma sağlanamıyor ve fidan benzer bir işlev taşımıyorsa, diğer koşullar eşitken yetişkin ağacı sulamak daha fazla yaşam ilişkisini korur. Gölgeyi başka yoldan sağlayabiliyorsak bu gerekçe yeniden değerlendirilir. Seçimin dayanağını araştırırız; her olay için aynı ağacı seçen bir kural kullanmayız."
+            },
+            {
+              "id": "B06-P05",
+              "text": "Bakışımız bahçenin dışına da uzanabilir. Bahçeye verilen su aşağıdaki sulak alanı etkiliyorsa, daha geniş su sistemini incelememiz gerekir. Akışı korurken bahçeyi de yaşatabilen bir yol varsa, küçük bütünü mümkün olduğunca koruma yükümlülüğü o yolun seçiminde önem kazanır."
+            },
+            {
+              "id": "B06-P06",
+              "text": "Gerçek bir uygulamada bu koşullar araştırılmalıdır: Hangi canlı neye ihtiyaç duyuyor, hangi alternatif zamanında kullanılabilir, etki nereye kadar uzanıyor? Düşünce örneğinin yaptığı iş, bu soruları açıkça sormamıza yardım etmektir."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    },
+    {
+      "id": "B07",
+      "title": "Hebûn'un önerdiği araştırma yolu",
+      "sourceLocator": "ANLATIM-METNI.md §7",
+      "articleLocators": [
+        "§6",
+        "§6.7",
+        "§6.9"
+      ],
+      "plannedStartSeconds": 655,
+      "plannedEndSeconds": 735,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "The two inquiry directions are conceptual, not energy flows or a physical creation timeline. New evidence reopens the dependent evaluation only.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Bu örneklerden gündelik dilde kullanılabilecek bir inceleme sırası çıkarabiliriz.\n\nÖnce hangi varlığı ve hangi soruyu incelediğimizi belirleriz. Bir ağacın yaşamasını mı, bahçenin düzenini mi, yoksa bir insanın tercihinden doğan sorumluluğu mu araştırıyoruz?\n\nArdından o varlığı bir bütün olarak sürdüren ilişkileri ve çevresinden aldığı desteği inceleriz. Değişen bir durumda hangi bağın, bilginin veya imkânın değiştiğini ararız. Aynı bireyin devamından söz ediyorsak, bu bağı kuran izleri de gösteririz.\n\nİnsan eylemine geldiğimizde bilgi, yapabilme imkânı, tercih ve geçerli yükümlülüğü birlikte araştırırız. Yeni bir kayıt bulduğumuzda, o kayda bağlı değerlendirmeyi yeniden açarız.\n\nHebûn bu araştırmayı iki yönden yürütür. Bir yönde kurucu kaynak kabulünden bireyin kuruluşuna ve ilişkilerine ilerler. Öteki yönde gözlenebilen varlığın işleyişini, devamlılığını ve düzenini inceler. İki yöndeki açıklamanın aynı varlık ve aynı kapsam hakkında nasıl bağlandığını sorar.\n\nİzleyici için yararı, farklı soruların dayanaklarını birbirinden ayırabilmektir. Bir kimlik kaydı, bir işlevin sürmesi ve bir tercih hakkındaki bilgi, aynı değerlendirmeye farklı katkılar sunabilir.",
+          "wordCountWhitespace": 149,
+          "paragraphs": [
+            {
+              "id": "B07-P01",
+              "text": "Bu örneklerden gündelik dilde kullanılabilecek bir inceleme sırası çıkarabiliriz."
+            },
+            {
+              "id": "B07-P02",
+              "text": "Önce hangi varlığı ve hangi soruyu incelediğimizi belirleriz. Bir ağacın yaşamasını mı, bahçenin düzenini mi, yoksa bir insanın tercihinden doğan sorumluluğu mu araştırıyoruz?"
+            },
+            {
+              "id": "B07-P03",
+              "text": "Ardından o varlığı bir bütün olarak sürdüren ilişkileri ve çevresinden aldığı desteği inceleriz. Değişen bir durumda hangi bağın, bilginin veya imkânın değiştiğini ararız. Aynı bireyin devamından söz ediyorsak, bu bağı kuran izleri de gösteririz."
+            },
+            {
+              "id": "B07-P04",
+              "text": "İnsan eylemine geldiğimizde bilgi, yapabilme imkânı, tercih ve geçerli yükümlülüğü birlikte araştırırız. Yeni bir kayıt bulduğumuzda, o kayda bağlı değerlendirmeyi yeniden açarız."
+            },
+            {
+              "id": "B07-P05",
+              "text": "Hebûn bu araştırmayı iki yönden yürütür. Bir yönde kurucu kaynak kabulünden bireyin kuruluşuna ve ilişkilerine ilerler. Öteki yönde gözlenebilen varlığın işleyişini, devamlılığını ve düzenini inceler. İki yöndeki açıklamanın aynı varlık ve aynı kapsam hakkında nasıl bağlandığını sorar."
+            },
+            {
+              "id": "B07-P06",
+              "text": "İzleyici için yararı, farklı soruların dayanaklarını birbirinden ayırabilmektir. Bir kimlik kaydı, bir işlevin sürmesi ve bir tercih hakkındaki bilgi, aynı değerlendirmeye farklı katkılar sunabilir."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    },
+    {
+      "id": "B08",
+      "title": "Mevcut açıklamalara ne ekliyor?",
+      "sourceLocator": "ANLATIM-METNI.md §8",
+      "articleLocators": [
+        "§7.1",
+        "§7.2",
+        "§7.3",
+        "§7.4",
+        "§7.5"
+      ],
+      "plannedStartSeconds": 735,
+      "plannedEndSeconds": 820,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "Represent Aristotle, Spinoza and relational explanations within H01’s comparison scope; acknowledge their explanatory power. No empirical proof, defeated rival or scientific collapse claim.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "İşlevi, canlı bütünlüğünü, ilişkileri ve geçmişi araştıran güçlü felsefi yaklaşımlar zaten var. Hebûn kendi önerisini bu tartışmaların içinde değerlendiriyor.\n\nMakale, Aristoteles'in bir canlının ne olduğunu açıklarken yeti ve işleyişe verdiği önemi dikkate alıyor. İlişkisel yaklaşımların da yeterli tarih ve ilişkilerle bireyleri ayırt edebildiğini kabul ediyor. İki fotoğrafın yetersiz olması, bu yaklaşımların bütün imkânlarını tüketmiş olmuyor.\n\nSpinoza ile karşılaştırmada kaynak bağı farklı kuruluyor. Spinoza'nın sonlu şeyleri tek tözün kipleri olarak ele aldığı açıklamaya karşı Hebûn, yaratılmış varlığın kendine özgü Öz'ünü ve Ehad'a bağlılığını birlikte benimser; yaratılmışı Ehad'ın bir parçası saymaz.\n\nHebûn'un kendi katkı önerisi şu bağda toplanıyor: Varlığın kaynağını, bu belirli bireyin aidiyetini, katmanlarıyla gerçekleşen bütünlüğünü ve insanın iradî muhataplığını birlikte temellendirmek. Bir görevin sona ermesiyle insanın hayatının sürmesini, ortak bir işleyişle ayrı kişilerin sorumluluğunu aynı çerçevede düşünmek istiyor.\n\nBu öneri, makalede kurulan öncüller, karşı örnekler ve diğer açıklamalarla karşılaştırmalar üzerinden değerlendirilir. Çalışmanın katkısı kavramsal ve ontolojiktir; kaynak metin bu araştırmada ampirik veri toplanmadığını açıkça belirtir.",
+          "wordCountWhitespace": 155,
+          "paragraphs": [
+            {
+              "id": "B08-P01",
+              "text": "İşlevi, canlı bütünlüğünü, ilişkileri ve geçmişi araştıran güçlü felsefi yaklaşımlar zaten var. Hebûn kendi önerisini bu tartışmaların içinde değerlendiriyor."
+            },
+            {
+              "id": "B08-P02",
+              "text": "Makale, Aristoteles'in bir canlının ne olduğunu açıklarken yeti ve işleyişe verdiği önemi dikkate alıyor. İlişkisel yaklaşımların da yeterli tarih ve ilişkilerle bireyleri ayırt edebildiğini kabul ediyor. İki fotoğrafın yetersiz olması, bu yaklaşımların bütün imkânlarını tüketmiş olmuyor."
+            },
+            {
+              "id": "B08-P03",
+              "text": "Spinoza ile karşılaştırmada kaynak bağı farklı kuruluyor. Spinoza'nın sonlu şeyleri tek tözün kipleri olarak ele aldığı açıklamaya karşı Hebûn, yaratılmış varlığın kendine özgü Öz'ünü ve Ehad'a bağlılığını birlikte benimser; yaratılmışı Ehad'ın bir parçası saymaz."
+            },
+            {
+              "id": "B08-P04",
+              "text": "Hebûn'un kendi katkı önerisi şu bağda toplanıyor: Varlığın kaynağını, bu belirli bireyin aidiyetini, katmanlarıyla gerçekleşen bütünlüğünü ve insanın iradî muhataplığını birlikte temellendirmek. Bir görevin sona ermesiyle insanın hayatının sürmesini, ortak bir işleyişle ayrı kişilerin sorumluluğunu aynı çerçevede düşünmek istiyor."
+            },
+            {
+              "id": "B08-P05",
+              "text": "Bu öneri, makalede kurulan öncüller, karşı örnekler ve diğer açıklamalarla karşılaştırmalar üzerinden değerlendirilir. Çalışmanın katkısı kavramsal ve ontolojiktir; kaynak metin bu araştırmada ampirik veri toplanmadığını açıkça belirtir."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    },
+    {
+      "id": "B09",
+      "title": "Bahçeye dönerken",
+      "sourceLocator": "ANLATIM-METNI.md §9",
+      "articleLocators": [
+        "§8"
+      ],
+      "plannedStartSeconds": 820,
+      "plannedEndSeconds": 880,
+      "timingState": "ORIGINAL_PLAN_ESTIMATE_NOT_RECORDED",
+      "scopeConstraint": "A conceptual synthesis and better research questions; no guarantee that every case has a ready answer.",
+      "locales": {
+        "tr": {
+          "language": "tr",
+          "state": "AUTHOR_APPROVED_EXACT_EXTRACT",
+          "text": "Başlangıçtaki bahçeye yeniden bakalım. Aynı su iki ağacı besliyor. Her ağacın kendi gelişimi ve geçmişi var. Dalları, kökleri ve çevreleriyle kurdukları ilişkiler yaşamlarına katılıyor. Onlara bakan kişinin bilgisi, imkânı ve tercihi de başka insanların ve canlıların hayatını etkiliyor.\n\nHebûn bu sahneye bakarken kaynağı, ayrı varlığı, bütünlüğü, devamlılığı ve sorumluluğu kendi gerekçeleriyle birlikte düşünmemizi öneriyor.\n\nBöylece bir olayla karşılaştığımızda daha açık sorular sorabiliriz: Hangi varlıktan söz ediyoruz? Neyi korumaya çalışıyoruz? Değişen ilişki hangisi? Hangi bilgiye dayanıyoruz? Kararımız kimlerin hangi imkânını etkiliyor?\n\nBu soruların her olayda hazır bir cevabı bulunmayabilir. Araştırmanın yönünü açık kurmak, cevabı nerede ve hangi dayanakla arayacağımızı belirginleştirir. Hebûn'un burada sunduğu yol, varlığın kendine özgü oluşundan başlayıp onun gelişimini ve başkalarıyla ilişkisini gözeten bir anlayışa uzanır.",
+          "wordCountWhitespace": 117,
+          "paragraphs": [
+            {
+              "id": "B09-P01",
+              "text": "Başlangıçtaki bahçeye yeniden bakalım. Aynı su iki ağacı besliyor. Her ağacın kendi gelişimi ve geçmişi var. Dalları, kökleri ve çevreleriyle kurdukları ilişkiler yaşamlarına katılıyor. Onlara bakan kişinin bilgisi, imkânı ve tercihi de başka insanların ve canlıların hayatını etkiliyor."
+            },
+            {
+              "id": "B09-P02",
+              "text": "Hebûn bu sahneye bakarken kaynağı, ayrı varlığı, bütünlüğü, devamlılığı ve sorumluluğu kendi gerekçeleriyle birlikte düşünmemizi öneriyor."
+            },
+            {
+              "id": "B09-P03",
+              "text": "Böylece bir olayla karşılaştığımızda daha açık sorular sorabiliriz: Hangi varlıktan söz ediyoruz? Neyi korumaya çalışıyoruz? Değişen ilişki hangisi? Hangi bilgiye dayanıyoruz? Kararımız kimlerin hangi imkânını etkiliyor?"
+            },
+            {
+              "id": "B09-P04",
+              "text": "Bu soruların her olayda hazır bir cevabı bulunmayabilir. Araştırmanın yönünü açık kurmak, cevabı nerede ve hangi dayanakla arayacağımızı belirginleştirir. Hebûn'un burada sunduğu yol, varlığın kendine özgü oluşundan başlayıp onun gelişimini ve başkalarıyla ilişkisini gözeten bir anlayışa uzanır."
+            }
+          ]
+        },
+        "en": {
+          "language": "en",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        },
+        "ku": {
+          "language": "kmr",
+          "state": "FULL_CHAPTER_TRANSLATION_NOT_FOUND_NOT_PREPARED",
+          "text": null,
+          "wordCountWhitespace": null,
+          "paragraphs": []
+        }
+      }
+    }
+  ],
+  "firstOpenSegment": "b01-gap.json",
+  "existingExcerpt": {
+    "originalParagraphs": [
+      "B01-P01",
+      "B01-P03",
+      "B01-P04",
+      "B01-P05"
+    ],
+    "trWordCount": 122,
+    "durationSeconds": 84,
+    "reuseExistingAudio": true,
+    "fullB01Coverage": false
+  },
+  "spokenHeadingPolicy": "Chapter titles and document metadata are not narration. Remove only Markdown bold delimiters from approved spoken paragraphs.",
+  "narrationTiming": "No full-chapter speech timing has been measured; do not import excerpt cue times into full chapters.",
+  "translationApproval": "B01 combines unchanged existing excerpt translations with the new P02 draft; B02 is a source-bound draft. No new author/native-language translation approval is inferred.",
+  "pronunciationReview": "PENDING_NATIVE_LANGUAGE_AND_ACTUAL_AUDIO_REVIEW",
+  "finalProductionComplete": false,
+  "releaseApproved": false,
+  "existingLocalizationSource": {
+    "file": "zanistarast-com/productions/H01/language-matched-v01/texts.json",
+    "localSourceSha256": "f6b6a1b1e6d9d9b63559ba7d1ac412fa55a8b989bb834635b293a343c4336b87",
+    "scope": "Existing B01 10-cue excerpt text reused without revision; its cue times are not full-B01 timings."
+  }
+}
