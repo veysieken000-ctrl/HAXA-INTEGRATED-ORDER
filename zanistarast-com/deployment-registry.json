@@ -279,7 +279,7 @@
     "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
     "transcriptFollows": "SELECTED_VIDEO_LOCALE",
     "audioDurationSeconds": {
-      "tr": 1510.0,
+      "tr": 1510,
       "en": 1651.2,
       "ku": 1891.2
     },
@@ -337,7 +337,7 @@
       "distFileCount": 77,
       "expectedArchiveFileCount": 78,
       "h01All18AssetsUnchanged": true,
-      "publicationStatus": "NOT_YET_PUBLISHED"
+      "publicationStatus": "SUCCEEDED_OWNER_ONLY"
     },
     "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H02-motion-visual-v01?lang=tr"
   }
