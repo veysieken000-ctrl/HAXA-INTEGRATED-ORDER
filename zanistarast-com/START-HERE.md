@@ -1,5 +1,13 @@
 # Yeni sohbet burada başlasın
 
+## Asıl .com uygulamasının giriş adresi
+
+**[Zanistarast.com tam uygulama önizlemesi](https://zanistarast-com.fairladle4096.chatgpt.site)** · **[Uygulama içindeki H01 denemesi](https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01)**
+
+Adres kanoniği [deployment-registry.json](deployment-registry.json), dağıtım/kapsam kanıtı [41. karardır](../docs/zanistarast-com/41-full-application-preview-deployment.md). Platformun SUCCEEDED sonucu tam uygulamanın HTTPS yayını ve sahip erişimini doğruladı. Home / Discover / Search / Library ve ku/en/de/tr aynı uygulamanın parçalarıdır. Paket/import ve kaynak testleri PASS; gerçek tarayıcı/cihaz kabulü UNVERIFIED_ENVIRONMENT.
+
+GitHub Pages araştırma sitesi kaynak katmanıdır; önceki bağımsız H01 oynatıcısı da ayrı bir denemedir. İkisi asıl `.com` giriş adresi yerine verilmez. Planlanan `https://zanistarast.com` bu dağıtıma bağlı değildir. Seçili Render çalışma alanı salt okunur incelendi; bu tarihte istenen `.com` dal/kök yayını bulunmadı (`INSPECTED_NO_MATCHING_COM_DEPLOYMENT`). Mevcut `main`/depo-kök Render yayını ayrı kayıttır; asıl uygulama adresi yukarıdaki doğrulanmış bağlantıdır. Hiçbir Render servisi değiştirilmedi. Staging / API null / production false sınırı korunur; genel üretim, alan adı, API ve PWA kabul kapıları bu özel önizlemeyle açılmaz.
+
 ## Doğru çalışma yeri
 
 - **Depo:** `veysieken000-ctrl/zanistarast-ai-native-model`

@@ -2,6 +2,14 @@
 
 This directory is the separate public-media application boundary for roadmap item 28. It does not publish the repository's current .org working articles.
 
+## Deployment and canonical addresses
+
+The **[full Zanistarast.com application preview](https://zanistarast-com.fairladle4096.chatgpt.site)** is deployed with owner-only access, using the existing `zanistarast-com/` source tree: Home / Discover / Search / Library and ku/en/de/tr interfaces. The **[H01 review route inside this application](https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01)** is separate from catalog admission. These are the main application addresses; the research source site and earlier standalone H01 player serve their own recorded purposes.
+
+[deployment-registry.json](deployment-registry.json) is the canonical address record. [Deployment note 41](../docs/zanistarast-com/41-full-application-preview-deployment.md) records the source, full-package checks and successful native deployment. Actual browser/device acceptance remains unverified. The public source review flag stays off; the verified owner-private staging bundle enables it without activating production.
+
+The planned `https://zanistarast.com` domain is not connected to this deployment. Environment staging / API null / production false and existing production-content, domain/API and production-PWA gates remain unchanged. Read-only inspection of the selected Render workspace listed five services and checked both static configurations; no deployment matched `feat/zanistarast-com` with the `zanistarast-com` root at this inspection. The existing `main` / repository-root Render deployment has a separate recorded role. No Render service was changed.
+
 ## Local run
 
 Serve this directory with any static HTTP server. ES modules and the service worker require HTTP rather than opening index.html directly from disk.

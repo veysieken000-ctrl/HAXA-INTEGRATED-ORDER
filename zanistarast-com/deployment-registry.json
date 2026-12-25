@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "updatedDate": "2026-12-25",
+  "application": {
+    "name": "Zanistarast.com",
+    "sourceRoot": "zanistarast-com",
+    "sourceRepository": "veysieken000-ctrl/zanistarast-ai-native-model",
+    "sourceBranch": "feat/zanistarast-com",
+    "sourceBaseCommit": "55392894992750d485fa5cae5039a5de7976bef5"
+  },
+  "productionActivated": false,
+  "mainApplicationPreview": {
+    "status": "DEPLOYED_OWNER_ONLY_PREVIEW",
+    "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
+    "audience": "OWNER_ONLY",
+    "kind": "FULL_APPLICATION_PRIVATE_PREVIEW",
+    "applicationTitle": "Zanistarast.com",
+    "sourceBrowserTitle": "Zanistarast — Gör · Hisset · Anla · Derinleş",
+    "surfaces": [
+      "Home",
+      "Discover",
+      "Search",
+      "Library"
+    ],
+    "interfaceLocales": [
+      "ku",
+      "en",
+      "de",
+      "tr"
+    ],
+    "nativeDeploymentVerification": "SUCCEEDED",
+    "browserRuntimeVerification": "UNVERIFIED_ENVIRONMENT",
+    "fullApplicationSourceVerified": true,
+    "importClosureVerified": true,
+    "runtimeFileCount": 48,
+    "h01AssetFileCount": 5
+  },
+  "reviewRoute": {
+    "path": "#/review/H01-motion-visual-v01",
+    "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01",
+    "state": "AVAILABLE_IN_OWNER_PRIVATE_PREVIEW",
+    "catalogAdmission": false,
+    "content": "H01 v15-r01 / motion-visual-v01 r03; existing Kurmanci audio with EN/TR/off captions"
+  },
+  "plannedCustomDomain": {
+    "url": "https://zanistarast.com",
+    "status": "NOT_CONNECTED_TO_THIS_DEPLOYMENT",
+    "ownershipAndExternalDns": "NOT_VERIFIED",
+    "customDomainsOnThisDeployment": []
+  },
+  "researchSourceSite": {
+    "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/",
+    "purpose": "RESEARCH_SOURCE_SITE",
+    "isMainApplication": false
+  },
+  "historicalStandaloneH01Preview": {
+    "isMainApplication": false,
+    "isCanonicalApplicationEntry": false,
+    "scope": "Earlier isolated H01 review player only"
+  },
+  "runtimeBoundary": {
+    "environment": "staging",
+    "apiBase": null,
+    "production": false,
+    "productionContentActivated": false,
+    "productionDomainConnected": false,
+    "productionApiVerified": false,
+    "productionPwaVerified": false,
+    "publicSourceH01ReviewFlag": false,
+    "privatePreviewBuildH01ReviewFlag": true,
+    "reviewFlagIsAuthentication": false,
+    "privatePreviewBuildH01ReviewAllowed": true
+  },
+  "externalHostingDiscovery": {
+    "render": "INSPECTED_NO_MATCHING_COM_DEPLOYMENT",
+    "checkedDate": "2026-12-25",
+    "scope": "Read-only inventory of the user-selected Render workspace at this inspection; not a global account or future-state claim",
+    "listedServiceCount": 5,
+    "staticServiceConfigurationsInspected": 2,
+    "expectedComSource": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "feat/zanistarast-com",
+      "rootDirectory": "zanistarast-com"
+    },
+    "matchingComDeploymentFound": false,
+    "servicesModified": false,
+    "existingResearchDeployment": {
+      "url": "https://zanistarast-ai-native-model.onrender.com",
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "rootDirectory": ".",
+      "publishDirectory": ".",
+      "suspended": false,
+      "isMainComApplication": false
+    },
+    "otherStaticConfigurationScope": "The other inspected static service points to a different repository and reference-implementation/mira-pwa root, not the requested .com application."
+  },
+  "baselineValidation": {
+    "status": "PASS",
+    "sourceBaseCommit": "55392894992750d485fa5cae5039a5de7976bef5",
+    "baselineApplicationAndApiTests": "PASS",
+    "postIntegrationApplicationTests": "PASS",
+    "h01ControllerStateCleanupAndGateTests": "PASS",
+    "fullShellAndImportClosure": "PASS",
+    "actualBrowser": "UNVERIFIED_ENVIRONMENT",
+    "evidenceScope": "Existing source tests plus staging review integration and packaged source; native owner-only deployment succeeded. No production activation."
+  }
+}
