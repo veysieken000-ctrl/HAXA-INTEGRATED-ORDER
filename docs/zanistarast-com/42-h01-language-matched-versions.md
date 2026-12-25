@@ -4,13 +4,15 @@
 
 Kullanıcı, Türkçe grafiklerle Kurmancî sesin birlikte açıldığı denemeyi düzelterek üç ayrı sürüm istedi: **Türkçe içerik + Türkçe anlatım, English content + English narration, Kurmancî naverok + Kurmancî vegotin**. Bu karar yalnız altyazı dilini değiştirmekle karşılanmaz; seçilen videonun grafik yazıları ve ses kaydı birlikte değişir.
 
+Güncel oynatıcı ayarları [karar 43](43-h01-native-player-controls.md) ile güncellendi: konuşma altyazısı ve ayrı tam ekran düğmesi yoktur; konu açıklama grafikleri korunur, yerel video kontrolleri ve 1,25× hız kullanılır. Aşağıdaki ilk sürümün altyazı tablosu tarihî üretim kaydıdır.
+
 ## Korunan hazırlık
 
 Kaynak H01 v15-r01 §§1–3.2, onaylı kamusal anlatımın B01 kesiti, aynı 10 anlatım birimi ve aynı sekiz hareketli sahnedir. Ana metin, senaryo, kaynak izi ve önceki hazırlıklar yeniden başlatılmaz. Türkçe ve İngilizce okumalar mevcut örnek metinlerinden üretilir; Kurmancî sürüm mevcut ses kaydını aynen kullanır. Yeni bir bilimsel iddia, sunucu, avatar, yüz veya müzik eklenmez.
 
 Grafiklerin 41 metin anahtarı her dile çevrilir. HEBÛN, Veysi Eken, H01, kesin kaynak sürümü/konumu ve A/B izleme işaretleri özel ad veya kaynak kimliği olarak korunur. Ehad, Öz, Tek ve Yek'in anlamları yeniden tanımlanmaz. Ortak toprak/su örneği yerel destek ilişkisi olarak kalır; ontolojik öneri deneysel kanıt gibi sunulmaz.
 
-## İzleme davranışı
+## İlk sürümün izleme davranışı (karar 43 ile güncellendi)
 
 | Video seçimi | Grafik ve ses | İlk altyazı |
 |---|---|---|

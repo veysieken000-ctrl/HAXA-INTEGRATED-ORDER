@@ -33,7 +33,7 @@
     "fullApplicationSourceVerified": true,
     "importClosureVerified": true,
     "runtimeFileCount": 48,
-    "h01AssetFileCount": 15,
+    "h01AssetFileCount": 9,
     "userSelectedCurrentWorkingAddress": true,
     "usageDecision": "USE_PLATFORM_ADDRESS_BEFORE_LATER_CUSTOM_DOMAIN_PURCHASE"
   },
@@ -42,21 +42,21 @@
     "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01",
     "state": "AVAILABLE_IN_OWNER_PRIVATE_PREVIEW",
     "catalogAdmission": false,
-    "content": "H01 v15-r01 / three-language-v01; 84-second presenter-free matched graphics/narration/transcript in tr, en and ku",
+    "content": "H01 v15-r01 / subtitle-free-v02; matched tr/en/ku graphics, narration and transcript; native controls and default 1.25x playback",
     "videoLocales": [
       "tr",
       "en",
       "ku"
     ],
     "defaultVideoLocale": "tr",
-    "captionDefaults": {
-      "tr": "tr",
-      "en": "en",
-      "ku": "off"
-    },
     "transcriptFollows": "SELECTED_VIDEO_LOCALE",
-    "sourcePackage": "zanistarast-com/productions/H01/language-matched-v01",
-    "semanticAndPronunciationReview": "PENDING"
+    "sourcePackage": "zanistarast-com/productions/H01/native-controls-v02",
+    "semanticAndPronunciationReview": "PENDING",
+    "subtitlesEnabled": false,
+    "customFullscreenButton": false,
+    "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
+    "defaultPlaybackRate": 1.25,
+    "preservePitch": true
   },
   "plannedCustomDomain": {
     "url": "https://zanistarast.com",
@@ -143,6 +143,7 @@
     "actualBrowser": "UNVERIFIED_ENVIRONMENT",
     "evidenceScope": "Existing source tests plus staging review integration and packaged source; native owner-only deployment succeeded. No production activation.",
     "h01ThreeLanguageControllerAndPackagingTests": "PASS",
-    "h01MatchedLanguageArtifacts": "TECHNICAL_PASS_AUDITORY_REVIEW_PENDING"
+    "h01MatchedLanguageArtifacts": "TECHNICAL_PASS_AUDITORY_REVIEW_PENDING",
+    "h01NativeControlsAndPlaybackRateTests": "PASS"
   }
 }

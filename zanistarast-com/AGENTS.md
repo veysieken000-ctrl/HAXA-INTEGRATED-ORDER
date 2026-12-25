@@ -1,6 +1,6 @@
 # Zanistarast.com — every-session production instructions
 
-H01 B01'in güncel dil yönü [karar 42](../docs/zanistarast-com/42-h01-language-matched-versions.md): video içindeki grafik, anlatım ve transkript seçilen dilde eşleşir (TR/TR, EN/EN, KU/KU). Mevcut KU kayıt korunur; kullanıcının yeni talimatıyla oluşturulan TR/EN okumaları ayrı sürümlerdir. Türkçe varsayılan açılır; EN/TR çeviri altyazıları ayrıca seçilebilir, KU altyazı seçeneği eklenmez. Ana hazırlıklar yeniden başlatılmaz.
+H01 B01'in güncel dil yönü [karar 42](../docs/zanistarast-com/42-h01-language-matched-versions.md): video içindeki grafik, anlatım ve transkript seçilen dilde eşleşir (TR/TR, EN/EN, KU/KU). Mevcut KU kayıt korunur; kullanıcının yeni talimatıyla oluşturulan TR/EN okumaları ayrı sürümlerdir. Türkçe varsayılan açılır. Güncel [karar 43](../docs/zanistarast-com/43-h01-native-player-controls.md) ile konuşma altyazısı kaldırılmıştır; konuyu açıklayan grafik yazıları korunur. Ayrı tam ekran metin düğmesi bulunmaz; yerel video büyütme/geri dönüş kontrolleri ve varsayılan 1,25× hız kullanılır. Ana hazırlıklar yeniden başlatılmaz.
 
 Güncel H01 B01 örneği sunucusuz hareketli grafik/pano/canlandırmadır; portre, avatar ve dudak eşleme bağlantısı bu denemenin ön koşulu değildir: [karar 40](../docs/zanistarast-com/40-h01-presenter-free-motion-trial.md).
 
