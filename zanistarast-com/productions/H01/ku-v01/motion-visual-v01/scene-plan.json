@@ -1,0 +1,112 @@
+{
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceLocator": "§§1–3.2",
+  "renderRevision": 3,
+  "revisionNote": "M05 scope and M07 label fixes retained; explanatory annotations use concise affirmative conceptual descriptions.",
+  "state": "RENDER_CANDIDATE",
+  "narrationLanguage": "kmr",
+  "durationSeconds": 84,
+  "fps": 25,
+  "frames": 2100,
+  "captionSourceSha256": "55300e6e2525449fe20ffa705693ae92972dbe1cfb2e9c16d57c465420a5e614",
+  "captionSource": "captions-source.json",
+  "captionSemanticSync": "PENDING",
+  "sourceRelationship": "Original instructional vector animation based on the existing H01 public explanation; not experimental proof.",
+  "presenter": false,
+  "faces": false,
+  "photos": false,
+  "newAudio": false,
+  "captionSafeArea": {
+    "y": 610,
+    "height": 110
+  },
+  "sourceBand": {
+    "y": 0,
+    "height": 76
+  },
+  "scenes": [
+    {
+      "id": "M01",
+      "start": 0,
+      "end": 10.72,
+      "cues": [
+        "K01"
+      ],
+      "title": "Aynı destek, ayrı ağaçlar",
+      "motion": "Leaves sway independently; separate roots pulse; water particles move along the channel."
+    },
+    {
+      "id": "M02",
+      "start": 10.72,
+      "end": 17.46,
+      "cues": [
+        "K02"
+      ],
+      "title": "Dallar uzanır, gölge ortaklaşır",
+      "motion": "Branches extend inward; leaf tips sway; shared shadow expands; water continues moving."
+    },
+    {
+      "id": "M03",
+      "start": 17.46,
+      "end": 23.25,
+      "cues": [
+        "K03"
+      ],
+      "title": "Her ağacın kendi izi",
+      "motion": "Separate root traces are revealed; growth tips move; individual history markers travel."
+    },
+    {
+      "id": "M04",
+      "start": 23.25,
+      "end": 31.44,
+      "cues": [
+        "K04"
+      ],
+      "title": "Değişen yetiler, aynı kişi",
+      "motion": "A stable abstract person-record card remains; learning pages move, a capacity sign grows and another fades."
+    },
+    {
+      "id": "M05",
+      "start": 31.44,
+      "end": 43.38,
+      "cues": [
+        "K05"
+      ],
+      "title": "Sözün aidiyeti ve zaman izi",
+      "motion": "A moving promise-record token stays linked to the same person-record through past and present."
+    },
+    {
+      "id": "M06",
+      "start": 43.38,
+      "end": 55.8,
+      "cues": [
+        "K06",
+        "K07"
+      ],
+      "title": "Ortak kaynakla ayrı varlık nasıl düşünülür?",
+      "motion": "Two independent being cards are traced inside a conceptual relationship frame; no source object, ray or layer."
+    },
+    {
+      "id": "M07",
+      "start": 55.8,
+      "end": 65.2,
+      "cues": [
+        "K08"
+      ],
+      "title": "Bütünlük ve devamlılık nasıl araştırılır?",
+      "motion": "Part nodes move relative to one another; relational links update; a continuity marker travels along retained records."
+    },
+    {
+      "id": "M08",
+      "start": 65.2,
+      "end": 84,
+      "cues": [
+        "K09",
+        "K10"
+      ],
+      "title": "Eylem ve sorumluluk soruları",
+      "motion": "Evidence-question cards are drawn and shift; from 73.08 seconds four concept cards gather in a common frame."
+    }
+  ]
+}

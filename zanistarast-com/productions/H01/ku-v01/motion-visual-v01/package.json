@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "scriptVersion": "ku-v01",
+  "sampleVersion": "motion-visual-v01",
+  "date": "2026-12-25",
+  "state": "MOTION_VISUAL_SAMPLE_DRAFT_FOR_AUTHOR_REVIEW",
+  "publicationState": "PUBLICATION_BLOCKED",
+  "additionalTrialRevision": 1,
+  "parentPlanRevision": 1,
+  "activeTrial": {
+    "id": "H01-B01-motion-visual-v01",
+    "additionalTrialRevision": 1,
+    "parentPlanRevision": 1,
+    "scope": "CURRENT_84_SECOND_B01_SAMPLE",
+    "sourceVersion": "v15-r01",
+    "sourceScope": "H01 §§1–3.2; approved B01 excerpt",
+    "format": "NARRATED_MOTION_GRAPHICS_WITHOUT_PRESENTER",
+    "presenterRequired": false,
+    "expectedDurationSeconds": 84,
+    "expectedFrames": 2100,
+    "fps": 25,
+    "sceneCount": 8,
+    "audioLanguage": "kmr",
+    "audioReuse": "EXTRACT_EXISTING_AAC_STREAM_WITHOUT_REGENERATION",
+    "subtitleDefault": "en",
+    "subtitleOptions": [
+      "en",
+      "tr",
+      "off"
+    ],
+    "decision": "docs/zanistarast-com/40-h01-presenter-free-motion-trial.md",
+    "package": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+    "formatDecisionReview": "PASS_INTERNAL_SCOPE_REVIEW",
+    "formatReviewScope": "Current sample format and unchanged approved source/existing audio boundary only; no output acceptance",
+    "production": "SAMPLE_PRODUCED_FOR_AUTHOR_REVIEW",
+    "authorReview": "PENDING",
+    "renderRevision": 3,
+    "privateSiteUpdate": "PASS"
+  },
+  "presenterRequired": false,
+  "expectedDurationSeconds": 84,
+  "expectedFrames": 2100,
+  "expectedDimensions": [
+    1280,
+    720
+  ],
+  "fps": 25,
+  "audioLanguage": "kmr",
+  "audioReuse": "Existing 84-second Kurmancî recording; extracted AAC stream, no regeneration",
+  "subtitleLanguages": [
+    "en",
+    "tr"
+  ],
+  "subtitleDefault": "en",
+  "subtitleOptions": [
+    "en",
+    "tr",
+    "off"
+  ],
+  "subtitleRevision": 2,
+  "sourceScope": "H01 v15-r01 §§1–3.2; approved B01 narration excerpt",
+  "checks": {
+    "formatDecisionReview": "PASS_INTERNAL_SCOPE_REVIEW",
+    "realMotionVideoProduced": "PASS",
+    "fullDecode": "PASS",
+    "frameRateDuration": "PASS",
+    "inSceneMotionReview": "PASS",
+    "subtitleRoundtrip": "PASS",
+    "privateSiteUpdate": "PASS",
+    "browserDevicePlayback": "UNVERIFIED_ENVIRONMENT",
+    "nativePronunciation": "PENDING",
+    "captionSemanticSync": "PENDING",
+    "authorMotionTrialReview": "PENDING",
+    "fullSampleGate": "PENDING",
+    "production": "PENDING",
+    "release": "PENDING",
+    "audioPacketsPreserved": "PASS",
+    "playerDomStateTests": "PASS"
+  },
+  "presenterPrerequisites": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
+  "deliverables": [
+    {
+      "name": "H01-Hebun-Hareketli-Deneme-v01.mp4",
+      "sha256": "65c467fb6d89d01904d01241709e566fce32e502cb2ed0ea22f20258ba63e2cd",
+      "size": 4599664,
+      "storage": "PRIVATE_SITE_SOURCE_AND_HOSTED_PREVIEW"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e5eff619922f131fd8a9ff2fe0a9014bde2bfcdbee9861282249a91136f31624"
+    },
+    {
+      "path": "QA-REPORT.md",
+      "sha256": "2fd47a85c0db66053aed13dbe7c69183de9cd8d0d045a0e5d7dd7edc8401194f"
+    },
+    {
+      "path": "render_motion.mjs",
+      "sha256": "15383831a9f3eba0562ab037822c4a635869c5709b40994b340ed85b6a594f13"
+    },
+    {
+      "path": "assemble_motion.py",
+      "sha256": "af95cbfb6cd47a8052f5b47a6b990bcf19748a3c6918d7d61c820b9539cef8b3"
+    },
+    {
+      "path": "scene-plan.json",
+      "sha256": "58175d669539e81d7a92e8dbeb16225ccb7de35d4bc0a1022ff8c6725ed1fa51"
+    },
+    {
+      "path": "captions-source.json",
+      "sha256": "55300e6e2525449fe20ffa705693ae92972dbe1cfb2e9c16d57c465420a5e614"
+    }
+  ],
+  "renderRevision": 3,
+  "durationSeconds": 84,
+  "frames": 2100,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "sceneCount": 8,
+  "sourceScenePlanSha256": "58175d669539e81d7a92e8dbeb16225ccb7de35d4bc0a1022ff8c6725ed1fa51",
+  "inputAacSha256": "413839474150bd430e4de6d6f757730b28ee7224a3c7762efc91355ebc65fb92",
+  "audioPacketsPreserved": true,
+  "audioPacketCount": 3939,
+  "newAudioGenerated": false,
+  "delivery": {
+    "kind": "PRIVATE_SITE_PREVIEW",
+    "state": "PRIVATE_SITE_PREVIEW_DEPLOYED",
+    "audience": "OWNER_ONLY",
+    "publicSiteRelease": false,
+    "privateAccessDetails": "Private Site project and conversation delivery; excluded from public repository"
+  }
+}

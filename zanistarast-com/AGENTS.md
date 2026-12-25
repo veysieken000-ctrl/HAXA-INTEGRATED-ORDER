@@ -1,5 +1,7 @@
 # Zanistarast.com — every-session production instructions
 
+Güncel H01 B01 örneği sunucusuz hareketli grafik/pano/canlandırmadır; portre, avatar ve dudak eşleme bağlantısı bu denemenin ön koşulu değildir: [karar 40](../docs/zanistarast-com/40-h01-presenter-free-motion-trial.md).
+
 Before .com content planning, media generation or production changes, read:
 
 1. `../docs/zanistarast-com/34-rasterast-documentary-production-standard.md`

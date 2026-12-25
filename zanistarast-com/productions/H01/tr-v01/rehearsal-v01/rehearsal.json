@@ -5,7 +5,7 @@
   "scriptVersion": "tr-v01",
   "scriptSha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1",
   "rehearsalVersion": "rehearsal-v01",
-  "state": "MOTION_PRESENTER_REFERENCE_AND_TOOL_PENDING",
+  "state": "NO_PRESENTER_MOTION_VISUAL_SAMPLE_PRODUCED_FOR_REVIEW",
   "date": "2026-12-24",
   "wordCount": 122,
   "estimatedDurationSeconds": 64,
@@ -46,7 +46,7 @@
     }
   ],
   "voiceState": "EXISTING_KU_AUDIO_SAMPLE_REUSE",
-  "presenterReferenceState": "AUTHOR_SELECTED_PRIVATE_REFERENCE_PENDING",
+  "presenterReferenceState": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
   "background": {
     "file": "bahce-mekan-v01.webp",
     "sha256": "5cf25118c61c518c6aea0dbe50c9ae0fa3f56cc0e708e475e202ec0f5b3edd0d",
@@ -108,11 +108,11 @@
     "pronunciation": "PENDING",
     "actualTiming": "PENDING",
     "presenterIdentityAndContinuity": "PENDING",
-    "lipsyncAndPerformance": "NOT_PRODUCED",
+    "lipsyncAndPerformance": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
     "captionSync": "PENDING",
     "sampleReview": "PENDING",
     "publication": "PENDING",
-    "presenterReferenceAccess": "PENDING",
+    "presenterReferenceAccess": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
     "stillPhotoSampleProduced": "PASS",
     "authorStillReview": "PENDING",
     "storyboardSample": "PENDING",
@@ -124,10 +124,15 @@
     "presenterCutBrowserReview": "UNVERIFIED_AUTHORIZATION_BLOCKED",
     "privateSiteDeployment": "PASS",
     "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
-    "movingPresenterProduction": "PENDING",
-    "lipsyncProduction": "PENDING"
+    "movingPresenterProduction": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
+    "lipsyncProduction": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
+    "movingVisualTrialProduction": "PASS",
+    "movingVisualTrialAuthorReview": "PENDING",
+    "motionTrialPrivateSiteDeployment": "PASS",
+    "movingVisualTrialFrameReview": "PASS",
+    "motionTrialBrowserReview": "UNVERIFIED_ENVIRONMENT"
   },
-  "videoToolState": "STILL_PHOTO_VIDEO_EDIT_PRODUCED",
+  "videoToolState": "PROCEDURAL_MOTION_GRAPHICS_WORKFLOW_IN_PROGRESS",
   "history": [
     {
       "date": "2026-12-24",
@@ -139,18 +144,53 @@
       "estimatedDurationSeconds": 64,
       "timingStatus": "ESTIMATE_NOT_RECORDED",
       "note": "Original Turkish 122-word/64-second estimate and private-reference dependency are historical; superseded for current execution by the 2026-12-25 fictional-cast direction."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "PRESENTER_REQUIREMENTS_SUPERSEDED_FOR_NO_HOST_TRIAL",
+      "presenterReferenceState": "AUTHOR_SELECTED_PRIVATE_REFERENCE_PENDING",
+      "presenterReference": {
+        "kind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+        "access": "PENDING",
+        "primaryRole": "narrator_presenter",
+        "identityStorage": "AUTHORIZED_PRIVATE_PACKAGE_ONLY"
+      },
+      "motionFollowup": {
+        "state": "PENDING",
+        "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+        "primaryRole": "narrator_presenter",
+        "sceneDuties": [
+          "gardenIntroduction",
+          "conceptExplanation",
+          "chapterLinking"
+        ],
+        "authorizedPortraitAndProfileAccess": "PENDING",
+        "motionToolConnection": "PENDING",
+        "movingVideoProduction": "PENDING",
+        "lipsyncProduction": "PENDING",
+        "naturalMotionRequired": [
+          "lips",
+          "facialExpression",
+          "head",
+          "hands",
+          "body"
+        ],
+        "reuseExistingKurmanciAudio": true,
+        "voiceCloneAuthorization": "NOT_GIVEN",
+        "previousFictionalCandidateId": "H01-C01"
+      },
+      "movingPresenterToolState": "AWAITING_CONNECTION",
+      "reason": "Author cancelled presenter; retain as history, not prerequisites for current sample."
     }
   ],
   "updatedDate": "2026-12-25",
   "activeNarrationLanguage": "kmr",
   "currentAudioSample": "../../ku-v01/audio-sample-v01/package.json",
-  "currentCutSample": "../../ku-v01/presenter-cut-v01/package.json",
+  "currentCutSample": "../../ku-v01/motion-visual-v01/package.json",
   "currentPresenterStills": "../../ku-v01/presenter-stills-v01/package.json",
   "presenterReference": {
-    "kind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
-    "access": "PENDING",
-    "primaryRole": "narrator_presenter",
-    "identityStorage": "AUTHORIZED_PRIVATE_PACKAGE_ONLY"
+    "kind": "NO_PRESENTER",
+    "access": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER"
   },
   "staticPhotoReview": {
     "state": "PASS",
@@ -162,7 +202,7 @@
   "actualPresenterMotion": "NOT_PRODUCED",
   "currentPresenterCut": "../../ku-v01/presenter-cut-v01/package.json",
   "previousGardenCut": "../../ku-v01/cut-sample-v01/package.json",
-  "movingPresenterToolState": "AWAITING_CONNECTION",
+  "movingPresenterToolState": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
   "previewDelivery": {
     "kind": "PRIVATE_SITE_PREVIEW",
     "state": "PRIVATE_SITE_PREVIEW_DEPLOYED",
@@ -172,28 +212,8 @@
   },
   "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
   "motionFollowup": {
-    "state": "PENDING",
-    "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
-    "primaryRole": "narrator_presenter",
-    "sceneDuties": [
-      "gardenIntroduction",
-      "conceptExplanation",
-      "chapterLinking"
-    ],
-    "authorizedPortraitAndProfileAccess": "PENDING",
-    "motionToolConnection": "PENDING",
-    "movingVideoProduction": "PENDING",
-    "lipsyncProduction": "PENDING",
-    "naturalMotionRequired": [
-      "lips",
-      "facialExpression",
-      "head",
-      "hands",
-      "body"
-    ],
-    "reuseExistingKurmanciAudio": true,
-    "voiceCloneAuthorization": "NOT_GIVEN",
-    "previousFictionalCandidateId": "H01-C01"
+    "state": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
+    "reason": "Current trial uses no presenter or avatar."
   },
   "historicalFictionalPresenterReference": {
     "kind": "FICTIONAL_GENERATED_REFERENCE",
@@ -217,5 +237,57 @@
         "roleLabelTR": "bahçe bakım sorumlusu"
       }
     ]
-  }
+  },
+  "activeTrial": {
+    "id": "H01-B01-motion-visual-v01",
+    "additionalTrialRevision": 1,
+    "parentPlanRevision": 1,
+    "scope": "CURRENT_84_SECOND_B01_SAMPLE",
+    "sourceVersion": "v15-r01",
+    "sourceScope": "H01 §§1–3.2; approved B01 excerpt",
+    "format": "NARRATED_MOTION_GRAPHICS_WITHOUT_PRESENTER",
+    "presenterRequired": false,
+    "expectedDurationSeconds": 84,
+    "expectedFrames": 2100,
+    "fps": 25,
+    "sceneCount": 8,
+    "audioLanguage": "kmr",
+    "audioReuse": "EXTRACT_EXISTING_AAC_STREAM_WITHOUT_REGENERATION",
+    "subtitleDefault": "en",
+    "subtitleOptions": [
+      "en",
+      "tr",
+      "off"
+    ],
+    "decision": "docs/zanistarast-com/40-h01-presenter-free-motion-trial.md",
+    "package": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+    "formatDecisionReview": "PASS_INTERNAL_SCOPE_REVIEW",
+    "formatReviewScope": "Current sample format and unchanged approved source/existing audio boundary only; no output acceptance",
+    "production": "SAMPLE_PRODUCED_FOR_AUTHOR_REVIEW",
+    "authorReview": "PENDING",
+    "renderRevision": 3,
+    "privateSiteUpdate": "PASS"
+  },
+  "currentMotionVisualTrial": "../../ku-v01/motion-visual-v01/package.json",
+  "historicalPreviewDelivery": {
+    "kind": "PRIVATE_SITE_PREVIEW",
+    "state": "PRIVATE_SITE_PREVIEW_DEPLOYED",
+    "audience": "OWNER_ONLY",
+    "publicSiteRelease": false,
+    "privateAccessDetails": "Private Site project and conversation delivery; excluded from public repository"
+  },
+  "actualMotionVisualOutputs": [
+    {
+      "id": "H01-motion-visual-v01",
+      "kind": "presenter-free-motion-graphics",
+      "package": "../../ku-v01/motion-visual-v01/package.json",
+      "name": "H01-Hebun-Hareketli-Deneme-v01.mp4",
+      "sha256": "65c467fb6d89d01904d01241709e566fce32e502cb2ed0ea22f20258ba63e2cd",
+      "size": 4599664,
+      "storage": "PRIVATE_SITE_SOURCE_AND_HOSTED_PREVIEW",
+      "durationSeconds": 84,
+      "renderRevision": 3,
+      "state": "DRAFT_FOR_AUTHOR_REVIEW"
+    }
+  ]
 }

@@ -30,6 +30,7 @@ Mevcut işlevsel ve ilişkisel açıklamaların yaptığı ayrımlar korunur. He
 - [Özgün kurgu ana referansı](../ku-v01/presenter-stills-v01/cast-v01/characters-reference.webp): A solda, B sağda; ayrı yüzler ve sabit tek ana roller.
 - [Sunucu fotoğrafları klasörü](../ku-v01/presenter-stills-v01/): A / H01-C01 için P01 ve P02 sabit fotoğrafları; yeni yazar onayı henüz yok.
 - [Sunuculu sesli video denemesi](../ku-v01/presenter-cut-v01/README.md): aynı A / H01-C01 fotoğrafları ve mevcut 84 saniyelik Kurmancî sesle zamanlı MP4; sahibe özel HTTPS izleme sayfası ve English/Türkçe/Kapalı seçenekleri.
+- [Aktif sunucusuz hareketli görsel deneme](../ku-v01/motion-visual-v01/README.md): mevcut Kurmancî ses ve English/Türkçe/Kapalı altyazıyla yeni B01 örneği; sunucu iptal edildi.
 - `package.json`: dosya özetleri ve aşama durumu.
 
 İlk yapım yaklaşık 14–15 dakikalık bir giriş olarak seçildi; bu bütün anlatımın henüz ölçülmemiş tahminidir. Gerçek 84 saniyelik Kurmancî ses ve animatik yalnız kısa denemenin süresini verir. Daha sonraki üç derinleşme önerisi bu girişin anlaşılmasının ön koşulu değildir.
@@ -62,8 +63,8 @@ Kaynak, anlatım, senaryo ve üç sabit örnek korunur. Yazarın sürüme bağl�
 
 ## Sonraki somut adım
 
-[Sunuculu sesli video denemesi](../ku-v01/presenter-cut-v01/README.md) hazırdır. A / H01-C01 yalnız bilim/felsefe sunucusu olarak iki sabit fotoğrafıyla mevcut Kurmancî kayda eklendi. English / Türkçe / Kapalı seçimi bulunur; ses her seçimde Kurmancî kalır. B / H01-C02 bahçe bakım sorumlusu olarak korunur ve bu videoda sunucuya dönüştürülmez. Sahibe özel HTTPS izleme sayfasının dağıtımı doğrulandı; erişim bağlantısı konuşmadaki özel teslimde ve özel Site projesindedir. Gerçek tarayıcı oynatımı hesap girişi nedeniyle incelenemedi.
+Aktif [sunucusuz hareketli görsel deneme](../ku-v01/motion-visual-v01/README.md) üretildi: sekiz sahne, 84 saniye, mevcut Kurmancî kayıt ve English / Türkçe / Kapalı altyazı. Sahne içindeki su, yaprak/dal, zaman izi ve ilişki nesnelerinin hareketi gerçek r03 videoda incelendi. Aynı sahibe özel HTTPS izleme sayfasının güncellemesi dağıtım alındısıyla doğrulandı; özel erişim bağlantısı konuşmadaki teslimde ve özel Site projesindedir. Gerçek tarayıcı/cihaz kabulü doğrulanmadı.
 
-Yeni kurgunun yazar değerlendirmesi, doğal Kurmancî telaffuzu, çeviri ve altyazının konuşmayla anlamsal eşzamanlaması açıktır. Bu video sabit fotoğraf kurgusudur; hareketli oyunculuk veya dudak eşleme üretilmedi. Önceki metin ve onaylı grafikler yeniden başlatılmaz; aynı ses ve yüz referansları korunur. Tam anlatım kaydı, tam örnek paket, son kurgu ve genel yayın kararları açık kalır.
+[40. karar](../../../../docs/zanistarast-com/40-h01-presenter-free-motion-trial.md) yalnız güncel B01 örneğini `additionalTrialRevision: 1`, `parentPlanRevision: 1` olarak izler. Onaylı kaynak/metin/senaryo, mevcut ses ve ana plan1 kanıtları korunur. Portre, avatar ve dudak eşleme bu işin ön koşulu değildir; önceki sunucu seçimi ve fotoğrafları tarihî kayıttır. Yeni hareketli örneğin yazar kabulü, telaffuz, çeviri/anlamsal senkron, tam anlatım ve genel üretim/yayın kapıları açıktır.
 
 Yeni çalışma sohbetine [START-HERE.md](../../../START-HERE.md) verilir.

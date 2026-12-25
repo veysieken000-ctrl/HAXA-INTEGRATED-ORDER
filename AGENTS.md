@@ -14,6 +14,8 @@ Her yeni sohbet veya oturumda bu kapsamda işe başlamadan önce şu dosyaları 
 
 Güncel iş ve dosya yolları için [`zanistarast-com/START-HERE.md`](zanistarast-com/START-HERE.md) dosyasına da bak.
 
-Mevcut H01 özgün kurgu kadrosunda yazarın 2026-12-25 yönlendirmesi geçerlidir: farklı karakterler için farklı özgün yüzler üretilebilir. Her karakterin sabit kimliği, kendisine ait yüzü ve değişmeyen tek ana rolü korunur. Önceki zorunlu özel aile sunucusu referansı bu kurgu çalışma için ön koşul değildir; gerçek özel kişi kullanımı ancak açıkça seçildiğinde kendi yetki ve gizlilik koşullarıyla ele alınır. Ayrıntılar 39. karardadır.
+Güncel H01 denemesi, yazarın sonraki talimatıyla **sunucusuz hareketli grafik/pano/canlandırma ve mevcut Kurmancî dış ses** olarak hazırlanır. Portre, avatar ve dudak eşleme bu örneğin ön koşulu değildir. [40 — H01 sunucusuz hareketli deneme](docs/zanistarast-com/40-h01-presenter-free-motion-trial.md) ve START-HERE güncel yönü belirler; bitmiş metin, ses ve grafik hazırlıkları yeniden başlatılmaz.
+
+Önceki H01 kurgu kadrosu kararında farklı karakterler için farklı özgün yüzlere izin verilmişti. Gelecekte karakter kullanılırsa her karakterin sabit kimliği, kendisine ait yüzü ve değişmeyen tek ana rolü korunur. Gerçek özel kişi ancak açıkça seçildiğinde kendi yetki ve gizlilik koşullarıyla ele alınır. Ayrıntılar 39. karardadır.
 
 `.com` için ayrıntılı çalışma ve üretim yönergelerinin giriş noktası `zanistarast-com/AGENTS.md` dosyasıdır. Bu yönlendirme depo erişimi bulunan oturumlarda geçerlidir; başka sohbetlerde bu dosyalara erişildiği varsayılmaz.

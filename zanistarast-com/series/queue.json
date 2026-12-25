@@ -309,7 +309,9 @@
             "zanistarast-com/productions/H01/tr-v01/samples-v01/inceleme.html",
             "zanistarast-com/productions/H01/tr-v01/samples-v01/ORNEK-INCELEME.md",
             "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
-            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md"
+            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md",
+            "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+            "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/QA-REPORT.md"
           ]
         },
         "production": {
@@ -318,7 +320,9 @@
           "planRevision": 1,
           "evidence": [
             "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
-            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md"
+            "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/QA-REPORT.md",
+            "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+            "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/QA-REPORT.md"
           ]
         },
         "rasterast": {
@@ -596,6 +600,55 @@
             "previousFictionalCandidateId": "H01-C01"
           },
           "note": "Yazar sabit fotoğraflı kurguyu hareket beklentisi için kabul etmedi ve gerçek özel sunucu seçti. Özel kimlik kamuya yazılmaz. Önceki A kurgu adaydır; gerçek kişi olarak yeniden adlandırılmaz. Portre erişimi ve hareket aracı bağlantısı bekler; metin, ses, fotoğraflar ve bitmiş hazırlıklar korunur."
+        },
+        {
+          "event": "AUTHOR_CANCELLED_PRESENTER_AND_SELECTED_MOTION_GRAPHICS",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "additionalTrialRevision": 1,
+          "artifact": "docs/zanistarast-com/40-h01-presenter-free-motion-trial.md",
+          "trialPackage": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+          "completed": [
+            "formatDecisionRecorded",
+            "unchangedSourceAndExistingAudioReuseMapped"
+          ],
+          "pending": [
+            "motionVideoProduction",
+            "realFrameMotionReview",
+            "privateSiteUpdate",
+            "authorTrialReview",
+            "release"
+          ],
+          "note": "Current 84-second B01 sample is presenter-free narrated motion graphics. Portrait/avatar/lipsync/provider requirements are superseded and N/A for this trial. Preserve completed source/script/audio/cast history; no voice regeneration and no private identifiers in public records."
+        },
+        {
+          "event": "NO_PRESENTER_MOTION_VISUAL_SAMPLE_PRODUCED",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "additionalTrialRevision": 1,
+          "renderRevision": 3,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+          "review": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/QA-REPORT.md",
+          "completed": [
+            "84SecondEightSceneMotionVideo",
+            "unchanged3939AacPacketCopy",
+            "enTrTenCueRoundtrip",
+            "fullDecode",
+            "actualInSceneMotionReview",
+            "privateSiteUpdate"
+          ],
+          "pending": [
+            "browserDevicePlayback",
+            "nativePronunciation",
+            "captionSemanticSync",
+            "authorMotionTrialReview",
+            "fullSampleGate",
+            "finalMediaReview",
+            "release"
+          ],
+          "note": "Sunucusuz gerçek hareketli grafik/pano denemesi üretildi; aynı özel izleme sayfasının r03 güncellemesi dağıtım alındısıyla doğrulandı. Yeni ses veya yüz üretilmedi. Özel Site kimlikleri kamuya yazılmaz; bu genel .com yayını veya yazarın final kabulü değildir."
         }
       ],
       "conceptBindings": {
@@ -736,6 +789,10 @@
           "lipsync": "NOT_PRODUCED",
           "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
           "motionFollowup": {
+            "state": "NOT_APPLICABLE_SUPERSEDED_BY_NO_PRESENTER",
+            "reason": "Current trial uses no presenter or avatar."
+          },
+          "supersededMotionFollowup": {
             "state": "PENDING",
             "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
             "primaryRole": "narrator_presenter",
@@ -759,8 +816,64 @@
             "voiceCloneAuthorization": "NOT_GIVEN",
             "previousFictionalCandidateId": "H01-C01"
           }
+        },
+        {
+          "language": "kmr",
+          "sourceVersion": "v15-r01",
+          "sampleVersion": "motion-visual-v01",
+          "additionalTrialRevision": 1,
+          "parentPlanRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+          "state": "MOTION_VISUAL_SAMPLE_DRAFT_FOR_AUTHOR_REVIEW",
+          "presenterRequired": false,
+          "expectedDurationSeconds": 84,
+          "subtitleLanguages": [
+            "en",
+            "tr"
+          ],
+          "subtitleDefault": "en",
+          "subtitleOptions": [
+            "en",
+            "tr",
+            "off"
+          ],
+          "mediaStorage": "PRIVATE_SITE_PREVIEW",
+          "deliveryState": "PRIVATE_SITE_PREVIEW_DEPLOYED",
+          "authorReview": "PENDING",
+          "durationSeconds": 84,
+          "renderRevision": 3
         }
-      ]
+      ],
+      "activeTrial": {
+        "id": "H01-B01-motion-visual-v01",
+        "additionalTrialRevision": 1,
+        "parentPlanRevision": 1,
+        "scope": "CURRENT_84_SECOND_B01_SAMPLE",
+        "sourceVersion": "v15-r01",
+        "sourceScope": "H01 §§1–3.2; approved B01 excerpt",
+        "format": "NARRATED_MOTION_GRAPHICS_WITHOUT_PRESENTER",
+        "presenterRequired": false,
+        "expectedDurationSeconds": 84,
+        "expectedFrames": 2100,
+        "fps": 25,
+        "sceneCount": 8,
+        "audioLanguage": "kmr",
+        "audioReuse": "EXTRACT_EXISTING_AAC_STREAM_WITHOUT_REGENERATION",
+        "subtitleDefault": "en",
+        "subtitleOptions": [
+          "en",
+          "tr",
+          "off"
+        ],
+        "decision": "docs/zanistarast-com/40-h01-presenter-free-motion-trial.md",
+        "package": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/package.json",
+        "formatDecisionReview": "PASS_INTERNAL_SCOPE_REVIEW",
+        "formatReviewScope": "Current sample format and unchanged approved source/existing audio boundary only; no output acceptance",
+        "production": "SAMPLE_PRODUCED_FOR_AUTHOR_REVIEW",
+        "authorReview": "PENDING",
+        "renderRevision": 3,
+        "privateSiteUpdate": "PASS"
+      }
     },
     {
       "key": "[\"H02\",\"tr\"]",
