@@ -73,11 +73,12 @@
     "audioListening": "UNAVAILABLE_IN_ACTIVE_RUNTIME",
     "nativePronunciation": "PENDING",
     "captionSemanticSync": "PENDING",
-    "authorCutReview": "PENDING",
+    "authorCutReview": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
     "movingPerformance": "NOT_PRODUCED",
     "lipsync": "NOT_PRODUCED",
     "fullSampleGate": "PENDING",
-    "release": "PENDING"
+    "release": "PENDING",
+    "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT"
   },
   "delivery": {
     "kind": "PRIVATE_SITE_PREVIEW",
@@ -111,11 +112,11 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "5563c20c26ea8083684db2d735ef78a69a796c91b1c7ebe08be0065a43bdc769"
+      "sha256": "014ceef91b08a2d80e37febec42a96853f262f5598317885481d88b5da599a78"
     },
     {
       "path": "QA-REPORT.md",
-      "sha256": "4e524d7dff5b2f6af42e2cff3132afaeb61953a770ec34a5cc8edef07f1fdad7"
+      "sha256": "524fbcda1169ad2e63040a7287791cf322451c46e4ddb508c7f92347650770e8"
     },
     {
       "path": "build_presenter_cut.py",
@@ -137,5 +138,35 @@
       "path": "context.txt",
       "sha256": "6cc2fa50beeb77bc99dc0c313eb5193873e91bd04f320328664b2b414b7f8ac9"
     }
-  ]
+  ],
+  "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+  "authorFeedback": {
+    "date": "2026-12-25",
+    "state": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+    "note": "Sabit fotoğraflı kurgu hareketli sunucu gereksinimi için kabul edilmedi. Önceki dosya/teknik üretim ve dağıtım kayıtları korunur; yeni hareketli çıktı üretilmiş sayılmaz."
+  },
+  "motionFollowup": {
+    "state": "PENDING",
+    "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+    "primaryRole": "narrator_presenter",
+    "sceneDuties": [
+      "gardenIntroduction",
+      "conceptExplanation",
+      "chapterLinking"
+    ],
+    "authorizedPortraitAndProfileAccess": "PENDING",
+    "motionToolConnection": "PENDING",
+    "movingVideoProduction": "PENDING",
+    "lipsyncProduction": "PENDING",
+    "naturalMotionRequired": [
+      "lips",
+      "facialExpression",
+      "head",
+      "hands",
+      "body"
+    ],
+    "reuseExistingKurmanciAudio": true,
+    "voiceCloneAuthorization": "NOT_GIVEN",
+    "previousFictionalCandidateId": "H01-C01"
+  }
 }

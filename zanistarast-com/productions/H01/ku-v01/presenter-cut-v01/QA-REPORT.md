@@ -27,3 +27,13 @@ Ses Kurmancî; seçenekler English / Türkçe / Kapalı’dır. Altyazı seçimi
 ## Açık kabul noktaları
 
 H01-C01 iki fotoğrafta da yalnız sunucudur; B başka role geçirilmez. Bu sabit fotoğraf kurgusudur; hareketli oyunculuk veya dudak eşleme üretilmedi. Etkin çalışma biçiminde ses dinlenerek kelime/telaffuz değerlendirmesi yapılmadı. Doğal Kurmancî telaffuzu, çeviri, anlamsal altyazı senkronu ve yeni kurgunun yazar incelemesi PENDING kalır. Tam storyboardSample, production, Rasterast, release ve liveCheck açıktır. 84 saniye bütün anlatımın 14–15 dakikalık tahminini ölçülmüş süreye dönüştürmez.
+
+## 2026-12-25 yazar geri bildirimi — hareketli sunucu gerekiyor
+
+Bu iki sabit fotoğraflı kurgu, yazarın hareketli sunucu gereksinimi için kabul edilmedi: `staticPresenterCutAuthorAcceptance = NOT_ACCEPTED_FOR_MOTION_REQUIREMENT`. Gerçek MP4 dosyası, teknik üretim ve önceki dağıtım alındısı korunur; bu kayıtlar hareketli sunucu kabulü olarak sunulmaz.
+
+Yazarın güncel seçimi **yazarın seçtiği gerçek özel sunucu**dur. A / H01-C01 önceki kurgu aday olarak korunur; seçilen gerçek kişi diye yeniden adlandırılmaz. B / H01-C02 bakım rolünde ayrı kalır. Aktif kişinin tek ana rolü anlatıcı/sunucudur; bahçeyi tanıtma, kavramları açıklama ve bölümleri bağlama bu ana rolün sahne görevleridir.
+
+Sonraki aşama, erişime verilen yetkili portre/profil üzerinden aynı özel kişinin yüzünü koruyan; dudak, mimik, baş, el ve beden hareketleri doğal olan gerçek hareketli sunucu videosudur. Geçerli portre/profil erişimi ve hareket/dudak eşleme aracı bağlantısı şu an PENDING; hareketli video ve dudak eşleme henüz üretilmedi. Önceden verilmiş kullanım izni yeniden istenmez; gerekli özel başvuru materyalinin bu çalışma ortamına açılması beklenir.
+
+Mevcut Kurmancî kayıt, metin ve English/Türkçe/Kapalı altyazı hazırlığı korunur. Bu kurgu ses, seçilen gerçek kişinin kendi sesi veya ses klonu gibi sunulmaz; ses klonlama yetkisi varsayılmaz. Özel kişinin adı, yaşı, portresi ve özel referans kimlikleri kamu dosyalarına eklenmez.

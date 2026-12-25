@@ -563,6 +563,39 @@
             "release"
           ],
           "note": "Yazar sunucunun videoya eklenmesini ve siteden izlenecek deneme bağlantısını istedi. Aynı A / H01-C01 fotoğrafları zamanlı kurgulandı; yeni ses veya yüz üretilmedi. Özel deneme sayfasının dağıtımı doğrulandı. Hesap girişi nedeniyle gerçek tarayıcı oynatımı incelenemedi. Bu genel .com yayını veya son medya kabulü değildir; özel erişim kimlikleri kamu kaydında tutulmaz."
+        },
+        {
+          "event": "AUTHOR_MOTION_REQUIREMENT_AND_PRIVATE_PRESENTER_SELECTION_RECORDED",
+          "date": "2026-12-25",
+          "sourceVersion": "v15-r01",
+          "planRevision": 1,
+          "artifact": "zanistarast-com/productions/H01/ku-v01/presenter-cut-v01/package.json",
+          "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+          "motionFollowup": {
+            "state": "PENDING",
+            "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+            "primaryRole": "narrator_presenter",
+            "sceneDuties": [
+              "gardenIntroduction",
+              "conceptExplanation",
+              "chapterLinking"
+            ],
+            "authorizedPortraitAndProfileAccess": "PENDING",
+            "motionToolConnection": "PENDING",
+            "movingVideoProduction": "PENDING",
+            "lipsyncProduction": "PENDING",
+            "naturalMotionRequired": [
+              "lips",
+              "facialExpression",
+              "head",
+              "hands",
+              "body"
+            ],
+            "reuseExistingKurmanciAudio": true,
+            "voiceCloneAuthorization": "NOT_GIVEN",
+            "previousFictionalCandidateId": "H01-C01"
+          },
+          "note": "Yazar sabit fotoğraflı kurguyu hareket beklentisi için kabul etmedi ve gerçek özel sunucu seçti. Özel kimlik kamuya yazılmaz. Önceki A kurgu adaydır; gerçek kişi olarak yeniden adlandırılmaz. Portre erişimi ve hareket aracı bağlantısı bekler; metin, ses, fotoğraflar ve bitmiş hazırlıklar korunur."
         }
       ],
       "conceptBindings": {
@@ -698,9 +731,34 @@
           ],
           "mediaStorage": "PRIVATE_SITE_PREVIEW",
           "deliveryState": "PRIVATE_SITE_PREVIEW_DEPLOYED",
-          "authorReview": "PENDING",
+          "authorReview": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
           "movingPerformance": "NOT_PRODUCED",
-          "lipsync": "NOT_PRODUCED"
+          "lipsync": "NOT_PRODUCED",
+          "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+          "motionFollowup": {
+            "state": "PENDING",
+            "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+            "primaryRole": "narrator_presenter",
+            "sceneDuties": [
+              "gardenIntroduction",
+              "conceptExplanation",
+              "chapterLinking"
+            ],
+            "authorizedPortraitAndProfileAccess": "PENDING",
+            "motionToolConnection": "PENDING",
+            "movingVideoProduction": "PENDING",
+            "lipsyncProduction": "PENDING",
+            "naturalMotionRequired": [
+              "lips",
+              "facialExpression",
+              "head",
+              "hands",
+              "body"
+            ],
+            "reuseExistingKurmanciAudio": true,
+            "voiceCloneAuthorization": "NOT_GIVEN",
+            "previousFictionalCandidateId": "H01-C01"
+          }
         }
       ]
     },

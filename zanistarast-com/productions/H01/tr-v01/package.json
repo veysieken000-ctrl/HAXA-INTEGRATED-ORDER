@@ -103,7 +103,7 @@
     "authorGraphicSamplesReview": "PASS",
     "rehearsalAuthorization": "PASS",
     "script": "PASS",
-    "presenterReferenceAccess": "PASS",
+    "presenterReferenceAccess": "PENDING",
     "readingVoiceSelection": "PASS",
     "rehearsalExcerptPrepared": "PASS",
     "emptySetImageProduced": "PASS",
@@ -116,9 +116,12 @@
     "authorStillReview": "PENDING",
     "presenterCutVideoProduced": "PASS",
     "presenterCutTechnicalReview": "PASS",
-    "presenterCutAuthorReview": "PENDING",
+    "presenterCutAuthorReview": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
     "presenterCutBrowserReview": "UNVERIFIED_AUTHORIZATION_BLOCKED",
-    "privateSiteDeployment": "PASS"
+    "privateSiteDeployment": "PASS",
+    "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+    "movingPresenterProduction": "PENDING",
+    "lipsyncProduction": "PENDING"
   },
   "actualMediaOutputs": [
     {
@@ -196,7 +199,7 @@
     },
     {
       "path": "rehearsal-v01/rehearsal.json",
-      "sha256": "5aa2f238072b11dfa8026d8e9ce7e6c1089f7ba4485772623571952ab9536b3a"
+      "sha256": "8e39e5549b88f3cb5c172f05744c580f2ae260decfe6c27fc5077e17ed4f6068"
     },
     {
       "path": "rehearsal-v01/bahce-mekan-v01.webp",
@@ -289,10 +292,10 @@
     ]
   },
   "rehearsal": {
-    "state": "FICTIONAL_PRESENTER_CUT_PRODUCED_FOR_REVIEW",
+    "state": "MOTION_PRESENTER_REFERENCE_AND_TOOL_PENDING",
     "authorization": "AUTHOR-APPROVAL.md",
     "readingVoiceSelection": "PASS",
-    "presenterReferenceAccess": "PASS",
+    "presenterReferenceAccess": "PENDING",
     "actualReadingRecording": "KU_SAMPLE_PRODUCED",
     "actualPresenterSample": "TIMED_PRESENTER_STILLS_VIDEO_PRODUCED_FOR_REVIEW",
     "measuredDurationSeconds": 84.0,
@@ -307,24 +310,50 @@
     "measuredDurationScope": "Short Kurmancî sample only, not full narrative",
     "currentSample": "../ku-v01/audio-sample-v01/package.json",
     "currentCut": "../ku-v01/presenter-cut-v01/package.json",
-    "presenterReferenceKind": "FICTIONAL_GENERATED_REFERENCE",
+    "presenterReferenceKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
     "actualPresenterMotion": "NOT_PRODUCED",
     "currentPresenterStills": "../ku-v01/presenter-stills-v01/package.json",
     "castRegistry": "../../../cast/characters.json",
-    "presenterCharacterId": "H01-C01",
-    "presenterPrimaryRole": "science_philosophy_presenter",
     "supportingCharacterId": "H01-C02",
     "supportingPrimaryRole": "garden_caretaker",
     "staticPhotoReviewScope": "INTERNAL_STATIC_PHOTO_REVIEW_ONLY",
     "authorStillReview": "PENDING",
     "updatedDate": "2026-12-25",
-    "presenterRoleLabelTR": "bilim/felsefe sunucusu",
+    "presenterRoleLabelTR": "anlatıcı/sunucu",
     "supportingRoleLabelTR": "bahçe bakım sorumlusu",
     "previousGardenCut": "../ku-v01/cut-sample-v01/package.json",
     "currentPresenterCut": "../ku-v01/presenter-cut-v01/package.json",
     "lipsync": "NOT_PRODUCED",
     "previewDeliveryState": "PRIVATE_SITE_PREVIEW_DEPLOYED",
-    "authorPresenterCutReview": "PENDING"
+    "authorPresenterCutReview": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+    "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+    "motionFollowup": {
+      "state": "PENDING",
+      "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+      "primaryRole": "narrator_presenter",
+      "sceneDuties": [
+        "gardenIntroduction",
+        "conceptExplanation",
+        "chapterLinking"
+      ],
+      "authorizedPortraitAndProfileAccess": "PENDING",
+      "motionToolConnection": "PENDING",
+      "movingVideoProduction": "PENDING",
+      "lipsyncProduction": "PENDING",
+      "naturalMotionRequired": [
+        "lips",
+        "facialExpression",
+        "head",
+        "hands",
+        "body"
+      ],
+      "reuseExistingKurmanciAudio": true,
+      "voiceCloneAuthorization": "NOT_GIVEN",
+      "previousFictionalCandidateId": "H01-C01"
+    },
+    "historicalFictionalPresenterCharacterId": "H01-C01",
+    "historicalFictionalPresenterPrimaryRole": "science_philosophy_presenter",
+    "presenterPrimaryRole": "narrator_presenter"
   },
   "languagePreference": {
     "narration": "kmr",

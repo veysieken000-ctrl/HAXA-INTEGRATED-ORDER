@@ -5,7 +5,7 @@
   "scriptVersion": "tr-v01",
   "scriptSha256": "51cc7f9298f3ec182ce7d98426148592911534f8078485d255695a3fe326a0f1",
   "rehearsalVersion": "rehearsal-v01",
-  "state": "FICTIONAL_PRESENTER_CUT_PRODUCED_FOR_REVIEW",
+  "state": "MOTION_PRESENTER_REFERENCE_AND_TOOL_PENDING",
   "date": "2026-12-24",
   "wordCount": 122,
   "estimatedDurationSeconds": 64,
@@ -46,7 +46,7 @@
     }
   ],
   "voiceState": "EXISTING_KU_AUDIO_SAMPLE_REUSE",
-  "presenterReferenceState": "FICTIONAL_GENERATED_REFERENCE",
+  "presenterReferenceState": "AUTHOR_SELECTED_PRIVATE_REFERENCE_PENDING",
   "background": {
     "file": "bahce-mekan-v01.webp",
     "sha256": "5cf25118c61c518c6aea0dbe50c9ae0fa3f56cc0e708e475e202ec0f5b3edd0d",
@@ -112,7 +112,7 @@
     "captionSync": "PENDING",
     "sampleReview": "PENDING",
     "publication": "PENDING",
-    "presenterReferenceAccess": "PASS",
+    "presenterReferenceAccess": "PENDING",
     "stillPhotoSampleProduced": "PASS",
     "authorStillReview": "PENDING",
     "storyboardSample": "PENDING",
@@ -120,9 +120,12 @@
     "release": "PENDING",
     "presenterCutVideoProduced": "PASS",
     "presenterCutTechnicalReview": "PASS",
-    "presenterCutAuthorReview": "PENDING",
+    "presenterCutAuthorReview": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
     "presenterCutBrowserReview": "UNVERIFIED_AUTHORIZATION_BLOCKED",
-    "privateSiteDeployment": "PASS"
+    "privateSiteDeployment": "PASS",
+    "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+    "movingPresenterProduction": "PENDING",
+    "lipsyncProduction": "PENDING"
   },
   "videoToolState": "STILL_PHOTO_VIDEO_EDIT_PRODUCED",
   "history": [
@@ -144,6 +147,55 @@
   "currentCutSample": "../../ku-v01/presenter-cut-v01/package.json",
   "currentPresenterStills": "../../ku-v01/presenter-stills-v01/package.json",
   "presenterReference": {
+    "kind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+    "access": "PENDING",
+    "primaryRole": "narrator_presenter",
+    "identityStorage": "AUTHORIZED_PRIVATE_PACKAGE_ONLY"
+  },
+  "staticPhotoReview": {
+    "state": "PASS",
+    "scope": "INTERNAL_STATIC_PHOTO_REVIEW_ONLY",
+    "date": "2026-12-25",
+    "finding": "A yüz/saç/sakal/yaş bağlamı/kıyafet tutarlı; B ayrı yüz. Belirgin statik kimlik engeli görülmedi.",
+    "limitation": "Independent still generations; exact scene geometry, optical zoom, moving performance and lipsync are not established."
+  },
+  "actualPresenterMotion": "NOT_PRODUCED",
+  "currentPresenterCut": "../../ku-v01/presenter-cut-v01/package.json",
+  "previousGardenCut": "../../ku-v01/cut-sample-v01/package.json",
+  "movingPresenterToolState": "AWAITING_CONNECTION",
+  "previewDelivery": {
+    "kind": "PRIVATE_SITE_PREVIEW",
+    "state": "PRIVATE_SITE_PREVIEW_DEPLOYED",
+    "audience": "OWNER_ONLY",
+    "publicSiteRelease": false,
+    "privateAccessDetails": "Private Site project and conversation delivery; excluded from public repository"
+  },
+  "staticPresenterCutAuthorAcceptance": "NOT_ACCEPTED_FOR_MOTION_REQUIREMENT",
+  "motionFollowup": {
+    "state": "PENDING",
+    "presenterKind": "AUTHOR_SELECTED_REAL_PRIVATE_PRESENTER",
+    "primaryRole": "narrator_presenter",
+    "sceneDuties": [
+      "gardenIntroduction",
+      "conceptExplanation",
+      "chapterLinking"
+    ],
+    "authorizedPortraitAndProfileAccess": "PENDING",
+    "motionToolConnection": "PENDING",
+    "movingVideoProduction": "PENDING",
+    "lipsyncProduction": "PENDING",
+    "naturalMotionRequired": [
+      "lips",
+      "facialExpression",
+      "head",
+      "hands",
+      "body"
+    ],
+    "reuseExistingKurmanciAudio": true,
+    "voiceCloneAuthorization": "NOT_GIVEN",
+    "previousFictionalCandidateId": "H01-C01"
+  },
+  "historicalFictionalPresenterReference": {
     "kind": "FICTIONAL_GENERATED_REFERENCE",
     "access": "PASS",
     "registry": "../../../../cast/characters.json",
@@ -165,23 +217,5 @@
         "roleLabelTR": "bahçe bakım sorumlusu"
       }
     ]
-  },
-  "staticPhotoReview": {
-    "state": "PASS",
-    "scope": "INTERNAL_STATIC_PHOTO_REVIEW_ONLY",
-    "date": "2026-12-25",
-    "finding": "A yüz/saç/sakal/yaş bağlamı/kıyafet tutarlı; B ayrı yüz. Belirgin statik kimlik engeli görülmedi.",
-    "limitation": "Independent still generations; exact scene geometry, optical zoom, moving performance and lipsync are not established."
-  },
-  "actualPresenterMotion": "NOT_PRODUCED",
-  "currentPresenterCut": "../../ku-v01/presenter-cut-v01/package.json",
-  "previousGardenCut": "../../ku-v01/cut-sample-v01/package.json",
-  "movingPresenterToolState": "AWAITING_CONNECTION",
-  "previewDelivery": {
-    "kind": "PRIVATE_SITE_PREVIEW",
-    "state": "PRIVATE_SITE_PREVIEW_DEPLOYED",
-    "audience": "OWNER_ONLY",
-    "publicSiteRelease": false,
-    "privateAccessDetails": "Private Site project and conversation delivery; excluded from public repository"
   }
 }
