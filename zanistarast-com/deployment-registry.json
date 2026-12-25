@@ -44,9 +44,26 @@
   },
   "plannedCustomDomain": {
     "url": "https://zanistarast.com",
-    "status": "NOT_CONNECTED_TO_THIS_DEPLOYMENT",
+    "status": "ADDED_DNS_PENDING_NOT_ACTIVE",
     "ownershipAndExternalDns": "NOT_VERIFIED",
-    "customDomainsOnThisDeployment": []
+    "customDomainsOnThisDeployment": [
+      "zanistarast.com"
+    ],
+    "providerStatus": "pending",
+    "sslStatus": "pending_validation",
+    "domainAttachmentAuthorized": true,
+    "domainPurchaseInitiated": false,
+    "registrationLookup": {
+      "checkedDate": "2026-12-25",
+      "result": "NO_RECORD_FOUND_PENDING_OWNER_CONFIRMATION",
+      "verisignRdapHttpStatus": 404,
+      "googleDnsStatus": "NXDOMAIN",
+      "cloudflareDnsStatus": "NXDOMAIN",
+      "registrar": "UNKNOWN",
+      "scope": "Public lookups found no registration/delegation record; availability and ownership are not confirmed."
+    },
+    "nextStep": "Confirm prior domain purchase and registrar, or arrange separately authorized registration; then configure issued DNS records and verify TLS.",
+    "activeCustomDomainPlaybackVerified": false
   },
   "researchSourceSite": {
     "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/",
