@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "publicNarrativeVersion": "tr-v01",
+  "parentVisualVersion": "motion-visual-v01-r03",
+  "localizationVersion": "three-language-v01",
+  "sourceAuthor": "Veysi Eken",
+  "scientificSourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+  "sourceLocator": "§§1–3.2",
+  "sourceFiles": {
+    "narrationTranscript": "zanistarast-com/productions/H01/ku-v01/audio-sample-v01/script.json",
+    "turkishPublicNarration": "zanistarast-com/productions/H01/tr-v01/ANLATIM-METNI.md §1 paragraphs 1, 3, 4 and 5",
+    "cueTimingAndEnTr": "zanistarast-com/productions/H01/ku-v01/motion-visual-v01/captions-source.json",
+    "graphicKeyset": "renderer/visual-keys.json"
+  },
+  "sourceDigests": {
+    "scriptSha256": "8089e72b7d5b4458c4430c122c49a0cdbaedf2649de14fd79d0c677f975cc29a",
+    "captionsSha256": "55300e6e2525449fe20ffa705693ae92972dbe1cfb2e9c16d57c465420a5e614"
+  },
+  "timing": {
+    "referenceDurationSeconds": 84,
+    "referenceLanguage": "ku",
+    "state": "EXISTING_KU_CUE_TIMES_RETAINED_TR_EN_NEW_RECORDINGS_PENDING",
+    "newTrEnActualDurationsMeasured": false,
+    "note": "All 10 original cue starts and ends are preserved as the 84-second reference rhythm. Actual TR/EN speech and caption/graphic synchronisation must be measured against their new recordings; these reference times are not a listening-based approval."
+  },
+  "narrationSections": [
+    {
+      "id": "P01",
+      "start": 0,
+      "end": 23.3,
+      "cues": [
+        "K01",
+        "K02",
+        "K03"
+      ]
+    },
+    {
+      "id": "P02",
+      "start": 23.3,
+      "end": 43.4,
+      "cues": [
+        "K04",
+        "K05"
+      ]
+    },
+    {
+      "id": "P03",
+      "start": 43.4,
+      "end": 65.2,
+      "cues": [
+        "K06",
+        "K07",
+        "K08"
+      ]
+    },
+    {
+      "id": "P04",
+      "start": 65.2,
+      "end": 84,
+      "cues": [
+        "K09",
+        "K10"
+      ]
+    }
+  ],
+  "scope": {
+    "kind": "SOURCE_BOUND_SHORT_PUBLIC_NARRATIVE_EXCERPT",
+    "newScientificClaims": false,
+    "sameEightScenes": true,
+    "kurmanciAudioPolicy": "REUSE_EXISTING_RECORDING_NO_REGENERATION",
+    "properNamesAndIdentifiers": [
+      "HEBÛN",
+      "Hebûn",
+      "Ehad",
+      "Öz",
+      "Tek",
+      "Yek",
+      "Veysi Eken",
+      "H01",
+      "v15-r01",
+      "A",
+      "B",
+      "§§1–3.2"
+    ],
+    "note": "TR is the previously approved public-narration excerpt. EN and KU reuse the existing sample translations without rewriting the narration. The academic abstracts are not being read. Ontological proposal, conceptual representation, local physical support, individual belonging and responsibility retain their existing separate roles; translated graphics do not establish empirical proof. New translation/pronunciation/final-release approvals are not inferred."
+  },
+  "locales": {
+    "tr": {
+      "name": "Türkçe",
+      "narrationLanguage": "tr",
+      "narrationState": "UNCHANGED_EXISTING_CUE_TEXT",
+      "narrationWordCount": 122,
+      "narration": [
+        {
+          "id": "K01",
+          "start": 0.72,
+          "end": 10.448,
+          "text": "Bir bahçede iki ağaç düşünün. Aynı topraktan besleniyor, aynı kanaldan su alıyorlar."
+        },
+        {
+          "id": "K02",
+          "start": 10.87,
+          "end": 17.249,
+          "text": "Dalları birbirine uzanmış. Birlikte geniş bir gölge oluşturuyorlar."
+        },
+        {
+          "id": "K03",
+          "start": 17.675,
+          "end": 23.105,
+          "text": "Yine de her birinin kendi kökü, kendi gelişimi ve kendi geçmişi var."
+        },
+        {
+          "id": "K04",
+          "start": 23.39,
+          "end": 31.048,
+          "text": "Bahçeye bakan insan da değişiyor. Öğreniyor, güçleniyor, bazen bir yetisini kaybediyor."
+        },
+        {
+          "id": "K05",
+          "start": 31.84,
+          "end": 42.834,
+          "text": "Yıllar önce verdiği bir söz, bugün de onun verdiği söz olarak kalabiliyor. Hem değişimi hem bu aidiyeti birlikte anlamamız gerekiyor."
+        },
+        {
+          "id": "K06",
+          "start": 43.762,
+          "end": 46.974,
+          "text": "Hebûn'un ana meselesi burada başlıyor:"
+        },
+        {
+          "id": "K07",
+          "start": 47.496,
+          "end": 55.525,
+          "text": "Aynı kurucu kaynağa bağlı varlıkların her biri nasıl kendine özgü bir varlık olur?"
+        },
+        {
+          "id": "K08",
+          "start": 56.11,
+          "end": 65.009,
+          "text": "Parçaları ve ilişkileri nasıl bir bütün oluşturur? Değişim boyunca hangi varlığın devam ettiğini nasıl araştırırız?"
+        },
+        {
+          "id": "K09",
+          "start": 65.341,
+          "end": 72.057,
+          "text": "Bu sorular, bir insanın ne yaptığını ve neden sorumlu olduğunu değerlendirirken de karşımıza çıkar."
+        },
+        {
+          "id": "K10",
+          "start": 73.08,
+          "end": 81.591,
+          "text": "Hebûn, varlığın kaynağını, bireyin tekilliğini, bütünlüğünü ve sorumluluğunu aynı çerçevede düşünmeyi önerir."
+        }
+      ],
+      "visuals": {
+        "Aynı destek, ayrı ağaçlar": "Aynı destek, ayrı ağaçlar",
+        "Dallar uzanır, gölge ortaklaşır": "Dallar uzanır, gölge ortaklaşır",
+        "Her ağacın kendi izi": "Her ağacın kendi izi",
+        "Değişen yetiler, aynı kişi": "Değişen yetiler, aynı kişi",
+        "Sözün aidiyeti ve zaman izi": "Sözün aidiyeti ve zaman izi",
+        "Ortak kaynakla ayrı varlık nasıl düşünülür?": "Ortak kaynakla ayrı varlık nasıl düşünülür?",
+        "Bütünlük ve devamlılık nasıl araştırılır?": "Bütünlük ve devamlılık nasıl araştırılır?",
+        "Eylem ve sorumluluk soruları": "Eylem ve sorumluluk soruları",
+        "Ortak toprak ve su, yerel destek ilişkisidir.": "Ortak toprak ve su, yerel destek ilişkisidir.",
+        "Ortak etki, ayrı ağaçların yerini tutmaz.": "Ortak etki, ayrı ağaçların yerini tutmaz.",
+        "Ayrı kökler · ayrı gelişim · ayrı geçmiş": "Ayrı kökler · ayrı gelişim · ayrı geçmiş",
+        "Aynı kişi": "Aynı kişi",
+        "Öğrenme": "Öğrenme",
+        "Güçlenme": "Güçlenme",
+        "Bazen yeti kaybı · kimlik kaybı sonucu çizilmez": "Bazen yeti kaybı · kimlik kaybı sonucu çizilmez",
+        "Simgesel bir yeti değişimi örneği": "Simgesel bir yeti değişimi örneği",
+        "Önce": "Önce",
+        "Bugün": "Bugün",
+        "Bu örnekte, eski sözün aynı kişiye aidiyeti izlenir.": "Bu örnekte, eski sözün aynı kişiye aidiyeti izlenir.",
+        "Bu varlık": "Bu varlık",
+        "Öteki varlık": "Öteki varlık",
+        "Kurucu kaynakla ilişki sorusu": "Kurucu kaynakla ilişki sorusu",
+        "Hebûn’un ontolojik kaynak ilişkisi önerisi": "Hebûn’un ontolojik kaynak ilişkisi önerisi",
+        "Parça · ilişki · bütün": "Parça · ilişki · bütün",
+        "Devamlılık için iz araştırılır.": "Devamlılık için iz araştırılır.",
+        "Hangi bilgiye dayanarak değerlendiriyoruz?": "Hangi bilgiye dayanarak değerlendiriyoruz?",
+        "Bilgi?": "Bilgi?",
+        "İmkân?": "İmkân?",
+        "Tercih?": "Tercih?",
+        "Eylem?": "Eylem?",
+        "Sorumluluk?": "Sorumluluk?",
+        "Sorumluluk için koşulları ve dayanakları araştırmak": "Sorumluluk için koşulları ve dayanakları araştırmak",
+        "Kaynak": "Kaynak",
+        "Tekillik": "Tekillik",
+        "Bütünlük": "Bütünlük",
+        "Sorumluluk": "Sorumluluk",
+        "Hebûn’un aynı çerçevede düşünme önerisi": "Hebûn’un aynı çerçevede düşünme önerisi",
+        "Soruyu ve dayanağını birlikte araştırmak": "Soruyu ve dayanağını birlikte araştırmak",
+        "Hebûn’un kavramsal çerçeve önerisi": "Hebûn’un kavramsal çerçeve önerisi",
+        "Kaynak · tekillik · bütünlük · sorumluluk": "Kaynak · tekillik · bütünlük · sorumluluk",
+        "Kavramsal temsil": "Kavramsal temsil"
+      },
+      "visualTranslationReview": "UNCHANGED_R03_GRAPHIC_TEXT",
+      "speechPronunciationReview": "PENDING",
+      "semanticSyncReview": "PENDING"
+    },
+    "en": {
+      "name": "English",
+      "narrationLanguage": "en",
+      "narrationState": "UNCHANGED_EXISTING_CUE_TEXT",
+      "narrationWordCount": 156,
+      "narration": [
+        {
+          "id": "K01",
+          "start": 0.72,
+          "end": 10.448,
+          "text": "Imagine two trees in a garden. They draw nourishment from the same soil and water from the same channel."
+        },
+        {
+          "id": "K02",
+          "start": 10.87,
+          "end": 17.249,
+          "text": "Their branches reach towards each other. Together they form a broad shade."
+        },
+        {
+          "id": "K03",
+          "start": 17.675,
+          "end": 23.105,
+          "text": "Yet each tree has its own roots, growth and history."
+        },
+        {
+          "id": "K04",
+          "start": 23.39,
+          "end": 31.048,
+          "text": "The person tending the garden changes too. They learn, grow stronger and sometimes lose an ability."
+        },
+        {
+          "id": "K05",
+          "start": 31.84,
+          "end": 42.834,
+          "text": "A promise they made years ago can remain their promise today. We need to understand both change and the fact that it remains theirs."
+        },
+        {
+          "id": "K06",
+          "start": 43.762,
+          "end": 46.974,
+          "text": "This is where Hebûn's central question begins:"
+        },
+        {
+          "id": "K07",
+          "start": 47.496,
+          "end": 55.525,
+          "text": "How does each being that depends on the same constitutive source have its own distinct existence?"
+        },
+        {
+          "id": "K08",
+          "start": 56.11,
+          "end": 65.009,
+          "text": "How do its parts and relationships form a whole? How do we investigate which being continues through change?"
+        },
+        {
+          "id": "K09",
+          "start": 65.341,
+          "end": 72.057,
+          "text": "These questions also arise when we assess what a person has done and what they are responsible for."
+        },
+        {
+          "id": "K10",
+          "start": 73.08,
+          "end": 81.591,
+          "text": "Hebûn proposes considering the source of being, individual singularity, wholeness and responsibility within the same framework."
+        }
+      ],
+      "visuals": {
+        "Aynı destek, ayrı ağaçlar": "Shared support, separate trees",
+        "Dallar uzanır, gölge ortaklaşır": "Branches extend; shade is shared",
+        "Her ağacın kendi izi": "Each tree has its own trace",
+        "Değişen yetiler, aynı kişi": "Changing abilities, the same person",
+        "Sözün aidiyeti ve zaman izi": "A promise and its trace over time",
+        "Ortak kaynakla ayrı varlık nasıl düşünülür?": "How do we consider distinct beings with a common source?",
+        "Bütünlük ve devamlılık nasıl araştırılır?": "How do we investigate wholeness and continuity?",
+        "Eylem ve sorumluluk soruları": "Questions of action and responsibility",
+        "Ortak toprak ve su, yerel destek ilişkisidir.": "Shared soil and water provide local support.",
+        "Ortak etki, ayrı ağaçların yerini tutmaz.": "A shared effect does not replace the separate trees.",
+        "Ayrı kökler · ayrı gelişim · ayrı geçmiş": "Separate roots · separate growth · separate histories",
+        "Aynı kişi": "Same person",
+        "Öğrenme": "Learning",
+        "Güçlenme": "Growing stronger",
+        "Bazen yeti kaybı · kimlik kaybı sonucu çizilmez": "Sometimes an ability is lost · no loss of identity is inferred",
+        "Simgesel bir yeti değişimi örneği": "A symbolic example of changing ability",
+        "Önce": "Earlier",
+        "Bugün": "Today",
+        "Bu örnekte, eski sözün aynı kişiye aidiyeti izlenir.": "In this example, we trace the earlier promise to the same person.",
+        "Bu varlık": "This being",
+        "Öteki varlık": "The other being",
+        "Kurucu kaynakla ilişki sorusu": "The question of a constitutive source relationship",
+        "Hebûn’un ontolojik kaynak ilişkisi önerisi": "Hebûn’s proposed ontological source relationship",
+        "Parça · ilişki · bütün": "Part · relationship · whole",
+        "Devamlılık için iz araştırılır.": "Traces are investigated for continuity.",
+        "Hangi bilgiye dayanarak değerlendiriyoruz?": "What information grounds our assessment?",
+        "Bilgi?": "Knowledge?",
+        "İmkân?": "Opportunity?",
+        "Tercih?": "Choice?",
+        "Eylem?": "Action?",
+        "Sorumluluk?": "Responsibility?",
+        "Sorumluluk için koşulları ve dayanakları araştırmak": "Investigating the conditions and grounds of responsibility",
+        "Kaynak": "Source",
+        "Tekillik": "Singularity",
+        "Bütünlük": "Wholeness",
+        "Sorumluluk": "Responsibility",
+        "Hebûn’un aynı çerçevede düşünme önerisi": "Hebûn proposes considering these within one framework",
+        "Soruyu ve dayanağını birlikte araştırmak": "Investigating the question and its grounds together",
+        "Hebûn’un kavramsal çerçeve önerisi": "Hebûn’s proposed conceptual framework",
+        "Kaynak · tekillik · bütünlük · sorumluluk": "Source · singularity · wholeness · responsibility",
+        "Kavramsal temsil": "Conceptual representation"
+      },
+      "visualTranslationReview": "DRAFT_FOR_AUTHOR_REVIEW",
+      "speechPronunciationReview": "PENDING",
+      "semanticSyncReview": "PENDING"
+    },
+    "ku": {
+      "name": "Kurmancî",
+      "narrationLanguage": "kmr",
+      "narrationState": "UNCHANGED_EXISTING_NARRATION_TRANSCRIPT",
+      "narrationWordCount": 176,
+      "narration": [
+        {
+          "id": "K01",
+          "start": 0.72,
+          "end": 10.448,
+          "text": "Di baxçeyekê de du daran bînin ber çavên xwe. Her du ji heman axê xwarinê digirin û ji heman kanalê av digirin."
+        },
+        {
+          "id": "K02",
+          "start": 10.87,
+          "end": 17.249,
+          "text": "Şaxên wan ber bi hev ve dirêj bûne û bi hev re siyeke berfireh çêdikin."
+        },
+        {
+          "id": "K03",
+          "start": 17.675,
+          "end": 23.105,
+          "text": "Lê her dar xwedî rehên xwe, pêşketina xwe û dîroka xwe ye."
+        },
+        {
+          "id": "K04",
+          "start": 23.39,
+          "end": 31.048,
+          "text": "Kesê ku lênêrîna baxçeyê dike jî diguhere. Hîn dibe, bihêz dibe û carinan şiyaneke xwe winda dike."
+        },
+        {
+          "id": "K05",
+          "start": 31.84,
+          "end": 42.834,
+          "text": "Soza ku bi salan berê daye, îro jî dikare wek soza wî bimîne. Divê em hem guherînê hem jî vê aîdiyetê bi hev re fêm bikin."
+        },
+        {
+          "id": "K06",
+          "start": 43.762,
+          "end": 46.974,
+          "text": "Pirsa sereke ya Hebûnê li vir dest pê dike:"
+        },
+        {
+          "id": "K07",
+          "start": 47.496,
+          "end": 55.525,
+          "text": "Ji heyînên ku bi heman çavkaniya sazker ve girêdayî ne, her yek çawa dibe heyîneke ji xwe re taybet?"
+        },
+        {
+          "id": "K08",
+          "start": 56.11,
+          "end": 65.009,
+          "text": "Parçe û têkiliyên wê çawa yekparebûnekê pêk tînin? Di nav guherînê de, em çawa lêkolîn dikin ka kîjan heyîn didome?"
+        },
+        {
+          "id": "K09",
+          "start": 65.341,
+          "end": 72.057,
+          "text": "Dema em dinirxînin ku mirovekî çi kiriye û ji çi berpirsiyar e, ev pirs dîsa derdikevin pêşiya me."
+        },
+        {
+          "id": "K10",
+          "start": 73.08,
+          "end": 81.591,
+          "text": "Hebûn pêşniyar dike ku em çavkaniya heyînê, tekîtiya bireyî, yekparebûn û berpirsiyariya wî di heman çarçoveyê de bifikirin."
+        }
+      ],
+      "visuals": {
+        "Aynı destek, ayrı ağaçlar": "Desteka hevpar, darên cuda",
+        "Dallar uzanır, gölge ortaklaşır": "Şax dirêj dibin, sî hevpar dibe",
+        "Her ağacın kendi izi": "Şopa taybet a her darê",
+        "Değişen yetiler, aynı kişi": "Şiyan diguherin, kes heman dimîne",
+        "Sözün aidiyeti ve zaman izi": "Aîdiyeta sozê û şopa demê",
+        "Ortak kaynakla ayrı varlık nasıl düşünülür?": "Em çavkaniya hevpar û heyînên cuda çawa bi hev re fêm dikin?",
+        "Bütünlük ve devamlılık nasıl araştırılır?": "Yekparebûn û berdewamî çawa tên lêkolînkirin?",
+        "Eylem ve sorumluluk soruları": "Kiryar û berpirsiyarî: pirsên lêkolînê",
+        "Ortak toprak ve su, yerel destek ilişkisidir.": "Axa hevpar û av desteka herêmî dabîn dikin.",
+        "Ortak etki, ayrı ağaçların yerini tutmaz.": "Bandora hevpar cihê darên cuda nagire.",
+        "Ayrı kökler · ayrı gelişim · ayrı geçmiş": "Rehên cuda · pêşketinên cuda · dîrokên cuda",
+        "Aynı kişi": "Heman kes",
+        "Öğrenme": "Hînbûn",
+        "Güçlenme": "Bihêzbûn",
+        "Bazen yeti kaybı · kimlik kaybı sonucu çizilmez": "Carinan şiyan winda dibe · encama windabûna nasnameyê nayê derxistin",
+        "Simgesel bir yeti değişimi örneği": "Mînakeke sembolîk a guherîna şiyanê",
+        "Önce": "Berê",
+        "Bugün": "Îro",
+        "Bu örnekte, eski sözün aynı kişiye aidiyeti izlenir.": "Di vê mînakê de, aîdiyeta soza berê bi heman kesî ve tê şopandin.",
+        "Bu varlık": "Ev heyîn",
+        "Öteki varlık": "Heyîna din",
+        "Kurucu kaynakla ilişki sorusu": "Pirsa girêdana bi çavkaniya sazker ve",
+        "Hebûn’un ontolojik kaynak ilişkisi önerisi": "Pêşniyara Hebûnê ya girêdana ontolojîk bi çavkaniyê ve",
+        "Parça · ilişki · bütün": "Parçe · têkilî · yekparebûn",
+        "Devamlılık için iz araştırılır.": "Ji bo berdewamiyê li şopan tê lêgerîn.",
+        "Hangi bilgiye dayanarak değerlendiriyoruz?": "Em li gor kîjan agahiyê dinirxînin?",
+        "Bilgi?": "Zanîn?",
+        "İmkân?": "Derfet?",
+        "Tercih?": "Hilbijartin?",
+        "Eylem?": "Kiryar?",
+        "Sorumluluk?": "Berpirsiyarî?",
+        "Sorumluluk için koşulları ve dayanakları araştırmak": "Lêkolîna şert û bingehên berpirsiyariyê",
+        "Kaynak": "Çavkanî",
+        "Tekillik": "Tekîtî",
+        "Bütünlük": "Yekparebûn",
+        "Sorumluluk": "Berpirsiyarî",
+        "Hebûn’un aynı çerçevede düşünme önerisi": "Hebûn pêşniyar dike ku ev di heman çarçoveyê de bên fikirîn",
+        "Soruyu ve dayanağını birlikte araştırmak": "Lêkolîna pirsê û bingeha wê bi hev re",
+        "Hebûn’un kavramsal çerçeve önerisi": "Pêşniyara çarçoveya têgînî ya Hebûnê",
+        "Kaynak · tekillik · bütünlük · sorumluluk": "Çavkanî · tekîtî · yekparebûn · berpirsiyarî",
+        "Kavramsal temsil": "Temsîla têgînî"
+      },
+      "visualTranslationReview": "DRAFT_FOR_AUTHOR_REVIEW",
+      "speechPronunciationReview": "PENDING",
+      "semanticSyncReview": "PENDING"
+    }
+  }
+}

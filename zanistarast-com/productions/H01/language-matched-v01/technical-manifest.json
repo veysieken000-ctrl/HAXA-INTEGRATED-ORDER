@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "H01",
+  "sourceVersion": "v15-r01",
+  "sourceLocator": "§§1–3.2",
+  "representationVersion": "three-language-v01",
+  "state": "OWNER_REVIEW_CANDIDATES",
+  "presenter": false,
+  "faces": false,
+  "newMusic": false,
+  "kurmanciNarrationReused": true,
+  "englishAndTurkishNarrationNew": true,
+  "sameEightScenes": true,
+  "purpose": "Match each version’s narration and visible graphic language while preserving the source-bound 84-second motion sample.",
+  "locales": {
+    "tr": {
+      "graphicsLanguage": "tr",
+      "narrationLanguage": "tr",
+      "audioStreamLanguage": "tur",
+      "video": {
+        "path": "tr/H01-Hebun-tr-v01.mp4",
+        "bytes": 4950382,
+        "sha256": "718be66bfdcc6d0552578d67cdc8320673ac6316d89d1091b1530e2972e3b497"
+      },
+      "files": [
+        {
+          "path": "tr/H01-Hebun-tr-v01.mp4",
+          "bytes": 4950382,
+          "sha256": "718be66bfdcc6d0552578d67cdc8320673ac6316d89d1091b1530e2972e3b497"
+        },
+        {
+          "path": "tr/poster.webp",
+          "bytes": 34284,
+          "sha256": "835b033d03bc43191caadd822d7511380abff07aa1b731ad597013dc1025d13b"
+        },
+        {
+          "path": "tr/captions.json",
+          "bytes": 4492,
+          "sha256": "34320e6705ae19b8d6979908302aa7228faaaf8657ffb42c1d8f853cb2814875"
+        },
+        {
+          "path": "tr/captions.en.vtt",
+          "bytes": 1307,
+          "sha256": "7e8ce876dc9a87b1a88d951c9acb9b63cf7e6671f9f8b0d2e4c83114bcd87e16"
+        },
+        {
+          "path": "tr/captions.tr.vtt",
+          "bytes": 1352,
+          "sha256": "cd75dac72c0eb2720c32edb6cdd422a414825bf8f65169750a7080fc9529845b"
+        }
+      ],
+      "durationSeconds": 84,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "fps": "25/1",
+      "frames": 2100,
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "localizedVideoPacketsPreserved": true,
+      "originalKurmanciPacketsPreserved": null,
+      "visibleTextLocaleAudit": "PASS",
+      "visibleStringCount": 45,
+      "minimumFittedFontSize": 24,
+      "encodedBodyMotionSignal": "PASS",
+      "defaultSubtitle": "tr",
+      "optionalSubtitleTracks": [
+        "en",
+        "tr"
+      ],
+      "narrationPronunciationAndSemanticSync": "PENDING_REVIEW",
+      "finalAuthorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+    },
+    "en": {
+      "graphicsLanguage": "en",
+      "narrationLanguage": "en",
+      "audioStreamLanguage": "eng",
+      "video": {
+        "path": "en/H01-Hebun-en-v01.mp4",
+        "bytes": 5292961,
+        "sha256": "9e47972ed6cee21a9e6bf69c1e6750c356861a6896b5bc2992153b8b9f724332"
+      },
+      "files": [
+        {
+          "path": "en/H01-Hebun-en-v01.mp4",
+          "bytes": 5292961,
+          "sha256": "9e47972ed6cee21a9e6bf69c1e6750c356861a6896b5bc2992153b8b9f724332"
+        },
+        {
+          "path": "en/poster.webp",
+          "bytes": 36102,
+          "sha256": "854039dd57899e651e1ca9ebf22bf48e51470a3ed7fa093520233dbc7ca38ce2"
+        },
+        {
+          "path": "en/captions.json",
+          "bytes": 4492,
+          "sha256": "ea68a82be6d26124258a348d0de4920b0ed16435c91fc94a4878570b31cef396"
+        },
+        {
+          "path": "en/captions.en.vtt",
+          "bytes": 1307,
+          "sha256": "7e8ce876dc9a87b1a88d951c9acb9b63cf7e6671f9f8b0d2e4c83114bcd87e16"
+        },
+        {
+          "path": "en/captions.tr.vtt",
+          "bytes": 1352,
+          "sha256": "cd75dac72c0eb2720c32edb6cdd422a414825bf8f65169750a7080fc9529845b"
+        }
+      ],
+      "durationSeconds": 84,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "fps": "25/1",
+      "frames": 2100,
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "localizedVideoPacketsPreserved": true,
+      "originalKurmanciPacketsPreserved": null,
+      "visibleTextLocaleAudit": "PASS",
+      "visibleStringCount": 45,
+      "minimumFittedFontSize": 24,
+      "encodedBodyMotionSignal": "PASS",
+      "defaultSubtitle": "en",
+      "optionalSubtitleTracks": [
+        "en",
+        "tr"
+      ],
+      "narrationPronunciationAndSemanticSync": "PENDING_REVIEW",
+      "finalAuthorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+    },
+    "ku": {
+      "graphicsLanguage": "ku",
+      "narrationLanguage": "ku",
+      "audioStreamLanguage": "kur",
+      "video": {
+        "path": "ku/H01-Hebun-ku-v01.mp4",
+        "bytes": 4775867,
+        "sha256": "ef56e2259706c33e9e483540c9c040bb01c33cf44f4184bf7503196d5f00a24a"
+      },
+      "files": [
+        {
+          "path": "ku/H01-Hebun-ku-v01.mp4",
+          "bytes": 4775867,
+          "sha256": "ef56e2259706c33e9e483540c9c040bb01c33cf44f4184bf7503196d5f00a24a"
+        },
+        {
+          "path": "ku/poster.webp",
+          "bytes": 34568,
+          "sha256": "a19d6d77cf05dfa2fd9b8a292d16cc3ddfb3e13e4a4bc325f908d1e62b1d6bac"
+        },
+        {
+          "path": "ku/captions.json",
+          "bytes": 4492,
+          "sha256": "ad215414e8409d7709670b0898caa531cf2f1744f4f28d8952166574328f0a70"
+        },
+        {
+          "path": "ku/captions.en.vtt",
+          "bytes": 1307,
+          "sha256": "7e8ce876dc9a87b1a88d951c9acb9b63cf7e6671f9f8b0d2e4c83114bcd87e16"
+        },
+        {
+          "path": "ku/captions.tr.vtt",
+          "bytes": 1352,
+          "sha256": "cd75dac72c0eb2720c32edb6cdd422a414825bf8f65169750a7080fc9529845b"
+        }
+      ],
+      "durationSeconds": 84,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "fps": "25/1",
+      "frames": 2100,
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "localizedVideoPacketsPreserved": true,
+      "originalKurmanciPacketsPreserved": true,
+      "visibleTextLocaleAudit": "PASS",
+      "visibleStringCount": 45,
+      "minimumFittedFontSize": 24,
+      "encodedBodyMotionSignal": "PASS",
+      "defaultSubtitle": "off",
+      "optionalSubtitleTracks": [
+        "en",
+        "tr"
+      ],
+      "narrationPronunciationAndSemanticSync": "PENDING_REVIEW",
+      "finalAuthorAcceptance": "PENDING",
+      "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+    }
+  },
+  "contentCatalogAdmission": false,
+  "notes": [
+    "Exact cue text/time roundtrip is a mux integrity check, not a listening-based semantic sync approval.",
+    "Native-language pronunciation, semantic synchronization, final author acceptance and real-browser verification remain open.",
+    "The English r01 render was preserved separately after an equivalent shorter label was used in r02 to retain readability."
+  ],
+  "independentVisualOverview": {
+    "method": "Video Tool frames from final MP4 files",
+    "trFrameCount": 5,
+    "enFrameCount": 5,
+    "kuFrameCount": 11,
+    "sameLanguageVisibleText": "SOURCE_AND_ENCODED_FRAME_CHECKED",
+    "audioInspectionPerformed": false,
+    "browserPlayback": "UNVERIFIED_ENVIRONMENT"
+  },
+  "audioAssembly": {
+    "en": {
+      "durationSeconds": 84.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "tempoChanged": false,
+      "pitchChanged": false,
+      "originalPairCount": 4,
+      "originalsVerifiedUnchanged": true,
+      "listeningPerformed": false,
+      "speechContentReview": "PENDING_AUDIO_INSPECTION_UNAVAILABLE"
+    },
+    "tr": {
+      "durationSeconds": 84.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "tempoChanged": false,
+      "pitchChanged": false,
+      "originalPairCount": 4,
+      "originalsVerifiedUnchanged": true,
+      "listeningPerformed": false,
+      "speechContentReview": "PENDING_AUDIO_INSPECTION_UNAVAILABLE"
+    }
+  }
+}

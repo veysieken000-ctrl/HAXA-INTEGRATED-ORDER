@@ -14,6 +14,8 @@ Her yeni sohbet veya oturumda bu kapsamda işe başlamadan önce şu dosyaları 
 
 Güncel iş ve dosya yolları için [`zanistarast-com/START-HERE.md`](zanistarast-com/START-HERE.md) dosyasına da bak.
 
+Güncel H01 dil eşleme talimatı [42 — üç dilli içerik ve anlatım](docs/zanistarast-com/42-h01-language-matched-versions.md) kararındadır. Aynı kısa denemenin Türkçe/Türkçe, English/English ve Kurmancî/Kurmancî sürümleri hazırlanır; yeni TR/EN sesleri yalnız bu güncel talimat kapsamındadır, mevcut Kurmancî kayıt korunur.
+
 Güncel H01 denemesi, yazarın sonraki talimatıyla **sunucusuz hareketli grafik/pano/canlandırma ve mevcut Kurmancî dış ses** olarak hazırlanır. Portre, avatar ve dudak eşleme bu örneğin ön koşulu değildir. [40 — H01 sunucusuz hareketli deneme](docs/zanistarast-com/40-h01-presenter-free-motion-trial.md) ve START-HERE güncel yönü belirler; bitmiş metin, ses ve grafik hazırlıkları yeniden başlatılmaz.
 
 Önceki H01 kurgu kadrosu kararında farklı karakterler için farklı özgün yüzlere izin verilmişti. Gelecekte karakter kullanılırsa her karakterin sabit kimliği, kendisine ait yüzü ve değişmeyen tek ana rolü korunur. Gerçek özel kişi ancak açıkça seçildiğinde kendi yetki ve gizlilik koşullarıyla ele alınır. Ayrıntılar 39. karardadır.
