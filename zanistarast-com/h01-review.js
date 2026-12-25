@@ -4,7 +4,7 @@ import {ENV} from "./runtime-config.js";
 export const H01_REVIEW_ROUTE="/review/H01-motion-visual-v01";
 export const H01_VIDEO_LOCALES=Object.freeze(["tr","en","ku"]);
 export const H01_DEFAULT_VIDEO_LOCALE="tr";
-export const H01_DEFAULT_PLAYBACK_RATE=1.25;
+export const H01_DEFAULT_PLAYBACK_RATE=1.5;
 const videoLabels=Object.freeze({tr:"Türkçe",en:"English",ku:"Kurmancî"});
 export const resolveH01VideoLocale=value=>H01_VIDEO_LOCALES.includes(value)?value:H01_DEFAULT_VIDEO_LOCALE;
 export function h01VideoLocaleFromHash(hash=""){

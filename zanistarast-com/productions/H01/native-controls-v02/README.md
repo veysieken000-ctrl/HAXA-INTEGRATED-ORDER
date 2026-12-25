@@ -10,6 +10,6 @@ python strip_subtitles.py --source-root PREVIOUS_DELIVERY_ROOT --output-root NEW
 
 Her dilin güncel Site klasöründe yalnız MP4, `poster.webp` ve `captions.json` vardır. Son dosya, tarihî adına rağmen yalnız açılabilir konuşma metninin veri kaynağıdır; HTML veya gömülü altyazı izi olarak kullanılmaz. VTT dosyaları yayımlanmaz. Grafik üzerindeki konu açıklamaları yerel dilde korunur.
 
-1,25× hız, Site oynatıcısının `defaultPlaybackRate` / `playbackRate` ayarıdır; dosyanın 84 saniyelik süresi ve AV paketleri değişmez. `preservesPitch` açık tutulur. Native tam ekran ve geri dönüş kontrolü kullanılır; ayrı metin düğmesi bulunmaz. Kullanıcı kendi hız tercihini yerel menüden değiştirebilir.
+1,50× hız, Site oynatıcısının `defaultPlaybackRate` / `playbackRate` ayarıdır; dosyanın 84 saniyelik süresi ve AV paketleri değişmez. `preservesPitch` açık tutulur. Native tam ekran ve geri dönüş kontrolü kullanılır; ayrı metin düğmesi bulunmaz. Kullanıcı kendi hız tercihini yerel menüden değiştirebilir.
 
 Kesin dosya boyutları, SHA-256 değerleri ve açık incelemeler `technical-manifest.json` içindedir. Ücretsiz Site adresi değişmez; genel katalog/production ve nihai yazar kabulü bu arayüz düzeltmesiyle açılmaz.

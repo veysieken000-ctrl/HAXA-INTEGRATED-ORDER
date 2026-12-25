@@ -42,7 +42,7 @@
     "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01",
     "state": "AVAILABLE_IN_OWNER_PRIVATE_PREVIEW",
     "catalogAdmission": false,
-    "content": "H01 v15-r01 / subtitle-free-v02; matched tr/en/ku graphics, narration and transcript; native controls and default 1.25x playback",
+    "content": "H01 v15-r01 / subtitle-free-v02; matched tr/en/ku graphics, narration and transcript; native controls and default 1.50x playback",
     "videoLocales": [
       "tr",
       "en",
@@ -55,7 +55,7 @@
     "subtitlesEnabled": false,
     "customFullscreenButton": false,
     "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
-    "defaultPlaybackRate": 1.25,
+    "defaultPlaybackRate": 1.5,
     "preservePitch": true
   },
   "plannedCustomDomain": {

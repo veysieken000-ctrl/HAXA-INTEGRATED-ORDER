@@ -7,7 +7,7 @@
   "subtitleUi": false,
   "customFullscreenButton": false,
   "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
-  "defaultPlaybackRate": 1.25,
+  "defaultPlaybackRate": 1.5,
   "pitchPreservation": true,
   "locales": {
     "tr": {
@@ -39,9 +39,9 @@
       },
       "fullDecode": "PASS",
       "fastStart": true,
-      "defaultPlaybackRate": 1.25,
+      "defaultPlaybackRate": 1.5,
       "preservePitchInPlayer": true,
-      "playbackSecondsAtDefaultRate": 67.2,
+      "playbackSecondsAtDefaultRate": 56,
       "audioOrVideoReencoded": false,
       "volumeGainApplied": false,
       "files": [
@@ -91,9 +91,9 @@
       },
       "fullDecode": "PASS",
       "fastStart": true,
-      "defaultPlaybackRate": 1.25,
+      "defaultPlaybackRate": 1.5,
       "preservePitchInPlayer": true,
-      "playbackSecondsAtDefaultRate": 67.2,
+      "playbackSecondsAtDefaultRate": 56,
       "audioOrVideoReencoded": false,
       "volumeGainApplied": false,
       "files": [
@@ -143,9 +143,9 @@
       },
       "fullDecode": "PASS",
       "fastStart": true,
-      "defaultPlaybackRate": 1.25,
+      "defaultPlaybackRate": 1.5,
       "preservePitchInPlayer": true,
-      "playbackSecondsAtDefaultRate": 67.2,
+      "playbackSecondsAtDefaultRate": 56,
       "audioOrVideoReencoded": false,
       "volumeGainApplied": false,
       "files": [

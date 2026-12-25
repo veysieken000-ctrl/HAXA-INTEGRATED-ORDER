@@ -14,7 +14,7 @@ Her yeni sohbet veya oturumda bu kapsamda işe başlamadan önce şu dosyaları 
 
 Güncel iş ve dosya yolları için [`zanistarast-com/START-HERE.md`](zanistarast-com/START-HERE.md) dosyasına da bak.
 
-Güncel H01 oynatıcı talimatı [43 — sade yerel kontroller ve 1,25× hız](docs/zanistarast-com/43-h01-native-player-controls.md) kararındadır: konuşma altyazısı ve ayrı tam ekran metin düğmesi kaldırılır; konuyu açıklayan hareketli grafik yazıları korunur. Üç dil sürümü aynı kaynaklarla, varsayılan 1,25× hız ve yerel büyütme/geri dönüş kontrolleriyle izlenir.
+Güncel H01 oynatıcı talimatı [43 — sade yerel kontroller ve 1,50× hız](docs/zanistarast-com/43-h01-native-player-controls.md) kararındadır: konuşma altyazısı ve ayrı tam ekran metin düğmesi kaldırılır; konuyu açıklayan hareketli grafik yazıları korunur. Üç dil sürümü aynı kaynaklarla, varsayılan 1,50× hız ve yerel büyütme/geri dönüş kontrolleriyle izlenir.
 
 Güncel H01 dil eşleme talimatı [42 — üç dilli içerik ve anlatım](docs/zanistarast-com/42-h01-language-matched-versions.md) kararındadır. Aynı kısa denemenin Türkçe/Türkçe, English/English ve Kurmancî/Kurmancî sürümleri hazırlanır; yeni TR/EN sesleri yalnız bu güncel talimat kapsamındadır, mevcut Kurmancî kayıt korunur.
 

@@ -4,7 +4,7 @@
 
 Kullanıcı, Türkçe grafiklerle Kurmancî sesin birlikte açıldığı denemeyi düzelterek üç ayrı sürüm istedi: **Türkçe içerik + Türkçe anlatım, English content + English narration, Kurmancî naverok + Kurmancî vegotin**. Bu karar yalnız altyazı dilini değiştirmekle karşılanmaz; seçilen videonun grafik yazıları ve ses kaydı birlikte değişir.
 
-Güncel oynatıcı ayarları [karar 43](43-h01-native-player-controls.md) ile güncellendi: konuşma altyazısı ve ayrı tam ekran düğmesi yoktur; konu açıklama grafikleri korunur, yerel video kontrolleri ve 1,25× hız kullanılır. Aşağıdaki ilk sürümün altyazı tablosu tarihî üretim kaydıdır.
+Güncel oynatıcı ayarları [karar 43](43-h01-native-player-controls.md) ile güncellendi: konuşma altyazısı ve ayrı tam ekran düğmesi yoktur; konu açıklama grafikleri korunur, yerel video kontrolleri ve 1,50× hız kullanılır. Aşağıdaki ilk sürümün altyazı tablosu tarihî üretim kaydıdır.
 
 ## Korunan hazırlık
 

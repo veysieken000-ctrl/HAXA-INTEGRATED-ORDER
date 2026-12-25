@@ -1,4 +1,4 @@
-# 43 — H01: sade oynatıcı ve 1,25× hız
+# 43 — H01: sade oynatıcı ve 1,50× hız
 
 **2026-12-25 · Kullanıcının güncel oynatıcı talimatı**
 
@@ -9,10 +9,10 @@ Kullanıcı üç ayrı dil sürümü bulunduğu için konuşmayı satır satır 
 - Türkçe, English ve Kurmancî video seçimi korunur; grafik, anlatım ve konuşma metni aynı dilde kalır.
 - Altyazı seçicisi, satır satır altyazı katmanı, HTML metin izleri ve dosyadaki gömülü EN/TR altyazı akışları kaldırılır. VTT dosyaları güncel Site paketine eklenmez.
 - Ayrı “Tam ekran” yazılı düğme kaldırılır. Tam ekrana giriş ve dönüş, oynatıcının kendi büyütme simgesi ve yerel kontrolleriyle yapılır.
-- Kullanıcının açıklamasıyla “ses 125”, **konuşma hızı 1,25×** demektir. Varsayılan oynatma hızı 1,25× olur; ses yüksekliği artırılmaz. Normal ses perdesi korunur.
+- Kullanıcının ilk “ses 125” açıklaması 1,25× konuşma hızıydı; sonraki açık talimatla güncel varsayılan **1,50×** oldu. Varsayılan oynatma hızı 1,50× olur; ses yüksekliği artırılmaz. Normal ses perdesi korunur.
 - Hız ilk yüklemede ve video dili değiştiğinde uygulanır. Kullanıcı oynatıcının kendi hız menüsünden başka hız seçebilir; sürekli hız zorlama yapılmaz.
 
-Kaynak dosyanın süresi 84 saniyedir; 1,25× hızda izleme yaklaşık 67,2 saniye sürer. Ses veya hareketli grafikler yeniden üretilmez. Yeni `H01-Hebun-{tr,en,ku}-v02.mp4` dosyaları yalnız video ve ses akışlarını içerir; bu akışların sıralı paket özetleri önceki sürümle birebir eşit olarak denetlenir. Önceki v01 dosyaları tarihî üretim kaynağında korunur.
+Kaynak dosyanın süresi 84 saniyedir; 1,50× hızda izleme yaklaşık 56 saniye sürer. Ses veya hareketli grafikler yeniden üretilmez. Yeni `H01-Hebun-{tr,en,ku}-v02.mp4` dosyaları yalnız video ve ses akışlarını içerir; bu akışların sıralı paket özetleri önceki sürümle birebir eşit olarak denetlenir. Önceki v01 dosyaları tarihî üretim kaynağında korunur.
 
 ## Kaynak ve inceleme sınırı
 
