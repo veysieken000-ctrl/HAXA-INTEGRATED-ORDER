@@ -1,5 +1,15 @@
 # Zanistarast.com — every-session production instructions
 
+## Aktif çalışma: H02 Zanabûn Epistemolojisi
+
+[Karar 46](../docs/zanistarast-com/46-zanabun-epistemology-narrative.md), [H02 plan özeti](productions/H02/longform-v01/plan-summary.json) ve [H02 üretim kaydı](productions/H02/longform-v01/production-state.json) güncel girişlerdir. **Zanabûn Epistemolojisi · Veysi yê MALA SAF · 1,25×**. Kaynak mevcut H02 v13-r01'dir; sabit bilimsel commit `21ac9523c8156a9a9cd56f2b766c54c4eb8b3479`, kontrol edilen main `230ae039343d2b5954adc11a86cef9adf961ccf9` içinde H02 içeriği değişmemiştir. H01'in biten uzun yapımı ve 7. sürüm yayını korunur; ek Hebûn bölümü veya yeni bilimsel makale hazırlanmaz.
+
+H02'de 14 bölüm, 44 anlatım parçası; TR 3.211, EN 4.243, KU 4.510 sözcük vardır. Üç metnin kaynak-anlam ve bölüm eşliği yalnız AI kaynak incelemesi kapsamında kontrol edilmiştir; bağımsız yerel dil ya da yazar kabulü değildir. Her dilde 16, toplam 48 ses işi; üç tam ses montajı, üç son film ve dokuz teslim varlığı tamamlanmış ve dondurulmuştur. Güncel durum **ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY / sitePublished=true**. Gerçek film / 1,25× izleme süreleri TR 25:10 / 20:08, EN 27:31 / 22:01, KU 31:31 / 25:13'tür. Kesin SHA/boyut/decode, ses ölçümleri ve aynı native Site'nin başarı alındısı H02 üretim kaydına bağlanmıştır. Bitmiş metin, ses ve video yeniden başlatılmaz; özel kaynaklar `production/H02/longform-v01` göreli yolundadır.
+
+Türkçe/Türkçe, English/English ve Kurmancî/Kurmancî eşliği; tam anlatım, 14 bölümlük gezinme, 1,25× ve perde koruma uygulanır. Sunucu, portre/avatar ve müzik yoktur. Konuşma altyazısı, VTT/HTML izleri ve özel tam ekran düğmesi eklenmez; konu yazıları, açılabilir aynı-dil transkript ve yerel kontroller korunur. H02'ye H01'in 114 saniyelik `cut=short` örneği taşınmaz. Erişim OWNER_ONLY korunur; genel katalog/API/PWA/production kapıları ve 75 kayıtlık kuyruk değişmez. Dinleme, telaffuz, yerel dil, anlamsal senkron ve yazar kabulü PENDING; gerçek cihaz/tarayıcı kabulü UNVERIFIED_ENVIRONMENT.
+
+## Tamamlanmış H01 yapımının kayıtları
+
 Güncel H01 kapsamı [45 — tam Hebûn Ontolojisi anlatımı](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md) ve [longform-v01 durum kaydı](productions/H01/longform-v01/production-state.json) ile izlenir. 12 bölüm; TR 2.734, EN 3.816, KU 3.884 sözcük; 35 yeni semantik blok ve değiştirilmeden kullanılan 114 saniyelik B01 vardır. Üç tam film tamamlanmış ve dondurulmuştur. Mevcut Site'nin kayıtlı 7. sürümü 25 Aralık 2026 saat 14:41 Türkiye'de native `succeeded` alındısıyla sahibe özel yayımlandı: **ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY**; `sitePublished=true`. Kesin dosya özetleri üretim kaydında, sürüm ve runtime commit alındısı [45. karardadır](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md). Dinleme, telaffuz, yerel dil, konuşma–grafik eşzamanı ve yazar kabulü PENDING; gerçek tarayıcı/cihaz kabulü UNVERIFIED_ENVIRONMENT kalır. Varsayılan ana sürüm tam anlatım, `cut=short` ayrı kısa örnektir. Grafik, ses ve açılabilir metin seçilen dilde eşleşir. Konuşma altyazısı ve özel tam ekran düğmesi yoktur; yerel video kontrolleri ve 1,25× hız korunur.
 
 Özel kaynak proje yolu `production/H01/longform-v01` içindeki 52 tamamlanmış ses işini tekrar üretme. Kamu deposunda ham ses veya özel iş kimliği bulunmaması eksiklik kanıtı değildir. Mevcut özel arşiv alındılarını ve donmuş metinleri kullan; yalnız somut hatanın etkilediği parçayı incele. Genel yayın/katalog/API/PWA kapıları ve 75 kayıtlık kuyruk değişmez.
@@ -60,5 +70,11 @@ Her makale ve gerekli her bölüm için [38 — ana mesele ve genel izleyiciye a
 
 ## Aktif iş ve yeni sohbet devri
 
-Her oturumda [START-HERE.md](START-HERE.md) içindeki güncel işe bak. Aktif H01 Hebûn Ontolojisi uzun yapımı `productions/H01/longform-v01/` klasöründen ve `production-state.json` kaydından izlenir; üç tam film sahibe özel Site'de yayımlanmıştır. `productions/H01/tr-v01/`, onaylı çekirdek metin ve önceki bölüm senaryosunun tarihî hazırlık kaynağıdır. Mevcut metin, ses, görsel veya videoyu yeniden üretme; yayın başarısını bekleyen insan ve cihaz incelemelerinin kabulü sayma.
+Aktif H02'nin üç tam filmi ve dokuz teslim varlığı tamamlanmış ve sahibe özel Site'de yayımlanmıştır. Güncel alındılar `productions/H02/longform-v01/production-state.json` kaydındadır. Hazır üretimi veya tamamlanmış Site yayınını yeniden başlatma; yalnız açık insan/dil/anlamsal uyum ve cihaz incelemelerini kendi kanıtlarıyla ele al.
 
+Her oturumda [START-HERE.md](START-HERE.md) içindeki güncel işe bak. Tamamlanmış H01 Hebûn Ontolojisi uzun yapımı `productions/H01/longform-v01/` klasöründen ve `production-state.json` kaydından izlenir; üç tam film sahibe özel Site'de yayımlanmıştır. `productions/H01/tr-v01/`, onaylı çekirdek metin ve önceki bölüm senaryosunun tarihî hazırlık kaynağıdır. Mevcut metin, ses, görsel veya videoyu yeniden üretme; yayın başarısını bekleyen insan ve cihaz incelemelerinin kabulü sayma.
+
+
+
+
+Native yayın alındısı: `succeeded` · 25.12.2026 16:16:42 Türkiye · runtime commit `b31912897e34b8f8c2413b599e3cbd0ccd4a0261` · 78 dosyalı arşiv SHA-256 `b630e943da32f3d0150c9eb0224aa92542148abf5998e3b804fcf14a6d1f65aa`. Aynı sahibe özel site ve 1,25× varsayılan hız korunur.

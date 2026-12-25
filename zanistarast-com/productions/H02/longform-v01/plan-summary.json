@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "productionId": "H02-longform-v01",
+  "productionTitle": "Zanabûn Epistemolojisi",
+  "authorDisplayName": "Veysi yê MALA SAF",
+  "updatedDate": "2026-12-25",
+  "source": {
+    "id": "H02",
+    "code": "ZS-ZAN-02",
+    "version": "v13-r01",
+    "kuTranslationVersion": "v13-r01-ku-t01",
+    "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+    "latestMainChecked": "230ae039343d2b5954adc11a86cef9adf961ccf9",
+    "sourceSubtreeUnchanged": true,
+    "sourceSubtreeGitSha": "e5773419bfe5c2733f63415793e0f67bda3ffb16",
+    "doi": "10.5281/zenodo.25213436",
+    "publicationKind": "AUTHOR_PREPRINT",
+    "files": {
+      "tr": {
+        "path": "publications/H02/v13-r01/H02-TR-v13-r01.md",
+        "bytes": 75889,
+        "sha256": "98e229ff3d6a3d4492b65739ec4c6a811e5687fe37d5f48a097374a1eb5650e9",
+        "gitBlobSha": "f988cbe0d84739323e825c713d351e7a3bda401d"
+      },
+      "en": {
+        "path": "publications/H02/v13-r01/H02-EN-v13-r01.md",
+        "bytes": 77398,
+        "sha256": "c08afd9474af5021f2a02b4c71dd02b940591c76c95c82b44fc1b0c0eaec2ce7",
+        "gitBlobSha": "ae350382c85874e9758f1541bb72287b6d2dd819"
+      },
+      "ku": {
+        "path": "publications/H02/v13-r01/H02-KU-v13-r01-t01.md",
+        "bytes": 83079,
+        "sha256": "c4f6b2e68dcde87d5666480bfbc4646e4ea16b3f7081eb4c079092f286dd0ecd",
+        "gitBlobSha": "1f849c20f991e59faa23e72e3b9e9cc1a01016ca"
+      }
+    }
+  },
+  "newScientificArticle": false,
+  "h01AdditionalSectionsRequired": false,
+  "existingSourceAndQueueUnchanged": true,
+  "format": {
+    "primary": "NARRATED_EXPLANATORY_MOTION_GRAPHICS",
+    "supports": [
+      "same-language transcript",
+      "source-location bands",
+      "14-chapter seek navigation"
+    ],
+    "presenter": false,
+    "portraitOrAvatar": false,
+    "newMusic": false,
+    "rationale": "The article distinguishes epistemic relations, state alternatives and shared measurement errors. Animated object-source paths and exact constructed comparisons make these relations visible. A single chaptered work preserves their connection to responsible use.",
+    "durationPolicy": "No fixed quota or filler. Approximately 21 minutes at 1.25x if complete narration fits; measured output decides."
+  },
+  "narrative": {
+    "chapterCount": 14,
+    "segmentCount": 44,
+    "languages": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "wordCounts": {
+      "tr": 3211,
+      "en": 4243,
+      "ku": 4510
+    },
+    "narrativeSha256": {
+      "tr": "866e88af38157a622036ca2edc0bba349ad2406a6feba0c63bb081e466d6bfd6",
+      "en": "ac3019a39e277335f52ce4752b50f1ea2660447bcc3ad47ce782c45eb13228ac",
+      "ku": "ea539523a199dfb7a9ccc00b576709f769f54b881b11a0fcccdaa93500b98ba6"
+    },
+    "sourceMeaningReview": "PASS_AI_SOURCE_BOUND_MEANING_AND_ALIGNMENT_SCOPE",
+    "nativeLanguageApproval": "PENDING",
+    "chapters": [
+      {
+        "id": "L01",
+        "title": "Aynı ekran, aynı gerçek mi?",
+        "localizedTitles": {
+          "tr": "Aynı ekran, aynı gerçek mi?",
+          "en": "Same display, same reality?",
+          "ku": "Heman ekran, heman rastî?"
+        },
+        "sourceLocators": [
+          "1",
+          "8.2"
+        ],
+        "graphic": "thermometer",
+        "segmentIds": [
+          "L01-S01",
+          "L01-S02",
+          "L01-S03"
+        ]
+      },
+      {
+        "id": "L02",
+        "title": "Bilen, bilinen ve ikinci bilen",
+        "localizedTitles": {
+          "tr": "Bilen, bilinen ve ikinci bilen",
+          "en": "The knower, the known and the second knower",
+          "ku": "Zana, tiştê ku tê zanîn û zanayê duyem"
+        },
+        "sourceLocators": [
+          "2",
+          "3.1–3.3",
+          "4.1"
+        ],
+        "graphic": "relation",
+        "segmentIds": [
+          "L02-S01",
+          "L02-S02",
+          "L02-S03"
+        ]
+      },
+      {
+        "id": "L03",
+        "title": "Veriden doğru kabulüne",
+        "localizedTitles": {
+          "tr": "Veriden doğru kabulüne",
+          "en": "From data to warranted acceptance",
+          "ku": "Ji daneyan ber bi pejirandina rastiyê ve"
+        },
+        "sourceLocators": [
+          "4.1"
+        ],
+        "graphic": "distinctions",
+        "segmentIds": [
+          "L03-S01",
+          "L03-S02",
+          "L03-S03"
+        ]
+      },
+      {
+        "id": "L04",
+        "title": "Bilmek, yapabilmek ve kuşku",
+        "localizedTitles": {
+          "tr": "Bilmek, yapabilmek ve kuşku",
+          "en": "Knowing, doing and doubt",
+          "ku": "Zanîn, karîn û guman"
+        },
+        "sourceLocators": [
+          "4.2–4.3",
+          "10.3"
+        ],
+        "graphic": "skills",
+        "segmentIds": [
+          "L04-S01",
+          "L04-S02",
+          "L04-S03"
+        ]
+      },
+      {
+        "id": "L05",
+        "title": "Aynı nesne ve ortak düzlem",
+        "localizedTitles": {
+          "tr": "Aynı nesne ve ortak düzlem",
+          "en": "The same object and a common plane",
+          "ku": "Heman obje û zemîneke hevpar"
+        },
+        "sourceLocators": [
+          "5.1–5.3"
+        ],
+        "graphic": "scope",
+        "segmentIds": [
+          "L05-S01",
+          "L05-S02",
+          "L05-S03"
+        ]
+      },
+      {
+        "id": "L06",
+        "title": "İddiaya uygun araştırma",
+        "localizedTitles": {
+          "tr": "İddiaya uygun araştırma",
+          "en": "Inquiry suited to the claim",
+          "ku": "Lêkolîna li gorî îdiayê"
+        },
+        "sourceLocators": [
+          "6.1–6.3"
+        ],
+        "graphic": "methods",
+        "segmentIds": [
+          "L06-S01",
+          "L06-S02",
+          "L06-S03"
+        ]
+      },
+      {
+        "id": "L07",
+        "title": "Yeni değerlendirme ne ekler?",
+        "localizedTitles": {
+          "tr": "Yeni değerlendirme ne ekler?",
+          "en": "What does another assessment add?",
+          "ku": "Nirxandineke nû çi zêde dike?"
+        },
+        "sourceLocators": [
+          "7.1–7.3"
+        ],
+        "graphic": "dependency",
+        "segmentIds": [
+          "L07-S01",
+          "L07-S02",
+          "L07-S03"
+        ]
+      },
+      {
+        "id": "L08",
+        "title": "Doğru sonuç ve ilgili alternatifler",
+        "localizedTitles": {
+          "tr": "Doğru sonuç ve ilgili alternatifler",
+          "en": "A true result and relevant alternatives",
+          "ku": "Encama rast û alternatîfên têkildar"
+        },
+        "sourceLocators": [
+          "8.1–8.3"
+        ],
+        "graphic": "alternatives",
+        "segmentIds": [
+          "L08-S01",
+          "L08-S02",
+          "L08-S03",
+          "L08-S04"
+        ]
+      },
+      {
+        "id": "L09",
+        "title": "Kabulden karara geçiş",
+        "localizedTitles": {
+          "tr": "Kabulden karara geçiş",
+          "en": "From acceptance to a decision",
+          "ku": "Ji pejirandinê ber bi biryarê ve"
+        },
+        "sourceLocators": [
+          "8.4",
+          "4.3"
+        ],
+        "graphic": "decision",
+        "segmentIds": [
+          "L09-S01",
+          "L09-S02",
+          "L09-S03"
+        ]
+      },
+      {
+        "id": "L10",
+        "title": "Uzlaşma ve ortak hata",
+        "localizedTitles": {
+          "tr": "Uzlaşma ve ortak hata",
+          "en": "Agreement and shared error",
+          "ku": "Lihevkirin û xeletiya hevpar"
+        },
+        "sourceLocators": [
+          "9.1–9.3"
+        ],
+        "graphic": "bias",
+        "segmentIds": [
+          "L10-S01",
+          "L10-S02",
+          "L10-S03"
+        ]
+      },
+      {
+        "id": "L11",
+        "title": "Hedefi kaymadan ayırmak",
+        "localizedTitles": {
+          "tr": "Hedefi kaymadan ayırmak",
+          "en": "Separating the target from an offset",
+          "ku": "Cudakirina mebestê ji xişandinê"
+        },
+        "sourceLocators": [
+          "9.4"
+        ],
+        "graphic": "identifiability",
+        "segmentIds": [
+          "L11-S01",
+          "L11-S02",
+          "L11-S03"
+        ]
+      },
+      {
+        "id": "L12",
+        "title": "Aktarım, hafıza ve öğrenme",
+        "localizedTitles": {
+          "tr": "Aktarım, hafıza ve öğrenme",
+          "en": "Transmission, memory and learning",
+          "ku": "Veguhastin, hafize û fêrbûn"
+        },
+        "sourceLocators": [
+          "10.1–10.3"
+        ],
+        "graphic": "transmission",
+        "segmentIds": [
+          "L12-S01",
+          "L12-S02",
+          "L12-S03"
+        ]
+      },
+      {
+        "id": "L13",
+        "title": "Doğruluk, dürüstlük ve iyi kullanım",
+        "localizedTitles": {
+          "tr": "Doğruluk, dürüstlük ve iyi kullanım",
+          "en": "Truth, truthfulness and good use",
+          "ku": "Rastî, rastgotin û bikaranîna baş"
+        },
+        "sourceLocators": [
+          "11.1–11.2"
+        ],
+        "graphic": "responsibility",
+        "segmentIds": [
+          "L13-S01",
+          "L13-S02",
+          "L13-S03"
+        ]
+      },
+      {
+        "id": "L14",
+        "title": "Katkı, karşılaştırmalar ve sınırlar",
+        "localizedTitles": {
+          "tr": "Katkı, karşılaştırmalar ve sınırlar",
+          "en": "Contribution, comparisons and limits",
+          "ku": "Tevkarî, berawirdkirin û sînor"
+        },
+        "sourceLocators": [
+          "12.1–12.3",
+          "13.1–13.4",
+          "14"
+        ],
+        "graphic": "comparison",
+        "segmentIds": [
+          "L14-S01",
+          "L14-S02",
+          "L14-S03",
+          "L14-S04"
+        ]
+      }
+    ]
+  },
+  "sourceCoverage": {
+    "mainSections": 14,
+    "subheadings": 35,
+    "tables": 5,
+    "finitePropositions": 3,
+    "proofs": 3,
+    "displayEquations": 7,
+    "references": 24,
+    "allNumberedHeadingsMapped": true,
+    "externalLiteratureReverification": "NOT_CLAIMED_BY_MEDIA_REVIEW"
+  },
+  "criticalPreservation": {
+    "secondKnower": "Established truth counterpart and consequent acceptance; not another person, evaluator count or two approvals.",
+    "truthWarrantAction": "Truth, grounds for acceptance, settlement and normative action have distinct burdens.",
+    "finiteModel": "Nonempty finite context, supported acquisition/observation maps and coverage; actual-result settlement differs from guarantee for every attainable result.",
+    "measurement": "Fixed target/shared offset, stated error moments and covariance; known response coefficients, comparability and precision assumptions remain visible.",
+    "comparisons": "All12 selected primary comparisons retain their own question and scope; no historical priority or universal empirical superiority claimed."
+  },
+  "player": {
+    "defaultLocale": "tr",
+    "defaultRate": 1.25,
+    "preservesPitch": true,
+    "sameLanguageGraphicsNarrationTranscript": true,
+    "spokenSubtitles": false,
+    "htmlTextTracks": false,
+    "vttFiles": false,
+    "customFullscreenButton": false,
+    "nativeVideoControls": true,
+    "fullOnly": true
+  },
+  "draftState": "ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY",
+  "sitePublished": true,
+  "state": "ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY",
+  "mediaComplete": true,
+  "completedSpeechJobs": 48,
+  "finalAssetCount": 9,
+  "deliveryManifestSha256": "abce6427d7b48eb10c85716f8804779438427b13fbe807cfd07fdde9d20991da",
+  "finalMediaSummary": {
+    "tr": {
+      "durationSeconds": 1510.0,
+      "mediaClock": "25:10",
+      "watchSecondsAt125x": 1208.0,
+      "at125xClock": "20:08",
+      "bytes": 19668968,
+      "sha256": "0dfea76820fcbe17e79945a723139ae0cd318e36d11655f20edb7f2fe0183086",
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "subtitleStreams": 0
+    },
+    "en": {
+      "durationSeconds": 1651.2,
+      "mediaClock": "27:31",
+      "watchSecondsAt125x": 1320.96,
+      "at125xClock": "22:01",
+      "bytes": 21666805,
+      "sha256": "4ae331624544fed1f3c7b8b722bdbdb5cad83c95ccbf0d853491743929add64e",
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "subtitleStreams": 0
+    },
+    "ku": {
+      "durationSeconds": 1891.2,
+      "mediaClock": "31:31",
+      "watchSecondsAt125x": 1512.96,
+      "at125xClock": "25:13",
+      "bytes": 24510132,
+      "sha256": "bf24bf2906254b00760aadbeadc086cd8fb56a3aa31e36081f9826cc09898036",
+      "fullDecode": "PASS",
+      "fastStart": true,
+      "subtitleStreams": 0
+    }
+  }
+}

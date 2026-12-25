@@ -32,12 +32,25 @@
     "browserRuntimeVerification": "UNVERIFIED_ENVIRONMENT",
     "fullApplicationSourceVerified": true,
     "importClosureVerified": true,
-    "runtimeFileCount": 48,
+    "runtimeFileCount": 50,
     "h01AssetFileCount": 18,
     "userSelectedCurrentWorkingAddress": true,
     "usageDecision": "USE_PLATFORM_ADDRESS_BEFORE_LATER_CUSTOM_DOMAIN_PURCHASE",
-    "verificationScope": "Same archive-backed saved native version 7 published successfully with all three longform films and the preserved short alternate; owner-only access unchanged. Native publication does not verify browser/device playback or final author acceptance.",
-    "archiveFileCount": 67
+    "verificationScope": "Latest native owner-private publication contains all three H02 longform films and unchanged H01 full/short assets; human and browser reviews remain pending.",
+    "archiveFileCount": 78,
+    "h02AssetFileCount": 9,
+    "latestOwnerPrivatePublishReceipt": {
+      "status": "succeeded",
+      "publishedAt": "2026-12-25T13:16:42.355333+00:00",
+      "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
+      "audience": "OWNER_ONLY",
+      "runtimeSourceCommit": "b31912897e34b8f8c2413b599e3cbd0ccd4a0261",
+      "archiveSha256": "b630e943da32f3d0150c9eb0224aa92542148abf5998e3b804fcf14a6d1f65aa",
+      "archiveBytes": 145746319,
+      "archiveFileCount": 78,
+      "nativeSucceededWithUrl": true,
+      "verificationScope": "Native publication receipt verifies the saved archive-backed owner-private deployment. Listening, pronunciation, native-language acceptance, complete semantic synchronization, author acceptance and browser/device playback remain pending."
+    }
   },
   "reviewRoute": {
     "path": "#/review/H01-motion-visual-v01",
@@ -138,7 +151,9 @@
     "publicSourceH01ReviewFlag": false,
     "privatePreviewBuildH01ReviewFlag": true,
     "reviewFlagIsAuthentication": false,
-    "privatePreviewBuildH01ReviewAllowed": true
+    "privatePreviewBuildH01ReviewAllowed": true,
+    "publicSourceH02ReviewFlag": false,
+    "privatePreviewBuildH02ReviewFlag": true
   },
   "externalHostingDiscovery": {
     "render": "INSPECTED_NO_MATCHING_COM_DEPLOYMENT",
@@ -177,7 +192,8 @@
     "h01MatchedLanguageArtifacts": "TECHNICAL_PASS_AUDITORY_REVIEW_PENDING",
     "h01NativeControlsAndPlaybackRateTests": "PASS",
     "h01ProductionTitleAuthorAndB01Controller": "PASS",
-    "h01LongformControllerAndPackagingTests": "PASS_SOURCE_SCOPE_ONLY"
+    "h01LongformControllerAndPackagingTests": "PASS_SOURCE_SCOPE_ONLY",
+    "h02ControllerAndAssetPackagingTests": "PASS_SOURCE_AND_PACKAGE_SCOPE_ONLY"
   },
   "historicalB01ReviewAtLongformStart": {
     "path": "#/review/H01-motion-visual-v01",
@@ -227,5 +243,102 @@
       "archiveBytes": 89917440,
       "verificationScope": "Native succeeded result with production URL verifies publication of the same archive-backed saved version 7. It does not verify listening, pronunciation, native-language acceptance, semantic synchronization, author acceptance, or browser/device playback."
     }
+  },
+  "h02ReviewRoute": {
+    "path": "#/review/H02-motion-visual-v01",
+    "state": "PUBLISHED_OWNER_ONLY_LONGFORM_REVIEW",
+    "sitePublished": true,
+    "nativeDeploymentVerification": "SUCCEEDED",
+    "content": "Existing H02 v13-r01 source-bound three-language longform; all14 chapters/44 narration units complete and published owner-only",
+    "productionTitle": "Zanabûn Epistemolojisi",
+    "authorDisplayName": "Veysi yê MALA SAF",
+    "sourceId": "H02",
+    "sourceVersion": "v13-r01",
+    "sourceCommit": "21ac9523c8156a9a9cd56f2b766c54c4eb8b3479",
+    "sourcePackage": "zanistarast-com/productions/H02/longform-v01",
+    "videoLocales": [
+      "tr",
+      "en",
+      "ku"
+    ],
+    "defaultVideoLocale": "tr",
+    "primaryCut": "full",
+    "alternateCut": null,
+    "mediaVersion": "full-v01",
+    "chapterCount": 14,
+    "transcriptUnits": 44,
+    "wordCounts": {
+      "tr": 3211,
+      "en": 4243,
+      "ku": 4510
+    },
+    "defaultPlaybackRate": 1.25,
+    "preservePitch": true,
+    "subtitlesEnabled": false,
+    "customFullscreenButton": false,
+    "fullscreenControls": "NATIVE_VIDEO_CONTROLS",
+    "transcriptFollows": "SELECTED_VIDEO_LOCALE",
+    "audioDurationSeconds": {
+      "tr": 1510.0,
+      "en": 1651.2,
+      "ku": 1891.2
+    },
+    "finalVideoSha256": {
+      "tr": "0dfea76820fcbe17e79945a723139ae0cd318e36d11655f20edb7f2fe0183086",
+      "en": "4ae331624544fed1f3c7b8b722bdbdb5cad83c95ccbf0d853491743929add64e",
+      "ku": "bf24bf2906254b00760aadbeadc086cd8fb56a3aa31e36081f9826cc09898036"
+    },
+    "plannedH02AssetCount": 9,
+    "verifiedH02AssetCount": 9,
+    "fullWorkMediaComplete": true,
+    "catalogAdmission": false,
+    "audienceToPreserve": "OWNER_ONLY",
+    "sourceMeaningReview": "PASS_AI_SOURCE_BOUND_SCOPE_ONLY",
+    "semanticAndPronunciationReview": "PENDING",
+    "authorAcceptance": "PENDING",
+    "browserDevicePlayback": "UNVERIFIED_ENVIRONMENT",
+    "nativePublishReceipt": {
+      "status": "succeeded",
+      "publishedAt": "2026-12-25T13:16:42.355333+00:00",
+      "url": "https://zanistarast-com.fairladle4096.chatgpt.site",
+      "audience": "OWNER_ONLY",
+      "runtimeSourceCommit": "b31912897e34b8f8c2413b599e3cbd0ccd4a0261",
+      "archiveSha256": "b630e943da32f3d0150c9eb0224aa92542148abf5998e3b804fcf14a6d1f65aa",
+      "archiveBytes": 145746319,
+      "archiveFileCount": 78,
+      "nativeSucceededWithUrl": true,
+      "verificationScope": "Native publication receipt verifies the saved archive-backed owner-private deployment. Listening, pronunciation, native-language acceptance, complete semantic synchronization, author acceptance and browser/device playback remain pending."
+    },
+    "draftBasedOnPublicCommit": "f3352e1dcf9993782f00a8d65bb816db78ab9350",
+    "completedSpeechJobs": 48,
+    "deliveryManifestSha256": "abce6427d7b48eb10c85716f8804779438427b13fbe807cfd07fdde9d20991da",
+    "mediaFilesFrozen": true,
+    "finalVideoBytes": {
+      "tr": 19668968,
+      "en": 21666805,
+      "ku": 24510132
+    },
+    "mediaClock": {
+      "tr": "25:10",
+      "en": "27:31",
+      "ku": "31:31"
+    },
+    "defaultWatchClockAt125x": {
+      "tr": "20:08",
+      "en": "22:01",
+      "ku": "25:13"
+    },
+    "all3FullDecode": "PASS_FINAL_EXPORT_SCOPE",
+    "preparedDistribution": {
+      "runtimeFileCount": 50,
+      "h01AssetFileCount": 18,
+      "h02AssetFileCount": 9,
+      "reviewAssetFileCount": 27,
+      "distFileCount": 77,
+      "expectedArchiveFileCount": 78,
+      "h01All18AssetsUnchanged": true,
+      "publicationStatus": "NOT_YET_PUBLISHED"
+    },
+    "url": "https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H02-motion-visual-v01?lang=tr"
   }
 }

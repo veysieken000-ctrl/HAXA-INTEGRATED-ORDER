@@ -1,10 +1,22 @@
 # Yeni sohbet burada başlasın
 
+## Aktif çalışma: Zanabûn Epistemolojisi — H02
+
+**Yazar: Veysi yê MALA SAF · Varsayılan hız: 1,25×.** [Karar 46](../docs/zanistarast-com/46-zanabun-epistemology-narrative.md), [H02 uzun yapım özeti](productions/H02/longform-v01/README.md), [plan özeti](productions/H02/longform-v01/plan-summary.json) ve [güncel H02 durumu](productions/H02/longform-v01/production-state.json) ile devam et.
+
+Hebûn Ontolojisi'nin üç uzun filmi tamamlandı ve mevcut sahibe özel Site'nin 7. sürümünde yayımlandı. Ek Hebûn bölümü veya yeni makale gerekmez. Güncel tamamlanan yapım, mevcut **H02 / ZS-ZAN-02 · v13-r01** makalesinin baştan sona uyarlamasıdır: 14 anlatı bölümü, 44 parça; TR 3.211, EN 4.243, KU 4.510 sözcük. Kaynak-anlam/bölüm eşliği AI kaynak incelemesi kapsamında kontrol edildi; bağımsız insan veya yerel dil onayı sayılmaz.
+
+**Güncel H02 durumu: ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY; sitePublished=true.** Üç tam film, her dilde 16 olmak üzere 48 ses işi ve dokuz son teslim varlığı tamamlandı ve donduruldu. Film süreleri TR 25:10, EN 27:31, KU 31:31; 1,25× izleme yaklaşık 20:08 / 22:01 / 25:13'tür. Üç film de tam decode, faststart, AAC paket aynılığı ve 25 MiB altı dosya sınırı kontrollerinden geçti. Kesin SHA/boyut ve teknik alındılar H02 üretim kaydındadır. Hazır dağıtım aynı OWNER_ONLY Site'de native `succeeded` alındısıyla yayımlandı; alındı kaydedildi. Tamamlanan metni, çeviriyi, sesi veya videoyu yeniden üretme; kaynaklar özel proje kaynağında `production/H02/longform-v01` göreli yolundadır.
+
+[Türkçe Zanabûn uzun yapımı](https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H02-motion-visual-v01?lang=tr) aynı izleme sayfasında English ve Kurmancî seçimiyle yayımlanmıştır; native yayın alındısı aşağıda ve üretim kaydındadır. [Dağıtım sicilindeki H02 kaydı](deployment-registry.json) güncel durumun sınırını taşır. H01'in mevcut bağlantısı ve 7. sürüm alındısı aşağıda korunur. Alan adı satın alma, yeni site, Render, genel API/PWA/katalog veya kitle değişikliği başlatılmaz; OWNER_ONLY erişim sürer. Dinleme, telaffuz, bağımsız yerel dil, gerçek anlamsal konuşma–grafik senkronu ve yazar kabulü PENDING; gerçek cihaz/tarayıcı kabulü UNVERIFIED_ENVIRONMENT.
+
+## H01: tamamlanan önceki yapım ve yayın geçmişi
+
 ## Asıl .com uygulamasının giriş adresi
 
 **[Zanistarast.com tam uygulama önizlemesi](https://zanistarast-com.fairladle4096.chatgpt.site)** · **[Uygulama içindeki H01 denemesi](https://zanistarast-com.fairladle4096.chatgpt.site/#/review/H01-motion-visual-v01)**
 
-**Aktif yapım: Hebûn Ontolojisi · Yazar: Veysi yê MALA SAF · Hız: 1,25×.** [Karar 45](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md), [uzun yapım özeti](productions/H01/longform-v01/README.md) ve [güncel üretim kaydı](productions/H01/longform-v01/production-state.json) giriş noktasıdır. Kaynağın tamamı 12 bölümde anlatılır. Onaylı 1.696 sözcüklük çekirdek korunarak TR 2.734, EN 3.816 ve KU 3.884 sözcüklük aynı kapsam hazırlanmıştır. 52 ses işi ve üç tam ses kurgusu yeniden sentezlenmez; mevcut 114 saniyelik B01 aynen kullanılır. Özel kaynak proje yolu `production/H01/longform-v01` içindeki dondurulmuş dosyalar ve arşiv alındılarından devam edilir.
+**Tamamlanan önceki yapım: Hebûn Ontolojisi · Yazar: Veysi yê MALA SAF · Hız: 1,25×.** [Karar 45](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md), [uzun yapım özeti](productions/H01/longform-v01/README.md) ve [güncel üretim kaydı](productions/H01/longform-v01/production-state.json) giriş noktasıdır. Kaynağın tamamı 12 bölümde anlatılır. Onaylı 1.696 sözcüklük çekirdek korunarak TR 2.734, EN 3.816 ve KU 3.884 sözcüklük aynı kapsam hazırlanmıştır. 52 ses işi ve üç tam ses kurgusu yeniden sentezlenmez; mevcut 114 saniyelik B01 aynen kullanılır. Özel kaynak proje yolu `production/H01/longform-v01` içindeki dondurulmuş dosyalar ve arşiv alındılarından devam edilir.
 
 **Bu kaydın durumu: ALL_MEDIA_COMPLETE_SITE_PUBLISHED_OWNER_ONLY; sitePublished=true.** TR tam film süresi 20:43, EN 25:57, KU 25:54; 1,25× izleme yaklaşık 16:35 / 20:45 / 20:44'tür. Üç son film ve dokuz yeni teslim varlığının kesin özetleri kaydedildi; A? kimlik izi, kıtlık etiketleri ve karşılaştırma kaynak bandı düzeltmeleri son dosyalarda tamamlandı. Mevcut Site'nin kayıtlı 7. sürümü 25 Aralık 2026 saat 14:41 Türkiye'de native `succeeded` sonucu ve aynı HTTPS adresiyle yayımlandı; erişim yalnız sahibindedir. Runtime commit: `ed585f6f4f6e2805df9d1d5784a56ffa313af1fa`. Yayın alındısının kapsamı [45. kararda](../docs/zanistarast-com/45-full-hebun-ontology-narrative.md) kayıtlıdır. Tam sürüm varsayılan açılır; 114 saniyelik B01 `cut=short` kısa bağlantısıyla korunur. Konuşma altyazısı ve özel tam ekran düğmesi eklenmez; konu grafikleri, aynı dilde açılabilir metin ve yerel kontroller korunur. Telaffuz, gerçek konuşma–grafik anlamsal eşzamanı, son kabul ve gerçek cihaz incelemesi açıktır.
 
@@ -19,7 +31,7 @@ GitHub Pages araştırma sitesi kaynak katmanıdır; önceki bağımsız H01 oyn
 - **Giriş:** bu dosya, ardından kökteki [AGENTS.md](../AGENTS.md) ve [.com yönergeleri](AGENTS.md).
 - Bu iş `.com` kamusal anlatım ve medya üretimidir. Corpus makaleleri, Zenodo kayıtları veya dergi başvuruları bu kapsamda değiştirilmez.
 
-## Şu anki iş: Hebûn
+## Tamamlanan önceki iş: Hebûn
 
 **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük.** Kaynak sürümü **v15-r01**; kaynak kataloğu `main` dalının `21ac9523c8156a9a9cd56f2b766c54c4eb8b3479` kaydıyla kontrol edildi.
 
@@ -60,9 +72,13 @@ Güncel uzun yapım: [`productions/H01/longform-v01/`](productions/H01/longform-
 - Rasterast kaynak, kapsam, itiraz, değerlendirme ve düzeltme denetimi bütün aşamalarda sürer. [Karar 34](../docs/zanistarast-com/34-rasterast-documentary-production-standard.md), [karar 35](../docs/zanistarast-com/35-article-format-and-modern-visual-direction.md).
 - Bitmiş aşama ancak gerçek çıktısı ve sürüme bağlı kaydıyla çeltiklenir. Eksik video veya bağlantı varmış gibi gösterilmez.
 
-## Yeni sohbete verilebilecek talimat
+## Önceki H01 çalışmasının tarihî devir talimatı
 
-> `veysieken000-ctrl/zanistarast-ai-native-model` deposunda `feat/zanistarast-com` dalına bak. Önce `zanistarast-com/START-HERE.md`, AGENTS dosyaları ve karar 45’i oku. Aktif yapım Hebûn Ontolojisi; yazar Veysi yê MALA SAF, hız 1,25×. Güncel durum `zanistarast-com/productions/H01/longform-v01/production-state.json` dosyasındadır. Onaylı dokuz bölümlük çekirdek ve 12 bölümlük uzun metin hazırdır. Özel kaynak projesindeki `production/H01/longform-v01` yolunda dondurulmuş 52 ses işi ve kaynaklar korunur; bunları tekrar sentezleme. Üç tam film ve aynı kaydedilmiş 7. sürümün sahibe özel yayını tamamlandı; yeniden üretim veya yeniden dağıtım başlatma. Dinleme, telaffuz, yerel dil, konuşma–grafik eşzamanı, yazar ve gerçek cihaz incelemeleri açık kalır; yalnız somut geri bildirimin etkilediği parçayı incele.
+> `veysieken000-ctrl/zanistarast-ai-native-model` deposunda `feat/zanistarast-com` dalına bak. Önce `zanistarast-com/START-HERE.md`, AGENTS dosyaları ve karar 45’i oku. O H01 çalışmasının yapımı Hebûn Ontolojisi; yazar Veysi yê MALA SAF, hız 1,25×. Güncel durum `zanistarast-com/productions/H01/longform-v01/production-state.json` dosyasındadır. Onaylı dokuz bölümlük çekirdek ve 12 bölümlük uzun metin hazırdır. Özel kaynak projesindeki `production/H01/longform-v01` yolunda dondurulmuş 52 ses işi ve kaynaklar korunur; bunları tekrar sentezleme. Üç tam film ve aynı kaydedilmiş 7. sürümün sahibe özel yayını tamamlandı; yeniden üretim veya yeniden dağıtım başlatma. Dinleme, telaffuz, yerel dil, konuşma–grafik eşzamanı, yazar ve gerçek cihaz incelemeleri açık kalır; yalnız somut geri bildirimin etkilediği parçayı incele.
 
 Bu dosyanın bulunması, başka bir sohbetin depoya veya özel görsel referanslara otomatik eriştiği anlamına gelmez. Doğru depo/dal ve gerektiğinde özel ekler o sohbete açılmalıdır.
 
+
+
+
+Native yayın alındısı: `succeeded` · 25.12.2026 16:16:42 Türkiye · runtime commit `b31912897e34b8f8c2413b599e3cbd0ccd4a0261` · 78 dosyalı arşiv SHA-256 `b630e943da32f3d0150c9eb0224aa92542148abf5998e3b804fcf14a6d1f65aa`. Aynı sahibe özel site ve 1,25× varsayılan hız korunur.
