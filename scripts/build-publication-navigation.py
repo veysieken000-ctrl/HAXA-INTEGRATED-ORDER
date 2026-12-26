@@ -4,6 +4,7 @@ import argparse
 import html
 import json
 import posixpath
+import re
 import sys
 from collections import Counter
 from html.parser import HTMLParser
@@ -24,6 +25,52 @@ def anchor(url, label, cls=''):
 
 def load(root):
     return json.loads((root/'publication-catalog.json').read_text())
+
+LANGUAGES = {'tr': 'Türkçe', 'en': 'English', 'ku': 'Kurmancî'}
+WATCH_LABELS = {'tr': 'İzle', 'en': 'Watch', 'ku': 'Temaşe bike'}
+PENDING_LABELS = {'tr': 'Video hazırlanıyor', 'en': 'Video in preparation', 'ku': 'Vîdyo tê amadekirin'}
+WATCH_CSS = '''.article-watch-links{display:flex;flex-wrap:wrap;gap:.75rem;margin:.75rem 0}.article-watch-option{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .6rem;min-width:0;padding:.45rem .65rem;border:1px solid #49627a;border-radius:.75rem}.article-watch-language{font:600 1rem/1.5 system-ui,sans-serif}.article-watch-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem 1rem;border:1px solid #b1ddfa;border-radius:999px;background:#1764b5;color:#fff!important;font:700 1rem/1.4 system-ui,sans-serif;text-decoration:none!important;cursor:pointer}.article-watch-button:hover{background:#19568d}.article-watch-button:focus-visible{outline:3px solid #8cdaff;outline-offset:3px}.article-watch-button:disabled{background:#253648;border-color:#6b8297;color:#d9e2ec!important;cursor:default}.article-watch-pending{display:block;width:100%;font:400 .9rem/1.5 system-ui,sans-serif;color:inherit}.article-video-nav{margin:1rem 0;padding:.8rem 0;border-bottom:1px solid #49627a}.publication-rows>li>.article-watch-links{padding:0 .6rem .6rem;margin-top:.2rem}.publication-rows .article-watch-option{flex:1 1 9rem}.article-video-nav .article-watch-option{display:inline-flex}@media(max-width:560px){.article-watch-links{gap:.5rem}.article-watch-option{flex:1 1 9rem}.article-watch-button{padding:.5rem .8rem}}@media print{.article-video-nav,.article-watch-links{display:none}}'''
+
+def load_video_links(root, rows):
+    manifest = json.loads((root/'ARTICLE-VIDEO-LINKS.json').read_text())
+    assert manifest['schemaVersion'] == 1, 'Unsupported video-link manifest'
+    assert manifest['languages'] == list(LANGUAGES), 'Video languages must be tr/en/ku'
+    assert manifest['routeTemplate'] == '#/watch/{articleId}/{language}', 'Direct video route changed'
+    assert manifest['videoSiteUrl'].startswith('https://'), 'Video site must use HTTPS'
+    assert set(manifest['articles']) == {r['key'] for r in rows}, 'Video manifest must cover every article exactly once'
+    for article in manifest['articles'].values():
+        ready = article['readyLanguages']
+        assert len(ready) == len(set(ready)) and set(ready) <= set(LANGUAGES), 'Invalid ready video languages'
+        assert not ready or article.get('sourceVersion'), 'Ready video requires a verified source version'
+    return manifest
+
+def watch_url(manifest, article_id, language):
+    if language not in manifest['articles'][article_id]['readyLanguages']:
+        return None
+    return manifest['videoSiteUrl'].rstrip('/') + '/' + manifest['routeTemplate'].format(articleId=article_id, language=language)
+
+def watch_controls(manifest, article, language=None):
+    options = []
+    for lang in ([language] if language else LANGUAGES):
+        url = watch_url(manifest, article['key'], lang)
+        content_language = 'kmr' if lang == 'ku' else lang
+        label = WATCH_LABELS[lang] if language else 'İzle'
+        context = f"{article.get('title_'+lang, article['title'])} · {LANGUAGES[lang]} · {label}"
+        attrs = f'class="article-watch-button" data-watch-article="{esc(article["key"])}" data-watch-language="{lang}" aria-label="{esc(context)}"'
+        control = f'<a {attrs} href="{esc(url)}" hreflang="{content_language}">{esc(label)}</a>' if url else f'<button {attrs} type="button" disabled aria-description="{esc(PENDING_LABELS[lang])}">{esc(label)}</button>'
+        pending = '' if url else f'<small class="article-watch-pending">{esc(PENDING_LABELS[lang])}</small>'
+        options.append(f'<span class="article-watch-option" lang="{content_language}"><span class="article-watch-language">{LANGUAGES[lang]}</span>{control}{pending}</span>')
+    return '<div class="article-watch-links">' + ''.join(options) + '</div>'
+
+def reading_with_watch(content, path, article, language, manifest):
+    """Add one presentation-only control without changing the versioned article text."""
+    content = re.sub(r'\n?<!-- BEGIN ARTICLE VIDEO LINK -->.*?<!-- END ARTICLE VIDEO LINK -->\n?', '', content, flags=re.S)
+    content = re.sub(r'\n?<!-- ARTICLE VIDEO STYLE -->[^\n]*\n?', '', content)
+    style = f'\n<!-- ARTICLE VIDEO STYLE --><link rel="stylesheet" href="{pref(path)}css/article-video-links.css">\n'
+    assert '</head>' in content and re.search(r'<body\b[^>]*>', content), 'Reading HTML structure missing: ' + path
+    content = content.replace('</head>', style + '</head>', 1)
+    nav = f'\n<!-- BEGIN ARTICLE VIDEO LINK --><nav class="article-video-nav" aria-label="{esc(WATCH_LABELS[language])}">{watch_controls(manifest, article, language)}</nav><!-- END ARTICLE VIDEO LINK -->\n'
+    return re.sub(r'(<body\b[^>]*>)', lambda m: m[1] + nav, content, count=1)
 
 def validate_data(d):
     rows=d['articles']; topics={t['key']:t for t in d['topics']}
@@ -56,7 +103,8 @@ def validate_data(d):
 def render(root):
     d=load(root);validate_data(d)
     topics={t['key']:t for t in d['topics']};rows=d['articles'];byid={r['key']:r for r in rows}
-    outputs={'css/publication-catalog.css':CSS+'\n'}
+    videos=load_video_links(root, rows)
+    outputs={'css/publication-catalog.css':CSS+'\n', 'css/article-video-links.css':WATCH_CSS+'\n'}
     phase_route={'ZS':'zanistarast.html','NK':'newroza-kawa.html'}
     phase_label={'ZS':'Zanistarast','NK':'Newroza Kawa Uygarlığı'}
     total_label = f"{d['counts']['total']} çalışma"
@@ -78,7 +126,7 @@ def render(root):
         )
         menu = ''.join(anchor(p + url, label) for url, label in menu_links)
         return f'''<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="stylesheet" href="{p}css/publication-disclosures.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="{total_label} kataloğu"><script type="application/ld+json">{js}</script></head>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="stylesheet" href="{p}css/publication-disclosures.css"><link rel="stylesheet" href="{p}css/article-video-links.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="{total_label} kataloğu"><script type="application/ld+json">{js}</script></head>
 <body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header class="catalog-header">{anchor(p+'index.html','Zanistarast','brand')}<details class="catalog-site-menu"><summary aria-label="Menü"><span aria-hidden="true">☰</span></summary><nav aria-label="Ana gezinme">{menu}</nav></details></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
 
     def state(r):
@@ -89,7 +137,7 @@ def render(root):
 
     def card(r,p):
         ident=f"{r['key']}"+(f" · katalog no. {r['legacy_number']}" if r['legacy_number'] else '')
-        return f'<article class="catalog-card" data-article-id="{esc(r["key"])}"><p class="catalog-meta">{esc(ident)}</p><h3>{anchor(p+r["route"],r["title"],"catalog-article-link")}</h3><p>{esc(r["question"])}</p><p class="catalog-state">{esc(state(r))}</p><div class="catalog-actions">{anchor(p+r["route"],"Makale girişi","catalog-pill")}</div></article>'
+        return f'<article class="catalog-card" data-article-id="{esc(r["key"])}"><p class="catalog-meta">{esc(ident)}</p><h3>{anchor(p+r["route"],r["title"],"catalog-article-link")}</h3><p>{esc(r["question"])}</p><p class="catalog-state">{esc(state(r))}</p><div class="catalog-actions">{anchor(p+r["route"],"Makale girişi","catalog-pill")}</div>{watch_controls(videos,r)}</article>'
 
     def cards(rs,p): return '<div class="catalog-grid">'+''.join(card(r,p) for r in rs)+'</div>'
 
@@ -113,7 +161,7 @@ def render(root):
             f'<li{attributes} data-corpus-order="{r["corpus_order"]}" data-article-id="{esc(r["key"])}">'
             f'<a class="publication-row" href="{esc(prefix + r["route"])}">'
             f'<span class="publication-number">{r["corpus_order"]}.</span>'
-            f'<span>{esc(r["title"])}{status}</span><span aria-hidden="true">›</span></a></li>'
+            f'<span>{esc(r["title"])}{status}</span><span aria-hidden="true">›</span></a>{watch_controls(videos,r)}</li>'
         )
 
     def directory_topics(phase, prefix='', preserve_fragments=False):
@@ -190,6 +238,7 @@ def render(root):
             if r.get('machine_path'):body+=f'<p>{anchor(p+r["machine_path"],"Makinece okunabilir tam metin")}</p>'
         else:
             body+='<p class="catalog-note">Bu sayfa çalışmanın konu dizinindeki kalıcı girişidir. Tam metin yayımlandığında aynı girişten okunacaktır.</p>'
+        body+=watch_controls(videos,r)
         if r['key']=='H01':
             if r.get('doi'):
                 body+=f'<p>İngilizce ön baskı: {anchor("https://doi.org/"+r["doi"],r["doi"])} · CC BY 4.0.</p><p>{anchor(r["verification_url"],"Biçimsel modeller ve yeniden üretilebilirlik")}</p>'
@@ -216,6 +265,9 @@ def render(root):
         if linked:body+='<h3 class="catalog-related">Bağlantılı çalışmalar</h3><ul class="catalog-reading-links">'+''.join('<li>'+anchor(p+x['route'],x['title'])+'</li>' for x in linked)+'</ul>'
         body+='</section>'
         outputs[path]=page(path,r['title'],body,crumbs)
+        for reading in r['full_text']:
+            reading_path=reading['path']
+            outputs[reading_path]=reading_with_watch((root/reading_path).read_text(),reading_path,r,reading['language'],videos)
 
     # Primary topic membership and related references are displayed separately.
     for key,t in topics.items():
@@ -259,6 +311,8 @@ def render(root):
     start = '<!-- BEGIN PUBLICATION CATALOG -->'
     end = '<!-- END PUBLICATION CATALOG -->'
     homepage = (root / 'index.html').read_text()
+    if 'href="css/article-video-links.css"' not in homepage:
+        homepage=homepage.replace('</head>','  <link rel="stylesheet" href="css/article-video-links.css">\n</head>',1)
     assert homepage.count(start) == homepage.count(end) == 1, 'Homepage catalogue markers missing or duplicated'
     head, middle = homepage.split(start)
     _, tail = middle.split(end)
@@ -276,15 +330,19 @@ def render(root):
     return outputs
 
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.links=[];self.ids=[]
+    def __init__(self):super().__init__();self.links=[];self.ids=[];self.watch=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if 'id' in a:self.ids.append(a['id'])
+        if 'data-watch-article' in a:self.watch.append((tag,a))
         for key in ('href','src'):
             if key in a:self.links.append(a[key])
 
 def check(root,outputs,inventory=None):
     errors=[]
+    rows=load(root)['articles']
+    manifest=load_video_links(root,rows)
+    readings={f['path']:(r['key'],f['language']) for r in rows for f in r['full_text']}
     for path,content in outputs.items():
         actual=root/path
         if not actual.exists() or actual.read_text()!=content:errors.append('Generated file differs: '+path)
@@ -294,6 +352,19 @@ def check(root,outputs,inventory=None):
             content = content.split('<!-- BEGIN PUBLICATION CATALOG -->', 1)[1].split('<!-- END PUBLICATION CATALOG -->', 1)[0]
         p.feed(content)
         if len(p.ids)!=len(set(p.ids)):errors.append('Duplicate HTML id: '+path)
+        for tag,attributes in p.watch:
+            article_id=attributes['data-watch-article'];language=attributes.get('data-watch-language')
+            if article_id not in manifest['articles'] or language not in LANGUAGES:
+                errors.append('Unknown article or language in video link: '+path);continue
+            expected=watch_url(manifest,article_id,language)
+            if expected:
+                if tag!='a' or attributes.get('href')!=expected:errors.append('Wrong direct article-language video: '+path)
+            elif tag!='button' or 'disabled' not in attributes or 'href' in attributes:
+                errors.append('Missing video must have a disabled Watch button: '+path)
+        if path in readings:
+            expected_article,expected_language=readings[path]
+            if len(p.watch)!=1 or any(a['data-watch-article']!=expected_article or a['data-watch-language']!=expected_language for _,a in p.watch):
+                errors.append('Full text must link only its own article and language: '+path)
         for href in p.links:
             u=urlsplit(href)
             if u.scheme or u.netloc:continue

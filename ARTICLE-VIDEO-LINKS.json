@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-26-v1",
+  "updatedOn": "2026-12-26",
+  "videoSiteUrl": "https://zanistarast-com.fairladle4096.chatgpt.site",
+  "routeTemplate": "#/watch/{articleId}/{language}",
+  "languages": [
+    "tr",
+    "en",
+    "ku"
+  ],
+  "audience": "OWNER_ONLY",
+  "availabilityRule": "Only verified existing video-language pairs enable Watch; a missing video remains disabled and never redirects to another article or language.",
+  "articles": {
+    "ANA-SENTEZ-01": {
+      "sourceVersion": "v08-r01",
+      "readyLanguages": []
+    },
+    "H01": {
+      "sourceVersion": "v15-r01",
+      "readyLanguages": [
+        "tr",
+        "en",
+        "ku"
+      ]
+    },
+    "H02": {
+      "sourceVersion": "v13-r01",
+      "readyLanguages": [
+        "tr",
+        "en",
+        "ku"
+      ]
+    },
+    "H03": {
+      "sourceVersion": "v14-r01",
+      "readyLanguages": [
+        "tr",
+        "en",
+        "ku"
+      ]
+    },
+    "VAROLMA-DUZEN-SISTEM-01": {
+      "sourceVersion": "v02-r01",
+      "readyLanguages": []
+    },
+    "H04": {
+      "sourceVersion": "v15-r01",
+      "readyLanguages": []
+    },
+    "A03": {
+      "sourceVersion": "v14-r01",
+      "readyLanguages": []
+    },
+    "Y03-GECIS-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "A15": {
+      "sourceVersion": "v10-r02",
+      "readyLanguages": []
+    },
+    "L2-VARLIK": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "ZS-HEB-C06": {
+      "sourceVersion": "v02-r01",
+      "readyLanguages": []
+    },
+    "ZS-PHY-C01": {
+      "sourceVersion": "v04-r01",
+      "readyLanguages": []
+    },
+    "ZS-COS-C02": {
+      "sourceVersion": "v02-r01",
+      "readyLanguages": []
+    },
+    "ZS-CHEM-C03": {
+      "sourceVersion": "v02-r01",
+      "readyLanguages": []
+    },
+    "ZS-BIO-C04": {
+      "sourceVersion": "v02-r02",
+      "readyLanguages": []
+    },
+    "EVREN-GENISLEME-01": {
+      "sourceVersion": "v02-r01",
+      "readyLanguages": []
+    },
+    "ZAMAN-01": {
+      "sourceVersion": "v18-r01",
+      "readyLanguages": []
+    },
+    "L2-K04": {
+      "sourceVersion": "v16-r01",
+      "readyLanguages": []
+    },
+    "L2-RUH-ZAMAN-01": {
+      "sourceVersion": "v06-r02",
+      "readyLanguages": []
+    },
+    "EKOSISTEM-TOPARLANMA-01": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "A13": {
+      "sourceVersion": "v06-r01",
+      "readyLanguages": []
+    },
+    "A12": {
+      "sourceVersion": "v06-r01",
+      "readyLanguages": []
+    },
+    "H05": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "A05": {
+      "sourceVersion": "v05-r01",
+      "readyLanguages": []
+    },
+    "A06": {
+      "sourceVersion": "v11-r01",
+      "readyLanguages": []
+    },
+    "Y03-SEVGI-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "ZS-MIND-C05": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "VARLIK-TARIHI-01": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "JEOLOJI-01": {
+      "sourceVersion": "v10-r01",
+      "readyLanguages": []
+    },
+    "INSAN-TARIHI-01": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "L2-K02": {
+      "sourceVersion": "v09-r05",
+      "readyLanguages": []
+    },
+    "L2-K03": {
+      "sourceVersion": "v10-r01",
+      "readyLanguages": []
+    },
+    "Y03-FORMAL-01": {
+      "sourceVersion": "v04-r01",
+      "readyLanguages": []
+    },
+    "Y03-BILIM-DIN-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "L2-ENF": {
+      "sourceVersion": "v08-r01",
+      "readyLanguages": []
+    },
+    "Y03-KANIT-KABUL-01": {
+      "sourceVersion": "v04-r01",
+      "readyLanguages": []
+    },
+    "NEWROZA-KAWA-01": {
+      "sourceVersion": "v02-r03",
+      "readyLanguages": []
+    },
+    "A10": {
+      "sourceVersion": "v11-r03",
+      "readyLanguages": []
+    },
+    "A11": {
+      "sourceVersion": "v09-r02",
+      "readyLanguages": []
+    },
+    "A22": {
+      "sourceVersion": "v10-r02",
+      "readyLanguages": []
+    },
+    "A18": {
+      "sourceVersion": "v08-r01",
+      "readyLanguages": []
+    },
+    "A20": {
+      "sourceVersion": "v08-r01",
+      "readyLanguages": []
+    },
+    "A19": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "NK-RAB-C14": {
+      "sourceVersion": "v01-r02",
+      "readyLanguages": []
+    },
+    "A25": {
+      "sourceVersion": "v05-r01",
+      "readyLanguages": []
+    },
+    "A21": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "Y03-EMEK-EMANET-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "A27": {
+      "sourceVersion": "v04-r01",
+      "readyLanguages": []
+    },
+    "Y03-OPTIMALLIK-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "Y03-RABUN-HOLDING-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "Y03-MABUN-FIN-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "A26": {
+      "sourceVersion": "v04-r01",
+      "readyLanguages": []
+    },
+    "NK-AXIO-C08": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "A07": {
+      "sourceVersion": "v10-r01",
+      "readyLanguages": []
+    },
+    "A08": {
+      "sourceVersion": "v10-r01",
+      "readyLanguages": []
+    },
+    "Y03-KOTULUK-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "Y03-AHLAKI-DIKKAT-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "Y03-KULTUR-DEGER-01": {
+      "sourceVersion": "v04-r01",
+      "readyLanguages": []
+    },
+    "Y03-ORNEKLIK-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "A09": {
+      "sourceVersion": "v10-r01",
+      "readyLanguages": []
+    },
+    "A23": {
+      "sourceVersion": "v08-r01",
+      "readyLanguages": []
+    },
+    "A24": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "NK-HEALTH-C12": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "NK-SOC-C10": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "Y03-TASIYICI-OZERKLIK-01": {
+      "sourceVersion": "v03-r01",
+      "readyLanguages": []
+    },
+    "A16": {
+      "sourceVersion": "v08-r01",
+      "readyLanguages": []
+    },
+    "A17": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "NK-ART-C15": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "ANADOLU-MILLET-01": {
+      "sourceVersion": "v04-r03",
+      "readyLanguages": []
+    },
+    "NK-ECO-C11": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "NK-ECO-C16": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "NK-RAS-C09": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    },
+    "L2-K01": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "L3-01": {
+      "sourceVersion": "v09-r01",
+      "readyLanguages": []
+    },
+    "NK-HIST-C13": {
+      "sourceVersion": "v01-r01",
+      "readyLanguages": []
+    }
+  }
+}
