@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-26-v1",
+  "version": "2026-12-26-v2-hebun2",
   "updatedOn": "2026-12-26",
   "videoSiteUrl": "https://zanistarast-com.fairladle4096.chatgpt.site",
   "routeTemplate": "#/watch/{articleId}/{language}",
@@ -42,7 +42,11 @@
     },
     "VAROLMA-DUZEN-SISTEM-01": {
       "sourceVersion": "v02-r01",
-      "readyLanguages": []
+      "readyLanguages": [
+        "tr",
+        "en",
+        "ku"
+      ]
     },
     "H04": {
       "sourceVersion": "v15-r01",
