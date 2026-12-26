@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "policyVersion": "2026-12-26-v1",
+  "policyVersion": "2026-12-26-v2",
   "canonicalPolicyUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json",
   "canonicalPlanUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md",
   "declaredArticleBaseline": {
@@ -101,7 +101,7 @@
     {
       "id": "zs-hebun",
       "groupId": "ZS",
-      "title": "Hebûn · Varlık ve bütünlük",
+      "title": "Hebûn Ontolojisi",
       "productionOrder": 1,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -141,7 +141,7 @@
     {
       "id": "zs-zanabun",
       "groupId": "ZS",
-      "title": "Zanabûn · Bilme ve bilgi",
+      "title": "Zanabûn Epistemolojisi",
       "productionOrder": 3,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -154,7 +154,7 @@
     {
       "id": "zs-rasterast",
       "groupId": "ZS",
-      "title": "Rasterast · Bilgiyi sınama",
+      "title": "Rasterast · Bilgiyi Sınama",
       "productionOrder": 4,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -167,7 +167,7 @@
     {
       "id": "zs-doga",
       "groupId": "ZS",
-      "title": "Doğanın işleyişi",
+      "title": "Doğanın İşleyişi",
       "productionOrder": 5,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -185,7 +185,7 @@
     {
       "id": "zs-zaman",
       "groupId": "ZS",
-      "title": "Zaman ve entropi",
+      "title": "Zaman ve Entropi",
       "productionOrder": 6,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -200,7 +200,7 @@
     {
       "id": "zs-insan",
       "groupId": "ZS",
-      "title": "İnsan, duygu, akıl ve bilgi",
+      "title": "İnsan, Duygu, Akıl ve Bilgi",
       "productionOrder": 7,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -219,7 +219,7 @@
     {
       "id": "zs-tarih",
       "groupId": "ZS",
-      "title": "Varlık, dünya ve insan tarihi",
+      "title": "Varlık, Dünya ve İnsan Tarihi",
       "productionOrder": 8,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -236,7 +236,7 @@
     {
       "id": "zs-yontem",
       "groupId": "ZS",
-      "title": "Kanıt, yöntem ve sorumlu kabul",
+      "title": "Kanıt, Yöntem ve Sorumlu Kabul",
       "productionOrder": 9,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -252,7 +252,7 @@
     {
       "id": "nk-temel",
       "groupId": "NK",
-      "title": "Newroza Kawa · Uygarlığın temeli",
+      "title": "Newroza Kawa · Uygarlığın Temeli",
       "productionOrder": 10,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -265,7 +265,7 @@
     {
       "id": "nk-rabun",
       "groupId": "NK",
-      "title": "Rabûn · Yönetim ve hukuk",
+      "title": "Rabûn · Yönetim ve Hukuk",
       "productionOrder": 11,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -285,7 +285,7 @@
     {
       "id": "nk-mabun",
       "groupId": "NK",
-      "title": "Mabûn · Ekonomi ve emek",
+      "title": "Mabûn · Ekonomi ve Emek",
       "productionOrder": 12,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -304,7 +304,7 @@
     {
       "id": "nk-ahlak",
       "groupId": "NK",
-      "title": "Ahlak, değer ve sorumluluk",
+      "title": "Ahlak, Değer ve Sorumluluk",
       "productionOrder": 13,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -325,7 +325,7 @@
     {
       "id": "nk-insan-toplum",
       "groupId": "NK",
-      "title": "Eğitim, sağlık, aile ve toplum",
+      "title": "Eğitim, Sağlık, Aile ve Toplum",
       "productionOrder": 14,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -342,7 +342,7 @@
     {
       "id": "nk-sanat",
       "groupId": "NK",
-      "title": "Sanat, kültür ve güzellik",
+      "title": "Sanat, Kültür ve Güzellik",
       "productionOrder": 15,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -357,7 +357,7 @@
     {
       "id": "nk-ekoloji",
       "groupId": "NK",
-      "title": "Ekoloji, altyapı ve dayanıklılık",
+      "title": "Ekoloji, Altyapı ve Dayanıklılık",
       "productionOrder": 16,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -371,7 +371,7 @@
     {
       "id": "nk-rasterast",
       "groupId": "NK",
-      "title": "Rasterast · Toplumsal uygulamalar",
+      "title": "Rasterast · Toplumsal Uygulamalar",
       "productionOrder": 17,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -386,7 +386,7 @@
     {
       "id": "nk-tarih",
       "groupId": "NK",
-      "title": "Uygarlık tarihi · Newroza Kawa bağlantısı",
+      "title": "Uygarlık Tarihi · Newroza Kawa",
       "productionOrder": 18,
       "membershipBasis": "verified_primary_topic_and_topic_parent",
       "primaryArticleIds": [
@@ -486,5 +486,383 @@
     "NK-HIST-C13": "nk-tarih"
   },
   "runtimeImplementationState": "PLAN_RECORDED_EXISTING_HEBUN_UI_PRESERVED",
-  "note": "Bu yol haritası plan ve üyelik kaydıdır; 78 kaynak eşleşmesi veya yeni video/yayın alındısı değildir."
+  "note": "Bu yol haritası plan ve üyelik kaydıdır; 78 kaynak eşleşmesi veya yeni video/yayın alındısı değildir.",
+  "canonicalRegistryUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-REGISTRY.json",
+  "numberAssignments": {
+    "H01": {
+      "seriesId": "zs-hebun",
+      "number": 1,
+      "label": "Hebûn"
+    },
+    "VAROLMA-DUZEN-SISTEM-01": {
+      "seriesId": "zs-hebun",
+      "number": 2,
+      "label": "Hebûn"
+    },
+    "H04": {
+      "seriesId": "zs-hebun",
+      "number": 3,
+      "label": "Hebûn"
+    },
+    "A03": {
+      "seriesId": "zs-hebun",
+      "number": 4,
+      "label": "Hebûn"
+    },
+    "Y03-GECIS-01": {
+      "seriesId": "zs-hebun",
+      "number": 5,
+      "label": "Hebûn"
+    },
+    "A15": {
+      "seriesId": "zs-hebun",
+      "number": 6,
+      "label": "Hebûn"
+    },
+    "L2-VARLIK": {
+      "seriesId": "zs-hebun",
+      "number": 7,
+      "label": "Hebûn"
+    },
+    "ZS-HEB-C06": {
+      "seriesId": "zs-hebun",
+      "number": 8,
+      "label": "Hebûn"
+    },
+    "ANA-SENTEZ-01": {
+      "seriesId": "zs-sentez",
+      "number": 1,
+      "label": "Zanistarast"
+    },
+    "H02": {
+      "seriesId": "zs-zanabun",
+      "number": 1,
+      "label": "Zanabûn"
+    },
+    "H03": {
+      "seriesId": "zs-rasterast",
+      "number": 1,
+      "label": "Rasterast"
+    },
+    "ZS-PHY-C01": {
+      "seriesId": "zs-doga",
+      "number": 1,
+      "label": "Doğa"
+    },
+    "ZS-COS-C02": {
+      "seriesId": "zs-doga",
+      "number": 2,
+      "label": "Doğa"
+    },
+    "ZS-CHEM-C03": {
+      "seriesId": "zs-doga",
+      "number": 3,
+      "label": "Doğa"
+    },
+    "ZS-BIO-C04": {
+      "seriesId": "zs-doga",
+      "number": 4,
+      "label": "Doğa"
+    },
+    "EVREN-GENISLEME-01": {
+      "seriesId": "zs-doga",
+      "number": 5,
+      "label": "Doğa"
+    },
+    "EKOSISTEM-TOPARLANMA-01": {
+      "seriesId": "zs-doga",
+      "number": 6,
+      "label": "Doğa"
+    },
+    "ZAMAN-01": {
+      "seriesId": "zs-zaman",
+      "number": 1,
+      "label": "Zaman"
+    },
+    "L2-K04": {
+      "seriesId": "zs-zaman",
+      "number": 2,
+      "label": "Zaman"
+    },
+    "L2-RUH-ZAMAN-01": {
+      "seriesId": "zs-zaman",
+      "number": 3,
+      "label": "Zaman"
+    },
+    "A13": {
+      "seriesId": "zs-insan",
+      "number": 1,
+      "label": "İnsan"
+    },
+    "A12": {
+      "seriesId": "zs-insan",
+      "number": 2,
+      "label": "İnsan"
+    },
+    "H05": {
+      "seriesId": "zs-insan",
+      "number": 3,
+      "label": "İnsan"
+    },
+    "A05": {
+      "seriesId": "zs-insan",
+      "number": 4,
+      "label": "İnsan"
+    },
+    "A06": {
+      "seriesId": "zs-insan",
+      "number": 5,
+      "label": "İnsan"
+    },
+    "Y03-SEVGI-01": {
+      "seriesId": "zs-insan",
+      "number": 6,
+      "label": "İnsan"
+    },
+    "ZS-MIND-C05": {
+      "seriesId": "zs-insan",
+      "number": 7,
+      "label": "İnsan"
+    },
+    "VARLIK-TARIHI-01": {
+      "seriesId": "zs-tarih",
+      "number": 1,
+      "label": "Varlık Tarihi"
+    },
+    "JEOLOJI-01": {
+      "seriesId": "zs-tarih",
+      "number": 2,
+      "label": "Varlık Tarihi"
+    },
+    "INSAN-TARIHI-01": {
+      "seriesId": "zs-tarih",
+      "number": 3,
+      "label": "Varlık Tarihi"
+    },
+    "L2-K02": {
+      "seriesId": "zs-tarih",
+      "number": 4,
+      "label": "Varlık Tarihi"
+    },
+    "L2-K03": {
+      "seriesId": "zs-tarih",
+      "number": 5,
+      "label": "Varlık Tarihi"
+    },
+    "Y03-FORMAL-01": {
+      "seriesId": "zs-yontem",
+      "number": 1,
+      "label": "Yöntem"
+    },
+    "Y03-BILIM-DIN-01": {
+      "seriesId": "zs-yontem",
+      "number": 2,
+      "label": "Yöntem"
+    },
+    "L2-ENF": {
+      "seriesId": "zs-yontem",
+      "number": 3,
+      "label": "Yöntem"
+    },
+    "Y03-KANIT-KABUL-01": {
+      "seriesId": "zs-yontem",
+      "number": 4,
+      "label": "Yöntem"
+    },
+    "NEWROZA-KAWA-01": {
+      "seriesId": "nk-temel",
+      "number": 1,
+      "label": "Newroza Kawa"
+    },
+    "A10": {
+      "seriesId": "nk-rabun",
+      "number": 1,
+      "label": "Rabûn"
+    },
+    "A11": {
+      "seriesId": "nk-rabun",
+      "number": 2,
+      "label": "Rabûn"
+    },
+    "A22": {
+      "seriesId": "nk-rabun",
+      "number": 3,
+      "label": "Rabûn"
+    },
+    "A18": {
+      "seriesId": "nk-rabun",
+      "number": 4,
+      "label": "Rabûn"
+    },
+    "A20": {
+      "seriesId": "nk-rabun",
+      "number": 5,
+      "label": "Rabûn"
+    },
+    "A19": {
+      "seriesId": "nk-rabun",
+      "number": 6,
+      "label": "Rabûn"
+    },
+    "NK-RAB-C14": {
+      "seriesId": "nk-rabun",
+      "number": 7,
+      "label": "Rabûn"
+    },
+    "Y03-RABUN-HOLDING-01": {
+      "seriesId": "nk-rabun",
+      "number": 8,
+      "label": "Rabûn"
+    },
+    "A25": {
+      "seriesId": "nk-mabun",
+      "number": 1,
+      "label": "Mabûn"
+    },
+    "A21": {
+      "seriesId": "nk-mabun",
+      "number": 2,
+      "label": "Mabûn"
+    },
+    "Y03-EMEK-EMANET-01": {
+      "seriesId": "nk-mabun",
+      "number": 3,
+      "label": "Mabûn"
+    },
+    "A27": {
+      "seriesId": "nk-mabun",
+      "number": 4,
+      "label": "Mabûn"
+    },
+    "Y03-OPTIMALLIK-01": {
+      "seriesId": "nk-mabun",
+      "number": 5,
+      "label": "Mabûn"
+    },
+    "Y03-MABUN-FIN-01": {
+      "seriesId": "nk-mabun",
+      "number": 6,
+      "label": "Mabûn"
+    },
+    "A26": {
+      "seriesId": "nk-mabun",
+      "number": 7,
+      "label": "Mabûn"
+    },
+    "NK-AXIO-C08": {
+      "seriesId": "nk-ahlak",
+      "number": 1,
+      "label": "Ahlak"
+    },
+    "A07": {
+      "seriesId": "nk-ahlak",
+      "number": 2,
+      "label": "Ahlak"
+    },
+    "A08": {
+      "seriesId": "nk-ahlak",
+      "number": 3,
+      "label": "Ahlak"
+    },
+    "Y03-KOTULUK-01": {
+      "seriesId": "nk-ahlak",
+      "number": 4,
+      "label": "Ahlak"
+    },
+    "Y03-AHLAKI-DIKKAT-01": {
+      "seriesId": "nk-ahlak",
+      "number": 5,
+      "label": "Ahlak"
+    },
+    "Y03-KULTUR-DEGER-01": {
+      "seriesId": "nk-ahlak",
+      "number": 6,
+      "label": "Ahlak"
+    },
+    "Y03-ORNEKLIK-01": {
+      "seriesId": "nk-ahlak",
+      "number": 7,
+      "label": "Ahlak"
+    },
+    "A09": {
+      "seriesId": "nk-ahlak",
+      "number": 8,
+      "label": "Ahlak"
+    },
+    "Y03-TASIYICI-OZERKLIK-01": {
+      "seriesId": "nk-ahlak",
+      "number": 9,
+      "label": "Ahlak"
+    },
+    "A23": {
+      "seriesId": "nk-insan-toplum",
+      "number": 1,
+      "label": "Toplum"
+    },
+    "A24": {
+      "seriesId": "nk-insan-toplum",
+      "number": 2,
+      "label": "Toplum"
+    },
+    "NK-HEALTH-C12": {
+      "seriesId": "nk-insan-toplum",
+      "number": 3,
+      "label": "Toplum"
+    },
+    "NK-SOC-C10": {
+      "seriesId": "nk-insan-toplum",
+      "number": 4,
+      "label": "Toplum"
+    },
+    "ANADOLU-MILLET-01": {
+      "seriesId": "nk-insan-toplum",
+      "number": 5,
+      "label": "Toplum"
+    },
+    "A16": {
+      "seriesId": "nk-sanat",
+      "number": 1,
+      "label": "Sanat"
+    },
+    "A17": {
+      "seriesId": "nk-sanat",
+      "number": 2,
+      "label": "Sanat"
+    },
+    "NK-ART-C15": {
+      "seriesId": "nk-sanat",
+      "number": 3,
+      "label": "Sanat"
+    },
+    "NK-ECO-C11": {
+      "seriesId": "nk-ekoloji",
+      "number": 1,
+      "label": "Ekoloji"
+    },
+    "NK-ECO-C16": {
+      "seriesId": "nk-ekoloji",
+      "number": 2,
+      "label": "Ekoloji"
+    },
+    "NK-RAS-C09": {
+      "seriesId": "nk-rasterast",
+      "number": 1,
+      "label": "Toplumsal Rasterast"
+    },
+    "L2-K01": {
+      "seriesId": "nk-rasterast",
+      "number": 2,
+      "label": "Toplumsal Rasterast"
+    },
+    "L3-01": {
+      "seriesId": "nk-rasterast",
+      "number": 3,
+      "label": "Toplumsal Rasterast"
+    },
+    "NK-HIST-C13": {
+      "seriesId": "nk-tarih",
+      "number": 1,
+      "label": "Uygarlık Tarihi"
+    }
+  }
 }

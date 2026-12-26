@@ -112,7 +112,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-sentez"
+      "primarySeriesId": "zs-sentez",
+      "seriesNumber": 1
     },
     {
       "key": "[\"H01\",\"tr\"]",
@@ -875,7 +876,8 @@
         "renderRevision": 3,
         "privateSiteUpdate": "PASS"
       },
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 1
     },
     {
       "key": "[\"H02\",\"tr\"]",
@@ -984,7 +986,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-zanabun"
+      "primarySeriesId": "zs-zanabun",
+      "seriesNumber": 1
     },
     {
       "key": "[\"H03\",\"tr\"]",
@@ -1093,7 +1096,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-rasterast"
+      "primarySeriesId": "zs-rasterast",
+      "seriesNumber": 1
     },
     {
       "key": "[\"VAROLMA-DUZEN-SISTEM-01\",\"tr\"]",
@@ -1202,7 +1206,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 2
     },
     {
       "key": "[\"H04\",\"tr\"]",
@@ -1311,7 +1316,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 3
     },
     {
       "key": "[\"A03\",\"tr\"]",
@@ -1420,7 +1426,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 4
     },
     {
       "key": "[\"Y03-GECIS-01\",\"tr\"]",
@@ -1529,7 +1536,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 5
     },
     {
       "key": "[\"A15\",\"tr\"]",
@@ -1638,7 +1646,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 6
     },
     {
       "key": "[\"L2-VARLIK\",\"tr\"]",
@@ -1747,7 +1756,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 7
     },
     {
       "key": "[\"ZS-HEB-C06\",\"tr\"]",
@@ -1856,7 +1866,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-hebun"
+      "primarySeriesId": "zs-hebun",
+      "seriesNumber": 8
     },
     {
       "key": "[\"ZS-PHY-C01\",\"tr\"]",
@@ -1965,7 +1976,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-doga"
+      "primarySeriesId": "zs-doga",
+      "seriesNumber": 1
     },
     {
       "key": "[\"ZS-COS-C02\",\"tr\"]",
@@ -2074,7 +2086,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-doga"
+      "primarySeriesId": "zs-doga",
+      "seriesNumber": 2
     },
     {
       "key": "[\"ZS-CHEM-C03\",\"tr\"]",
@@ -2183,7 +2196,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-doga"
+      "primarySeriesId": "zs-doga",
+      "seriesNumber": 3
     },
     {
       "key": "[\"ZS-BIO-C04\",\"tr\"]",
@@ -2292,7 +2306,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-doga"
+      "primarySeriesId": "zs-doga",
+      "seriesNumber": 4
     },
     {
       "key": "[\"EVREN-GENISLEME-01\",\"tr\"]",
@@ -2401,7 +2416,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-doga"
+      "primarySeriesId": "zs-doga",
+      "seriesNumber": 5
     },
     {
       "key": "[\"ZAMAN-01\",\"tr\"]",
@@ -2510,7 +2526,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-zaman"
+      "primarySeriesId": "zs-zaman",
+      "seriesNumber": 1
     },
     {
       "key": "[\"L2-K04\",\"tr\"]",
@@ -2619,7 +2636,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-zaman"
+      "primarySeriesId": "zs-zaman",
+      "seriesNumber": 2
     },
     {
       "key": "[\"L2-RUH-ZAMAN-01\",\"tr\"]",
@@ -2728,7 +2746,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-zaman"
+      "primarySeriesId": "zs-zaman",
+      "seriesNumber": 3
     },
     {
       "key": "[\"EKOSISTEM-TOPARLANMA-01\",\"tr\"]",
@@ -2837,7 +2856,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-doga"
+      "primarySeriesId": "zs-doga",
+      "seriesNumber": 6
     },
     {
       "key": "[\"A13\",\"tr\"]",
@@ -2946,7 +2966,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A12\",\"tr\"]",
@@ -3055,7 +3076,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 2
     },
     {
       "key": "[\"H05\",\"tr\"]",
@@ -3164,7 +3186,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 3
     },
     {
       "key": "[\"A05\",\"tr\"]",
@@ -3273,7 +3296,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 4
     },
     {
       "key": "[\"A06\",\"tr\"]",
@@ -3382,7 +3406,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 5
     },
     {
       "key": "[\"Y03-SEVGI-01\",\"tr\"]",
@@ -3491,7 +3516,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 6
     },
     {
       "key": "[\"ZS-MIND-C05\",\"tr\"]",
@@ -3600,7 +3626,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-insan"
+      "primarySeriesId": "zs-insan",
+      "seriesNumber": 7
     },
     {
       "key": "[\"VARLIK-TARIHI-01\",\"tr\"]",
@@ -3709,7 +3736,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-tarih"
+      "primarySeriesId": "zs-tarih",
+      "seriesNumber": 1
     },
     {
       "key": "[\"JEOLOJI-01\",\"tr\"]",
@@ -3818,7 +3846,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-tarih"
+      "primarySeriesId": "zs-tarih",
+      "seriesNumber": 2
     },
     {
       "key": "[\"INSAN-TARIHI-01\",\"tr\"]",
@@ -3927,7 +3956,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-tarih"
+      "primarySeriesId": "zs-tarih",
+      "seriesNumber": 3
     },
     {
       "key": "[\"L2-K02\",\"tr\"]",
@@ -4036,7 +4066,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-tarih"
+      "primarySeriesId": "zs-tarih",
+      "seriesNumber": 4
     },
     {
       "key": "[\"L2-K03\",\"tr\"]",
@@ -4145,7 +4176,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-tarih"
+      "primarySeriesId": "zs-tarih",
+      "seriesNumber": 5
     },
     {
       "key": "[\"Y03-FORMAL-01\",\"tr\"]",
@@ -4254,7 +4286,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-yontem"
+      "primarySeriesId": "zs-yontem",
+      "seriesNumber": 1
     },
     {
       "key": "[\"Y03-BILIM-DIN-01\",\"tr\"]",
@@ -4363,7 +4396,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-yontem"
+      "primarySeriesId": "zs-yontem",
+      "seriesNumber": 2
     },
     {
       "key": "[\"L2-ENF\",\"tr\"]",
@@ -4472,7 +4506,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-yontem"
+      "primarySeriesId": "zs-yontem",
+      "seriesNumber": 3
     },
     {
       "key": "[\"Y03-KANIT-KABUL-01\",\"tr\"]",
@@ -4581,7 +4616,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "zs-yontem"
+      "primarySeriesId": "zs-yontem",
+      "seriesNumber": 4
     },
     {
       "key": "[\"NEWROZA-KAWA-01\",\"tr\"]",
@@ -4690,7 +4726,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-temel"
+      "primarySeriesId": "nk-temel",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A10\",\"tr\"]",
@@ -4799,7 +4836,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A11\",\"tr\"]",
@@ -4908,7 +4946,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 2
     },
     {
       "key": "[\"A22\",\"tr\"]",
@@ -5017,7 +5056,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 3
     },
     {
       "key": "[\"A18\",\"tr\"]",
@@ -5126,7 +5166,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 4
     },
     {
       "key": "[\"A20\",\"tr\"]",
@@ -5235,7 +5276,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 5
     },
     {
       "key": "[\"A19\",\"tr\"]",
@@ -5344,7 +5386,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 6
     },
     {
       "key": "[\"NK-RAB-C14\",\"tr\"]",
@@ -5453,7 +5496,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 7
     },
     {
       "key": "[\"A25\",\"tr\"]",
@@ -5562,7 +5606,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A21\",\"tr\"]",
@@ -5671,7 +5716,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 2
     },
     {
       "key": "[\"Y03-EMEK-EMANET-01\",\"tr\"]",
@@ -5780,7 +5826,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 3
     },
     {
       "key": "[\"A27\",\"tr\"]",
@@ -5889,7 +5936,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 4
     },
     {
       "key": "[\"Y03-OPTIMALLIK-01\",\"tr\"]",
@@ -5998,7 +6046,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 5
     },
     {
       "key": "[\"Y03-RABUN-HOLDING-01\",\"tr\"]",
@@ -6107,7 +6156,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rabun"
+      "primarySeriesId": "nk-rabun",
+      "seriesNumber": 8
     },
     {
       "key": "[\"Y03-MABUN-FIN-01\",\"tr\"]",
@@ -6216,7 +6266,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 6
     },
     {
       "key": "[\"A26\",\"tr\"]",
@@ -6325,7 +6376,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-mabun"
+      "primarySeriesId": "nk-mabun",
+      "seriesNumber": 7
     },
     {
       "key": "[\"NK-AXIO-C08\",\"tr\"]",
@@ -6434,7 +6486,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A07\",\"tr\"]",
@@ -6543,7 +6596,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 2
     },
     {
       "key": "[\"A08\",\"tr\"]",
@@ -6652,7 +6706,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 3
     },
     {
       "key": "[\"Y03-KOTULUK-01\",\"tr\"]",
@@ -6761,7 +6816,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 4
     },
     {
       "key": "[\"Y03-AHLAKI-DIKKAT-01\",\"tr\"]",
@@ -6870,7 +6926,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 5
     },
     {
       "key": "[\"Y03-KULTUR-DEGER-01\",\"tr\"]",
@@ -6979,7 +7036,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 6
     },
     {
       "key": "[\"Y03-ORNEKLIK-01\",\"tr\"]",
@@ -7088,7 +7146,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 7
     },
     {
       "key": "[\"A09\",\"tr\"]",
@@ -7197,7 +7256,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 8
     },
     {
       "key": "[\"A23\",\"tr\"]",
@@ -7306,7 +7366,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-insan-toplum"
+      "primarySeriesId": "nk-insan-toplum",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A24\",\"tr\"]",
@@ -7415,7 +7476,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-insan-toplum"
+      "primarySeriesId": "nk-insan-toplum",
+      "seriesNumber": 2
     },
     {
       "key": "[\"NK-HEALTH-C12\",\"tr\"]",
@@ -7524,7 +7586,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-insan-toplum"
+      "primarySeriesId": "nk-insan-toplum",
+      "seriesNumber": 3
     },
     {
       "key": "[\"NK-SOC-C10\",\"tr\"]",
@@ -7633,7 +7696,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-insan-toplum"
+      "primarySeriesId": "nk-insan-toplum",
+      "seriesNumber": 4
     },
     {
       "key": "[\"Y03-TASIYICI-OZERKLIK-01\",\"tr\"]",
@@ -7742,7 +7806,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ahlak"
+      "primarySeriesId": "nk-ahlak",
+      "seriesNumber": 9
     },
     {
       "key": "[\"A16\",\"tr\"]",
@@ -7851,7 +7916,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-sanat"
+      "primarySeriesId": "nk-sanat",
+      "seriesNumber": 1
     },
     {
       "key": "[\"A17\",\"tr\"]",
@@ -7960,7 +8026,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-sanat"
+      "primarySeriesId": "nk-sanat",
+      "seriesNumber": 2
     },
     {
       "key": "[\"NK-ART-C15\",\"tr\"]",
@@ -8069,7 +8136,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-sanat"
+      "primarySeriesId": "nk-sanat",
+      "seriesNumber": 3
     },
     {
       "key": "[\"ANADOLU-MILLET-01\",\"tr\"]",
@@ -8178,7 +8246,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-insan-toplum"
+      "primarySeriesId": "nk-insan-toplum",
+      "seriesNumber": 5
     },
     {
       "key": "[\"NK-ECO-C11\",\"tr\"]",
@@ -8287,7 +8356,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ekoloji"
+      "primarySeriesId": "nk-ekoloji",
+      "seriesNumber": 1
     },
     {
       "key": "[\"NK-ECO-C16\",\"tr\"]",
@@ -8396,7 +8466,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-ekoloji"
+      "primarySeriesId": "nk-ekoloji",
+      "seriesNumber": 2
     },
     {
       "key": "[\"NK-RAS-C09\",\"tr\"]",
@@ -8505,7 +8576,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rasterast"
+      "primarySeriesId": "nk-rasterast",
+      "seriesNumber": 1
     },
     {
       "key": "[\"L2-K01\",\"tr\"]",
@@ -8614,7 +8686,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rasterast"
+      "primarySeriesId": "nk-rasterast",
+      "seriesNumber": 2
     },
     {
       "key": "[\"L3-01\",\"tr\"]",
@@ -8723,7 +8796,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-rasterast"
+      "primarySeriesId": "nk-rasterast",
+      "seriesNumber": 3
     },
     {
       "key": "[\"NK-HIST-C13\",\"tr\"]",
@@ -8832,7 +8906,8 @@
       "outputs": [],
       "audit": [],
       "conceptBindings": {},
-      "primarySeriesId": "nk-tarih"
+      "primarySeriesId": "nk-tarih",
+      "seriesNumber": 1
     }
   ],
   "conceptVersions": {
@@ -8847,10 +8922,11 @@
   "catalogIssues": [],
   "seriesPolicy": {
     "policyUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json",
-    "policyVersion": "2026-12-26-v1",
+    "policyVersion": "2026-12-26-v2",
     "roadmap": "zanistarast-com/series/roadmap.json",
     "declaredBaselineCount": 78,
     "verifiedQueueArticleCount": 75,
-    "unresolvedSourceIdentities": 3
+    "unresolvedSourceIdentities": 3,
+    "registryUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-REGISTRY.json"
   }
 }

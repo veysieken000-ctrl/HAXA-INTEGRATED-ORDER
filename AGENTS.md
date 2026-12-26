@@ -1,3 +1,7 @@
+## Kalıcı makale adı ve seri numarası · 26 Aralık 2026
+
+**Makale adı (Hebûn 2)** biçimini kullan; seri başlığı **Hebûn Ontolojisi**. Her konu serisi kendi 1, 2, 3 sırasını taşır. “Bu makaleyi ekle” talimatında doğrulanmış kaynağı birincil konusuna uygun seriye, mevcut numaraları değiştirmeden ekle. Aynı kimlik, başlık/sürüm/dil değişse de aynı numarada kalır; ilişkili başka seride yeni numara almaz. Önce [yetkili seri numara kaydını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-REGISTRY.json) ve [ekleme düzenini](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/feat/zanistarast-com/zanistarast-com/series/NUMBERING.md) oku.
+
 ## 26 Aralık 2026 — Kalıcı medya serileri kuralı
 
 Medya, video, anlatım, seri veya site/YouTube üretimi istendiğinde önce [ortak planı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md) ve [makine kuralını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json) oku. Kullanıcıya planı yeniden anlattırma.
