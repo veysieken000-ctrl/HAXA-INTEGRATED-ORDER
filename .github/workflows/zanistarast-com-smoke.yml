@@ -31,8 +31,18 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Run com smoke
-        run: node zanistarast-com/test.mjs
+      - name: Run current video-only interface smoke
+        run: node zanistarast-com/video-only.test.mjs
+      - name: Preserve independent media and safety contracts
+        run: |
+          node zanistarast-com/review-playback.test.mjs
+          node zanistarast-com/h01-review.test.mjs
+          node zanistarast-com/h02-review.test.mjs
+          node zanistarast-com/add-h02-review-assets.test.mjs
+          node zanistarast-com/media-series.test.mjs
+          node zanistarast-com/series-catalog.test.mjs
+          node zanistarast-com/learning-links.test.mjs
+          node zanistarast-com/production-quality.test.mjs
       - name: Run com API smoke
         run: node zanistarast-com-api/test.cjs
       - name: Verify static production boundary

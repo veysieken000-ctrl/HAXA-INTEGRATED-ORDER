@@ -1,36 +1,29 @@
 <!doctype html>
-<html lang="ku">
+<html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#111111">
-  <meta name="description" content="Zanistarast.com public media and learning platform skeleton">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./h01-review.css">
-  <link rel="stylesheet" href="./h02-review.css">
-  <link rel="stylesheet" href="./review-playback.css?v=20261225-player-v1">
-  <title>Zanistarast — Gör · Hisset · Anla · Derinleş</title>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#090d16">
+ <meta name="description" content="Zanistarast — Türkçe, English ve Kurmancî video serileri.">
+ <link rel="stylesheet" href="./video-app.css?v=20261226-video-v1">
+ <link rel="stylesheet" href="./review-playback.css?v=20261225-player-v1">
+ <title>Zanistarast · Video</title>
 </head>
 <body>
-  <a class="skip" href="#main" data-i18n="ui.skip">Derbasî naverokê bibe</a>
-  <div class="identity-banner"><span class="identity-copy"><span class="era-title" id="era-title">Serdema Fıtrat û Exlaqê</span><span class="civilization-signature" id="civilization-title">Şaristaniya Newroza Kawa</span></span><span class="zan-flag" aria-hidden="true"><span class="flag-z">Z</span></span></div>
-  <header class="topbar">
-    <button class="menu-toggle" type="button" aria-label="Menüyü aç" data-i18n-aria="nav.menu" aria-expanded="false" aria-controls="side-menu">☰</button>
-    <a class="brand" href="#/">Zanistarast</a><button type="button" class="kurmanci-choice" data-kurmanci-choice hidden>Kurmancî</button>
-    <form class="top-search" role="search" id="top-search"><label class="sr-only" for="top-q" data-i18n="ui.search">Lêgerîn</label><input id="top-q" type="search" autocomplete="off" placeholder="Ara…" aria-label="Di Zanistarast de bigere" data-i18n-placeholder="ui.search" data-i18n-aria="ui.searchSite"><button type="button" id="speech-search" aria-label="Bi dengî bigere" data-i18n-aria="ui.speechSearch" title="Bi dengî bigere" data-i18n-title="ui.speechSearch" aria-describedby="speech-status">🎙</button><span id="speech-status" class="sr-only" role="status" aria-live="polite"></span><button type="submit" aria-label="Ara" data-i18n-aria="ui.search">⌕</button></form>
-    <nav aria-label="Gerîna sereke" data-i18n-aria="ui.mainNav">
-      <a href="#/" data-i18n="nav.home">Ana Sayfa</a><a href="#/discover" data-i18n="nav.discover">Keşfet</a><a href="#/search" data-i18n="nav.search">Ara</a><a href="#/library" data-i18n="nav.library">Kitaplığım</a>
-    </nav>
-  </header>
-  <aside id="side-menu" class="side-menu" aria-label="Menuya bikarhêner" data-i18n-aria="ui.userMenu" hidden>
-    <nav><a href="#/" data-i18n="nav.home">Ana Sayfa</a><a href="#/library" data-i18n="nav.library">Kitaplığım</a><a href="#/history" data-i18n="nav.history">Geçmiş</a><a href="#/liked" data-i18n="nav.liked">Beğenilenler</a><a href="#/watch-later" data-i18n="nav.watchLater">Daha Sonra İzle</a><a href="#/queue" data-i18n="nav.queue">Kuyruk</a><a href="#/settings" data-i18n="nav.settings">Ayarlar</a><label class="language-control"><span data-i18n="ui.language">Dil</span><select id="language-select" aria-label="Ziman hilbijêre" data-i18n-aria="ui.languageSelect"><option value="ku">Kurmancî</option><option value="en">English</option><option value="de">Deutsch</option><option value="tr">Türkçe</option></select></label></nav>
-  </aside>
-  <div class="menu-scrim" hidden></div>
-  <nav class="mobile-nav" aria-label="Gerîna mobîl" data-i18n-aria="ui.mainNav"><a href="#/" data-i18n="nav.home">Ana Sayfa</a><a href="#/discover" data-i18n="nav.discover">Keşfet</a><a href="#/search" data-i18n="nav.search">Ara</a><a href="#/library" data-i18n="nav.library">Kitaplığım</a></nav>
-  <main id="main" tabindex="-1"></main>
-  <script src="./deployment-config.js"></script>
-  <script type="module" src="./app.js?v=20261225-player-v1"></script>
-  <script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}</script>
+ <a class="skip" href="#main">İçeriğe geç</a>
+ <div class="identity-banner"><span>Fıtrat ve Ahlak Çağı</span><span class="identity-signature">Newroza Kawa</span></div>
+ <header class="topbar">
+  <button class="menu-toggle" type="button" aria-label="Menü" aria-expanded="false" aria-controls="side-menu">☰</button>
+  <a class="brand" href="#/"><span class="brand-symbol" aria-hidden="true">Z</span>Zanistarast<span class="brand-detail">Video</span></a>
+  <form class="top-search" role="search" id="top-search"><label class="sr-only" for="top-q">Video ara</label><input id="top-q" type="search" placeholder="Video ara" autocomplete="off"><button type="submit">Ara</button></form>
+ </header>
+ <aside id="side-menu" class="side-menu"><nav aria-label="Video koleksiyonları">
+  <a href="#/">Ana sayfa</a><a href="#/series">Seriler</a>
+  <div class="nav-heading">Video koleksiyonları</div>
+  <a href="#/videos/tr">Türkçe videolar</a><a href="#/videos/en">English videos</a><a href="#/videos/ku">Vîdyoyên Kurmancî</a>
+ </nav></aside>
+ <main id="main" tabindex="-1"></main>
+ <script type="module" src="./video-app.js?v=20261226-video-v1"></script>
+ <script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}</script>
 </body>
 </html>

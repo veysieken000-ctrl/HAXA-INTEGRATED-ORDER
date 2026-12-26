@@ -1,5 +1,10 @@
-const SHELL="zanistarast-com-shell-v4";
-const CORE=["./","./index.html","./styles.css","./app.js","./data.js","./domain.js","./contracts.js","./production-quality.js","./content-adapter.js","./media.js","./learning-links.js","./user-state.js","./discovery.js","./runtime-config.js","./manifest.webmanifest"];
-self.addEventListener("install",event=>event.waitUntil(caches.open(SHELL).then(c=>c.addAll(CORE))));
-self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==SHELL).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener("fetch",event=>{if(event.request.method!=="GET")return;const url=new URL(event.request.url);if(url.origin!==self.location.origin)return;const governed=url.pathname.includes("/api/")||url.pathname.includes("/works/");if(governed){event.respondWith(fetch(event.request,{cache:"no-store"}));return}event.respondWith(fetch(event.request).then(response=>{if(response.ok&&["style","script","document"].includes(event.request.destination)){const copy=response.clone();caches.open(SHELL).then(c=>c.put(event.request,copy))}return response}).catch(()=>caches.match(event.request).then(hit=>hit||caches.match("./index.html"))));});
+const SHELL='zanistarast-video-only-20261226-v1';
+const CORE=['./','./index.html','./video-app.js','./video-app.css','./video-catalog.js','./video-data.js','./series-registry.js','./series-registry-data.js','./review-playback.js','./review-playback.css'];
+self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==SHELL).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{
+ if(event.request.method!=='GET')return;
+ const url=new URL(event.request.url);
+ if(url.origin!==self.location.origin||event.request.headers.has('range')||url.pathname.endsWith('.mp4'))return;
+ event.respondWith(fetch(event.request).then(response=>{if(response.ok&&['style','script','document'].includes(event.request.destination)){const copy=response.clone();caches.open(SHELL).then(cache=>cache.put(event.request,copy));}return response;}).catch(()=>caches.match(event.request).then(hit=>hit||(event.request.mode==='navigate'?caches.match('./index.html'):Response.error()))));
+});
