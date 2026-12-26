@@ -57,7 +57,7 @@ Sadeleştirme yazarın özgün fikrini veya Ehad, Öz, Tek, Yek ve katmanların 
 
 Plan yazılması üretim veya yayın başarısı değildir. Kaynak eşliği, gerekli videolar ve dil sürümleri, teknik kontroller, sitedeki sıra/bağlantı/bitiş ekranı ve gerçek yayın alındıları ayrı izlenir. Dinleme, bağımsız dil veya yazar incelemesi açıksa açık kalır; otomatik test bunların yerine geçirilmez.
 
-Hebûn'un sekiz ana kaynağı o serinin üyeleridir; altı ilgili bağlantı yeni üye veya tekrar üretilecek altı ek makale değildir. Bir serinin teknik hazırlığı, insan kabulü, site yayını ve YouTube yayını ayrı durumlardır. Yalnız kanıtlanan aşama işaretlenir.
+Hebûn'un sekiz ana kaynağı o serinin üyeleridir; altı ilgili bağlantı yeni üye veya tekrar üretilecek altı ek makale değildir. Bir serinin teknik hazırlığı, insan kabulü, site yayını ve YouTube yayını ayrı durumlardır. Yalnız kanıtlanan aşama işaretlenir. Açık gerekli inceleme varken teknik hazırlık ve gerçekleşmiş site yayını kaydedilebilir; serinin nihai kabulü tamamlandı sayılmaz. Nihai bitiş, uygulanabilir gerekli incelemelerin kabulünü veya gerekçeli uygulanamazlığını ve mevcut son yetki koşullarının karşılanmasını gerektirir. Geçerli eski onaylar yeniden istenmez.
 
 Bu kural medya üretimi ve anlatımını yönetir. Bilimsel makale kimlikleri/sürümleri, Corpus sırası, DOI, dergi ve yayın rol zinciri değişmez. Kamu kayıtlarına özel ses/görev/portre kimlikleri, devam dosyaları veya hedef dergi bilgileri eklenmez. Bu karar şu anda YouTube yüklemesi veya site erişim kitlesi değişikliği yapmaz.
 

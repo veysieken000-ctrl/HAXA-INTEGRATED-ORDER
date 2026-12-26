@@ -185,13 +185,16 @@
       "source_and_narrative_review_recorded",
       "technical_checks_recorded",
       "site_order_links_and_end_screen_verified",
-      "open_human_reviews_explicitly_recorded"
+      "applicable_required_reviews_accepted_or_reasoned_not_applicable",
+      "existing_final_authority_requirements_satisfied"
     ],
     "planIsCompletion": false,
     "privateSitePublishedEqualsPublicRelease": false,
     "articleSeriesPlatformStatesSeparate": true,
     "evidenceRequired": true,
-    "doNotRegenerateCompletedAssets": true
+    "doNotRegenerateCompletedAssets": true,
+    "technicalReadinessMayRecordOpenReviews": true,
+    "requiredOpenReviewBlocksFinalSeriesAcceptance": true
   },
   "youtube": {
     "phase": "AFTER_SITE_PROGRAM_COMPLETE",
