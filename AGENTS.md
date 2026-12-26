@@ -1,3 +1,13 @@
+## 26 Aralık 2026 — Kalıcı medya serileri kuralı
+
+Medya, video, anlatım, seri veya site/YouTube üretimi istendiğinde önce [ortak planı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md) ve [makine kuralını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json) oku. Kullanıcıya planı yeniden anlattırma.
+
+Güncel başlangıç kapsamı **78 ayrı makale: uygarlık tarihi ve yeni çağ 2 + Zanistarast 36 + Newroza Kawa 40**. Hebûn, Zanistarast'ın içindeki alt seridir; ikinci kez sayılmaz. Önce aktif Hebûn serisi tamamlanır, sonra kalan Zanistarast ve Newroza Kawa alt serileri sırayla yürür. Tanımlı site programı tamamlandıktan sonra YouTube seri yayınına geçilir. Ek video bölümleri ve dil sürümleri yeni makale değildir; 78 üst sınır değildir.
+
+Hedef konuya yabancı sıradan insandır: gündelik soru/olay, açık neden–sonuç, makalenin önerisi ve kısa sonuç; terim, yöntem ve mantık anlatımı ağırlaştırılmaz. Anlam, özgün katkı ve gerekli sınırlar korunur. Tamamlanan metin, ses, görsel veya video yeniden üretilmez; gerçek kayıt ve açık aşamadan devam edilir.
+
+Medya dalı **feat/zanistarast-com**, giriş [START-HERE.md](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/feat/zanistarast-com/zanistarast-com/START-HERE.md). Kamu kataloğundaki doğrulanmış 75 kimlik ile yeni 78 kapsamı ayrı tutulur; üç kimliğin eşlemesi tamamlanmadan 78 eşleşti denmez. Bu medya kuralı bilimsel kaynakları, makale/DOI/dergi sırasını veya Corpus → Zenodo → vitrin → .org görev zincirini değiştirmez. Aşağıdaki eski kapsam ve aktif-yapım notları kendi tarihî bağlamlarında okunur. Depoya erişmeyen sohbetin bu dosyaları otomatik okuduğu varsayılmaz.
+
 ## 73 makalelik rol listesi ve devir zinciri · 20 Aralık 2026
 
 Bu deponun rolü **.org araştırma sitesi**. Önce [kendi 73 satırlık listesini](RESEARCH-SITE-UPDATE-QUEUE.md), [JSON kaydını](RESEARCH-SITE-UPDATE-QUEUE.json) ve [devir düzenini](PUBLICATION-PIPELINE.json) oku. Kullanıcı “sıradaki işe başla”, “geç” veya “sıradaki makaleye geç” derse bu rolün ilk tamamlanmamış satırını ele al; makale adı verilirse onu aynı sürüm kontrolleriyle seç. Tamamlanan aynı sürümü tekrarlama. Eksik dosya veya claim durumunu kaydet; sessizce atlama.
