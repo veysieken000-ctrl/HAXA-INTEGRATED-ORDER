@@ -1,3 +1,7 @@
+## Güncel kapsam ve sıra · 26 Aralık 2026
+
+[Kalıcı plan](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md) ve [roadmap.json](roadmap.json) önce okunur. Yeni kapsam **78=2+36+40**; aşağıdaki 75 kimlik doğrulanmış eski envanterdir. Üç kaynak kimliği kesinleştirilince kendi sürümüyle eklenir; sayı doldurmak için satır uydurulmaz. Seri üyeliği tekildir; ilgili bağlantılar ikinci kez sayılmaz. Önce Hebûn tamamlanır, diğer serilere sırayla geçilir. Hazırlık, bitmiş medya, site programı ve YouTube yayını ayrı işaretlenir; eski aşama/alındılar korunur.
+
 # Makale ve medya üretim serisi
 
 Envanter: 75 makale, 75 dil kaydı; başlangıç hedefi: 75; tamamlanan dil kaydı: 0.

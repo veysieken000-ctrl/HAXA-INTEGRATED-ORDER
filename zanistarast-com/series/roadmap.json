@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "2026-12-26-v1",
+  "canonicalPolicyUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json",
+  "canonicalPlanUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md",
+  "declaredArticleBaseline": {
+    "total": 78,
+    "OVERVIEW": 2,
+    "ZS": 36,
+    "NK": 40,
+    "upperLimit": false,
+    "authority": "explicit_user_clarification_2026-12-26"
+  },
+  "sourceInventory": {
+    "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+    "branch": "main",
+    "path": "publication-catalog.json",
+    "catalogVersion": "publication-navigation-2026-12-20-v3",
+    "catalogBlobSha": "8822a076a0b8b39714d4e2e970fbc2b9fe930072",
+    "verifiedArticleCount": 75,
+    "sourceClassificationChanged": false
+  },
+  "inventoryReconciliation": {
+    "status": "PENDING_THREE_SOURCE_IDENTITIES",
+    "declaredCount": 78,
+    "verifiedDistinctIds": 75,
+    "unresolvedCount": 3,
+    "unresolvedSlots": [
+      {
+        "groupId": "OVERVIEW",
+        "count": 2
+      },
+      {
+        "groupId": "NK",
+        "count": 1
+      }
+    ],
+    "rule": "Kaynak kimliği doğrulanmadan makale uydurma veya mevcut NK-HIST-C13 kaydını sayıları eşitlemek için taşıma."
+  },
+  "activeSeriesId": "zs-hebun",
+  "activeArticleId": "VAROLMA-DUZEN-SISTEM-01",
+  "groups": [
+    {
+      "id": "OVERVIEW",
+      "title": "Uygarlık tarihi ve yeni çağ",
+      "declaredArticleCount": 2,
+      "verifiedArticleIds": [],
+      "membershipStatus": "CANONICAL_SOURCE_IDS_PENDING",
+      "displayOrder": 1
+    },
+    {
+      "id": "ZS",
+      "title": "Zanistarast",
+      "declaredArticleCount": 36,
+      "verifiedArticleCount": 36,
+      "displayOrder": 2
+    },
+    {
+      "id": "NK",
+      "title": "Newroza Kawa",
+      "declaredArticleCount": 40,
+      "verifiedArticleCount": 39,
+      "displayOrder": 3
+    }
+  ],
+  "production": {
+    "activeSeriesId": "zs-hebun",
+    "activeArticleId": "VAROLMA-DUZEN-SISTEM-01",
+    "firstRequiredCompletion": "zs-hebun",
+    "remainingGroupOrder": [
+      "ZS",
+      "NK"
+    ],
+    "subseriesOrder": [
+      "zs-hebun",
+      "zs-sentez",
+      "zs-zanabun",
+      "zs-rasterast",
+      "zs-doga",
+      "zs-zaman",
+      "zs-insan",
+      "zs-tarih",
+      "zs-yontem",
+      "nk-temel",
+      "nk-rabun",
+      "nk-mabun",
+      "nk-ahlak",
+      "nk-insan-toplum",
+      "nk-sanat",
+      "nk-ekoloji",
+      "nk-rasterast",
+      "nk-tarih"
+    ],
+    "overviewScheduling": "İki genel çerçeve kaynağını doğrula; site girişinde göster. Bu kimlik eşlemesi aktif Hebûn işini yeniden başlatmaz veya engellemez.",
+    "nextTaskRule": "Medya sohbetinde aktif serinin ilk tamamlanmamış gerekli aşamasından devam et. Bilimsel/depo rolleri kendi kuyruklarını korur.",
+    "reuseCompletedOutputs": true,
+    "silentSeriesSkipping": false,
+    "sourceAndMediaVersionsSeparate": true
+  },
+  "series": [
+    {
+      "id": "zs-hebun",
+      "groupId": "ZS",
+      "title": "Hebûn · Varlık ve bütünlük",
+      "productionOrder": 1,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "H01",
+        "VAROLMA-DUZEN-SISTEM-01",
+        "H04",
+        "A03",
+        "Y03-GECIS-01",
+        "A15",
+        "L2-VARLIK",
+        "ZS-HEB-C06"
+      ],
+      "verifiedMemberCount": 8,
+      "state": "ACTIVE_INCOMPLETE",
+      "relatedArticleIds": [
+        "ANA-SENTEZ-01",
+        "ZS-PHY-C01",
+        "EVREN-GENISLEME-01",
+        "ZAMAN-01",
+        "A13",
+        "A07"
+      ]
+    },
+    {
+      "id": "zs-sentez",
+      "groupId": "ZS",
+      "title": "Zanistarast Sentezi",
+      "productionOrder": 2,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "ANA-SENTEZ-01"
+      ],
+      "verifiedMemberCount": 1,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-zanabun",
+      "groupId": "ZS",
+      "title": "Zanabûn · Bilme ve bilgi",
+      "productionOrder": 3,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "H02"
+      ],
+      "verifiedMemberCount": 1,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-rasterast",
+      "groupId": "ZS",
+      "title": "Rasterast · Bilgiyi sınama",
+      "productionOrder": 4,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "H03"
+      ],
+      "verifiedMemberCount": 1,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-doga",
+      "groupId": "ZS",
+      "title": "Doğanın işleyişi",
+      "productionOrder": 5,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "ZS-PHY-C01",
+        "ZS-COS-C02",
+        "ZS-CHEM-C03",
+        "ZS-BIO-C04",
+        "EVREN-GENISLEME-01",
+        "EKOSISTEM-TOPARLANMA-01"
+      ],
+      "verifiedMemberCount": 6,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-zaman",
+      "groupId": "ZS",
+      "title": "Zaman ve entropi",
+      "productionOrder": 6,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "ZAMAN-01",
+        "L2-K04",
+        "L2-RUH-ZAMAN-01"
+      ],
+      "verifiedMemberCount": 3,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-insan",
+      "groupId": "ZS",
+      "title": "İnsan, duygu, akıl ve bilgi",
+      "productionOrder": 7,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "A13",
+        "A12",
+        "H05",
+        "A05",
+        "A06",
+        "Y03-SEVGI-01",
+        "ZS-MIND-C05"
+      ],
+      "verifiedMemberCount": 7,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-tarih",
+      "groupId": "ZS",
+      "title": "Varlık, dünya ve insan tarihi",
+      "productionOrder": 8,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "VARLIK-TARIHI-01",
+        "JEOLOJI-01",
+        "INSAN-TARIHI-01",
+        "L2-K02",
+        "L2-K03"
+      ],
+      "verifiedMemberCount": 5,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "zs-yontem",
+      "groupId": "ZS",
+      "title": "Kanıt, yöntem ve sorumlu kabul",
+      "productionOrder": 9,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "Y03-FORMAL-01",
+        "Y03-BILIM-DIN-01",
+        "L2-ENF",
+        "Y03-KANIT-KABUL-01"
+      ],
+      "verifiedMemberCount": 4,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-temel",
+      "groupId": "NK",
+      "title": "Newroza Kawa · Uygarlığın temeli",
+      "productionOrder": 10,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "NEWROZA-KAWA-01"
+      ],
+      "verifiedMemberCount": 1,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-rabun",
+      "groupId": "NK",
+      "title": "Rabûn · Yönetim ve hukuk",
+      "productionOrder": 11,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "A10",
+        "A11",
+        "A22",
+        "A18",
+        "A20",
+        "A19",
+        "NK-RAB-C14",
+        "Y03-RABUN-HOLDING-01"
+      ],
+      "verifiedMemberCount": 8,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-mabun",
+      "groupId": "NK",
+      "title": "Mabûn · Ekonomi ve emek",
+      "productionOrder": 12,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "A25",
+        "A21",
+        "Y03-EMEK-EMANET-01",
+        "A27",
+        "Y03-OPTIMALLIK-01",
+        "Y03-MABUN-FIN-01",
+        "A26"
+      ],
+      "verifiedMemberCount": 7,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-ahlak",
+      "groupId": "NK",
+      "title": "Ahlak, değer ve sorumluluk",
+      "productionOrder": 13,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "NK-AXIO-C08",
+        "A07",
+        "A08",
+        "Y03-KOTULUK-01",
+        "Y03-AHLAKI-DIKKAT-01",
+        "Y03-KULTUR-DEGER-01",
+        "Y03-ORNEKLIK-01",
+        "A09",
+        "Y03-TASIYICI-OZERKLIK-01"
+      ],
+      "verifiedMemberCount": 9,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-insan-toplum",
+      "groupId": "NK",
+      "title": "Eğitim, sağlık, aile ve toplum",
+      "productionOrder": 14,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "A23",
+        "A24",
+        "NK-HEALTH-C12",
+        "NK-SOC-C10",
+        "ANADOLU-MILLET-01"
+      ],
+      "verifiedMemberCount": 5,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-sanat",
+      "groupId": "NK",
+      "title": "Sanat, kültür ve güzellik",
+      "productionOrder": 15,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "A16",
+        "A17",
+        "NK-ART-C15"
+      ],
+      "verifiedMemberCount": 3,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-ekoloji",
+      "groupId": "NK",
+      "title": "Ekoloji, altyapı ve dayanıklılık",
+      "productionOrder": 16,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "NK-ECO-C11",
+        "NK-ECO-C16"
+      ],
+      "verifiedMemberCount": 2,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-rasterast",
+      "groupId": "NK",
+      "title": "Rasterast · Toplumsal uygulamalar",
+      "productionOrder": 17,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "NK-RAS-C09",
+        "L2-K01",
+        "L3-01"
+      ],
+      "verifiedMemberCount": 3,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    },
+    {
+      "id": "nk-tarih",
+      "groupId": "NK",
+      "title": "Uygarlık tarihi · Newroza Kawa bağlantısı",
+      "productionOrder": 18,
+      "membershipBasis": "verified_primary_topic_and_topic_parent",
+      "primaryArticleIds": [
+        "NK-HIST-C13"
+      ],
+      "verifiedMemberCount": 1,
+      "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
+      "relatedArticleIds": []
+    }
+  ],
+  "youtube": {
+    "phase": "AFTER_SITE_PROGRAM_COMPLETE",
+    "currentState": "PLANNED_NOT_PUBLISHED_BY_THIS_DECISION",
+    "siteProgramBaseline": "78-article-plan-2026-12-26-v1",
+    "requireSiteProgramComplete": true,
+    "playlistRule": "Sitedeki aynı kalıcı seri kimliği ve sıradan türet; dil sürümlerini ayrı ve açık seçilebilir tut.",
+    "reuseVerifiedMasterFiles": true,
+    "newSiteAudienceAuthorizationImplied": false,
+    "publishingNowRequested": false,
+    "futureAdditions": "Yeni makale veya ek videolar sonraki plan revizyonuna eklenir; ilk tamamlanan kapsam sırf yeni içerik eklendi diye geriye dönük eksik yapılmaz."
+  },
+  "articleToPrimarySeries": {
+    "H01": "zs-hebun",
+    "VAROLMA-DUZEN-SISTEM-01": "zs-hebun",
+    "H04": "zs-hebun",
+    "A03": "zs-hebun",
+    "Y03-GECIS-01": "zs-hebun",
+    "A15": "zs-hebun",
+    "L2-VARLIK": "zs-hebun",
+    "ZS-HEB-C06": "zs-hebun",
+    "ANA-SENTEZ-01": "zs-sentez",
+    "H02": "zs-zanabun",
+    "H03": "zs-rasterast",
+    "ZS-PHY-C01": "zs-doga",
+    "ZS-COS-C02": "zs-doga",
+    "ZS-CHEM-C03": "zs-doga",
+    "ZS-BIO-C04": "zs-doga",
+    "EVREN-GENISLEME-01": "zs-doga",
+    "EKOSISTEM-TOPARLANMA-01": "zs-doga",
+    "ZAMAN-01": "zs-zaman",
+    "L2-K04": "zs-zaman",
+    "L2-RUH-ZAMAN-01": "zs-zaman",
+    "A13": "zs-insan",
+    "A12": "zs-insan",
+    "H05": "zs-insan",
+    "A05": "zs-insan",
+    "A06": "zs-insan",
+    "Y03-SEVGI-01": "zs-insan",
+    "ZS-MIND-C05": "zs-insan",
+    "VARLIK-TARIHI-01": "zs-tarih",
+    "JEOLOJI-01": "zs-tarih",
+    "INSAN-TARIHI-01": "zs-tarih",
+    "L2-K02": "zs-tarih",
+    "L2-K03": "zs-tarih",
+    "Y03-FORMAL-01": "zs-yontem",
+    "Y03-BILIM-DIN-01": "zs-yontem",
+    "L2-ENF": "zs-yontem",
+    "Y03-KANIT-KABUL-01": "zs-yontem",
+    "NEWROZA-KAWA-01": "nk-temel",
+    "A10": "nk-rabun",
+    "A11": "nk-rabun",
+    "A22": "nk-rabun",
+    "A18": "nk-rabun",
+    "A20": "nk-rabun",
+    "A19": "nk-rabun",
+    "NK-RAB-C14": "nk-rabun",
+    "Y03-RABUN-HOLDING-01": "nk-rabun",
+    "A25": "nk-mabun",
+    "A21": "nk-mabun",
+    "Y03-EMEK-EMANET-01": "nk-mabun",
+    "A27": "nk-mabun",
+    "Y03-OPTIMALLIK-01": "nk-mabun",
+    "Y03-MABUN-FIN-01": "nk-mabun",
+    "A26": "nk-mabun",
+    "NK-AXIO-C08": "nk-ahlak",
+    "A07": "nk-ahlak",
+    "A08": "nk-ahlak",
+    "Y03-KOTULUK-01": "nk-ahlak",
+    "Y03-AHLAKI-DIKKAT-01": "nk-ahlak",
+    "Y03-KULTUR-DEGER-01": "nk-ahlak",
+    "Y03-ORNEKLIK-01": "nk-ahlak",
+    "A09": "nk-ahlak",
+    "Y03-TASIYICI-OZERKLIK-01": "nk-ahlak",
+    "A23": "nk-insan-toplum",
+    "A24": "nk-insan-toplum",
+    "NK-HEALTH-C12": "nk-insan-toplum",
+    "NK-SOC-C10": "nk-insan-toplum",
+    "ANADOLU-MILLET-01": "nk-insan-toplum",
+    "A16": "nk-sanat",
+    "A17": "nk-sanat",
+    "NK-ART-C15": "nk-sanat",
+    "NK-ECO-C11": "nk-ekoloji",
+    "NK-ECO-C16": "nk-ekoloji",
+    "NK-RAS-C09": "nk-rasterast",
+    "L2-K01": "nk-rasterast",
+    "L3-01": "nk-rasterast",
+    "NK-HIST-C13": "nk-tarih"
+  },
+  "runtimeImplementationState": "PLAN_RECORDED_EXISTING_HEBUN_UI_PRESERVED",
+  "note": "Bu yol haritası plan ve üyelik kaydıdır; 78 kaynak eşleşmesi veya yeni video/yayın alındısı değildir."
+}

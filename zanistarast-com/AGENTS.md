@@ -1,8 +1,18 @@
+## 26 Aralık 2026 — Kalıcı medya serileri kuralı
+
+Medya, video, anlatım, seri veya site/YouTube üretimi istendiğinde önce [ortak planı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md) ve [makine kuralını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json) oku. Kullanıcıya planı yeniden anlattırma.
+
+Güncel başlangıç kapsamı **78 ayrı makale: uygarlık tarihi ve yeni çağ 2 + Zanistarast 36 + Newroza Kawa 40**. Hebûn, Zanistarast'ın içindeki alt seridir; ikinci kez sayılmaz. Önce aktif Hebûn serisi tamamlanır, sonra kalan Zanistarast ve Newroza Kawa alt serileri sırayla yürür. Tanımlı site programı tamamlandıktan sonra YouTube seri yayınına geçilir. Ek video bölümleri ve dil sürümleri yeni makale değildir; 78 üst sınır değildir.
+
+Hedef konuya yabancı sıradan insandır: gündelik soru/olay, açık neden–sonuç, makalenin önerisi ve kısa sonuç; terim, yöntem ve mantık anlatımı ağırlaştırılmaz. Anlam, özgün katkı ve gerekli sınırlar korunur. Tamamlanan metin, ses, görsel veya video yeniden üretilmez; gerçek kayıt ve açık aşamadan devam edilir.
+
+Medya dalı **feat/zanistarast-com**, giriş [START-HERE.md](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/feat/zanistarast-com/zanistarast-com/START-HERE.md). Kamu kataloğundaki doğrulanmış 75 kimlik ile yeni 78 kapsamı ayrı tutulur; üç kimliğin eşlemesi tamamlanmadan 78 eşleşti denmez. Bu medya kuralı bilimsel kaynakları, makale/DOI/dergi sırasını veya Corpus → Zenodo → vitrin → .org görev zincirini değiştirmez. Aşağıdaki eski kapsam ve aktif-yapım notları kendi tarihî bağlamlarında okunur. Depoya erişmeyen sohbetin bu dosyaları otomatik okuduğu varsayılmaz.
+
 Güncel oynatıcı kararı: [47 — hız ve sürükleme](../docs/zanistarast-com/47-review-playback-speed-and-seek.md). H01 ve H02 her yeni açılış/dil değişiminde **1,25×** başlar. Hız menüsüyle elle seçim serbesttir; sürüklenebilir zaman çubuğu herhangi bir saniyeye ileri/geri gider. Sabit 5/15 dakika düğmeleri yoktur. 43. kaydın tarihî 1,50× varsayılanı geçersizdir. Mevcut 27 medya varlığı korunmuş; bu güncelleme aynı OWNER_ONLY Site'de 25 Aralık 2026, Türkiye 17:32:57 native başarı alındısıyla yayımlanmıştır. Gerçek tarayıcı/cihaz kabulü UNVERIFIED_ENVIRONMENT kalır.
 
 # Zanistarast.com — every-session production instructions
 
-## Aktif çalışma: H02 Zanabûn Epistemolojisi
+## Tamamlanan önceki yapım: H02 Zanabûn Epistemolojisi
 
 [Karar 46](../docs/zanistarast-com/46-zanabun-epistemology-narrative.md), [H02 plan özeti](productions/H02/longform-v01/plan-summary.json) ve [H02 üretim kaydı](productions/H02/longform-v01/production-state.json) güncel girişlerdir. **Zanabûn Epistemolojisi · Veysi yê MALA SAF · 1,25×**. Kaynak mevcut H02 v13-r01'dir; sabit bilimsel commit `21ac9523c8156a9a9cd56f2b766c54c4eb8b3479`, kontrol edilen main `230ae039343d2b5954adc11a86cef9adf961ccf9` içinde H02 içeriği değişmemiştir. H01'in biten uzun yapımı ve 7. sürüm yayını korunur; ek Hebûn bölümü veya yeni bilimsel makale hazırlanmaz.
 

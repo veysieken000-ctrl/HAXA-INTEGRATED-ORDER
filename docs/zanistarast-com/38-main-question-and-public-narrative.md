@@ -1,3 +1,5 @@
+> Güncel kapsam ve sıra: [26 Aralık 2026 kalıcı planı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md). Başlangıç 78 ayrı makale (2+36+40); önce aktif Hebûn, sonra kalan seriler, site programından sonra YouTube. Bu video programı her kaynak için ana video anlatımı planlar; eski 75 kapsamı ve genel video-seçimi ifadeleri bu son kapsamla birlikte okunur. Kaynak, kavram, süre ve inceleme ilkeleri korunur.
+
 # Zanistarast.com — Ana mesele ve genel izleyiciye anlatım
 
 Karar tarihi: 2026-12-24. Kullanıcının mevcut 75 makale ve gelecekte eklenecek çalışmalar için verdiği anlatım yönlendirmesi.

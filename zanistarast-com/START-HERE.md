@@ -1,8 +1,18 @@
+# Güncel medya işi ve sıra · 26 Aralık 2026
+
+**Önce [kalıcı 78 makale planını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md), [makine kuralını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json) ve [seri yol haritasını](series/roadmap.json) oku.** Kullanıcıya planı yeniden anlattırma.
+
+Üç ana bölüm: **Uygarlık tarihi ve yeni çağ (2), Zanistarast (36), Newroza Kawa (40)**. Toplam 78 ayrı makale; ek video/bölüm/dil sürümü bu sayıyı artırmaz. Hebûn, 36 Zanistarast makalesinin içindedir. Üretim sırası: **aktif Hebûn'u tamamla → kalan Zanistarast alt serileri → Newroza Kawa alt serileri → tamamlanan site programından sonra YouTube serileri**. İki genel çerçeve kaynağı site girişinde yer alır; kesin kimlikleri doğrulanmadan kaynak uydurulmaz.
+
+**Aktif seri Hebûn; aktif eser VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası.** H01 tek yapımının bitmiş olması Hebûn'un sekiz ana makaleli serisinin bitmesi değildir. Tamamlanan H01/H02/H03 metin ve medyaları korunur. Güncel üretim alındısı özel Site kaynağındaki aktif iş kaydından okunur; ses, devam ve özel arşiv kimlikleri kamuya eklenmez. Aşağıdaki H02/H01 aktif-yapım ifadeleri önceki tarihî durumlardır; bunlardan yeni iş seçilmez.
+
+Hedef sıradan insandır: somut soru/olay, anlaşılır işleyiş, önerilen yol, gerçek katkı ve kısa sınır. Akademik özet okunmaz; ağır teknik ayrıntı gerektiğinde açılabilir kaynak alanında tutulur. Anlam ve yazarın özgün katkısı korunur.
+
 Güncel oynatıcı kararı: [47 — hız ve sürükleme](../docs/zanistarast-com/47-review-playback-speed-and-seek.md). H01 ve H02 her yeni açılış/dil değişiminde **1,25×** başlar. Hız menüsüyle elle seçim serbesttir; sürüklenebilir zaman çubuğu herhangi bir saniyeye ileri/geri gider. Sabit 5/15 dakika düğmeleri yoktur. 43. kaydın tarihî 1,50× varsayılanı geçersizdir. Mevcut 27 medya varlığı korunmuş; bu güncelleme aynı OWNER_ONLY Site'de 25 Aralık 2026, Türkiye 17:32:57 native başarı alındısıyla yayımlanmıştır. Gerçek tarayıcı/cihaz kabulü UNVERIFIED_ENVIRONMENT kalır.
 
 # Yeni sohbet burada başlasın
 
-## Aktif çalışma: Zanabûn Epistemolojisi — H02
+## Tamamlanan önceki yapım: Zanabûn Epistemolojisi — H02
 
 **Yazar: Veysi yê MALA SAF · Varsayılan hız: 1,25×.** [Karar 46](../docs/zanistarast-com/46-zanabun-epistemology-narrative.md), [H02 uzun yapım özeti](productions/H02/longform-v01/README.md), [plan özeti](productions/H02/longform-v01/plan-summary.json) ve [güncel H02 durumu](productions/H02/longform-v01/production-state.json) ile devam et.
 
