@@ -64,3 +64,14 @@ Bu kural medya üretimi ve anlatımını yönetir. Bilimsel makale kimlikleri/s�
 ## Her yeni sohbetin okuyacağı kayıtlar
 
 Kanonik makine kaydı: [PUBLIC-MEDIA-SERIES-POLICY.json](../PUBLIC-MEDIA-SERIES-POLICY.json). Medya dalı `feat/zanistarast-com`; giriş `zanistarast-com/START-HERE.md`, ardından `series/roadmap.json` ve ilgili kesin üretim durumu. İlgili depoların AGENTS girişleri bu plana yönlendirir. Mevcut 34–38 anlatım ve kaynak kuralları korunur; bu son karar kapsam, seri önceliği, video programı ve site-sonrası YouTube sırasındaki eski ifadeleri günceller.
+
+
+## Kalıcı seri numarası ve yeni makale ekleme · 26 Aralık 2026
+
+Makale başlığı önce, seri ve numara parantez içinde yazılır: **Varolmanın Düzeni ve Sistem Haritası (Hebûn 2)**. Oynatma listesi/seri adı **Hebûn Ontolojisi** olur. Her ana seri kendi 1, 2, 3 sırasını kullanır. Yetkili numara kaydı [PUBLIC-MEDIA-SERIES-REGISTRY.json](../PUBLIC-MEDIA-SERIES-REGISTRY.json) dosyasıdır.
+
+“Bu makaleyi ekle” denildiğinde kesin kaynak kimliği/sürümü ve konusu doğrulanır. Tek ana seri belirlenir, kendi serisindeki en büyük numaranın bir fazlası atanır ve sitedeki liste aynı kayıttan genişler. Eski numaralar değişmez; aynı makalenin tekrar eklenmesi mükerrer oluşturmaz. Başlık, sürüm ve dil değişikliği numarayı değiştirmez; kaldırılan numara yeniden kullanılmaz. İlgili başka seride gösterilen makale kendi ana seri etiketini taşır. Ayrı bölümler **Makale adı (Hebûn 2) · Bölüm 1/2** olarak ayrılır; yeni makale numarası almaz.
+
+YouTube için aynı kalıcı numaralar ve seri adları kullanılır. Resmî seri listesi ile normal üst/ilgili liste ayrılır: bir video yalnız bir resmî seri listesinde bulunabilir; resmî seri doğrulanmış hesap ve hak sahibi olunan yüklemeler gerektirir. Liste sırası elle düzenlenebilir. Kanalda Shows kullanılabiliyorsa ardışık gösterim ayrıca değerlendirilebilir; YouTube'un otomatik bölüm numarası kalıcı makale numarası yerine geçmez. YouTube başlık sınırında kısaltma gerektiğinde tam kaynak başlığı sitede/açıklamada korunur. Bu adım YouTube yüklemesi yapmaz; önce site programı tamamlanır.
+
+Resmî belgeler (26 Aralık 2026): [Dizi listeleri](https://support.google.com/youtube/answer/6084043), [liste yönetimi](https://support.google.com/youtube/answer/10232933), [program/bölüm düzeni](https://support.google.com/youtube/answer/16590581), [video başlık alanı](https://developers.google.com/youtube/data/reference/rest/v3/videos).

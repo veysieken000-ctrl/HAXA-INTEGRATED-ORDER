@@ -1,3 +1,7 @@
+## Kalıcı seri numarası · 26 Aralık 2026
+
+Makale adı önde, seri ve numara parantez içinde: **Varolmanın Düzeni ve Sistem Haritası (Hebûn 2)**; ana seri **Hebûn Ontolojisi**. “Bu makaleyi ekle” talimatında kesin kaynağı konusuna uygun tek seriye, var olan numaraları değiştirmeden ekle. Aynı kimlik aynı numarada kalır; dil ve ek video yeni makale numarası değildir. Önce [kalıcı numara kaydını](PUBLIC-MEDIA-SERIES-REGISTRY.json) ve aşağıdaki ortak planı oku.
+
 ## 26 Aralık 2026 — Kalıcı medya serileri kuralı
 
 Medya, video, anlatım, seri veya site/YouTube üretimi istendiğinde önce [ortak planı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/PUBLIC-MEDIA-SERIES-PLAN.md) ve [makine kuralını](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-POLICY.json) oku. Kullanıcıya planı yeniden anlattırma.

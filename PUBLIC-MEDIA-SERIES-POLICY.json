@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "public-media-series-policy",
-  "version": "2026-12-26-v1",
+  "version": "2026-12-26-v2",
   "status": "ACTIVE_FOUNDER_RULE",
   "decisionDate": "2026-12-26",
   "canonicalBranch": "main",
@@ -205,7 +205,16 @@
     "reuseVerifiedMasterFiles": true,
     "newSiteAudienceAuthorizationImplied": false,
     "publishingNowRequested": false,
-    "futureAdditions": "Yeni makale veya ek videolar sonraki plan revizyonuna eklenir; ilk tamamlanan kapsam sırf yeni içerik eklendi diye geriye dönük eksik yapılmaz."
+    "futureAdditions": "Yeni makale veya ek videolar sonraki plan revizyonuna eklenir; ilk tamamlanan kapsam sırf yeni içerik eklendi diye geriye dönük eksik yapılmaz.",
+    "officialSeriesPerVideo": 1,
+    "umbrellaPlaylistsAreOrdinary": true,
+    "numberingAuthority": "Site registry; YouTube automatic episode numbering does not replace permanent article numbers.",
+    "documentationCheckedOn": "2026-12-26",
+    "documentationUrls": [
+      "https://support.google.com/youtube/answer/6084043",
+      "https://support.google.com/youtube/answer/10232933",
+      "https://support.google.com/youtube/answer/16590581"
+    ]
   },
   "preserve": [
     "scientific_article_ids_and_versions",
@@ -519,5 +528,18 @@
       "state": "QUEUED_REUSE_EXISTING_OUTPUTS",
       "relatedArticleIds": []
     }
-  ]
+  ],
+  "numbering": {
+    "registryUrl": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/PUBLIC-MEDIA-SERIES-REGISTRY.json",
+    "titleTemplate": "Makale adı (Hebûn 2)",
+    "seriesTitle": "Hebûn Ontolojisi",
+    "oneStableNumberPerPrimaryArticle": true,
+    "appendRule": "Yeni kimlik, kendi serisinin en büyük atanmış numarasının bir fazlasını alır.",
+    "repeatedArticleKeepsNumber": true,
+    "metadataOrLanguageChangesKeepNumber": true,
+    "retiredNumbersNeverReused": true,
+    "relatedLinksDisplayPrimarySeriesNumber": true,
+    "multipartTemplate": "Makale adı (Hebûn 2) · Bölüm 1/2",
+    "topicRouting": "Kesin kaynak birincil konusu tek seriyle eşleşiyorsa doğrudan ekle; belirsizlikte yanlış seri seçme."
+  }
 }
