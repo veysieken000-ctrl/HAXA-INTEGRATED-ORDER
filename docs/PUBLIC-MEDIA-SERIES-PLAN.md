@@ -23,7 +23,7 @@ Bilimsel makale, video bölümü ve dil sürümü ayrı sayılır. Hebûn, 36 Za
 
 ## Üretim ve yayın sırası
 
-1. Aktif **Hebûn** serisini tamamla. H01'in tamamlanmış yapımını yeniden üretme; sıradaki aktif makale VAROLMA-DUZEN-SISTEM-01'dir.
+1. Aktif **Hebûn** serisini tamamla. H01 ve Varolmanın Düzeni ve Sistem Haritası (Hebûn 2) üç dilde aynı sahibe özel sitede yayımlandı; bunları yeniden üretme. Sıradaki ana makale **H04 — 6+Tek: İmkândan Sorumluluğa (Hebûn 3)**. Yeni üç dil video paketinden önce ölçeklenebilir medya depolamasını kur.
 2. **Zanistarast'ın kalan alt serilerini** sırayla tamamla. Ana sentez, Zanabûn, bilimsel Rasterast, doğanın işleyişi, zaman, insan ve bilgi, tarih, yöntem ve kabul başlıkları ortak yol haritasında izlenir. Hazır H02/H03 gibi yapımlar tekrar oluşturulmaz; yalnız açık aşamaları ele alınır.
 3. **Newroza Kawa** alt serilerine sırayla geç: uygarlığın temeli, Rabûn, Mabûn, ahlak, eğitim/sağlık/aile/toplum, sanat, ekoloji/altyapı, toplumsal Rasterast ve tarih bağlantıları.
 4. İki genel çerçeve kaynağını kimlikleriyle doğrula ve site girişinde sun. Bu eşleme, sürmekte olan Hebûn işinin yeniden başlatılma koşulu değildir. Site programının tamamlanması bu iki kaynağın kapsamını da içerir.
@@ -75,3 +75,7 @@ Makale başlığı önce, seri ve numara parantez içinde yazılır: **Varolman�
 YouTube için aynı kalıcı numaralar ve seri adları kullanılır. Resmî seri listesi ile normal üst/ilgili liste ayrılır: bir video yalnız bir resmî seri listesinde bulunabilir; resmî seri doğrulanmış hesap ve hak sahibi olunan yüklemeler gerektirir. Liste sırası elle düzenlenebilir. Kanalda Shows kullanılabiliyorsa ardışık gösterim ayrıca değerlendirilebilir; YouTube'un otomatik bölüm numarası kalıcı makale numarası yerine geçmez. YouTube başlık sınırında kısaltma gerektiğinde tam kaynak başlığı sitede/açıklamada korunur. Bu adım YouTube yüklemesi yapmaz; önce site programı tamamlanır.
 
 Resmî belgeler (26 Aralık 2026): [Dizi listeleri](https://support.google.com/youtube/answer/6084043), [liste yönetimi](https://support.google.com/youtube/answer/10232933), [program/bölüm düzeni](https://support.google.com/youtube/answer/16590581), [video başlık alanı](https://developers.google.com/youtube/data/reference/rest/v3/videos).
+
+## Hebûn 2 tamamlanan üretim ve site yayını · 26 Aralık 2026
+
+Mevcut seslerden dokuz sahnelik sade anlatım hazırlandı; yeni ses veya müzik üretilmedi. Kaynak sürümü v02-r01 ve kalıcı Hebûn 2 numarası korunur. Üç film aynı OWNER_ONLY Site'de yayımlandı, makalelerin kendi dilindeki İzle bağlantıları etkinleştirildi. Süreler: [Türkçe 8:57](https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/tr), [English 9:47](https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/en), [Kurmancî 10:59](https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/ku). Teknik kontroller geçti; bağımsız insan/dil/dinleme ve gerçek cihaz kabulü açık kalır. Bu yayın Hebûn serisinin tümünü tamamlanmış saymaz. Sıradaki Hebûn 3 / H04'tür. Özel kaynak projesinde gerçek üretim ve yayın alındıları korunur.
