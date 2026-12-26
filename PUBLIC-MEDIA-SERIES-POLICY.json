@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "public-media-series-policy",
-  "version": "2026-12-26-v2",
+  "version": "2026-12-26-v3-hebun2",
   "status": "ACTIVE_FOUNDER_RULE",
   "decisionDate": "2026-12-26",
   "canonicalBranch": "main",
@@ -86,7 +86,7 @@
   },
   "production": {
     "activeSeriesId": "zs-hebun",
-    "activeArticleId": "VAROLMA-DUZEN-SISTEM-01",
+    "activeArticleId": "H04",
     "firstRequiredCompletion": "zs-hebun",
     "remainingGroupOrder": [
       "ZS",
@@ -116,7 +116,30 @@
     "nextTaskRule": "Medya sohbetinde aktif serinin ilk tamamlanmamış gerekli aşamasından devam et. Bilimsel/depo rolleri kendi kuyruklarını korur.",
     "reuseCompletedOutputs": true,
     "silentSeriesSkipping": false,
-    "sourceAndMediaVersionsSeparate": true
+    "sourceAndMediaVersionsSeparate": true,
+    "lastCompletedArticle": {
+      "articleId": "VAROLMA-DUZEN-SISTEM-01",
+      "sourceVersion": "v02-r01",
+      "seriesNumber": 2,
+      "state": "PUBLISHED_OWNER_ONLY_TR_EN_KU",
+      "publishedDate": "2026-12-26",
+      "watchUrls": {
+        "tr": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/tr",
+        "en": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/en",
+        "ku": "https://zanistarast-com.fairladle4096.chatgpt.site/#/watch/VAROLMA-DUZEN-SISTEM-01/ku"
+      },
+      "durationSeconds": {
+        "tr": 537.44,
+        "en": 587.12,
+        "ku": 659.16
+      },
+      "newAudioGenerations": 0,
+      "originalRecordingsPerLanguage": 15,
+      "scenes": 9,
+      "independentHumanListening": "PENDING",
+      "realDeviceAcceptance": "UNVERIFIED_ENVIRONMENT"
+    },
+    "nextProductionPrerequisite": "Yeni üç dil medya paketinden önce ölçeklenebilir medya depolamasını kur; mevcut tamamlanan medya korunur."
   },
   "site": {
     "navigation": [
@@ -255,6 +278,10 @@
         "ZAMAN-01",
         "A13",
         "A07"
+      ],
+      "publishedPrimaryArticleIds": [
+        "H01",
+        "VAROLMA-DUZEN-SISTEM-01"
       ]
     },
     {
